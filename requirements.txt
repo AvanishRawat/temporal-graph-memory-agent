@@ -1,0 +1,7 @@
+# Core
+graphiti-core
+python-dotenv
+pydantic
+
+# Ingestion / evaluation 
+pandas
