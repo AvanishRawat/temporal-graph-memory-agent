@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+python-dotenv
+openai  # only needed for --embedder openai
