@@ -1,0 +1,11 @@
+event_id,old_status,new_status,reason
+conv-26_s13_e1,planned,occurred,"D13:1 says I applied to adoption agencies - past tense, already done"
+conv-26_s17_e1,planned,occurred,"D17:1 says I just contacted my mentor for adoption advice - past tense, already done"
+conv-26_s9_e2,planned,occurred,"D9:2 says I joined a mentorship program last weekend; D9:4 and D9:6 show mentoring is ongoing. D9:12 is about an art show, not mentoring"
+conv-26_s11_e3,planned,occurred,"D11:12 Caroline shares a photo of the finished painting Embracing Identity and says my aim was - already made"
+conv-26_s5_e3,planned,occurred,"D5:5 says I'm getting creative too just learning the piano - ongoing activity already started"
+conv-26_s7_e5,planned,occurred,"D7:20 and D7:22 say been running longer and been running farther - ongoing activity. D7:24 gonna keep it up means continuing, not a new plan"
+conv-26_s10_e3,planned,occurred,"D10:8 says we went to the beach recently, it was awesome - past tense with photos from the trip"
+conv-26_s10_e4,planned,planned,"UNSURE: D10:12 describes a yearly family tradition (we always look forward to our camping trip), not one specific plan. Also date_wording is from D10:10 about the beach. Ask Avanish"
+conv-26_s12_e2,planned,occurred,"D12:4 shows a photo of the finished bowl, it was a great experience; D12:2 says I finished another pottery project. D12:16 and D12:18 are about a family outing, not pottery"
+conv-26_s15_e1,planned,occurred,"D15:3 says I had the chance to volunteer at an LGBTQ+ youth center; D15:9 says I'm carrying on volunteering - ongoing. D15:11 (evidence) is about a talent show next month, a separate planned event"
