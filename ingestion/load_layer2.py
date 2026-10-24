@@ -2,7 +2,7 @@
 
 Inputs
     flat_rag_baseline/data/locomo10.json      turns and session dates
-    ingestion/out/conv-26_events_resolved.json events
+    ingestion/out/conv-26_events_corrected.json events (falls back to conv-26_events_resolved.json if missing)
     ingestion/out/conv-26_outcome_links.csv    OutcomeOf edges: rows with an outcome_id; if any row has the
                                                `correct` column filled, only rows marked "y"
 
@@ -96,7 +96,10 @@ def build_rows() -> dict[str, list[dict]]:
                           "speaker": t["speaker"], "text": t["text"], "session_date": day})
         n += 1
 
-    payload = json.loads((OUT_DIR / f"{CONV_ID}_events_resolved.json").read_text(encoding="utf-8"))
+    events_path = OUT_DIR / f"{CONV_ID}_events_corrected.json"
+    if not events_path.exists():
+        events_path = OUT_DIR / f"{CONV_ID}_events_resolved.json"
+    payload = json.loads(events_path.read_text(encoding="utf-8"))
     events, evidence, people = [], set(), set()
     for n, session in payload.items():
         for ev in session["events"]:

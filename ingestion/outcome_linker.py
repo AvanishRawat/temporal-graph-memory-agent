@@ -20,9 +20,11 @@ Rules
 6. outcome_note = the outcome's name minus the words it shares with the plan (e.g. "council meeting"); if fewer than
    two content words are left, the full outcome name.
 
-The `correct` column is left blank for hand-checking.
+The `correct` column is copied from the hand-checked labels file when (plan_id, outcome_id) matches; new edges are
+left blank for hand-checking.
 
-    python ingestion/outcome_linker.py    # conv-26_events_resolved.json -> conv-26_outcome_links.csv
+    python ingestion/outcome_linker.py    # conv-26_events_corrected.json (else _resolved) -> conv-26_outcome_links.csv
+                                          # labels from conv-26_outcome_links_checked.csv
 """
 import argparse
 import csv
@@ -81,8 +83,13 @@ def outcome_note(outcome_name: str, shared: set[str]) -> str:
     return note if len(content_words(note)) >= 2 else outcome_name.strip()
 
 
-def load_events(conv_id: str) -> list[dict]:
-    payload = json.loads((OUT_DIR / f"{conv_id}_events_resolved.json").read_text(encoding="utf-8"))
+def default_events(conv_id: str) -> Path:
+    corrected = OUT_DIR / f"{conv_id}_events_corrected.json"
+    return corrected if corrected.exists() else OUT_DIR / f"{conv_id}_events_resolved.json"
+
+
+def load_events(path: Path) -> list[dict]:
+    payload = json.loads(path.read_text(encoding="utf-8"))
     events = []
     for n, session in payload.items():
         day = session_day(session["date"])
@@ -145,6 +152,29 @@ def link(events: list[dict]) -> tuple[list[dict], dict]:
     return rows, stats
 
 
+def carry_labels(labels: Path, rows: list[dict]) -> None:
+    """Copy `correct` from an earlier hand-checked CSV onto matching edges; report new and dropped edges."""
+    with labels.open(encoding="utf-8") as f:
+        old = {(r["plan_id"], r["outcome_id"]): r for r in csv.DictReader(f) if r["outcome_id"]}
+    edges = {(r["plan_id"], r["outcome_id"]): r for r in rows if r["outcome_id"]}
+    carried = 0
+    for key, r in edges.items():
+        if key in old and old[key]["correct"].strip():
+            r["correct"] = old[key]["correct"].strip()
+            carried += 1
+    new = sorted(edges.keys() - old.keys())
+    dropped = sorted(k for k in old.keys() - edges.keys())
+
+    print(f"\nLabels from {labels.name}: {carried} carried over")
+    print(f"  new edges (need checking): {len(new)}")
+    for k in new:
+        print(f"    + {k[0]} ({edges[k]['plan_name']}) -> {k[1]} ({edges[k]['outcome_name']})")
+    print(f"  labeled edges dropped: {len(dropped)}")
+    for k in dropped:
+        print(f"    - {k[0]} ({old[k]['plan_name']}) -> {k[1]} ({old[k]['outcome_name']})  "
+              f"label={old[k]['correct'].strip() or 'blank'}")
+
+
 def diff_against(baseline: Path, rows: list[dict]) -> None:
     """Edges and flags gained or lost relative to an earlier CSV."""
     with baseline.open(encoding="utf-8") as f:
@@ -170,18 +200,29 @@ def diff_against(baseline: Path, rows: list[dict]) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--conv", default="conv-26")
+    ap.add_argument("--events", help="events JSON (default: out/<conv>_events_corrected.json, else _resolved.json)")
+    ap.add_argument("--labels", help="hand-checked CSV to carry `correct` from (default: out/<conv>_outcome_links_checked.csv)")
     ap.add_argument("--baseline", default="v1", help="diff against <conv>_outcome_links_<baseline>.csv if it exists")
     args = ap.parse_args()
 
-    rows, stats = link(load_events(args.conv))
+    events_path = Path(args.events) if args.events else default_events(args.conv)
+    labels = Path(args.labels) if args.labels else OUT_DIR / f"{args.conv}_outcome_links_checked.csv"
+    print(f"Events: {events_path}")
+    rows, stats = link(load_events(events_path))
+    if labels.exists():
+        carry_labels(labels, rows)
+    else:
+        print(f"\nNo labels file at {labels}; `correct` left blank")
     dst = OUT_DIR / f"{args.conv}_outcome_links.csv"
+    if dst.resolve() == labels.resolve():
+        raise SystemExit(f"Refusing to overwrite the labels file {labels}")
     with dst.open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=COLUMNS)
         writer.writeheader()
         writer.writerows(rows)
 
     edges = [r for r in rows if r["outcome_id"]]
-    print(f"{stats['plans']} planned events: {len(stats['linked'])} linked, {len(stats['no_outcome'])} with no outcome, "
+    print(f"\n{stats['plans']} planned events: {len(stats['linked'])} linked, {len(stats['no_outcome'])} with no outcome, "
           f"{len(stats['flagged'])} flagged as possible duplicates")
     print(f"{len(edges)} OutcomeOf edges proposed\n")
     for r in rows:
@@ -198,6 +239,10 @@ def main() -> None:
         print("\nRequired pairs:")
         for plan_id, out_id in required:
             print(f"  {'found  ' if (plan_id, out_id) in pairs else 'MISSING'} {plan_id} -> {out_id}")
+    marks = [r["correct"].lower() for r in edges]
+    yes, no = marks.count("y"), marks.count("n")
+    print(f"\nPrecision so far: {yes}/{yes + no} = {yes / (yes + no):.1%}" if yes + no else "\nPrecision so far: no labels",
+          f"({len(edges) - yes - no} unlabeled)")
     baseline = OUT_DIR / f"{args.conv}_outcome_links_{args.baseline}.csv"
     if baseline.exists():
         diff_against(baseline, rows)
