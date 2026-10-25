@@ -1,0 +1,2157 @@
+{
+  "1": {
+    "date": "11:01 am on 17 December, 2022",
+    "events": [
+      {
+        "event_id": "conv-41_s1_e1",
+        "name": "family road trip",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-12-16",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D1:2"
+        ],
+        "date_model": null,
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s1_e2",
+        "name": "volunteering at the homeless shelter",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D1:3"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s1_e3",
+        "name": "starting aerial yoga",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D1:3"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s1_e4",
+        "name": "doing kickboxing",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D1:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s1_e5",
+        "name": "improving education and infrastructure in the community",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D1:8",
+          "D1:14"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s1_e6",
+        "name": "chatting with local leaders and organizations",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D1:14"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s1_e7",
+        "name": "gathering ideas for the next move in politics",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D1:14"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "2": {
+    "date": "6:10 pm on 22 December, 2022",
+    "events": [
+      {
+        "event_id": "conv-41_s2_e1",
+        "name": "donating old car to homeless shelter",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-12-21",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D2:1"
+        ],
+        "date_model": null,
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s2_e2",
+        "name": "networking for campaign",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D2:2",
+          "D2:4",
+          "D2:5",
+          "D2:6",
+          "D2:7",
+          "D2:8",
+          "D2:10",
+          "D2:12",
+          "D2:14",
+          "D2:16",
+          "D2:18",
+          "D2:20",
+          "D2:22",
+          "D2:24"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s2_e3",
+        "name": "making pizza with family",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D2:24"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s2_e4",
+        "name": "making peach cobbler",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D2:25"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s2_e5",
+        "name": "doing taekwondo",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D2:28"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "3": {
+    "date": "8:30 pm on 1 January, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s3_e1",
+        "name": "joining a service-focused online group",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-12-19/2022-12-25",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:1"
+        ],
+        "date_model": "2022-12-25/2023-01-01",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s3_e2",
+        "name": "service events at homeless shelter",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-12-19/2022-12-25",
+        "people": [
+          "John and group"
+        ],
+        "evidence": [
+          "D3:5"
+        ],
+        "date_model": "2022-12-25/2023-01-01",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s3_e3",
+        "name": "toy drive for kids in need",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-12-19/2022-12-25",
+        "people": [
+          "John and group"
+        ],
+        "evidence": [
+          "D3:5"
+        ],
+        "date_model": "2022-12-25/2023-01-01",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s3_e4",
+        "name": "brainstorming future projects",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John and group"
+        ],
+        "evidence": [
+          "D3:7"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s3_e5",
+        "name": "failed military aptitude test",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:11"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "4": {
+    "date": "7:06 pm on 9 January, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s4_e1",
+        "name": "unexpected incident on the way home",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-01-02/2023-01-08",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D4:2"
+        ],
+        "date_model": "2023-01-02/2023-01-08",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s4_e2",
+        "name": "community meeting about education and infrastructure upgrades",
+        "status": "planned",
+        "date_wording": "next week",
+        "date_resolved": "2023-01-16/2023-01-22",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D4:16"
+        ],
+        "date_model": "2023-01-16/2023-01-22",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s4_e3",
+        "name": "Maria and John working together on community projects",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "Maria"
+        ],
+        "evidence": [
+          "D4:23",
+          "D4:24",
+          "D4:25",
+          "D4:26"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "5": {
+    "date": "1:17 pm on 28 January, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s5_e1",
+        "name": "community meeting",
+        "status": "occurred",
+        "date_wording": "since we last spoke",
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D5:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s5_e2",
+        "name": "fight for more money and resources for schools",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "Maria"
+        ],
+        "evidence": [
+          "D5:1",
+          "D5:2"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s5_e3",
+        "name": "volunteering at a shelter event for kids",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-01-16/2023-01-22",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D5:6"
+        ],
+        "date_model": "2023-01-21/2023-01-27",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s5_e4",
+        "name": "sitting with a sad little girl",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D5:10",
+          "D5:11"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s5_e5",
+        "name": "sharing a photo of a doll",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D5:13"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "6": {
+    "date": "2:33 pm on 5 February, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s6_e1",
+        "name": "charity event",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2023-02-03",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D6:1"
+        ],
+        "date_model": "2023-02-03",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s6_e2",
+        "name": "food drive for folks who lost their jobs",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D6:10",
+          "D6:12",
+          "D6:14"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "7": {
+    "date": "8:55 pm on 25 February, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s7_e1",
+        "name": "creative writing class",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D7:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s7_e2",
+        "name": "running for office again",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D7:2",
+          "D7:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s7_e3",
+        "name": "volunteering at a homeless shelter",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D7:3",
+          "D7:5"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s7_e4",
+        "name": "meeting Jean",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D7:5",
+          "D7:6",
+          "D7:7"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s7_e5",
+        "name": "beginner's yoga class",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D7:16"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "8": {
+    "date": "6:03 pm on 6 March, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s8_e1",
+        "name": "picnic with the wife and kids",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-02-27/2023-03-05",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D8:2",
+          "D8:4",
+          "D8:6",
+          "D8:8",
+          "D8:10",
+          "D8:12"
+        ],
+        "date_model": "2023-02-26/2023-03-04",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s8_e2",
+        "name": "violin concert",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-02-27/2023-03-05",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D8:12"
+        ],
+        "date_model": "2023-02-26/2023-03-04",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s8_e3",
+        "name": "painting of London architecture",
+        "status": "occurred",
+        "date_wording": "a few years ago",
+        "date_resolved": "2018",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D8:15",
+          "D8:17"
+        ],
+        "date_model": "2018",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-41_s8_e4",
+        "name": "retook the aptitude test",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-02-27/2023-03-05",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D8:18"
+        ],
+        "date_model": "2023-02-26/2023-03-04",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s8_e5",
+        "name": "volunteering at the homeless shelter",
+        "status": "occurred",
+        "date_wording": "null",
+        "date_resolved": "null",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D8:21",
+          "D8:22",
+          "D8:23",
+          "D8:24",
+          "D8:25",
+          "D8:26"
+        ],
+        "date_model": "null",
+        "date_source": "model"
+      }
+    ]
+  },
+  "9": {
+    "date": "9:36 am on 2 April, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s9_e1",
+        "name": "poetry class",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D9:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s9_e2",
+        "name": "graduation",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-03-20/2023-03-26",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D9:4"
+        ],
+        "date_model": "2023-03-30/2023-04-05",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s9_e3",
+        "name": "community meetings and involvement",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D9:10",
+          "D9:12"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s9_e4",
+        "name": "volunteering together",
+        "status": "occurred",
+        "date_wording": "last year",
+        "date_resolved": "2022",
+        "people": [
+          "Maria",
+          "John"
+        ],
+        "evidence": [
+          "D9:17"
+        ],
+        "date_model": "2022",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s9_e5",
+        "name": "going into policymaking",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D9:6",
+          "D9:7",
+          "D9:8",
+          "D9:10",
+          "D9:12",
+          "D9:13",
+          "D9:14",
+          "D9:16"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "10": {
+    "date": "12:24 am on 7 April, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s10_e1",
+        "name": "weekend yoga class",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D10:1",
+          "D10:3",
+          "D10:5",
+          "D10:7",
+          "D10:9"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s10_e2",
+        "name": "5K charity run",
+        "status": "occurred",
+        "date_wording": "Last weekend",
+        "date_resolved": "2023-04-01/2023-04-02",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D10:10",
+          "D10:12"
+        ],
+        "date_model": "2023-03-25/2023-04-01",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s10_e3",
+        "name": "career fair volunteer",
+        "status": "occurred",
+        "date_wording": "Last weekend",
+        "date_resolved": "2023-04-01/2023-04-02",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D10:13"
+        ],
+        "date_model": "2023-03-25/2023-04-01",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "11": {
+    "date": "6:13 pm on 10 April, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s11_e1",
+        "name": "car broke down",
+        "status": "occurred",
+        "date_wording": "last Fri on my way to work",
+        "date_resolved": "2023-04-07",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D11:1"
+        ],
+        "date_model": "2023-04-07",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s11_e2",
+        "name": "talks at the homeless shelter",
+        "status": "occurred",
+        "date_wording": "recently",
+        "date_resolved": "2023-04",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D11:10",
+          "D11:12",
+          "D11:13"
+        ],
+        "date_model": "2023-04",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-41_s11_e3",
+        "name": "bought a cross necklace",
+        "status": "occurred",
+        "date_wording": "recently",
+        "date_resolved": "2023-04",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D11:10"
+        ],
+        "date_model": "2023-04",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-41_s11_e4",
+        "name": "meal for the shelter residents",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-04-03/2023-04-09",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D11:16",
+          "D11:17",
+          "D11:18"
+        ],
+        "date_model": "2023-04-03/2023-04-09",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "12": {
+    "date": "7:34 pm on 18 April, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s12_e1",
+        "name": "blogging about politics and the government",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D12:1",
+          "D12:3",
+          "D12:5"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s12_e2",
+        "name": "convention about using tech for good",
+        "status": "occurred",
+        "date_wording": "last month",
+        "date_resolved": "2023-03",
+        "people": [
+          "John and colleagues"
+        ],
+        "evidence": [
+          "D12:9",
+          "D12:11",
+          "D12:13"
+        ],
+        "date_model": "2023-03",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s12_e3",
+        "name": "volunteering at the homeless shelter",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D12:18",
+          "D12:20"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "13": {
+    "date": "3:18 pm on 4 May, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s13_e1",
+        "name": "boot camps with family",
+        "status": "planned",
+        "date_wording": "last month",
+        "date_resolved": "2023-04",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D13:3"
+        ],
+        "date_model": "2023-04",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s13_e2",
+        "name": "solo trip in Spain",
+        "status": "occurred",
+        "date_wording": "last year",
+        "date_resolved": "2022",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D13:24"
+        ],
+        "date_model": "2022",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s13_e3",
+        "name": "surfing for the first time",
+        "status": "occurred",
+        "date_wording": "last year",
+        "date_resolved": "2022",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D13:30"
+        ],
+        "date_model": "2022",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "14": {
+    "date": "5:04 pm on 6 May, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s14_e1",
+        "name": "run for office",
+        "status": "planned",
+        "date_wording": "last week",
+        "date_resolved": "2023-04-24/2023-04-30",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D14:1"
+        ],
+        "date_model": "2023-04",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s14_e2",
+        "name": "charity work",
+        "status": "occurred",
+        "date_wording": "recently",
+        "date_resolved": "2023",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D14:8"
+        ],
+        "date_model": "2023",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-41_s14_e3",
+        "name": "joining a nearby church",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-05-05",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D14:10"
+        ],
+        "date_model": "2023-05-05",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s14_e4",
+        "name": "power cut",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-04-24/2023-04-30",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D14:13"
+        ],
+        "date_model": "2023-05-01/2023-05-07",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s14_e5",
+        "name": "potholes in roadways",
+        "status": "occurred",
+        "date_wording": "recently",
+        "date_resolved": "2023",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D14:15"
+        ],
+        "date_model": "2023",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-41_s14_e6",
+        "name": "community project regarding infrastructure",
+        "status": "planned",
+        "date_wording": "recently",
+        "date_resolved": "2023",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D14:17"
+        ],
+        "date_model": "2023",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-41_s14_e7",
+        "name": "improving West County",
+        "status": "planned",
+        "date_wording": "recently",
+        "date_resolved": "2023",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D14:21"
+        ],
+        "date_model": "2023",
+        "date_source": "model"
+      }
+    ]
+  },
+  "15": {
+    "date": "7:38 pm on 20 May, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s15_e1",
+        "name": "project to support military veterans",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D15:1",
+          "D15:3",
+          "D15:9",
+          "D15:11",
+          "D15:15",
+          "D15:17"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s15_e2",
+        "name": "ring-toss tournament for the homeless shelter's fundraiser",
+        "status": "planned",
+        "date_wording": "later this month",
+        "date_resolved": "2023-05",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D15:18"
+        ],
+        "date_model": "2023-06",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "16": {
+    "date": "1:24 pm on 25 May, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s16_e1",
+        "name": "petition",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D16:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s16_e2",
+        "name": "hiking trip",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "workmates"
+        ],
+        "evidence": [
+          "D16:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s16_e3",
+        "name": "fundraiser for shelter",
+        "status": "planned",
+        "date_wording": "next week",
+        "date_resolved": "2023-05-29/2023-06-04",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D16:2",
+          "D16:6"
+        ],
+        "date_model": "2023-05-31",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s16_e4",
+        "name": "chili cook-off at fundraiser",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D16:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "17": {
+    "date": "11:51 am on 3 June, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s17_e1",
+        "name": "saying goodbye to Max",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "Maria"
+        ],
+        "evidence": [
+          "D17:1",
+          "D17:3",
+          "D17:5",
+          "D17:6",
+          "D17:7",
+          "D17:9"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s17_e2",
+        "name": "adopting a rescue dog",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D17:11"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s17_e3",
+        "name": "volunteering at a local dog shelter",
+        "status": "occurred",
+        "date_wording": "once a month",
+        "date_resolved": "2023-06",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D17:12"
+        ],
+        "date_model": "2023-06",
+        "date_source": "model"
+      }
+    ]
+  },
+  "18": {
+    "date": "2:47 pm on 12 June, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s18_e1",
+        "name": "camping trip with friends from church",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2023-06-10/2023-06-11",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D18:1"
+        ],
+        "date_model": "2023-06-09/2023-06-11",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s18_e2",
+        "name": "mountaineering trip with workmates",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-06-05/2023-06-11",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D18:2"
+        ],
+        "date_model": "2023-06-05/2023-06-11",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s18_e3",
+        "name": "road trip to Oregon with family",
+        "status": "occurred",
+        "date_wording": "when Maria was younger",
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D18:3"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s18_e4",
+        "name": "hiking to the top of a mountain",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2023-06-10/2023-06-11",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D18:5"
+        ],
+        "date_model": "2023-06-09/2023-06-11",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s18_e5",
+        "name": "reaching the summit of a mountain",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-06-05/2023-06-11",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D18:4"
+        ],
+        "date_model": "2023-06-05/2023-06-11",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s18_e6",
+        "name": "camps with family",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-06-05/2023-06-11",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D18:21"
+        ],
+        "date_model": "2023-06-05/2023-06-11",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "19": {
+    "date": "7:20 pm on 16 June, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s19_e1",
+        "name": "joining a gym",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-06-05/2023-06-11",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D19:1"
+        ],
+        "date_model": "2023-06-09",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s19_e2",
+        "name": "promotion at work",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D19:6",
+          "D19:7",
+          "D19:8",
+          "D19:9",
+          "D19:10",
+          "D19:11",
+          "D19:12",
+          "D19:13",
+          "D19:14",
+          "D19:15",
+          "D19:16"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s19_e3",
+        "name": "rock climbing",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D19:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s19_e4",
+        "name": "vacation to California",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "Maria"
+        ],
+        "evidence": [
+          "D19:22"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s19_e5",
+        "name": "vacation to Florida",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D19:23"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "20": {
+    "date": "12:21 am on 27 June, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s20_e1",
+        "name": "live music event",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-06-19/2023-06-25",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D20:4"
+        ],
+        "date_model": "2023-06-20/2023-06-26",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s20_e2",
+        "name": "volunteering at the shelter",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D20:7",
+          "D20:9"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "21": {
+    "date": "8:43 pm on 3 July, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s21_e1",
+        "name": "hit by a car",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D21:5"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s21_e2",
+        "name": "cousin leaving and finding a new place",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria",
+          "cousin"
+        ],
+        "evidence": [
+          "D21:5",
+          "D21:7"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s21_e3",
+        "name": "volunteering at the shelter",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D21:19"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s21_e4",
+        "name": "marching event for veterans' rights",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D21:24"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "22": {
+    "date": "6:59 pm on 5 July, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s22_e1",
+        "name": "trip for Sara's birthday",
+        "status": "occurred",
+        "date_wording": "last year",
+        "date_resolved": "2022",
+        "people": [
+          "John",
+          "Sara"
+        ],
+        "evidence": [
+          "D22:7"
+        ],
+        "date_model": "2022",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s22_e2",
+        "name": "walk last week",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-06-26/2023-07-02",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D22:15"
+        ],
+        "date_model": "2023-07-03/2023-07-09",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s22_e3",
+        "name": "chat with Maria",
+        "status": "occurred",
+        "date_wording": "6:59 pm on 5 July, 2023",
+        "date_resolved": "2023-07-05",
+        "people": [
+          "John",
+          "Maria"
+        ],
+        "evidence": [
+          "D22:1",
+          "D22:2",
+          "D22:3",
+          "D22:4",
+          "D22:5",
+          "D22:6",
+          "D22:7",
+          "D22:8",
+          "D22:9",
+          "D22:10",
+          "D22:11",
+          "D22:12",
+          "D22:13",
+          "D22:14",
+          "D22:15",
+          "D22:16",
+          "D22:17",
+          "D22:18",
+          "D22:19",
+          "D22:20",
+          "D22:21"
+        ],
+        "date_model": "2023-07-05",
+        "date_source": "model"
+      }
+    ]
+  },
+  "23": {
+    "date": "6:29 pm on 7 July, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s23_e1",
+        "name": "community meeting to discuss flood solutions",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "Maria"
+        ],
+        "evidence": [
+          "D23:3",
+          "D23:4",
+          "D23:5"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "24": {
+    "date": "3:34 pm on 17 July, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s24_e1",
+        "name": "visit to veteran's hospital",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-07-10/2023-07-16",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D24:1",
+          "D24:3"
+        ],
+        "date_model": "2023-07-10/2023-07-16",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s24_e2",
+        "name": "picnic with church friends",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2023-07-15/2023-07-16",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D24:6",
+          "D24:8"
+        ],
+        "date_model": "2023-07-15/2023-07-16",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s24_e3",
+        "name": "arts and crafts at community event",
+        "status": "occurred",
+        "date_wording": "last month",
+        "date_resolved": "2023-06",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D24:11"
+        ],
+        "date_model": "2023-06",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "25": {
+    "date": "6:21 pm on 22 July, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s25_e1",
+        "name": "hike with church friends",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2023-07-15/2023-07-16",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D25:2",
+          "D25:3",
+          "D25:4",
+          "D25:5",
+          "D25:6"
+        ],
+        "date_model": "2023-07-15/2023-07-22",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s25_e2",
+        "name": "volunteer at shelters",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-08",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D25:8"
+        ],
+        "date_model": "2023-08",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s25_e3",
+        "name": "yoga classes at the studio",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:11",
+          "D25:13",
+          "D25:14",
+          "D25:15",
+          "D25:17"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "26": {
+    "date": "1:59 pm on 31 July, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s26_e1",
+        "name": "baking and delivering to homeless shelter",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-07-24/2023-07-30",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D26:1"
+        ],
+        "date_model": "2023-07-24/2023-07-30",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s26_e2",
+        "name": "joining fire-fighting brigade",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D26:2"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s26_e3",
+        "name": "training for fire-fighting brigade",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D26:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s26_e4",
+        "name": "first call-out with fire-fighting brigade",
+        "status": "occurred",
+        "date_wording": "last Sunday",
+        "date_resolved": "2023-07-30",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D26:4",
+          "D26:6"
+        ],
+        "date_model": "2023-07-30",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "27": {
+    "date": "6:20 pm on 3 August, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s27_e1",
+        "name": "virtual support group advocacy",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D27:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s27_e2",
+        "name": "volunteering at homeless shelter",
+        "status": "occurred",
+        "date_wording": "about a year ago",
+        "date_resolved": "2022",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D27:4"
+        ],
+        "date_model": "2022-08",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s27_e3",
+        "name": "note of gratitude from shelter resident",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Cindy"
+        ],
+        "evidence": [
+          "D27:8"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s27_e4",
+        "name": "military memorial visit",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-07-24/2023-07-30",
+        "people": [
+          "John",
+          "John's kids"
+        ],
+        "evidence": [
+          "D27:9",
+          "D27:11"
+        ],
+        "date_model": "2023-07-30/2023-08-05",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "28": {
+    "date": "5:19 pm on 5 August, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s28_e1",
+        "name": "job loss at mechanical engineering company",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D28:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s28_e2",
+        "name": "searching for tech industry opportunities",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D28:3"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s28_e3",
+        "name": "job opportunity at tech company",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D28:5"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s28_e4",
+        "name": "community work with church friends",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-08-04",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D28:8"
+        ],
+        "date_model": "2023-08-04",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s28_e5",
+        "name": "renovating community center",
+        "status": "occurred",
+        "date_wording": "last year",
+        "date_resolved": "2022",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D28:11"
+        ],
+        "date_model": "2022",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "29": {
+    "date": "8:06 pm on 9 August, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s29_e1",
+        "name": "volunteering at the homeless shelter",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-07-31/2023-08-06",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D29:1"
+        ],
+        "date_model": "2023-08-02/2023-08-08",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s29_e2",
+        "name": "5K charity run for veterans",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2023-08-05/2023-08-06",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D29:4",
+          "D29:6"
+        ],
+        "date_model": "2023-08-05/2023-08-11",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s29_e3",
+        "name": "raising awareness and funds for domestic abuse victims",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D29:10"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "30": {
+    "date": "12:10 am on 11 August, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s30_e1",
+        "name": "getting a puppy",
+        "status": "occurred",
+        "date_wording": "two weeks ago",
+        "date_resolved": "2023-07-24/2023-07-30",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D30:1"
+        ],
+        "date_model": "2023-07-25/2023-08-01",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s30_e2",
+        "name": "camping trip with Max",
+        "status": "occurred",
+        "date_wording": "last summer",
+        "date_resolved": "2022",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D30:6"
+        ],
+        "date_model": "2022",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-41_s30_e3",
+        "name": "exploring volunteering options",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D30:20"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "31": {
+    "date": "3:14 pm on 13 August, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s31_e1",
+        "name": "mentoring program",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D31:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s31_e2",
+        "name": "adopted pup from shelter",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-07-31/2023-08-06",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D31:2",
+          "D31:4"
+        ],
+        "date_model": "2023-08-06/2023-08-12",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-41_s31_e3",
+        "name": "pup's progress in house training",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D31:10",
+          "D31:11",
+          "D31:12"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "32": {
+    "date": "11:08 am on 16 August, 2023",
+    "events": [
+      {
+        "event_id": "conv-41_s32_e1",
+        "name": "joining the fire-fighting brigade",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D32:1",
+          "D32:5",
+          "D32:9",
+          "D32:11",
+          "D32:13"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s32_e2",
+        "name": "raising donations",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John and community"
+        ],
+        "evidence": [
+          "D32:7",
+          "D32:11"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s32_e3",
+        "name": "getting a new fire truck",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John and community"
+        ],
+        "evidence": [
+          "D32:11"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-41_s32_e4",
+        "name": "volunteering at the shelter",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2023-08-11",
+        "people": [
+          "Maria"
+        ],
+        "evidence": [
+          "D32:14"
+        ],
+        "date_model": "2023-08-11",
+        "date_source": "rule"
+      }
+    ]
+  }
+}

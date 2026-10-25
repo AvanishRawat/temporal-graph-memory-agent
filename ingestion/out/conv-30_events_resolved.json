@@ -1,0 +1,1309 @@
+{
+  "1": {
+    "date": "4:04 pm on 20 January, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s1_e1",
+        "name": "starting a dance studio",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D1:2"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s1_e2",
+        "name": "dance class",
+        "status": "planned",
+        "date_wording": "next Friday",
+        "date_resolved": "2023-01-27",
+        "people": [
+          "Jon",
+          "Gina"
+        ],
+        "evidence": [
+          "D1:12",
+          "D1:13"
+        ],
+        "date_model": "2023-01-13",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-30_s1_e3",
+        "name": "dance competition win",
+        "status": "occurred",
+        "date_wording": "last year",
+        "date_resolved": "2022",
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D1:16",
+          "D1:17"
+        ],
+        "date_model": "2022",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-30_s1_e4",
+        "name": "dance performance at a nearby festival",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-02",
+        "people": [
+          "Jon's dance group"
+        ],
+        "evidence": [
+          "D1:24",
+          "D1:26"
+        ],
+        "date_model": "2023-02",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "2": {
+    "date": "2:32 pm on 29 January, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s2_e1",
+        "name": "ad campaign for clothing store",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D2:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s2_e2",
+        "name": "dance studio hunt",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D2:2",
+          "D2:3",
+          "D2:4",
+          "D2:6",
+          "D2:7",
+          "D2:8",
+          "D2:9",
+          "D2:10",
+          "D2:11",
+          "D2:12",
+          "D2:14",
+          "D2:15",
+          "D2:16"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s2_e3",
+        "name": "visit to Paris",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-01-28",
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D2:4"
+        ],
+        "date_model": "2023-01-28",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-30_s2_e4",
+        "name": "dance studio flooring decision",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D2:8",
+          "D2:9",
+          "D2:10",
+          "D2:11",
+          "D2:12",
+          "D2:14",
+          "D2:15",
+          "D2:16"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "3": {
+    "date": "12:48 am on 1 February, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s3_e1",
+        "name": "dance studio search",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D3:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s3_e2",
+        "name": "expanding clothing store",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D3:2"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s3_e3",
+        "name": "dance studio opening",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D3:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s3_e4",
+        "name": "clothing store expansion",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D3:2"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s3_e5",
+        "name": "designing store space",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D3:3",
+          "D3:6"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s3_e6",
+        "name": "opening clothing store",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D3:3"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s3_e7",
+        "name": "dance studio opening",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D3:12"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s3_e8",
+        "name": "clothing store opening",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D3:12"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s3_e9",
+        "name": "dance studio opening",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D3:14"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s3_e10",
+        "name": "clothing store opening",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D3:14"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "4": {
+    "date": "10:43 am on 4 February, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s4_e1",
+        "name": "dance comp near Jon",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-03",
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D4:13"
+        ],
+        "date_model": "2023-03",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "5": {
+    "date": "9:32 am on 8 February, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s5_e1",
+        "name": "dance performance at festival",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D5:2"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s5_e2",
+        "name": "opening of new fashion piece in store",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D5:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s5_e3",
+        "name": "online store collaboration with local artist",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D5:5"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s5_e4",
+        "name": "starting a business",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D5:10"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s5_e5",
+        "name": "getting tattoo",
+        "status": "occurred",
+        "date_wording": "a few years ago",
+        "date_resolved": "2019",
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D5:15"
+        ],
+        "date_model": "2019",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-30_s5_e6",
+        "name": "balancing dance and business",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D5:20"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s5_e7",
+        "name": "supporting each other's dreams",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina",
+          "Jon"
+        ],
+        "evidence": [
+          "D5:23"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "6": {
+    "date": "2:35 pm on 16 March, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s6_e1",
+        "name": "starting gym routine",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-03-06/2023-03-12",
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D6:1"
+        ],
+        "date_model": "2023-03-09",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-30_s6_e2",
+        "name": "losing job at Door Dash",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D6:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s6_e3",
+        "name": "opening online clothes store",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D6:6"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s6_e4",
+        "name": "starting business",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D6:11"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "7": {
+    "date": "7:28 pm on 23 March, 2023",
+    "events": []
+  },
+  "8": {
+    "date": "1:26 pm on 3 April, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s8_e1",
+        "name": "dance competition",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-05",
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D8:15",
+          "D8:17",
+          "D8:18"
+        ],
+        "date_model": "2023-05",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "9": {
+    "date": "10:33 am on 9 April, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s9_e1",
+        "name": "turning dance passion into a business",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D9:1",
+          "D9:3",
+          "D9:5",
+          "D9:7",
+          "D9:9",
+          "D9:13"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s9_e2",
+        "name": "dance classes with Gina",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon",
+          "Gina"
+        ],
+        "evidence": [
+          "D9:8",
+          "D9:9"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s9_e3",
+        "name": "dance contest trophy",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D9:10"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s9_e4",
+        "name": "losing job",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D9:3"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "10": {
+    "date": "11:24 am on 25 April, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s10_e1",
+        "name": "fair to show off studio",
+        "status": "occurred",
+        "date_wording": "Yesterday",
+        "date_resolved": "2023-04-24",
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D10:1"
+        ],
+        "date_model": "2023-04-24",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-30_s10_e2",
+        "name": "starting online clothing store",
+        "status": "planned",
+        "date_wording": "not so long ago",
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D10:2",
+          "D10:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s10_e3",
+        "name": "business project trouble",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D10:5",
+          "D10:7",
+          "D10:9"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s10_e4",
+        "name": "dance business",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D10:10",
+          "D10:14"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s10_e5",
+        "name": "support each other",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon",
+          "Gina"
+        ],
+        "evidence": [
+          "D10:13",
+          "D10:14"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "11": {
+    "date": "3:14 pm on 11 May, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s11_e1",
+        "name": "opening dance studio",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D11:1",
+          "D11:9",
+          "D11:11"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s11_e2",
+        "name": "interview for design internship",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-05-10",
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D11:14",
+          "D11:16"
+        ],
+        "date_model": "2023-05-10",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-30_s11_e3",
+        "name": "sending dance routine video",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D11:19"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "12": {
+    "date": "7:18 pm on 27 May, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s12_e1",
+        "name": "fashion internship",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D12:1",
+          "D12:3"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s12_e2",
+        "name": "reading 'The Lean Startup'",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D12:6",
+          "D12:8"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s12_e3",
+        "name": "business plan",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D12:12"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s12_e4",
+        "name": "searching for investors",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D12:14"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "13": {
+    "date": "8:29 pm on 13 June, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s13_e1",
+        "name": "dance studio opening",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D13:3",
+          "D13:5",
+          "D13:7"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s13_e2",
+        "name": "video presentation for fashion styling",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D13:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s13_e3",
+        "name": "one-on-one mentoring and training",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D13:7"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s13_e4",
+        "name": "using whiteboard for organization",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D13:13"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s13_e5",
+        "name": "color-coding achievements",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D13:15"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s13_e6",
+        "name": "support from Gina",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina",
+          "Jon"
+        ],
+        "evidence": [
+          "D13:1",
+          "D13:20",
+          "D13:22",
+          "D13:23"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "14": {
+    "date": "9:38 pm on 16 June, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s14_e1",
+        "name": "getting mentored by a business dude",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D14:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s14_e2",
+        "name": "working on an online store",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D14:8"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s14_e3",
+        "name": "promoting business",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D14:3"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s14_e4",
+        "name": "posting dance videos online",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D14:5"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s14_e5",
+        "name": "opening an online clothing store",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D14:8"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s14_e6",
+        "name": "dancing",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D14:14"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s14_e7",
+        "name": "dancing",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D14:15"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "15": {
+    "date": "10:04 am on 19 June, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s15_e1",
+        "name": "dance studio grand opening",
+        "status": "planned",
+        "date_wording": "tomorrow",
+        "date_resolved": "2023-06-20",
+        "people": [
+          "Jon",
+          "Gina"
+        ],
+        "evidence": [
+          "D15:5",
+          "D15:18",
+          "D15:19",
+          "D15:22"
+        ],
+        "date_model": "2023-06-20",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-30_s15_e2",
+        "name": "short trip to Rome",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-06-12/2023-06-18",
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D15:1"
+        ],
+        "date_model": "2023-06-12/2023-06-18",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "16": {
+    "date": "2:15 pm on 21 June, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s16_e1",
+        "name": "Gina's limited edition hoodie line",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-06-12/2023-06-18",
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D16:3",
+          "D16:5"
+        ],
+        "date_model": "2023-06-14",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-30_s16_e2",
+        "name": "Jon's job loss",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D16:8"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s16_e3",
+        "name": "Jon's networking events",
+        "status": "planned",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-06-20",
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D16:6"
+        ],
+        "date_model": "2023-06-20",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-30_s16_e4",
+        "name": "Jon's writing down plans",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D16:10"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "17": {
+    "date": "1:25 pm on 9 July, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s17_e1",
+        "name": "dance studio",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D17:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s17_e2",
+        "name": "fashion editors reach-out",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-06-26/2023-07-02",
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D17:1"
+        ],
+        "date_model": "2023-07-03/2023-07-09",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-30_s17_e3",
+        "name": "learning marketing and analytics tools",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D17:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s17_e4",
+        "name": "guiding and mentoring aspiring dancers",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D17:6"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s17_e5",
+        "name": "chasing dreams",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D17:14",
+          "D17:19"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "18": {
+    "date": "5:44 pm on 21 July, 2023",
+    "events": [
+      {
+        "event_id": "conv-30_s18_e1",
+        "name": "building a new website",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-07-10/2023-07-16",
+        "people": [
+          "Gina"
+        ],
+        "evidence": [
+          "D18:1"
+        ],
+        "date_model": "2023-07-14/2023-07-20",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-30_s18_e2",
+        "name": "temp job",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D18:2"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s18_e3",
+        "name": "dance studio on tenuous grounds",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D18:2"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s18_e4",
+        "name": "networking event",
+        "status": "occurred",
+        "date_wording": "last networking event",
+        "date_resolved": "2023-07-15",
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D18:6"
+        ],
+        "date_model": "2023-07-15",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-30_s18_e5",
+        "name": "online platform for dance studio",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon"
+        ],
+        "evidence": [
+          "D18:10"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-30_s18_e6",
+        "name": "collaboration with Gina on marketing",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jon",
+          "Gina"
+        ],
+        "evidence": [
+          "D18:14",
+          "D18:15"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "19": {
+    "date": "6:46 pm on 23 July, 2023",
+    "events": []
+  }
+}

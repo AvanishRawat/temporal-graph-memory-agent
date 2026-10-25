@@ -1,0 +1,2179 @@
+{
+  "1": {
+    "date": "11:53 am on 23 March, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s1_e1",
+        "name": "classic car event",
+        "status": "occurred",
+        "date_wording": "recently",
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D1:2"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s1_e2",
+        "name": "Calvin's new mansion",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D1:3"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s1_e3",
+        "name": "trip to Japan",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-04",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D1:9",
+          "D1:15"
+        ],
+        "date_model": "2023-04",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s1_e4",
+        "name": "stay in Japan",
+        "status": "planned",
+        "date_wording": "for a few months",
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D1:15"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s1_e5",
+        "name": "trip to Boston",
+        "status": "planned",
+        "date_wording": "off to Boston",
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D1:15"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s1_e6",
+        "name": "park visit",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D1:16"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "2": {
+    "date": "4:45 pm on 26 March, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s2_e1",
+        "name": "new car purchase",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D2:1",
+          "D2:5",
+          "D2:7",
+          "D2:17"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s2_e2",
+        "name": "music festival in Boston",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2023-03-18/2023-03-19",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D2:8",
+          "D2:10",
+          "D2:12"
+        ],
+        "date_model": "2023-03-18/2023-03-24",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s2_e3",
+        "name": "Aerosmith concert",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D2:10",
+          "D2:12"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s2_e4",
+        "name": "studio sessions for new tunes",
+        "status": "planned",
+        "date_wording": "last week",
+        "date_resolved": "2023-03-13/2023-03-19",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D2:17"
+        ],
+        "date_model": "2023-03-12/2023-03-18",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "3": {
+    "date": "4:15 pm on 20 April, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s3_e1",
+        "name": "music festival in Tokyo",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D3:1",
+          "D3:3",
+          "D3:5",
+          "D3:7",
+          "D3:9"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s3_e2",
+        "name": "upcoming trip to Boston",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D3:9"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s3_e3",
+        "name": "Frank Ocean tour",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D3:9"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s3_e4",
+        "name": "car show",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2023-04-15/2023-04-16",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D3:12"
+        ],
+        "date_model": "2023-04-01/2023-04-02",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s3_e5",
+        "name": "visit to Boston with Calvin",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave",
+          "Calvin"
+        ],
+        "evidence": [
+          "D3:15",
+          "D3:16",
+          "D3:17"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s3_e6",
+        "name": "exploring Boston with Dave",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D3:15",
+          "D3:16",
+          "D3:17"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "4": {
+    "date": "6:24 pm on 1 May, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s4_e1",
+        "name": "opening of car maintenance shop",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D4:1",
+          "D4:3",
+          "D4:5",
+          "D4:7",
+          "D4:9",
+          "D4:11",
+          "D4:17",
+          "D4:19",
+          "D4:21",
+          "D4:23"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s4_e2",
+        "name": "restoration of classic car",
+        "status": "occurred",
+        "date_wording": "last year",
+        "date_resolved": "2022",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D4:7",
+          "D4:17"
+        ],
+        "date_model": "2022",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "5": {
+    "date": "1:16 pm on 3 May, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s5_e1",
+        "name": "teaming up with a local garage",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D5:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s5_e2",
+        "name": "working on a cool project",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D5:3"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s5_e3",
+        "name": "building a custom car",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D5:5"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s5_e4",
+        "name": "long drives in [this car]",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D5:8"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s5_e5",
+        "name": "exploring Japanese culture",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D5:10"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s5_e6",
+        "name": "music creativity block",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D5:10"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "6": {
+    "date": "11:50 am on 16 May, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s6_e1",
+        "name": "place flooded",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-05-08/2023-05-14",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D6:3"
+        ],
+        "date_model": "2023-05-09/2023-05-15",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s6_e2",
+        "name": "insurance claim for repairs",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D6:5",
+          "D6:3"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s6_e3",
+        "name": "opening of car shop",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-05-08/2023-05-14",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D6:8"
+        ],
+        "date_model": "2023-05-09",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s6_e4",
+        "name": "upcoming performance in Tokyo",
+        "status": "planned",
+        "date_wording": "this month",
+        "date_resolved": "2023-05",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D6:11"
+        ],
+        "date_model": "2023-05",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "7": {
+    "date": "6:06 pm on 31 May, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s7_e1",
+        "name": "touring with Frank Ocean",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-05-22/2023-05-28",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D7:1"
+        ],
+        "date_model": "2023-05-24/2023-05-30",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s7_e2",
+        "name": "engine repair for neighbor's car",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D7:2",
+          "D7:3",
+          "D7:4",
+          "D7:6"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s7_e3",
+        "name": "concert in Tokyo",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D7:11",
+          "D7:13"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s7_e4",
+        "name": "tour with Frank Ocean in Boston",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D7:15"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s7_e5",
+        "name": "engine repair for friend's car",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D7:3",
+          "D7:4",
+          "D7:6"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "8": {
+    "date": "2:31 pm on 9 June, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s8_e1",
+        "name": "album creation session",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-06-08",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D8:1"
+        ],
+        "date_model": null,
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s8_e2",
+        "name": "walk in Boston parks",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-07",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D8:5"
+        ],
+        "date_model": "2023-07",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s8_e3",
+        "name": "mountain trip",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-07",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D8:10"
+        ],
+        "date_model": "2023-07",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s8_e4",
+        "name": "creative team meeting for album",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D8:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "9": {
+    "date": "3:15 pm on 21 June, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s9_e1",
+        "name": "car accident",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2023-06-16",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D9:1"
+        ],
+        "date_model": "2023-06-16",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s9_e2",
+        "name": "insurance and repairs",
+        "status": "occurred",
+        "date_wording": "a week",
+        "date_resolved": "2023-06-23",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D9:5",
+          "D9:9"
+        ],
+        "date_model": "2023-06-23",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-50_s9_e3",
+        "name": "tour with Frank Ocean",
+        "status": "planned",
+        "date_wording": "after my tour",
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D9:15"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s9_e4",
+        "name": "rock band practice",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D9:18"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s9_e5",
+        "name": "skiing",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D9:16"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "10": {
+    "date": "7:56 pm on 7 July, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s10_e1",
+        "name": "car crash repair",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D10:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s10_e2",
+        "name": "regular park walks with friends",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D10:3"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s10_e3",
+        "name": "visit to park",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D10:5",
+          "D10:6"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s10_e4",
+        "name": "living in Japanese mansion",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D10:6",
+          "D10:8"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s10_e5",
+        "name": "music collaborations with Japanese artists",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D10:12"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s10_e6",
+        "name": "sharing music clips",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D10:14"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s10_e7",
+        "name": "Japan visit",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D10:11"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "11": {
+    "date": "6:38 pm on 21 July, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s11_e1",
+        "name": "road trip with friends",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D11:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s11_e2",
+        "name": "transforming Japanese mansion into recording studio",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D11:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s11_e3",
+        "name": "experimenting with different genres in recording studio",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D11:6",
+          "D11:7",
+          "D11:8",
+          "D11:10"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "12": {
+    "date": "1:12 pm on 3 August, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s12_e1",
+        "name": "Ferrari service",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D12:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s12_e2",
+        "name": "working on cars with dad",
+        "status": "occurred",
+        "date_wording": "one summer",
+        "date_resolved": "2023-07",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D12:4"
+        ],
+        "date_model": "2023-07",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-50_s12_e3",
+        "name": "restoring an old car with dad",
+        "status": "occurred",
+        "date_wording": "one summer",
+        "date_resolved": "2023-07",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D12:4"
+        ],
+        "date_model": "2023-07",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-50_s12_e4",
+        "name": "Calvin's trip to Ferrari dealership",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D12:7"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s12_e5",
+        "name": "Calvin's performance with artists",
+        "status": "occurred",
+        "date_wording": "last night",
+        "date_resolved": "2023-08-02",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D12:11"
+        ],
+        "date_model": "2023-08-03",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "13": {
+    "date": "5:22 pm on 11 August, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s13_e1",
+        "name": "car mod workshop",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D13:1",
+          "D13:5",
+          "D13:7",
+          "D13:15"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s13_e2",
+        "name": "music studio setup",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D13:15"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "14": {
+    "date": "12:35 am on 14 August, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s14_e1",
+        "name": "car workshop in San Francisco",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D14:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s14_e2",
+        "name": "touring with a well-known artist",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D14:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s14_e3",
+        "name": "show in Tokyo",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D14:6",
+          "D14:8",
+          "D14:10"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s14_e4",
+        "name": "restoring a car",
+        "status": "planned",
+        "date_wording": "by the end of next month",
+        "date_resolved": "2023-09",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D14:13"
+        ],
+        "date_model": "2023-09",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "15": {
+    "date": "11:06 am on 22 August, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s15_e1",
+        "name": "card-night with friends",
+        "status": "occurred",
+        "date_wording": "Last Friday",
+        "date_resolved": "2023-08-18",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D15:1"
+        ],
+        "date_model": "2023-08-18",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s15_e2",
+        "name": "collaboration with Frank Ocean",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D15:4",
+          "D15:12"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s15_e3",
+        "name": "music festival in Tokyo",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D15:4",
+          "D15:6",
+          "D15:7",
+          "D15:8"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s15_e4",
+        "name": "podcast recording",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-08-21",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D15:12"
+        ],
+        "date_model": "2023-08-21",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s15_e5",
+        "name": "tour in Boston",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D15:10"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "16": {
+    "date": "2:55 pm on 31 August, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s16_e1",
+        "name": "end of tour",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D16:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s16_e2",
+        "name": "shooting video for new album",
+        "status": "planned",
+        "date_wording": "Last weekend",
+        "date_resolved": "2023-08-26/2023-08-27",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D16:6"
+        ],
+        "date_model": "2023-08-26",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s16_e3",
+        "name": "guitar customization",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D16:14"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "17": {
+    "date": "9:19 am on 2 September, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s17_e1",
+        "name": "car modification insights",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-09-01",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D17:1"
+        ],
+        "date_model": null,
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s17_e2",
+        "name": "flight to Boston",
+        "status": "planned",
+        "date_wording": "last week",
+        "date_resolved": "2023-08-21/2023-08-27",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D17:6"
+        ],
+        "date_model": null,
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s17_e3",
+        "name": "meeting in Boston",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave",
+          "Calvin"
+        ],
+        "evidence": [
+          "D17:7",
+          "D17:10"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "18": {
+    "date": "10:56 am on 13 September, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s18_e1",
+        "name": "album release",
+        "status": "occurred",
+        "date_wording": "on the 11th",
+        "date_resolved": "2023-09-11",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D18:1",
+          "D18:3",
+          "D18:4",
+          "D18:5"
+        ],
+        "date_model": "2023-09-11",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-50_s18_e2",
+        "name": "tour",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D18:7",
+          "D18:9"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "19": {
+    "date": "12:13 am on 15 September, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s19_e1",
+        "name": "jam session",
+        "status": "occurred",
+        "date_wording": "last night",
+        "date_resolved": "2023-09-14",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D19:1"
+        ],
+        "date_model": null,
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s19_e2",
+        "name": "rock concert",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2023-09-09/2023-09-10",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D19:1"
+        ],
+        "date_model": null,
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s19_e3",
+        "name": "car restoration",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D19:7",
+          "D19:9"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "20": {
+    "date": "8:57 pm on 22 September, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s20_e1",
+        "name": "engine trouble with vintage Mustang",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D20:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s20_e2",
+        "name": "drive in summer with freedom",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D20:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s20_e3",
+        "name": "trip to Japan",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D20:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s20_e4",
+        "name": "road trip with dad",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D20:8"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s20_e5",
+        "name": "jam session with Dave",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave",
+          "Calvin"
+        ],
+        "evidence": [
+          "D20:9",
+          "D20:10",
+          "D20:11",
+          "D20:12",
+          "D20:13",
+          "D20:14",
+          "D20:15",
+          "D20:16",
+          "D20:17"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "21": {
+    "date": "2:44 pm on 4 October, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s21_e1",
+        "name": "meeting with artists in Boston",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-10-03",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D21:1"
+        ],
+        "date_model": "2023-10-03",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s21_e2",
+        "name": "restoring a Ford Mustang",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D21:4",
+          "D21:6",
+          "D21:8"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s21_e3",
+        "name": "collaboration on new music",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D21:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s21_e4",
+        "name": "project to chill out",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D21:3"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "22": {
+    "date": "3:13 pm on 8 October, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s22_e1",
+        "name": "car show visit",
+        "status": "occurred",
+        "date_wording": "Last Friday",
+        "date_resolved": "2023-10-06",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D22:1"
+        ],
+        "date_model": "2023-10-06",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s22_e2",
+        "name": "restored and modified car",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D22:3",
+          "D22:5"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s22_e3",
+        "name": "support from Calvin",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D22:12",
+          "D22:13",
+          "D22:14"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "23": {
+    "date": "9:39 am on 15 October, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s23_e1",
+        "name": "music festival",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-10-02/2023-10-08",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D23:5",
+          "D23:7",
+          "D23:9"
+        ],
+        "date_model": "2023-10-08/2023-10-14",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s23_e2",
+        "name": "The Fireworks performance",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-10-02/2023-10-08",
+        "people": [
+          "The Fireworks"
+        ],
+        "evidence": [
+          "D23:9",
+          "D23:10"
+        ],
+        "date_model": "2023-10-08/2023-10-14",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s23_e3",
+        "name": "new Ferrari",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-10-02/2023-10-08",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D23:16"
+        ],
+        "date_model": "2023-10-08/2023-10-14",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "24": {
+    "date": "10:11 am on 19 October, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s24_e1",
+        "name": "touring with Frank Ocean",
+        "status": "planned",
+        "date_wording": "August last year",
+        "date_resolved": "2022",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D24:5",
+          "D24:17"
+        ],
+        "date_model": "2022-08",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s24_e2",
+        "name": "concert in Tokyo",
+        "status": "occurred",
+        "date_wording": "during a concert",
+        "date_resolved": "2023-10",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D24:11"
+        ],
+        "date_model": "2023-10",
+        "date_source": "model"
+      },
+      {
+        "event_id": "conv-50_s24_e3",
+        "name": "visit to Tokyo",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-11",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D24:17"
+        ],
+        "date_model": "2023-11",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s24_e4",
+        "name": "exploring Shibuya Crossing",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-11",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D24:19"
+        ],
+        "date_model": "2023-11",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s24_e5",
+        "name": "trying ramen in Tokyo",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-11",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D24:21"
+        ],
+        "date_model": "2023-11",
+        "date_source": "rule"
+      }
+    ]
+  },
+  "25": {
+    "date": "2:17 pm on 23 October, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s25_e1",
+        "name": "tour with Frank Ocean",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D25:1",
+          "D25:2",
+          "D25:3",
+          "D25:4",
+          "D25:5",
+          "D25:6",
+          "D25:7",
+          "D25:8",
+          "D25:9",
+          "D25:10",
+          "D25:11",
+          "D25:12",
+          "D25:13",
+          "D25:14",
+          "D25:15",
+          "D25:16",
+          "D25:17",
+          "D25:18",
+          "D25:19",
+          "D25:20",
+          "D25:21",
+          "D25:22",
+          "D25:23",
+          "D25:24",
+          "D25:25",
+          "D25:26",
+          "D25:27",
+          "D25:28",
+          "D25:29",
+          "D25:30",
+          "D25:31"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "26": {
+    "date": "8:25 pm on 25 October, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s26_e1",
+        "name": "visit to Boston with a high school friend",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-10-24",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D26:1"
+        ],
+        "date_model": null,
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s26_e2",
+        "name": "conference in Detroit",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D26:2"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s26_e3",
+        "name": "car project",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D26:4"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s26_e4",
+        "name": "performing with someone admired",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D26:7",
+          "D26:9"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "27": {
+    "date": "10:49 am on 29 October, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s27_e1",
+        "name": "networking event with artists",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D27:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s27_e2",
+        "name": "photography",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D27:6",
+          "D27:8"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s27_e3",
+        "name": "restoring a car",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D27:10"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s27_e4",
+        "name": "collaborations in music",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D27:11"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s27_e5",
+        "name": "album almost finished",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D27:11"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s27_e6",
+        "name": "catch-up meeting",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin",
+          "Dave"
+        ],
+        "evidence": [
+          "D27:11",
+          "D27:12"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "28": {
+    "date": "5:46 pm on 2 November, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s28_e1",
+        "name": "party for new album release",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-10-23/2023-10-29",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D28:1",
+          "D28:3",
+          "D28:5"
+        ],
+        "date_model": "2023-10-29/2023-11-04",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s28_e2",
+        "name": "blog on car mods",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D28:8",
+          "D28:20",
+          "D28:22"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s28_e3",
+        "name": "restoring a car",
+        "status": "planned",
+        "date_wording": "last week",
+        "date_resolved": "2023-10-23/2023-10-29",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D28:20",
+          "D28:21",
+          "D28:22"
+        ],
+        "date_model": "2023-10-29/2023-11-04",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s28_e4",
+        "name": "rock band logo creation",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D28:23",
+          "D28:24"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s28_e5",
+        "name": "studio setup",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D28:27",
+          "D28:29"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s28_e6",
+        "name": "writing lyrics and notes",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D28:34",
+          "D28:35"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s28_e7",
+        "name": "listening to classic rock",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D28:40",
+          "D28:41"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "29": {
+    "date": "9:15 pm on 13 November, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s29_e1",
+        "name": "performance in Boston",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D29:1"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s29_e2",
+        "name": "supportive friendship",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin",
+          "old high school buddy"
+        ],
+        "evidence": [
+          "D29:5"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s29_e3",
+        "name": "supporting young musicians",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D29:9",
+          "D29:11"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s29_e4",
+        "name": "making a beat for a young artist",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D29:13"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  },
+  "30": {
+    "date": "10:54 am on 17 November, 2023",
+    "events": [
+      {
+        "event_id": "conv-50_s30_e1",
+        "name": "gala in Boston",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-11-16",
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D30:2",
+          "D30:4"
+        ],
+        "date_model": "2023-11-16",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s30_e2",
+        "name": "perform at an upcoming show in Boston",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D30:20"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s30_e3",
+        "name": "nature photography",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D30:9",
+          "D30:13",
+          "D30:17"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s30_e4",
+        "name": "photo of waterfall",
+        "status": "planned",
+        "date_wording": "last week",
+        "date_resolved": "2023-11-06/2023-11-12",
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D30:13"
+        ],
+        "date_model": "2023-11-10/2023-11-16",
+        "date_source": "rule"
+      },
+      {
+        "event_id": "conv-50_s30_e5",
+        "name": "photo of Japanese garden",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Calvin"
+        ],
+        "evidence": [
+          "D30:16"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      },
+      {
+        "event_id": "conv-50_s30_e6",
+        "name": "photo of bench under tree with pink flowers",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Dave"
+        ],
+        "evidence": [
+          "D30:17"
+        ],
+        "date_model": null,
+        "date_source": "none"
+      }
+    ]
+  }
+}
