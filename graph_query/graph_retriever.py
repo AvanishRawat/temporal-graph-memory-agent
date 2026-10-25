@@ -92,7 +92,7 @@ def question_dates(question: str, years: list[int]) -> list[str]:
 # "did it happen" questions: outcomes first
 HAPPEN_RE = re.compile(
     r"\b(?:actually|end(?:ed)? up|follow(?:ed)? through|only (?:a )?plan(?:ned)?|really happen|"
-    r"what (?:ever )?happened (?:with|to)|did .+ happen|did .+ (?:go|get) ahead)\b", re.I)
+    r"what (?:ever )?happened (?:with|to) .*\bplans?|did .+ happen|did .+ (?:go|get) ahead)\b", re.I)
 # other plan questions: plan first, then outcomes
 PLAN_RE = re.compile(
     r"\b(?:plan|plans|planned|planning|going to|gonna|intend(?:s|ed)?|hop(?:es|ing) to|thinking (?:about|of)|"

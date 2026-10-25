@@ -5,7 +5,9 @@ Edge direction: (plan:Event)-[:OutcomeOf]->(outcome:Event).
 Rules
 1. A candidate outcome is an occurred event in a LATER session that shares at least one person and at least one
    content word in its name (lowercased, stopwords removed, one common suffix stripped so adopting/adoption and
-   child/children match). Words in GENERIC_WORDS (kids, trip, lgbtq, ...) count only alongside another shared word.
+   child/children match). Words in GENERIC_WORDS (kids, trip, work, ...) count only alongside another shared word.
+1b. Person names never count as shared words: both speakers, plus names in any event's people list ("Nate",
+   "Melanie's kids" -> melanie; lowercase entries like "turtles" or "Harry Potter fan" are not names).
 2. Dated plan (date_resolved not null): keep only candidates whose date span (or their session day, if undated)
    lies entirely inside the plan's span.
 2b. If a plan's span ends BEFORE its own session day, the date is when the plan was made, not when it happens
@@ -33,7 +35,7 @@ import re
 from pathlib import Path
 
 from date_resolver import session_day
-from event_probe import resolved_span
+from event_probe import DATA_PATH, resolved_span
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "ingestion" / "out"
@@ -54,8 +56,11 @@ STOPWORDS = {
     "a", "an", "the", "and", "or", "of", "for", "to", "in", "on", "at", "with", "by", "from", "about", "as", "into",
     "her", "his", "my", "our", "their", "its", "s", "new", "another", "some", "up",
 }
-# Words too common in conv-26 to link two events on their own; a match needs at least one other shared word.
-GENERIC_WORDS = {stem(w) for w in ("kids", "kid", "family", "trip", "show", "lgbtq", "group", "community", "visit", "new")}
+# Words too common to link two events on their own; a match needs at least one other shared word.
+GENERIC_WORDS = {stem(w) for w in (
+    "kids", "kid", "family", "trip", "show", "lgbtq", "group", "community", "visit", "new",  # from conv-26
+    "work", "time", "day", "thing", "friend", "together", "project", "plan", "start", "make", "try", "play",
+)}
 
 
 def content_words(name: str) -> set[str]:
@@ -88,13 +93,31 @@ def default_events(conv_id: str) -> Path:
     return corrected if corrected.exists() else OUT_DIR / f"{conv_id}_events_resolved.json"
 
 
-def load_events(path: Path) -> list[dict]:
+def name_words(conv_id: str, payload: dict) -> set[str]:
+    """Stemmed words of person names: both LoCoMo speakers, plus all-capitalized people entries ("Nate",
+    "The Fireworks") and possessive owners ("Melanie's kids" -> melanie, "James' mother" -> james)."""
+    names = []
+    for sample in json.loads(DATA_PATH.read_text(encoding="utf-8")):
+        if sample["sample_id"] == conv_id:
+            names += [sample["conversation"]["speaker_a"], sample["conversation"]["speaker_b"]]
+    for session in payload.values():
+        for ev in session["events"]:
+            for person in ev["people"]:
+                if all(w[0].isupper() and not w.isupper() for w in person.split()):  # not "Andrew's GF"
+                    names.append(person)
+                names += re.findall(r"\b([A-Z][a-z]+)'s?(?!\w)", person.replace("’", "'"))
+    return set().union(*map(content_words, names))
+
+
+def load_events(path: Path, conv_id: str) -> list[dict]:
     payload = json.loads(path.read_text(encoding="utf-8"))
+    names = name_words(conv_id, payload)
     events = []
     for n, session in payload.items():
         day = session_day(session["date"])
         for ev in session["events"]:
-            events.append({**ev, "session": int(n), "session_day": day, "words": content_words(ev["name"])})
+            words = content_words(ev["name"]) - names
+            events.append({**ev, "session": int(n), "session_day": day, "words": words})
     return events
 
 
@@ -208,7 +231,7 @@ def main() -> None:
     events_path = Path(args.events) if args.events else default_events(args.conv)
     labels = Path(args.labels) if args.labels else OUT_DIR / f"{args.conv}_outcome_links_checked.csv"
     print(f"Events: {events_path}")
-    rows, stats = link(load_events(events_path))
+    rows, stats = link(load_events(events_path, args.conv))
     if labels.exists():
         carry_labels(labels, rows)
     else:
