@@ -82,18 +82,27 @@ def parse_result(text: str) -> ProbeResult:
     return ProbeResult.model_validate_json(text)
 
 
+MAX_TOKENS = 3000  # normal replies are ~350 tokens; caps a model that loops
+
+
 def call_model(client, model: str, messages: list[dict]) -> str:
+    from openai import APITimeoutError
+
     schema = {"name": "events", "schema": ProbeResult.model_json_schema(), "strict": True}
     try:
         resp = client.chat.completions.create(
-            model=model, messages=messages, temperature=0,
+            model=model, messages=messages, temperature=0, max_tokens=MAX_TOKENS,
             response_format={"type": "json_schema", "json_schema": schema},
         )
+    except APITimeoutError:  # a retry would be the same long call (temperature=0)
+        raise
     except Exception as exc:  # noqa: BLE001  (older Ollama: no json_schema support)
         print(f"  (json_schema mode failed: {exc}; retrying in plain JSON mode)")
         resp = client.chat.completions.create(
-            model=model, messages=messages, temperature=0, response_format={"type": "json_object"},
+            model=model, messages=messages, temperature=0, max_tokens=MAX_TOKENS, response_format={"type": "json_object"},
         )
+    if resp.choices[0].finish_reason == "length":
+        print(f"  (reply cut off at max_tokens={MAX_TOKENS}; the model probably looped)")
     return resp.choices[0].message.content
 
 
@@ -169,7 +178,8 @@ def main() -> None:
 
     from openai import OpenAI
 
-    client = OpenAI(api_key="ollama", base_url=os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434/v1"))
+    client = OpenAI(api_key="ollama", base_url=os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434/v1"),
+                    max_retries=0, timeout=300)  # one bad session costs at most 5 minutes
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     conv = next(c for c in data if c["sample_id"] == args.conv)["conversation"]
 
@@ -186,7 +196,11 @@ def main() -> None:
     for n in sorted(set(sessions)):
         print(f"\n=== session {n} ({conv[f'session_{n}_date_time']}) ===")
         start = time.time()
-        raw = call_model(client, args.model, build_messages(conv, n))
+        try:
+            raw = call_model(client, args.model, build_messages(conv, n))
+        except Exception as exc:  # noqa: BLE001  timeout or server error: skip the session, keep the rest
+            print(f"  could not parse the model output (model call failed: {exc})")
+            continue
         try:
             result = parse_result(raw)
         except Exception as exc:  # noqa: BLE001

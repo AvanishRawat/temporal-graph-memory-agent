@@ -1,0 +1,2168 @@
+{
+  "1": {
+    "date": "7:48 pm on 21 May, 2023",
+    "events": [
+      {
+        "name": "signing with Minnesota Wolves",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D1:5",
+          "D1:7"
+        ]
+      },
+      {
+        "name": "season opener with Minnesota Wolves",
+        "status": "planned",
+        "date_wording": "next week",
+        "date_resolved": "2023-05-28/2023-06-03",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D1:7"
+        ]
+      },
+      {
+        "name": "improving shooting percentage",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D1:9"
+        ]
+      },
+      {
+        "name": "fan project about Harry Potter",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D1:2",
+          "D1:14"
+        ]
+      },
+      {
+        "name": "tour of Harry Potter places in London",
+        "status": "occurred",
+        "date_wording": "a few years ago",
+        "date_resolved": "2018",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D1:18"
+        ]
+      }
+    ]
+  },
+  "2": {
+    "date": "5:08 pm on 15 June, 2023",
+    "events": [
+      {
+        "name": "fantasy literature forum talk",
+        "status": "occurred",
+        "date_wording": "Last night",
+        "date_resolved": "2023-06-14",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D2:1"
+        ]
+      },
+      {
+        "name": "exploring endorsement opportunities",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D2:2",
+          "D2:4"
+        ]
+      },
+      {
+        "name": "collaborating with sports brands",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D2:4"
+        ]
+      },
+      {
+        "name": "visiting HP spots",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D2:13"
+        ]
+      },
+      {
+        "name": "playing a game",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D2:14",
+          "D2:16"
+        ]
+      }
+    ]
+  },
+  "3": {
+    "date": "4:21 pm on 16 July, 2023",
+    "events": [
+      {
+        "name": "scoring 40 points",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-07-09/2023-07-15",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:1",
+          "D3:3",
+          "D3:5"
+        ]
+      },
+      {
+        "name": "chat with Harry Potter fan",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-07-09/2023-07-15",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D3:2",
+          "D3:6"
+        ]
+      },
+      {
+        "name": "tough win",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-07-09/2023-07-15",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:3"
+        ]
+      },
+      {
+        "name": "celebration at restaurant",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-07-09/2023-07-15",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:5"
+        ]
+      },
+      {
+        "name": "Nike endorsement deal",
+        "status": "planned",
+        "date_wording": "through networking",
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:9",
+          "D3:13"
+        ]
+      },
+      {
+        "name": "Gatorade sponsorship talks",
+        "status": "planned",
+        "date_wording": "through networking",
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:9",
+          "D3:13"
+        ]
+      },
+      {
+        "name": "Seattle game next month",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-08",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:19"
+        ]
+      },
+      {
+        "name": "surfing",
+        "status": "occurred",
+        "date_wording": "five years ago",
+        "date_resolved": "2018",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:27"
+        ]
+      },
+      {
+        "name": "fantasy book reading",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D3:30"
+        ]
+      },
+      {
+        "name": "surfing with friends",
+        "status": "occurred",
+        "date_wording": "five years ago",
+        "date_resolved": "2018",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:25"
+        ]
+      }
+    ]
+  },
+  "4": {
+    "date": "4:17 pm on 2 August, 2023",
+    "events": [
+      {
+        "name": "writing articles about fantasy novels",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D4:1",
+          "D4:5",
+          "D4:7"
+        ]
+      },
+      {
+        "name": "Harry Potter and Game of Thrones book recommendations",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D4:7"
+        ]
+      },
+      {
+        "name": "Harry Potter trivia contest",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "Anthony"
+        ],
+        "evidence": [
+          "D4:8"
+        ]
+      },
+      {
+        "name": "reading an inspiring book",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D4:10"
+        ]
+      }
+    ]
+  },
+  "5": {
+    "date": "10:29 am on 9 August, 2023",
+    "events": [
+      {
+        "name": "skype call with Harry Potter fan",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim",
+          "Harry Potter fan"
+        ],
+        "evidence": [
+          "D5:1"
+        ]
+      },
+      {
+        "name": "game win",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-08-06/2023-08-12",
+        "people": [
+          "John",
+          "team"
+        ],
+        "evidence": [
+          "D5:2"
+        ]
+      },
+      {
+        "name": "fantasy book reading",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D5:13",
+          "D5:15"
+        ]
+      }
+    ]
+  },
+  "6": {
+    "date": "1:08 pm on 11 August, 2023",
+    "events": [
+      {
+        "name": "trip to a new place",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D6:1",
+          "D6:3"
+        ]
+      },
+      {
+        "name": "event related to something John likes",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D6:2"
+        ]
+      },
+      {
+        "name": "sports game",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D6:5"
+        ]
+      },
+      {
+        "name": "writing articles",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D6:6"
+        ]
+      },
+      {
+        "name": "reading 'The Name of the Wind'",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D6:8"
+        ]
+      },
+      {
+        "name": "getting into basketball",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D6:13"
+        ]
+      },
+      {
+        "name": "winning a championship",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D6:14",
+          "D6:17"
+        ]
+      },
+      {
+        "name": "charity work with a local organization",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D6:17"
+        ]
+      }
+    ]
+  },
+  "7": {
+    "date": "7:54 pm on 17 August, 2023",
+    "events": [
+      {
+        "name": "team reunion",
+        "status": "occurred",
+        "date_wording": "on the 15th",
+        "date_resolved": "2023-08-15",
+        "people": [
+          "John",
+          "teammates"
+        ],
+        "evidence": [
+          "D7:1"
+        ]
+      },
+      {
+        "name": "book conference",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-09",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D7:6"
+        ]
+      },
+      {
+        "name": "signing of a basketball ball",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "teammates",
+          "John"
+        ],
+        "evidence": [
+          "D7:7",
+          "D7:9",
+          "D7:11"
+        ]
+      }
+    ]
+  },
+  "8": {
+    "date": "4:29 pm on 21 August, 2023",
+    "events": [
+      {
+        "name": "finding a new gym",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D8:1"
+        ]
+      },
+      {
+        "name": "workout plan",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D8:5"
+        ]
+      },
+      {
+        "name": "strength training for basketball",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D8:7",
+          "D8:8",
+          "D8:9"
+        ]
+      },
+      {
+        "name": "learning to play the piano",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D8:12"
+        ]
+      },
+      {
+        "name": "watching Harry Potter and the Philosopher's Stone with family",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D8:16",
+          "D8:17",
+          "D8:18"
+        ]
+      },
+      {
+        "name": "Thanksgiving feast with family",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D8:22"
+        ]
+      },
+      {
+        "name": "watching movies during Thanksgiving",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D8:24"
+        ]
+      },
+      {
+        "name": "watching Elf during the holidays",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D8:26"
+        ]
+      },
+      {
+        "name": "watching The Santa Clause during the holidays",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D8:28"
+        ]
+      },
+      {
+        "name": "decorating the Christmas tree",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D8:30",
+          "D8:32"
+        ]
+      },
+      {
+        "name": "Harry Potter themed Christmas tree",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D8:32",
+          "D8:33"
+        ]
+      }
+    ]
+  },
+  "9": {
+    "date": "6:59 pm on 26 August, 2023",
+    "events": [
+      {
+        "name": "exam period",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D9:1"
+        ]
+      },
+      {
+        "name": "visit home",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-08-19/2023-08-25",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D9:2"
+        ]
+      },
+      {
+        "name": "fantasy reading hobby",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D9:5"
+        ]
+      },
+      {
+        "name": "trips to New York City",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D9:8"
+        ]
+      },
+      {
+        "name": "NYC visit",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D9:9",
+          "D9:11"
+        ]
+      }
+    ]
+  },
+  "10": {
+    "date": "2:52 pm on 31 August, 2023",
+    "events": [
+      {
+        "name": "summer job application",
+        "status": "cancelled",
+        "date_wording": "a few days",
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D10:1"
+        ]
+      },
+      {
+        "name": "NYC trip",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D10:2"
+        ]
+      },
+      {
+        "name": "presentation in class",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D10:3"
+        ]
+      },
+      {
+        "name": "cooking soup",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D10:4",
+          "D10:6",
+          "D10:7",
+          "D10:8"
+        ]
+      },
+      {
+        "name": "Universal Studios trip",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-09",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D10:9",
+          "D10:11"
+        ]
+      }
+    ]
+  },
+  "11": {
+    "date": "8:17 pm on 21 September, 2023",
+    "events": [
+      {
+        "name": "local restaurant visit with new teammates",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D11:3"
+        ]
+      },
+      {
+        "name": "team trip to Edinburgh, Scotland",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-10",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D11:7"
+        ]
+      },
+      {
+        "name": "basketball career",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D11:13",
+          "D11:15",
+          "D11:17",
+          "D11:19"
+        ]
+      }
+    ]
+  },
+  "12": {
+    "date": "3:00 pm on 2 October, 2023",
+    "events": [
+      {
+        "name": "wedding ceremony",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-10-02",
+        "people": [
+          "John",
+          "his girlfriend"
+        ],
+        "evidence": [
+          "D12:2",
+          "D12:4",
+          "D12:6",
+          "D12:8",
+          "D12:10",
+          "D12:12",
+          "D12:14"
+        ]
+      }
+    ]
+  },
+  "13": {
+    "date": "1:50 pm on 13 October, 2023",
+    "events": [
+      {
+        "name": "Harry Potter conference in the UK",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-10-06/2023-10-12",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D13:1"
+        ]
+      },
+      {
+        "name": "intense season with games",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D13:4",
+          "D13:8",
+          "D13:14"
+        ]
+      },
+      {
+        "name": "trophy win",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D13:8"
+        ]
+      },
+      {
+        "name": "new shoes purchase",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D13:14"
+        ]
+      }
+    ]
+  },
+  "14": {
+    "date": "1:50 pm on 17 October, 2023",
+    "events": [
+      {
+        "name": "mentoring younger players",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D14:3",
+          "D14:5",
+          "D14:9",
+          "D14:11"
+        ]
+      },
+      {
+        "name": "pic of John and younger players at practice",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D14:7"
+        ]
+      },
+      {
+        "name": "trip to the Smoky Mountains",
+        "status": "occurred",
+        "date_wording": "last year",
+        "date_resolved": "2022",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D14:16"
+        ]
+      },
+      {
+        "name": "reading a book",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D14:22"
+        ]
+      },
+      {
+        "name": "reading a book",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D14:23"
+        ]
+      },
+      {
+        "name": "studies at school",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D14:20"
+        ]
+      }
+    ]
+  },
+  "15": {
+    "date": "5:51 pm on 21 October, 2023",
+    "events": [
+      {
+        "name": "reading about castles in the UK",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D15:1"
+        ]
+      },
+      {
+        "name": "writing a fantasy novel",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D15:3"
+        ]
+      },
+      {
+        "name": "visiting castles",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim",
+          "John"
+        ],
+        "evidence": [
+          "D15:1"
+        ]
+      },
+      {
+        "name": "motivational quotes on whiteboard",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D15:14"
+        ]
+      },
+      {
+        "name": "cooking meal",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D15:30"
+        ]
+      },
+      {
+        "name": "sharing recipe",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "Tim"
+        ],
+        "evidence": [
+          "D15:33",
+          "D15:34"
+        ]
+      },
+      {
+        "name": "visiting family",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D15:26"
+        ]
+      },
+      {
+        "name": "going on road trips",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D15:29"
+        ]
+      },
+      {
+        "name": "playing board games",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D15:29"
+        ]
+      },
+      {
+        "name": "hiking",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D15:29"
+        ]
+      },
+      {
+        "name": "reading J.K. Rowling's books",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D15:9"
+        ]
+      },
+      {
+        "name": "visiting friends and family",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim",
+          "John"
+        ],
+        "evidence": [
+          "D15:27",
+          "D15:26"
+        ]
+      },
+      {
+        "name": "cooking therapy",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D15:30"
+        ]
+      },
+      {
+        "name": "sharing recipe for honey garlic chicken",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "Tim"
+        ],
+        "evidence": [
+          "D15:32",
+          "D15:33"
+        ]
+      },
+      {
+        "name": "writing motivational quotes",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D15:16"
+        ]
+      },
+      {
+        "name": "visiting teammates",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D15:18"
+        ]
+      },
+      {
+        "name": "visiting family",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D15:26"
+        ]
+      }
+    ]
+  },
+  "16": {
+    "date": "11:41 am on 6 November, 2023",
+    "events": [
+      {
+        "name": "writing issue resolved",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-10-29/2023-11-04",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D16:1"
+        ]
+      },
+      {
+        "name": "basketball game where trailing big time in 4th quarter",
+        "status": "occurred",
+        "date_wording": "last year",
+        "date_resolved": "2022",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D16:6"
+        ]
+      },
+      {
+        "name": "Finals game with epic block by LeBron",
+        "status": "occurred",
+        "date_wording": "a few years back",
+        "date_resolved": "2016",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D16:9",
+          "D16:11",
+          "D16:14",
+          "D16:16"
+        ]
+      },
+      {
+        "name": "European vacation",
+        "status": "planned",
+        "date_wording": "short but sweet",
+        "date_resolved": "null",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D16:14"
+        ]
+      },
+      {
+        "name": "prized possession of signed basketball",
+        "status": "occurred",
+        "date_wording": "null",
+        "date_resolved": "null",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D16:7",
+          "D16:9",
+          "D16:10",
+          "D16:11",
+          "D16:14",
+          "D16:16"
+        ]
+      }
+    ]
+  },
+  "17": {
+    "date": "3:36 pm on 11 November, 2023",
+    "events": [
+      {
+        "name": "road trip on European coastline",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D17:3"
+        ]
+      },
+      {
+        "name": "fantasy series read",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D17:9"
+        ]
+      },
+      {
+        "name": "That fantasy show watched",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "Tim"
+        ],
+        "evidence": [
+          "D17:11"
+        ]
+      }
+    ]
+  },
+  "18": {
+    "date": "3:59 pm on 16 November, 2023",
+    "events": [
+      {
+        "name": "castle visit",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2023-11-10",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D18:1"
+        ]
+      },
+      {
+        "name": "injury",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D18:2",
+          "D18:12",
+          "D18:13"
+        ]
+      },
+      {
+        "name": "exams",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D18:3",
+          "D18:5",
+          "D18:7"
+        ]
+      },
+      {
+        "name": "injury healing",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D18:10",
+          "D18:11"
+        ]
+      }
+    ]
+  },
+  "19": {
+    "date": "10:22 am on 21 November, 2023",
+    "events": []
+  },
+  "20": {
+    "date": "9:52 am on 1 December, 2023",
+    "events": [
+      {
+        "name": "exam success",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-11-26/2023-12-02",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D20:1"
+        ]
+      },
+      {
+        "name": "yoga practice",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D20:2",
+          "D20:3",
+          "D20:4",
+          "D20:5",
+          "D20:6",
+          "D20:8",
+          "D20:10"
+        ]
+      },
+      {
+        "name": "bookshelf reorganization",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D20:17",
+          "D20:19",
+          "D20:20"
+        ]
+      },
+      {
+        "name": "camping trip in the mountains",
+        "status": "occurred",
+        "date_wording": "last year",
+        "date_resolved": "2022",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D20:35",
+          "D20:36",
+          "D20:38",
+          "D20:40",
+          "D20:41",
+          "D20:42"
+        ]
+      }
+    ]
+  },
+  "21": {
+    "date": "5:34 pm on 6 December, 2023",
+    "events": [
+      {
+        "name": "joining a travel club",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D21:1"
+        ]
+      },
+      {
+        "name": "playing professionally as a basketball player",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D21:4"
+        ]
+      },
+      {
+        "name": "learning to play the violin",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D21:9",
+          "D21:11"
+        ]
+      }
+    ]
+  },
+  "22": {
+    "date": "7:42 pm on 8 December, 2023",
+    "events": [
+      {
+        "name": "Harry Potter party",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D22:1"
+        ]
+      },
+      {
+        "name": "charity event with Harry Potter trivia",
+        "status": "occurred",
+        "date_wording": "Last August",
+        "date_resolved": "2023-08",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D22:2"
+        ]
+      },
+      {
+        "name": "top team basketball game",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D22:3",
+          "D22:6"
+        ]
+      },
+      {
+        "name": "reading 'Dune'",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D22:16"
+        ]
+      },
+      {
+        "name": "reading 'A Dance with Dragons'",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D22:13"
+        ]
+      },
+      {
+        "name": "reading George R. R. Martin's books",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D22:14",
+          "D22:16"
+        ]
+      },
+      {
+        "name": "reading 'A Dance with Dragons'",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D22:13"
+        ]
+      }
+    ]
+  },
+  "23": {
+    "date": "8:28 pm on 11 December, 2023",
+    "events": [
+      {
+        "name": "analysis on English lit class",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D23:2"
+        ]
+      },
+      {
+        "name": "career-high in assists in big game against rival",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2023-12-08",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D23:3",
+          "D23:5"
+        ]
+      },
+      {
+        "name": "buzzer-beater shot to win game",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D23:7"
+        ]
+      },
+      {
+        "name": "practice basketball outside",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D23:9"
+        ]
+      },
+      {
+        "name": "sending a picture",
+        "status": "occurred",
+        "date_wording": "a while back",
+        "date_resolved": "2023",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D23:8",
+          "D23:9"
+        ]
+      },
+      {
+        "name": "supporting each other on dreams",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "Tim"
+        ],
+        "evidence": [
+          "D23:13",
+          "D23:15",
+          "D23:16"
+        ]
+      }
+    ]
+  },
+  "24": {
+    "date": "3:37 pm on 16 December, 2023",
+    "events": [
+      {
+        "name": "battle against another team",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-12-09/2023-12-15",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D24:2"
+        ]
+      },
+      {
+        "name": "injury",
+        "status": "occurred",
+        "date_wording": "not too long ago",
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D24:10"
+        ]
+      },
+      {
+        "name": "milestone moment at the gym",
+        "status": "occurred",
+        "date_wording": "Last Friday",
+        "date_resolved": "2023-12-15",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D24:14"
+        ]
+      },
+      {
+        "name": "small get-together with friends and family",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2023-12-15",
+        "people": [
+          "John",
+          "wife",
+          "friends and family"
+        ],
+        "evidence": [
+          "D24:16"
+        ]
+      }
+    ]
+  },
+  "25": {
+    "date": "10:04 am on 19 December, 2023",
+    "events": [
+      {
+        "name": "deal with outdoor gear company",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-12-11/2023-12-17",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:4"
+        ]
+      },
+      {
+        "name": "photoshoot in forest",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-12-11/2023-12-17",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:4"
+        ]
+      },
+      {
+        "name": "scrimmage",
+        "status": "planned",
+        "date_wording": "last week",
+        "date_resolved": "2023-12-11/2023-12-17",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:10"
+        ]
+      },
+      {
+        "name": "bonding and communication growth in team",
+        "status": "planned",
+        "date_wording": "lately",
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:14"
+        ]
+      },
+      {
+        "name": "hiking in nature",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:8"
+        ]
+      },
+      {
+        "name": "scrimmage",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:12"
+        ]
+      },
+      {
+        "name": "supporting each other",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "Tim"
+        ],
+        "evidence": [
+          "D25:16"
+        ]
+      },
+      {
+        "name": "seeing results of team's efforts",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:12"
+        ]
+      },
+      {
+        "name": "seeing team's growth in communication and bonding",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:14"
+        ]
+      },
+      {
+        "name": "assistance from Tim",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "Tim"
+        ],
+        "evidence": [
+          "D25:16"
+        ]
+      },
+      {
+        "name": "believing in self",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:15"
+        ]
+      },
+      {
+        "name": "getting epic shots from photoshoot",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:6"
+        ]
+      },
+      {
+        "name": "stumbling across nature spot",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:8"
+        ]
+      },
+      {
+        "name": "nature photoshoot",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:6"
+        ]
+      },
+      {
+        "name": "nature photoshoot",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:8"
+        ]
+      }
+    ]
+  },
+  "26": {
+    "date": "3:35 pm on 26 December, 2023",
+    "events": [
+      {
+        "name": "seminars on sports and marketing",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D26:1"
+        ]
+      },
+      {
+        "name": "trek through the Himalayas",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D26:8",
+          "D26:10"
+        ]
+      },
+      {
+        "name": "travel agency visit",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D26:12"
+        ]
+      },
+      {
+        "name": "Harry Potter movie marathon",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D26:26",
+          "D26:30"
+        ]
+      },
+      {
+        "name": "basketball camp for kids",
+        "status": "occurred",
+        "date_wording": "last summer",
+        "date_resolved": "2023-07-01/2023-07-07",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D26:23"
+        ]
+      },
+      {
+        "name": "The Wheel of Time TV series",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2024-01",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D26:34",
+          "D26:36"
+        ]
+      }
+    ]
+  },
+  "27": {
+    "date": "5:26 pm on 2 January, 2024",
+    "events": [
+      {
+        "name": "joining a group of globetrotters",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D27:1"
+        ]
+      },
+      {
+        "name": "Italy trip",
+        "status": "occurred",
+        "date_wording": "last month",
+        "date_resolved": "2023-12-24/2024-01-07",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D27:2",
+          "D27:3"
+        ]
+      },
+      {
+        "name": "learning German",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D27:5",
+          "D27:7",
+          "D27:11",
+          "D27:13",
+          "D27:25"
+        ]
+      },
+      {
+        "name": "learning Spanish",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D27:8",
+          "D27:10",
+          "D27:12"
+        ]
+      },
+      {
+        "name": "playing basketball",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D27:14"
+        ]
+      },
+      {
+        "name": "watching Lord of the Rings",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D27:24",
+          "D27:26",
+          "D27:28",
+          "D27:30"
+        ]
+      },
+      {
+        "name": "visiting Paris",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D27:37",
+          "D27:38",
+          "D27:39"
+        ]
+      }
+    ]
+  },
+  "28": {
+    "date": "5:24 pm on 7 January, 2024",
+    "events": [
+      {
+        "name": "study abroad program to Ireland",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2024-02",
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D28:1",
+          "D28:3"
+        ]
+      },
+      {
+        "name": "benefit basketball game",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2024-01-03/2024-01-09",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D28:10"
+        ]
+      }
+    ]
+  },
+  "29": {
+    "date": "1:41 pm on 12 January, 2024",
+    "events": [
+      {
+        "name": "endorsement with a popular beverage company",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D29:4",
+          "D29:5",
+          "D29:6",
+          "D29:7"
+        ]
+      },
+      {
+        "name": "researching visa requirements for travel",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim"
+        ],
+        "evidence": [
+          "D29:9"
+        ]
+      },
+      {
+        "name": "visiting Barcelona",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Tim",
+          "John"
+        ],
+        "evidence": [
+          "D29:12",
+          "D29:13"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1859 @@
+{
+  "1": {
+    "date": "4:06 pm on 23 January, 2023",
+    "events": [
+      {
+        "name": "finished electrical engineering project",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-01-16/2023-01-22",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D1:2"
+        ]
+      },
+      {
+        "name": "visited mother's old house",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-01-16/2023-01-22",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D1:3"
+        ]
+      },
+      {
+        "name": "last photo together",
+        "status": "occurred",
+        "date_wording": "a few years ago",
+        "date_resolved": "2019",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D1:5"
+        ]
+      },
+      {
+        "name": "pendant from mother in Paris",
+        "status": "occurred",
+        "date_wording": "in 2010",
+        "date_resolved": "2010",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D1:8"
+        ]
+      },
+      {
+        "name": "special bench near the window",
+        "status": "occurred",
+        "date_wording": "in the past",
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D1:7"
+        ]
+      },
+      {
+        "name": "teaching yoga",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D1:13"
+        ]
+      },
+      {
+        "name": "passionate about sharing peace and joy through yoga",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D1:15"
+        ]
+      }
+    ]
+  },
+  "2": {
+    "date": "9:49 am on 27 January, 2023",
+    "events": [
+      {
+        "name": "Dad's sudden death",
+        "status": "occurred",
+        "date_wording": "two days ago",
+        "date_resolved": "2023-01-25",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D2:1"
+        ]
+      },
+      {
+        "name": "family album viewing",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D2:3",
+          "D2:7"
+        ]
+      },
+      {
+        "name": "letter from yoga group members",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-01-26",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D2:9"
+        ]
+      },
+      {
+        "name": "yoga at old home",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D2:13"
+        ]
+      },
+      {
+        "name": "mother's hobby of reading",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D2:17"
+        ]
+      },
+      {
+        "name": "mother's hobby of travel",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D2:19"
+        ]
+      },
+      {
+        "name": "snake Susie",
+        "status": "occurred",
+        "date_wording": "a year ago",
+        "date_resolved": "2022",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D2:24"
+        ]
+      },
+      {
+        "name": "playing video games with partner",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-01-20/2023-01-26",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D2:26"
+        ]
+      },
+      {
+        "name": "playing 'Walking Dead'",
+        "status": "planned",
+        "date_wording": "next Saturday",
+        "date_resolved": "2023-01-28",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D2:30"
+        ]
+      }
+    ]
+  },
+  "3": {
+    "date": "7:03 pm on 1 February, 2023",
+    "events": [
+      {
+        "name": "huge robotics project",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D3:1",
+          "D3:3"
+        ]
+      },
+      {
+        "name": "meeting new neighbor Anna",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-02-01",
+        "people": [
+          "Deborah",
+          "Anna"
+        ],
+        "evidence": [
+          "D3:6",
+          "D3:8"
+        ]
+      },
+      {
+        "name": "planning to play the console with partner",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D3:11"
+        ]
+      }
+    ]
+  },
+  "4": {
+    "date": "9:48 am on 4 February, 2023",
+    "events": [
+      {
+        "name": "sustainable water purifier design",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-01-29/2023-02-04",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D4:3",
+          "D4:5",
+          "D4:7"
+        ]
+      },
+      {
+        "name": "yoga class",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-02-03",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D4:12"
+        ]
+      },
+      {
+        "name": "reading 'Avalanche'",
+        "status": "occurred",
+        "date_wording": "two weeks ago",
+        "date_resolved": "2023-01-19/2023-01-25",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D4:23"
+        ]
+      },
+      {
+        "name": "bouquet from friend",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D4:27",
+          "D4:28"
+        ]
+      },
+      {
+        "name": "amulet from mother",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D4:36"
+        ]
+      },
+      {
+        "name": "pendant from mother",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Anna"
+        ],
+        "evidence": [
+          "D4:40"
+        ]
+      },
+      {
+        "name": "vacation in Bogota",
+        "status": "occurred",
+        "date_wording": "last summer",
+        "date_resolved": "2022",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D4:33"
+        ]
+      },
+      {
+        "name": "reflecting on mother",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D4:39",
+          "D4:42"
+        ]
+      }
+    ]
+  },
+  "5": {
+    "date": "9:03 pm on 9 February, 2023",
+    "events": [
+      {
+        "name": "mini retreat",
+        "status": "occurred",
+        "date_wording": "Last Wednesday",
+        "date_resolved": "2023-02-01",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D5:1"
+        ]
+      },
+      {
+        "name": "volunteer program for STEM education",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D5:7",
+          "D5:9"
+        ]
+      }
+    ]
+  },
+  "6": {
+    "date": "4:12 pm on 22 February, 2023",
+    "events": [
+      {
+        "name": "dinner and drinks with friends",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D6:1"
+        ]
+      },
+      {
+        "name": "visiting a calming place",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D6:2"
+        ]
+      },
+      {
+        "name": "losing a friend",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-02-15/2023-02-21",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D6:4"
+        ]
+      },
+      {
+        "name": "hiking with Karlie",
+        "status": "occurred",
+        "date_wording": "last summer",
+        "date_resolved": "2022",
+        "people": [
+          "Deborah",
+          "Karlie"
+        ],
+        "evidence": [
+          "D6:8"
+        ]
+      },
+      {
+        "name": "traveling to Bali",
+        "status": "occurred",
+        "date_wording": "last year",
+        "date_resolved": "2022",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D6:10"
+        ]
+      }
+    ]
+  },
+  "7": {
+    "date": "4:50 pm on 25 February, 2023",
+    "events": [
+      {
+        "name": "yoga and meditation",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D7:1",
+          "D13:13"
+        ]
+      },
+      {
+        "name": "meeting in engineering class in college",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene",
+          "Deborah"
+        ],
+        "evidence": [
+          "D7:9"
+        ]
+      },
+      {
+        "name": "yoga with partner",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene",
+          "partner"
+        ],
+        "evidence": [
+          "D7:5"
+        ]
+      },
+      {
+        "name": "morning jog in park",
+        "status": "planned",
+        "date_wording": "yesterday",
+        "date_resolved": "2023-02-24",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D7:18",
+          "D7:20"
+        ]
+      },
+      {
+        "name": "reflecting outdoors",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D7:16"
+        ]
+      }
+    ]
+  },
+  "8": {
+    "date": "7:18 pm on 2 March, 2023",
+    "events": [
+      {
+        "name": "vegan stir-fry gift",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Anna",
+          "Deborah"
+        ],
+        "evidence": [
+          "D8:1"
+        ]
+      },
+      {
+        "name": "yoga and meditation",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2023-03-03",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D8:4",
+          "D8:5"
+        ]
+      },
+      {
+        "name": "taking Seraphim to the park",
+        "status": "occurred",
+        "date_wording": "last Sunday",
+        "date_resolved": "2023-03-05",
+        "people": [
+          "Jolene",
+          "Seraphim"
+        ],
+        "evidence": [
+          "D8:8",
+          "D8:9"
+        ]
+      },
+      {
+        "name": "planners or schedulers for time management",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah",
+          "Jolene"
+        ],
+        "evidence": [
+          "D8:19",
+          "D8:20"
+        ]
+      },
+      {
+        "name": "mug gift",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah",
+          "Jolene"
+        ],
+        "evidence": [
+          "D8:21",
+          "D8:22"
+        ]
+      }
+    ]
+  },
+  "9": {
+    "date": "11:22 am on 13 March, 2023",
+    "events": [
+      {
+        "name": "yoga class",
+        "status": "occurred",
+        "date_wording": "Friday",
+        "date_resolved": "2023-03-10",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D9:3",
+          "D9:5"
+        ]
+      }
+    ]
+  },
+  "10": {
+    "date": "5:35 pm on 22 March, 2023",
+    "events": [
+      {
+        "name": "surfing lesson",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D10:20",
+          "D10:22",
+          "D10:24"
+        ]
+      },
+      {
+        "name": "Eisenhower Matrix method",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah",
+          "Jolene"
+        ],
+        "evidence": [
+          "D10:9",
+          "D10:10",
+          "D10:11",
+          "D10:12",
+          "D10:13",
+          "D10:14",
+          "D10:15",
+          "D10:16"
+        ]
+      }
+    ]
+  },
+  "11": {
+    "date": "4:03 pm on 28 March, 2023",
+    "events": [
+      {
+        "name": "breakthrough with engineering project",
+        "status": "occurred",
+        "date_wording": "Friday",
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D11:1"
+        ]
+      },
+      {
+        "name": "bought new props for yoga class",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D11:2"
+        ]
+      },
+      {
+        "name": "bought candle for yoga practice",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D11:4"
+        ]
+      },
+      {
+        "name": "find music helps during yoga practice",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D11:7"
+        ]
+      },
+      {
+        "name": "listening to 'Sleep' album for meditation",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D11:10"
+        ]
+      }
+    ]
+  },
+  "12": {
+    "date": "4:30 pm on 9 April, 2023",
+    "events": [
+      {
+        "name": "biking nearby with neighbor",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-04-02/2023-04-08",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D12:1"
+        ]
+      },
+      {
+        "name": "art show visit",
+        "status": "occurred",
+        "date_wording": "today",
+        "date_resolved": "2023-04-09",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D12:1"
+        ]
+      },
+      {
+        "name": "big project work",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D12:10"
+        ]
+      },
+      {
+        "name": "playing video games with partner",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D12:6"
+        ]
+      },
+      {
+        "name": "support from Deborah",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D12:15"
+        ]
+      }
+    ]
+  },
+  "13": {
+    "date": "3:56 pm on 6 June, 2023",
+    "events": [
+      {
+        "name": "engineering project completion",
+        "status": "occurred",
+        "date_wording": "last month",
+        "date_resolved": "2023-05",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D13:1"
+        ]
+      },
+      {
+        "name": "internship at engineering firm",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D13:5"
+        ]
+      },
+      {
+        "name": "yoga on top of mount Talkeetna",
+        "status": "occurred",
+        "date_wording": "yesterday morning",
+        "date_resolved": "2023-06-05",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D13:15"
+        ]
+      },
+      {
+        "name": "yoga and meditation practice",
+        "status": "occurred",
+        "date_wording": "about 3 years",
+        "date_resolved": "2020-06-05",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D13:17"
+        ]
+      },
+      {
+        "name": "mindful breathing practice",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D13:24"
+        ]
+      },
+      {
+        "name": "yoga class",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D13:22"
+        ]
+      }
+    ]
+  },
+  "14": {
+    "date": "9:17 am on 26 June, 2023",
+    "events": [
+      {
+        "name": "yoga retreat",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D14:1",
+          "D14:18",
+          "D14:21"
+        ]
+      },
+      {
+        "name": "new aquarium purchase",
+        "status": "occurred",
+        "date_wording": "the day before yesterday",
+        "date_resolved": "2023-06-24",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D14:4"
+        ]
+      },
+      {
+        "name": "project breakthrough",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D14:12",
+          "D14:13"
+        ]
+      },
+      {
+        "name": "Dancer Pose (Natarajasana) yoga pose",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D14:3"
+        ]
+      },
+      {
+        "name": "tree pose yoga pose",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D14:15"
+        ]
+      }
+    ]
+  },
+  "15": {
+    "date": "7:37 pm on 9 July, 2023",
+    "events": [
+      {
+        "name": "running group with Anna",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah",
+          "Anna"
+        ],
+        "evidence": [
+          "D15:1",
+          "D15:3"
+        ]
+      },
+      {
+        "name": "workshops and events for mindfulness and self-care",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D15:11",
+          "D15:12",
+          "D15:13"
+        ]
+      },
+      {
+        "name": "gaming together with partner",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene",
+          "partner"
+        ],
+        "evidence": [
+          "D15:6",
+          "D15:7",
+          "D15:8",
+          "D15:9",
+          "D15:10"
+        ]
+      }
+    ]
+  },
+  "16": {
+    "date": "9:26 am on 1 August, 2023",
+    "events": [
+      {
+        "name": "community cleanup project",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D16:1"
+        ]
+      },
+      {
+        "name": "project setback",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-07-30/2023-08-05",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D16:2"
+        ]
+      },
+      {
+        "name": "adopting Susie",
+        "status": "occurred",
+        "date_wording": "two years ago",
+        "date_resolved": "2021",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D16:6"
+        ]
+      },
+      {
+        "name": "yoga and meditation",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D16:10"
+        ]
+      },
+      {
+        "name": "Deborah's favorite yoga routine",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D16:15"
+        ]
+      }
+    ]
+  },
+  "17": {
+    "date": "8:50 pm on 12 August, 2023",
+    "events": [
+      {
+        "name": "meditation guide for yoga retreat",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D17:1"
+        ]
+      },
+      {
+        "name": "lost work files",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D17:2"
+        ]
+      },
+      {
+        "name": "meditation practice",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D17:2"
+        ]
+      },
+      {
+        "name": "prototyping new aerial surveillance system",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D17:10",
+          "D17:12"
+        ]
+      }
+    ]
+  },
+  "19": {
+    "date": "12:52 am on 19 August, 2023",
+    "events": [
+      {
+        "name": "yoga event",
+        "status": "occurred",
+        "date_wording": "last month",
+        "date_resolved": "2023-07",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D19:3",
+          "D19:5"
+        ]
+      },
+      {
+        "name": "video game gift",
+        "status": "occurred",
+        "date_wording": "17th",
+        "date_resolved": "2023-08-17",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D19:2"
+        ]
+      },
+      {
+        "name": "yoga with partner",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah",
+          "partner"
+        ],
+        "evidence": [
+          "D19:10",
+          "D19:11"
+        ]
+      },
+      {
+        "name": "cooking game Overcooked 2",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah",
+          "partner"
+        ],
+        "evidence": [
+          "D19:10"
+        ]
+      },
+      {
+        "name": "yoga and reflection at park",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D19:17",
+          "D19:21"
+        ]
+      },
+      {
+        "name": "yoga with mom",
+        "status": "cancelled",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah",
+          "mom"
+        ],
+        "evidence": [
+          "D19:19",
+          "D19:21"
+        ]
+      }
+    ]
+  },
+  "20": {
+    "date": "9:11 am on 21 August, 2023",
+    "events": [
+      {
+        "name": "Battlefield 1 game",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-08-14/2023-08-20",
+        "people": [
+          "Jolene",
+          "Deborah"
+        ],
+        "evidence": [
+          "D20:1"
+        ]
+      },
+      {
+        "name": "visit to a place with memories",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-08-14/2023-08-20",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D20:2",
+          "D20:4"
+        ]
+      },
+      {
+        "name": "bringing flowers to the place",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-08-14/2023-08-20",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D20:4"
+        ]
+      },
+      {
+        "name": "mom's love for flowers",
+        "status": "occurred",
+        "date_wording": "null",
+        "date_resolved": "null",
+        "people": [
+          "Deborah",
+          "Deborah's mom"
+        ],
+        "evidence": [
+          "D20:6"
+        ]
+      },
+      {
+        "name": "taking time to appreciate simple moments",
+        "status": "planned",
+        "date_wording": "null",
+        "date_resolved": "null",
+        "people": [
+          "Deborah",
+          "Jolene"
+        ],
+        "evidence": [
+          "D20:9",
+          "D20:10"
+        ]
+      },
+      {
+        "name": "yoga and meditation",
+        "status": "occurred",
+        "date_wording": "3 years",
+        "date_resolved": "2020-08",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D20:21"
+        ]
+      },
+      {
+        "name": "savoring the moment",
+        "status": "occurred",
+        "date_wording": "null",
+        "date_resolved": "null",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D20:14"
+        ]
+      },
+      {
+        "name": "corpse pose in yoga",
+        "status": "occurred",
+        "date_wording": "3 years",
+        "date_resolved": "2020-08",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D20:18",
+          "D20:19"
+        ]
+      }
+    ]
+  },
+  "21": {
+    "date": "9:34 am on 24 August, 2023",
+    "events": [
+      {
+        "name": "yoga retreat",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-08-17/2023-08-23",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D21:1"
+        ]
+      },
+      {
+        "name": "presentation at virtual conference",
+        "status": "occurred",
+        "date_wording": "recently",
+        "date_resolved": "2023-08",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D21:6"
+        ]
+      },
+      {
+        "name": "planning for more internships",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D21:8"
+        ]
+      }
+    ]
+  },
+  "22": {
+    "date": "5:33 pm on 26 August, 2023",
+    "events": [
+      {
+        "name": "talk about loved ones' influence",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah",
+          "Jolene"
+        ],
+        "evidence": [
+          "D22:1",
+          "D22:3",
+          "D22:4",
+          "D22:5",
+          "D22:6",
+          "D22:7",
+          "D22:8",
+          "D22:9",
+          "D22:10",
+          "D22:11",
+          "D22:12",
+          "D22:13",
+          "D22:14",
+          "D22:16",
+          "D22:18",
+          "D22:20",
+          "D22:23",
+          "D22:25",
+          "D22:27",
+          "D22:29"
+        ]
+      },
+      {
+        "name": "meditation retreat",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene",
+          "partner"
+        ],
+        "evidence": [
+          "D22:16"
+        ]
+      },
+      {
+        "name": "yoga session",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D22:13"
+        ]
+      },
+      {
+        "name": "cats' adoption",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D22:23",
+          "D22:25"
+        ]
+      }
+    ]
+  },
+  "23": {
+    "date": "11:46 am on 30 August, 2023",
+    "events": [
+      {
+        "name": "Rio de Janeiro trip",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": null,
+        "people": [
+          "Jolene",
+          "Jolene's partner"
+        ],
+        "evidence": [
+          "D23:1"
+        ]
+      },
+      {
+        "name": "visit to mom's house",
+        "status": "occurred",
+        "date_wording": "last month",
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D23:4"
+        ]
+      },
+      {
+        "name": "meditation spot",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D23:9"
+        ]
+      },
+      {
+        "name": "old temple visit",
+        "status": "occurred",
+        "date_wording": "three years ago",
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D23:18"
+        ]
+      },
+      {
+        "name": "friend's quote",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D23:22"
+        ]
+      },
+      {
+        "name": "new plant",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D23:29"
+        ]
+      }
+    ]
+  },
+  "24": {
+    "date": "2:14 pm on 3 September, 2023",
+    "events": [
+      {
+        "name": "support group event",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2023-09-01",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D24:3"
+        ]
+      },
+      {
+        "name": "beach trips",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D24:2"
+        ]
+      },
+      {
+        "name": "yoga meetup",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D24:5"
+        ]
+      },
+      {
+        "name": "video games",
+        "status": "occurred",
+        "date_wording": "when Jolene was 10",
+        "date_resolved": "2009",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D24:6"
+        ]
+      },
+      {
+        "name": "Monster Hunter: World",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D24:10"
+        ]
+      },
+      {
+        "name": "finals",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D24:14"
+        ]
+      },
+      {
+        "name": "relaxation trip",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D24:14"
+        ]
+      }
+    ]
+  },
+  "25": {
+    "date": "8:31 pm on 6 September, 2023",
+    "events": [
+      {
+        "name": "meditation course at a retreat near a lake",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D25:1"
+        ]
+      }
+    ]
+  },
+  "26": {
+    "date": "7:39 pm on 8 September, 2023",
+    "events": [
+      {
+        "name": "yoga getaway",
+        "status": "cancelled",
+        "date_wording": "a tough week",
+        "date_resolved": null,
+        "people": [
+          "Deborah",
+          "Jolene"
+        ],
+        "evidence": [
+          "D26:1"
+        ]
+      },
+      {
+        "name": "camping trip",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D26:4"
+        ]
+      },
+      {
+        "name": "coffee date",
+        "status": "planned",
+        "date_wording": "next Monday",
+        "date_resolved": "2023-09-11",
+        "people": [
+          "Deborah",
+          "Jolene"
+        ],
+        "evidence": [
+          "D26:9",
+          "D26:10"
+        ]
+      },
+      {
+        "name": "coffee date",
+        "status": "planned",
+        "date_wording": "Wednesday at 4",
+        "date_resolved": "2023-09-13",
+        "people": [
+          "Deborah",
+          "Jolene"
+        ],
+        "evidence": [
+          "D26:12"
+        ]
+      },
+      {
+        "name": "coffee date",
+        "status": "planned",
+        "date_wording": "Friday at 5",
+        "date_resolved": "2023-09-15",
+        "people": [
+          "Deborah",
+          "Jolene"
+        ],
+        "evidence": [
+          "D26:18"
+        ]
+      },
+      {
+        "name": "book sorting",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D26:18"
+        ]
+      }
+    ]
+  },
+  "27": {
+    "date": "2:18 pm on 12 September, 2023",
+    "events": [
+      {
+        "name": "meditation retreat in Phuket",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2023-09-08/2023-09-14",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D27:1",
+          "D27:3",
+          "D27:5"
+        ]
+      }
+    ]
+  },
+  "28": {
+    "date": "3:09 pm on 15 September, 2023",
+    "events": []
+  },
+  "29": {
+    "date": "1:24 pm on 17 September, 2023",
+    "events": [
+      {
+        "name": "free gardening class",
+        "status": "occurred",
+        "date_wording": "Yesterday",
+        "date_resolved": "2023-09-16",
+        "people": [
+          "Deborah",
+          "neighbor"
+        ],
+        "evidence": [
+          "D29:1"
+        ]
+      },
+      {
+        "name": "scuba diving lesson",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2023-09-15",
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D29:4"
+        ]
+      },
+      {
+        "name": "visiting mom's old house",
+        "status": "occurred",
+        "date_wording": "last Sunday",
+        "date_resolved": "2023-09-10",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D29:5"
+        ]
+      },
+      {
+        "name": "baking pineapple birthday cakes",
+        "status": "occurred",
+        "date_wording": "when Deborah was a kid",
+        "date_resolved": null,
+        "people": [
+          "Deborah",
+          "mom"
+        ],
+        "evidence": [
+          "D29:9"
+        ]
+      },
+      {
+        "name": "baking cookies",
+        "status": "occurred",
+        "date_wording": "with someone close",
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D29:12"
+        ]
+      },
+      {
+        "name": "reading a self-discovery book",
+        "status": "occurred",
+        "date_wording": "in the bathroom",
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D29:22"
+        ]
+      },
+      {
+        "name": "surfing",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-10",
+        "people": [
+          "Deborah",
+          "Jolene"
+        ],
+        "evidence": [
+          "D29:34"
+        ]
+      }
+    ]
+  },
+  "30": {
+    "date": "10:17 am on 20 September, 2023",
+    "events": [
+      {
+        "name": "music festival",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D30:1"
+        ]
+      },
+      {
+        "name": "yoga retreat",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D30:4"
+        ]
+      },
+      {
+        "name": "hike with waterfall",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D30:8"
+        ]
+      },
+      {
+        "name": "nature trip next month",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D30:10"
+        ]
+      },
+      {
+        "name": "blossom tree watching",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D30:11",
+          "D30:13"
+        ]
+      },
+      {
+        "name": "photo of waterfall",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Jolene"
+        ],
+        "evidence": [
+          "D30:14"
+        ]
+      }
+    ]
+  }
+}

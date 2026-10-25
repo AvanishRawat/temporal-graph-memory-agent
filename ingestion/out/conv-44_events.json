@@ -1,0 +1,1775 @@
+{
+  "1": {
+    "date": "1:10 pm on 27 March, 2023",
+    "events": [
+      {
+        "name": "new job as a Financial Analyst",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-03-20",
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D1:2"
+        ]
+      },
+      {
+        "name": "new collars and tags for dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D1:5",
+          "D1:7"
+        ]
+      },
+      {
+        "name": "hiking on Fox Hollow trail",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D1:21"
+        ]
+      },
+      {
+        "name": "bird-watching",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D1:17"
+        ]
+      },
+      {
+        "name": "hiking on Fox Hollow trail",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D1:20"
+        ]
+      },
+      {
+        "name": "spotting birds while hiking",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D1:18"
+        ]
+      },
+      {
+        "name": "going on adventures with dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D1:9"
+        ]
+      },
+      {
+        "name": "living in the city with dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D1:7"
+        ]
+      },
+      {
+        "name": "having dogs for 3 years",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D1:7"
+        ]
+      }
+    ]
+  },
+  "2": {
+    "date": "2:42 pm on 2 April, 2023",
+    "events": [
+      {
+        "name": "adopting Pixie",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D2:1",
+          "D2:3",
+          "D2:5",
+          "D2:7"
+        ]
+      },
+      {
+        "name": "adjustment of Pepper to Pixie",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D2:7"
+        ]
+      },
+      {
+        "name": "finding dog-friendly apartment",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D2:8",
+          "D2:9",
+          "D2:12",
+          "D2:22"
+        ]
+      },
+      {
+        "name": "hiking with dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew",
+          "Audrey"
+        ],
+        "evidence": [
+          "D2:18",
+          "D2:19",
+          "D2:20",
+          "D2:21",
+          "D2:23"
+        ]
+      }
+    ]
+  },
+  "3": {
+    "date": "4:19 pm on 16 April, 2023",
+    "events": [
+      {
+        "name": "trying new cafe in the city",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2023-04-08/2023-04-14",
+        "people": [
+          "Andrew",
+          "girlfriend"
+        ],
+        "evidence": [
+          "D3:1",
+          "D3:11",
+          "D3:13",
+          "D3:15",
+          "D3:16",
+          "D3:17",
+          "D3:19"
+        ]
+      },
+      {
+        "name": "pastry party",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey",
+          "Andrew",
+          "Audrey's dogs"
+        ],
+        "evidence": [
+          "D3:21",
+          "D3:22",
+          "D3:23",
+          "D3:26",
+          "D3:29",
+          "D3:30"
+        ]
+      },
+      {
+        "name": "Audrey's tattoo of her dogs",
+        "status": "occurred",
+        "date_wording": "a while ago",
+        "date_resolved": "2023",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D3:28",
+          "D3:29",
+          "D3:30"
+        ]
+      }
+    ]
+  },
+  "4": {
+    "date": "5:41 pm on 3 May, 2023",
+    "events": [
+      {
+        "name": "hike with hummingbird",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-04-29/2023-05-05",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D4:1"
+        ]
+      },
+      {
+        "name": "new open space to hike nearby",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D4:6"
+        ]
+      },
+      {
+        "name": "hiking with dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D4:17",
+          "D4:21",
+          "D4:27"
+        ]
+      },
+      {
+        "name": "dog playdate at park",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D4:21",
+          "D4:27",
+          "D4:29"
+        ]
+      }
+    ]
+  },
+  "5": {
+    "date": "10:47 am on 6 May, 2023",
+    "events": [
+      {
+        "name": "searching for a dog to adopt",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D5:1",
+          "D5:5",
+          "D5:7"
+        ]
+      },
+      {
+        "name": "road trip to a national park",
+        "status": "occurred",
+        "date_wording": "Last Friday",
+        "date_resolved": "2023-05-05",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D5:8"
+        ]
+      },
+      {
+        "name": "taking dogs on road trips",
+        "status": "occurred",
+        "date_wording": "once every couple of months",
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D5:10"
+        ]
+      }
+    ]
+  },
+  "6": {
+    "date": "2:03 pm on 11 May, 2023",
+    "events": [
+      {
+        "name": "hike with friends and girlfriend",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D6:1"
+        ]
+      },
+      {
+        "name": "workshop about bonding with pets",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-06",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D6:2",
+          "D6:4"
+        ]
+      }
+    ]
+  },
+  "7": {
+    "date": "11:27 am on 2 June, 2023",
+    "events": [
+      {
+        "name": "parks visit with dogs",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D7:1"
+        ]
+      },
+      {
+        "name": "hiking trip to national park",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-06-02/2023-06-08",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D7:3"
+        ]
+      },
+      {
+        "name": "search for pet-friendly place",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D7:8",
+          "D7:12"
+        ]
+      },
+      {
+        "name": "email exchange for pet-friendly spot",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey",
+          "Andrew"
+        ],
+        "evidence": [
+          "D7:11",
+          "D7:12"
+        ]
+      }
+    ]
+  },
+  "8": {
+    "date": "5:23 pm on 13 June, 2023",
+    "events": [
+      {
+        "name": "rock climbing class",
+        "status": "occurred",
+        "date_wording": "Last Sunday",
+        "date_resolved": "2023-06-11",
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D8:1",
+          "D8:3",
+          "D8:5",
+          "D8:7"
+        ]
+      },
+      {
+        "name": "walk in the park with Audrey's dogs",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew",
+          "Audrey"
+        ],
+        "evidence": [
+          "D8:8",
+          "D8:9",
+          "D8:11"
+        ]
+      },
+      {
+        "name": "walk in the park with Audrey's dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey",
+          "Audrey's dogs"
+        ],
+        "evidence": [
+          "D8:12",
+          "D8:18",
+          "D8:22"
+        ]
+      }
+    ]
+  },
+  "9": {
+    "date": "1:51 pm on 26 June, 2023",
+    "events": [
+      {
+        "name": "moving to a new place with a bigger backyard",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D9:1",
+          "D9:3",
+          "D9:5"
+        ]
+      },
+      {
+        "name": "setting up a doggy play area in the backyard",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D9:5"
+        ]
+      },
+      {
+        "name": "hiking with friends",
+        "status": "occurred",
+        "date_wording": "Last Friday",
+        "date_resolved": "2023-06-23",
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D9:18"
+        ]
+      },
+      {
+        "name": "stumbling across a stunning lake in the mountains",
+        "status": "occurred",
+        "date_wording": "a few years back",
+        "date_resolved": "2018",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D9:23",
+          "D9:25"
+        ]
+      },
+      {
+        "name": "visiting a doggy daycare near Andrew's place",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey",
+          "Andrew"
+        ],
+        "evidence": [
+          "D9:7",
+          "D9:16"
+        ]
+      }
+    ]
+  },
+  "10": {
+    "date": "8:32 pm on 3 July, 2023",
+    "events": [
+      {
+        "name": "taking a dog training course",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D10:1",
+          "D10:3"
+        ]
+      },
+      {
+        "name": "doggy playdate",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2023-07-07",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D10:9"
+        ]
+      },
+      {
+        "name": "cooking more and trying out new recipes",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D10:12"
+        ]
+      },
+      {
+        "name": "sharing Chicken Pot Pie recipe",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D10:15",
+          "D10:23"
+        ]
+      },
+      {
+        "name": "sharing Roasted Chicken recipe",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D10:26"
+        ]
+      },
+      {
+        "name": "cooking Roasted Chicken",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D10:28"
+        ]
+      },
+      {
+        "name": "cooking Chicken Pot Pie",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D10:14"
+        ]
+      }
+    ]
+  },
+  "11": {
+    "date": "9:48 am on 8 July, 2023",
+    "events": [
+      {
+        "name": "picnic with girlfriend",
+        "status": "occurred",
+        "date_wording": "Last Friday",
+        "date_resolved": "2023-07-07",
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D11:1"
+        ]
+      },
+      {
+        "name": "walk with dogs",
+        "status": "occurred",
+        "date_wording": "the other day",
+        "date_resolved": "2023-07-01/2023-07-07",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D11:2"
+        ]
+      },
+      {
+        "name": "hike with Audrey and her dogs",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-08",
+        "people": [
+          "Andrew",
+          "Audrey"
+        ],
+        "evidence": [
+          "D11:7",
+          "D11:9"
+        ]
+      },
+      {
+        "name": "Audrey's dogs outdoor adventure",
+        "status": "occurred",
+        "date_wording": "today",
+        "date_resolved": "2023-07-08",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D11:14",
+          "D11:15"
+        ]
+      },
+      {
+        "name": "hike last year",
+        "status": "occurred",
+        "date_wording": "last year",
+        "date_resolved": "2022",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D11:32",
+          "D11:34"
+        ]
+      }
+    ]
+  },
+  "12": {
+    "date": "10:05 am on 11 July, 2023",
+    "events": [
+      {
+        "name": "hike with Toby and Audrey's dogs",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-08",
+        "people": [
+          "Andrew",
+          "Audrey"
+        ],
+        "evidence": [
+          "D12:5"
+        ]
+      }
+    ]
+  },
+  "13": {
+    "date": "3:52 pm on 27 July, 2023",
+    "events": [
+      {
+        "name": "volunteering at pet shelter",
+        "status": "occurred",
+        "date_wording": "Monday",
+        "date_resolved": "2023-07-24",
+        "people": [
+          "Andrew",
+          "Andrew's GF"
+        ],
+        "evidence": [
+          "D13:1"
+        ]
+      },
+      {
+        "name": "Audrey's four fur babies",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D13:4",
+          "D13:6",
+          "D13:8",
+          "D13:10"
+        ]
+      },
+      {
+        "name": "volunteering with animals",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew",
+          "Andrew's GF"
+        ],
+        "evidence": [
+          "D13:13"
+        ]
+      },
+      {
+        "name": "walking Max in the neighborhood",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey",
+          "Max"
+        ],
+        "evidence": [
+          "D13:10"
+        ]
+      },
+      {
+        "name": "volunteering at pet shelter",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew",
+          "Andrew's GF"
+        ],
+        "evidence": [
+          "D13:15"
+        ]
+      }
+    ]
+  },
+  "14": {
+    "date": "11:05 am on 4 August, 2023",
+    "events": [
+      {
+        "name": "camping trip with girlfriend",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D14:1"
+        ]
+      },
+      {
+        "name": "agility classes with dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D14:2",
+          "D14:6"
+        ]
+      },
+      {
+        "name": "trail hike",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D14:6",
+          "D14:8"
+        ]
+      },
+      {
+        "name": "hiking with German Shepherd Toby",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D14:21",
+          "D14:27"
+        ]
+      }
+    ]
+  },
+  "15": {
+    "date": "9:58 pm on 16 August, 2023",
+    "events": [
+      {
+        "name": "getting tattoo of four dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D15:1"
+        ]
+      },
+      {
+        "name": "vet check-up for four dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D15:3"
+        ]
+      },
+      {
+        "name": "farm visit with girlfriend",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D15:2"
+        ]
+      },
+      {
+        "name": "toby at his favorite spot",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D15:6"
+        ]
+      },
+      {
+        "name": "Audrey lying on the grass with dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D15:15"
+        ]
+      },
+      {
+        "name": "farm visit with girlfriend for fresh veggies",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D15:2"
+        ]
+      }
+    ]
+  },
+  "16": {
+    "date": "9:19 pm on 19 August, 2023",
+    "events": [
+      {
+        "name": "dog grooming course",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D16:4",
+          "D16:6"
+        ]
+      },
+      {
+        "name": "hike at nature reserve",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D16:13"
+        ]
+      },
+      {
+        "name": "dog walk in the park",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D16:12"
+        ]
+      },
+      {
+        "name": "hike photos",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D16:15"
+        ]
+      }
+    ]
+  },
+  "17": {
+    "date": "12:24 am on 24 August, 2023",
+    "events": [
+      {
+        "name": "fishing trip to nearby lake",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2023-08-19/2023-08-20",
+        "people": [
+          "Andrew",
+          "Andrew's girlfriend"
+        ],
+        "evidence": [
+          "D17:1"
+        ]
+      },
+      {
+        "name": "sitting by a lake in the mountains",
+        "status": "occurred",
+        "date_wording": "a few years back",
+        "date_resolved": "2018",
+        "people": [
+          "Audrey",
+          "Audrey's friends"
+        ],
+        "evidence": [
+          "D17:2"
+        ]
+      }
+    ]
+  },
+  "18": {
+    "date": "7:49 pm on 6 September, 2023",
+    "events": [
+      {
+        "name": "doggy playdate",
+        "status": "occurred",
+        "date_wording": "recently",
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D18:6",
+          "D18:8",
+          "D18:9",
+          "D18:10",
+          "D18:12",
+          "D18:14"
+        ]
+      },
+      {
+        "name": "new beds for dogs",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-09-03",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D18:10",
+          "D18:12",
+          "D18:14"
+        ]
+      },
+      {
+        "name": "hike",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2023-09-02",
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D18:15"
+        ]
+      },
+      {
+        "name": "searching for dog-friendly place to live",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D18:18",
+          "D18:19"
+        ]
+      },
+      {
+        "name": "hiking with Toby",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D18:16",
+          "D18:17"
+        ]
+      }
+    ]
+  },
+  "19": {
+    "date": "5:53 pm on 24 September, 2023",
+    "events": [
+      {
+        "name": "leash break at the park",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2023-09-22",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D19:2"
+        ]
+      },
+      {
+        "name": "training tricks with dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D19:8",
+          "D19:12"
+        ]
+      },
+      {
+        "name": "gardening",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D19:18",
+          "D19:20",
+          "D19:22"
+        ]
+      }
+    ]
+  },
+  "20": {
+    "date": "7:09 pm on 1 October, 2023",
+    "events": [
+      {
+        "name": "beach trip with gf and Toby",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-11",
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D20:1"
+        ]
+      },
+      {
+        "name": "hike with the dogs",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-11",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D20:2"
+        ]
+      },
+      {
+        "name": "dog park visit",
+        "status": "occurred",
+        "date_wording": "last Saturday",
+        "date_resolved": "2023-09-30",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D20:6"
+        ]
+      },
+      {
+        "name": "birdwatching",
+        "status": "planned",
+        "date_wording": "when Audrey is ready",
+        "date_resolved": null,
+        "people": [
+          "Audrey",
+          "Andrew"
+        ],
+        "evidence": [
+          "D20:17",
+          "D20:20"
+        ]
+      },
+      {
+        "name": "bike routes near the river",
+        "status": "planned",
+        "date_wording": "when checking out the bike routes",
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D20:39"
+        ]
+      }
+    ]
+  },
+  "21": {
+    "date": "4:18 pm on 4 October, 2023",
+    "events": [
+      {
+        "name": "beach visit with dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D21:2"
+        ]
+      },
+      {
+        "name": "Andrew's work life balance",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D21:5",
+          "D21:7"
+        ]
+      },
+      {
+        "name": "getting plants for Andrew's house",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D21:9"
+        ]
+      },
+      {
+        "name": "Audrey's dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D21:15"
+        ]
+      }
+    ]
+  },
+  "22": {
+    "date": "9:41 pm on 6 October, 2023",
+    "events": [
+      {
+        "name": "inability to walk dogs due to knee injury",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D22:1"
+        ]
+      },
+      {
+        "name": "making jewelry with recycled objects",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D22:4",
+          "D22:5",
+          "D22:7"
+        ]
+      },
+      {
+        "name": "selling jewelry",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D22:7"
+        ]
+      },
+      {
+        "name": "donating profits to an animal shelter",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D22:7",
+          "D22:9"
+        ]
+      }
+    ]
+  },
+  "23": {
+    "date": "4:22 pm on 13 October, 2023",
+    "events": [
+      {
+        "name": "board game session",
+        "status": "occurred",
+        "date_wording": "last Tuesday",
+        "date_resolved": "2023-10-10",
+        "people": [
+          "Andrew",
+          "Toby"
+        ],
+        "evidence": [
+          "D23:1"
+        ]
+      },
+      {
+        "name": "cozy cafe visit",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D23:3"
+        ]
+      },
+      {
+        "name": "new cafe opening",
+        "status": "occurred",
+        "date_wording": "the other day",
+        "date_resolved": "2023-10-06",
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D23:5"
+        ]
+      },
+      {
+        "name": "dog park visit",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey",
+          "dogs"
+        ],
+        "evidence": [
+          "D23:10",
+          "D23:13"
+        ]
+      },
+      {
+        "name": "German Shepherd chasing a squirrel",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew",
+          "Toby"
+        ],
+        "evidence": [
+          "D23:11"
+        ]
+      },
+      {
+        "name": "Audrey's tattoo of her dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D23:18"
+        ]
+      },
+      {
+        "name": "hiking with Audrey's dogs",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey",
+          "dogs"
+        ],
+        "evidence": [
+          "D23:28"
+        ]
+      }
+    ]
+  },
+  "24": {
+    "date": "6:12 pm on 19 October, 2023",
+    "events": [
+      {
+        "name": "buying toys for dogs",
+        "status": "occurred",
+        "date_wording": "last Monday",
+        "date_resolved": "2023-10-16",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D24:1"
+        ]
+      },
+      {
+        "name": "adopting a new dog from a shelter",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D24:2",
+          "D24:4"
+        ]
+      },
+      {
+        "name": "Buddy and Toby getting along",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D24:4"
+        ]
+      },
+      {
+        "name": "walking Buddy and Toby",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D24:8"
+        ]
+      },
+      {
+        "name": "exploring new hiking trails",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-11",
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D24:12",
+          "D24:13"
+        ]
+      },
+      {
+        "name": "hike with the furry friends",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2023-11",
+        "people": [
+          "Audrey",
+          "Andrew"
+        ],
+        "evidence": [
+          "D24:13",
+          "D24:14"
+        ]
+      },
+      {
+        "name": "researching hiking spots",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D24:21"
+        ]
+      }
+    ]
+  },
+  "25": {
+    "date": "10:14 am on 24 October, 2023",
+    "events": [
+      {
+        "name": "wine tasting",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2023-10-21/2023-10-22",
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D25:1"
+        ]
+      },
+      {
+        "name": "accident at the park",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-10-17/2023-10-23",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D25:2"
+        ]
+      },
+      {
+        "name": "sushi tasting",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D25:9",
+          "D25:11"
+        ]
+      },
+      {
+        "name": "sushi tasting",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D25:14"
+        ]
+      }
+    ]
+  },
+  "26": {
+    "date": "2:36 pm on 28 October, 2023",
+    "events": [
+      {
+        "name": "appointment with animal behaviorist",
+        "status": "occurred",
+        "date_wording": "last Wed",
+        "date_resolved": "2023-10-25",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D26:1"
+        ]
+      },
+      {
+        "name": "hiking with dogs",
+        "status": "planned",
+        "date_wording": "Saturday",
+        "date_resolved": "2023-10-28",
+        "people": [
+          "Audrey",
+          "Andrew"
+        ],
+        "evidence": [
+          "D26:19"
+        ]
+      },
+      {
+        "name": "picnic with girlfriend",
+        "status": "planned",
+        "date_wording": "Sunday",
+        "date_resolved": "2023-10-29",
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D26:20"
+        ]
+      },
+      {
+        "name": "hiking with dogs",
+        "status": "planned",
+        "date_wording": "next trip",
+        "date_resolved": "2023-11",
+        "people": [
+          "Audrey",
+          "Andrew"
+        ],
+        "evidence": [
+          "D26:36"
+        ]
+      }
+    ]
+  },
+  "27": {
+    "date": "7:59 pm on 4 November, 2023",
+    "events": [
+      {
+        "name": "bike ride to a new park",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D27:1"
+        ]
+      },
+      {
+        "name": "dog owners group meetings",
+        "status": "planned",
+        "date_wording": "once a week",
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D27:4",
+          "D27:5"
+        ]
+      },
+      {
+        "name": "taking care of multiple dogs",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D27:5",
+          "D27:6",
+          "D27:7"
+        ]
+      },
+      {
+        "name": "dog entertainment in the house",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D27:10",
+          "D27:12"
+        ]
+      },
+      {
+        "name": "dog activities for mental stimulation",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D27:13",
+          "D27:14"
+        ]
+      },
+      {
+        "name": "playing fetch in the park",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D27:12"
+        ]
+      }
+    ]
+  },
+  "28": {
+    "date": "9:02 am on 22 November, 2023",
+    "events": [
+      {
+        "name": "taking fur kids to pet salon",
+        "status": "occurred",
+        "date_wording": "Last Friday",
+        "date_resolved": "2023-11-17",
+        "people": [
+          "Audrey"
+        ],
+        "evidence": [
+          "D28:1"
+        ]
+      },
+      {
+        "name": "adopting a dog named Scout",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D28:6",
+          "D28:8",
+          "D28:10"
+        ]
+      },
+      {
+        "name": "taking Scout, Toby, and Buddy to the park",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D28:10"
+        ]
+      },
+      {
+        "name": "creating a safe and fun space for Scout",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D28:12"
+        ]
+      },
+      {
+        "name": "introducing Scout to Toby and Buddy",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D28:13"
+        ]
+      },
+      {
+        "name": "exploring and meeting new people",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Audrey's dogs"
+        ],
+        "evidence": [
+          "D28:15"
+        ]
+      },
+      {
+        "name": "getting some essentials for Scout",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Andrew"
+        ],
+        "evidence": [
+          "D28:12"
+        ]
+      }
+    ]
+  }
+}

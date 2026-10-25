@@ -1,15 +1,19 @@
-"""Load conv-26 Layer 1 (sessions, turns) and Layer 2 (events, people, OutcomeOf) into Neo4j Aura. Plain Cypher, no Graphiti.
+"""Load one LoCoMo conversation's Layer 1 (sessions, turns) and Layer 2 (events, people, OutcomeOf) into Neo4j Aura.
+Plain Cypher, no Graphiti. <conv> is the --conv value (default conv-26).
 
 Inputs
-    flat_rag_baseline/data/locomo10.json      turns and session dates
-    ingestion/out/conv-26_events_corrected.json events (falls back to conv-26_events_resolved.json if missing)
-    ingestion/out/conv-26_outcome_links.csv    OutcomeOf edges: rows with an outcome_id; if any row has the
-                                               `correct` column filled, only rows marked "y"
+    flat_rag_baseline/data/locomo10.json        turns and session dates
+    ingestion/out/<conv>_events_corrected.json  events (falls back to <conv>_events_resolved.json if missing)
+    ingestion/out/<conv>_outcome_links.csv      OutcomeOf edges: rows with an outcome_id; if any row has the
+                                                `correct` column filled, only rows marked "y"
+    ingestion/out/<conv>_plan_states.csv        optional (--plan-states to override): plan_id, plan_name, plan_state,
+                                                outcome_ids, evidence, reason; sets Event.plan_state (fulfilled | open |
+                                                cancelled) and Event.plan_state_reason. Never creates OutcomeOf edges.
 
-Graph (every node AND relationship has group_id = 'Avanish_conv26_layer2')
+Graph (every node AND relationship has group_id = 'Avanish_<conv without dash>_layer2', e.g. 'Avanish_conv26_layer2')
     (:Session {session_id: "conv-26_s2", session_date})
     (:Turn {turn_id: "conv-26_D2:7", dia_id, speaker, text, session_date})
-    (:Event {event_id, name, status, date_wording, date_resolved, date_source})
+    (:Event {event_id, name, status, date_wording, date_resolved, date_source, plan_state, plan_state_reason})
     (:Person {name})
     (Session)-[:HAS_TURN]->(Turn)
     (Event)-[:IN_SESSION]->(Session)
@@ -18,12 +22,12 @@ Graph (every node AND relationship has group_id = 'Avanish_conv26_layer2')
     (plan:Event)-[:OutcomeOf {outcome_note}]->(outcome:Event)     direction: plan -> outcome
 
 Everything is MERGEd on its key plus group_id, so re-running does not duplicate anything.
-Cleanup (removes this group only; never use Graphiti clear_data on the shared database):
-    MATCH (n {group_id:'Avanish_conv26_layer2'}) DETACH DELETE n
+Cleanup (removes one conversation's group only; never use Graphiti clear_data on the shared database):
+    MATCH (n {group_id:'Avanish_conv26_layer2'}) DETACH DELETE n      # conv-30: 'Avanish_conv30_layer2', etc.
 
-    python ingestion/load_layer2.py            # --dry-run (default): planned counts, no connection
-    python ingestion/load_layer2.py --write    # write to Aura
-    python ingestion/load_layer2.py --counts   # read-only: counts by label / relationship type for this group
+    python ingestion/load_layer2.py --conv conv-26            # --dry-run (default): planned counts, no connection
+    python ingestion/load_layer2.py --conv conv-26 --write    # write to Aura
+    python ingestion/load_layer2.py --conv conv-26 --counts   # read-only: counts by label / relationship type for this group
 """
 import argparse
 import csv
@@ -40,8 +44,13 @@ from date_resolver import session_day
 ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "ingestion" / "out"
 DATA_PATH = ROOT / "flat_rag_baseline" / "data" / "locomo10.json"
-GROUP_ID = "Avanish_conv26_layer2"
-CONV_ID = "conv-26"
+PLAN_STATES = {"fulfilled", "open", "cancelled"}
+
+
+def group_id(conv_id: str) -> str:
+    """conv-26 -> Avanish_conv26_layer2"""
+    return f"Avanish_{conv_id.replace('-', '')}_layer2"
+
 
 # Each query MERGEs on key + group_id, then SETs the other properties.
 QUERIES = {
@@ -78,37 +87,87 @@ QUERIES = {
         MATCH (outcome:Event {event_id: row.outcome_id, group_id: $g})
         MERGE (plan)-[r:OutcomeOf {group_id: $g}]->(outcome)
         SET r.outcome_note = row.outcome_note""",
+    "plan_states": """
+        UNWIND $rows AS row
+        MATCH (e:Event {event_id: row.plan_id, group_id: $g})
+        SET e.plan_state = row.plan_state, e.plan_state_reason = row.reason""",
 }
 COUNT_NODES = "MATCH (n {group_id: $g}) RETURN labels(n)[0] AS label, count(*) AS n ORDER BY label"
 COUNT_RELS = "MATCH ()-[r {group_id: $g}]->() RETURN type(r) AS type, count(*) AS n ORDER BY type"
 
 
-def build_rows() -> dict[str, list[dict]]:
-    conv = next(c for c in json.loads(DATA_PATH.read_text(encoding="utf-8")) if c["sample_id"] == CONV_ID)["conversation"]
+def input_paths(conv_id: str) -> tuple[Path, Path]:
+    """(events JSON, outcome links CSV); exits with a message if either is missing."""
+    events_path = OUT_DIR / f"{conv_id}_events_corrected.json"
+    if not events_path.exists():
+        events_path = OUT_DIR / f"{conv_id}_events_resolved.json"
+    links_path = OUT_DIR / f"{conv_id}_outcome_links.csv"
+    missing = []
+    if not events_path.exists():
+        missing.append(f"{conv_id}_events_corrected.json or {conv_id}_events_resolved.json")
+    if not links_path.exists():
+        missing.append(links_path.name)
+    if missing:
+        sys.exit(f"Missing input files for {conv_id} in {OUT_DIR}: {', '.join(missing)}. "
+                 f"Run date_resolver.py --rescore and outcome_linker.py --conv {conv_id} first.")
+    return events_path, links_path
+
+
+def read_plan_states(path: Path, events: list[dict]) -> list[dict]:
+    """Valid rows of a plan-states CSV; warns about and skips unknown plan_ids, bad states and non-planned events."""
+    if not path.exists():
+        print(f"Plan states skipped: {path} not found")
+        return []
+    status = {e["event_id"]: e["status"] for e in events}
+    with path.open(encoding="utf-8-sig") as f:  # -sig: Excel-saved CSVs start with a BOM
+        reader = csv.DictReader(f)
+        rows = list(reader)
+    absent = {"plan_id", "plan_state", "reason"} - set(reader.fieldnames or [])
+    if absent:
+        print(f"  WARNING plan states: {path.name} has no column(s) {sorted(absent)}; plan states skipped")
+        return []
+    kept = []
+    for r in rows:
+        plan_id, state = r["plan_id"].strip(), r["plan_state"].strip().lower()
+        if plan_id not in status:
+            print(f"  WARNING plan states: unknown plan_id {plan_id!r}, skipped")
+        elif state not in PLAN_STATES:
+            print(f"  WARNING plan states: {plan_id} has invalid plan_state {r['plan_state']!r}, skipped")
+        elif status[plan_id] != "planned":
+            print(f"  WARNING plan states: {plan_id} has status {status[plan_id]!r}, not 'planned', skipped")
+        else:
+            kept.append({"plan_id": plan_id, "plan_state": state, "reason": r.get("reason", "").strip()})
+    print(f"Plan states from {path.name}: {len(kept)} of {len(rows)} rows kept")
+    return kept
+
+
+def build_rows(conv_id: str, plan_states_path: Path) -> dict[str, list[dict]]:
+    events_path, links_path = input_paths(conv_id)
+    match = [c for c in json.loads(DATA_PATH.read_text(encoding="utf-8")) if c["sample_id"] == conv_id]
+    if not match:
+        sys.exit(f"{conv_id} is not in {DATA_PATH.name}")
+    conv = match[0]["conversation"]
     sessions, turns = [], []
     n = 1
     while f"session_{n}" in conv:
-        sid, text = f"{CONV_ID}_s{n}", conv[f"session_{n}_date_time"]
+        sid, text = f"{conv_id}_s{n}", conv[f"session_{n}_date_time"]
         day = session_day(text).isoformat()
         sessions.append({"session_id": sid, "session_date": day, "session_date_text": text})
         for t in conv[f"session_{n}"]:
-            turns.append({"session_id": sid, "turn_id": f"{CONV_ID}_{t['dia_id']}", "dia_id": t["dia_id"],
+            turns.append({"session_id": sid, "turn_id": f"{conv_id}_{t['dia_id']}", "dia_id": t["dia_id"],
                           "speaker": t["speaker"], "text": t["text"], "session_date": day})
         n += 1
 
-    events_path = OUT_DIR / f"{CONV_ID}_events_corrected.json"
-    if not events_path.exists():
-        events_path = OUT_DIR / f"{CONV_ID}_events_resolved.json"
     payload = json.loads(events_path.read_text(encoding="utf-8"))
     events, evidence, people = [], set(), set()
     for n, session in payload.items():
         for ev in session["events"]:
-            events.append({"session_id": f"{CONV_ID}_s{n}", **{k: ev[k] for k in (
+            events.append({"session_id": f"{conv_id}_s{n}", **{k: ev[k] for k in (
                 "event_id", "name", "status", "date_wording", "date_resolved", "date_source")}})
-            evidence |= {(ev["event_id"], f"{CONV_ID}_{d.strip()}") for d in ev["evidence"]}
+            evidence |= {(ev["event_id"], f"{conv_id}_{d.strip()}") for d in ev["evidence"]}
             people |= {(ev["event_id"], p.strip()) for p in ev["people"] if p.strip()}
 
-    with (OUT_DIR / f"{CONV_ID}_outcome_links.csv").open(encoding="utf-8") as f:
+    with links_path.open(encoding="utf-8") as f:
         links = [r for r in csv.DictReader(f) if r["outcome_id"]]
     if any(r["correct"].strip() for r in links):
         links = [r for r in links if r["correct"].strip().lower() == "y"]
@@ -120,13 +179,14 @@ def build_rows() -> dict[str, list[dict]]:
         "evidence": [{"event_id": e, "turn_id": t} for e, t in sorted(evidence)],
         "people": [{"event_id": e, "name": p} for e, p in sorted(people)],
         "outcomes": [{k: r[k] for k in ("plan_id", "outcome_id", "outcome_note")} for r in links],
+        "plan_states": read_plan_states(plan_states_path, events),
     }
 
 
-def dry_run(rows: dict[str, list[dict]]) -> None:
+def dry_run(rows: dict[str, list[dict]], g: str) -> None:
     turn_ids = {t["turn_id"] for t in rows["turns"]}
     missing = [r for r in rows["evidence"] if r["turn_id"] not in turn_ids]
-    print(f"Dry run (no connection), group_id={GROUP_ID}\n")
+    print(f"\nDry run (no connection), group_id={g}\n")
     print("Nodes")
     print(f"  Session  {len(rows['sessions']):5}")
     print(f"  Turn     {len(rows['turns']):5}")
@@ -141,6 +201,8 @@ def dry_run(rows: dict[str, list[dict]]) -> None:
     print(f"  OutcomeOf    {len(rows['outcomes']):5}")
     for r in rows["outcomes"]:
         print(f"    {r['plan_id']} -> {r['outcome_id']}  ({r['outcome_note']})")
+    print("Event properties")
+    print(f"  plan_state   {len(rows['plan_states']):5}  {dict(Counter(r['plan_state'] for r in rows['plan_states']))}")
 
 
 def connect():
@@ -159,22 +221,22 @@ def connect():
     return driver, database
 
 
-def write(rows: dict[str, list[dict]]) -> None:
+def write(rows: dict[str, list[dict]], g: str) -> None:
     driver, database = connect()
     with driver, driver.session(database=database) as session:
         for step, query in QUERIES.items():
-            summary = session.execute_write(lambda tx: tx.run(query, rows=rows[step], g=GROUP_ID).consume())
+            summary = session.execute_write(lambda tx: tx.run(query, rows=rows[step], g=g).consume())
             c = summary.counters
             print(f"  {step:9} {len(rows[step]):4} rows  nodes+{c.nodes_created} rels+{c.relationships_created} "
                   f"props set {c.properties_set}")
 
 
-def counts() -> None:
+def counts(g: str) -> None:
     driver, database = connect()
     with driver, driver.session(database=database) as session:
-        nodes = session.execute_read(lambda tx: [r.data() for r in tx.run(COUNT_NODES, g=GROUP_ID)])
-        rels = session.execute_read(lambda tx: [r.data() for r in tx.run(COUNT_RELS, g=GROUP_ID)])
-    print(f"Counts for group_id={GROUP_ID}")
+        nodes = session.execute_read(lambda tx: [r.data() for r in tx.run(COUNT_NODES, g=g)])
+        rels = session.execute_read(lambda tx: [r.data() for r in tx.run(COUNT_RELS, g=g)])
+    print(f"Counts for group_id={g}")
     print("Nodes")
     for r in nodes:
         print(f"  {r['label']:12} {r['n']:5}")
@@ -185,18 +247,22 @@ def counts() -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--conv", default="conv-26")
+    ap.add_argument("--plan-states", help="plan-states CSV (default: out/<conv>_plan_states.csv; skipped if absent)")
     mode = ap.add_mutually_exclusive_group()
     mode.add_argument("--dry-run", action="store_true", help="default: print planned counts without connecting")
     mode.add_argument("--write", action="store_true", help="MERGE everything into Aura")
     mode.add_argument("--counts", action="store_true", help="read-only counts for this group_id")
     args = ap.parse_args()
 
+    g = group_id(args.conv)
+    plan_states = Path(args.plan_states) if args.plan_states else OUT_DIR / f"{args.conv}_plan_states.csv"
     if args.counts:
-        counts()
+        counts(g)
     elif args.write:
-        write(build_rows())
+        write(build_rows(args.conv, plan_states), g)
     else:
-        dry_run(build_rows())
+        dry_run(build_rows(args.conv, plan_states), g)
 
 
 if __name__ == "__main__":
