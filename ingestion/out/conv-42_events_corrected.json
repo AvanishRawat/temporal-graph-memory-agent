@@ -1,0 +1,2090 @@
+{
+  "1": {
+    "date": "7:31 pm on 21 January, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s1_e1",
+        "name": "winning video game tournament",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-01-10/2022-01-16",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D1:3",
+          "D1:5",
+          "D1:7"
+        ],
+        "date_model": "2022-01-14/2022-01-20",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s1_e2",
+        "name": "watching romantic drama",
+        "status": "occurred",
+        "date_wording": "around 3 years ago",
+        "date_resolved": "2019",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D1:18",
+          "D1:20"
+        ],
+        "date_model": "2019",
+        "date_source": "rule",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "2": {
+    "date": "2:01 pm on 23 January, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s2_e1",
+        "name": "finished first full screenplay",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2022-01-21",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D2:3",
+          "D2:7"
+        ],
+        "date_model": "2022-01-21",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s2_e2",
+        "name": "submit screenplay to film festivals",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D2:7"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s2_e3",
+        "name": "hang out with people outside of circle at tournament",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D2:16",
+          "D2:18"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "5": {
+    "date": "6:59 pm on 18 March, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s5_e1",
+        "name": "script writing",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D5:1",
+          "D5:15"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s5_e2",
+        "name": "turtle pet ownership",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D5:6",
+          "D5:12"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s5_e3",
+        "name": "networking for script",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D5:15"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s5_e4",
+        "name": "research for script",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D5:15"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "6": {
+    "date": "1:43 pm on 24 March, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s6_e1",
+        "name": "writing audition",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-03-23",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D6:2",
+          "D6:3",
+          "D6:4",
+          "D6:5"
+        ],
+        "date_model": null,
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s6_e2",
+        "name": "video game tournament",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D6:7"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s6_e3",
+        "name": "writing advice",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna",
+          "Nate"
+        ],
+        "evidence": [
+          "D6:9",
+          "D6:10",
+          "D6:11"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "7": {
+    "date": "7:37 pm on 15 April, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s7_e1",
+        "name": "hair dye",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-04-04/2022-04-10",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D7:1"
+        ],
+        "date_model": "2022-04-08",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s7_e2",
+        "name": "writing project",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D7:8"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s7_e3",
+        "name": "sunset hike",
+        "status": "occurred",
+        "date_wording": "the other day",
+        "date_resolved": "2022-04-07",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D7:8"
+        ],
+        "date_model": "2022-04-07",
+        "date_source": "model",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s7_e4",
+        "name": "vacation",
+        "status": "cancelled",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D7:8"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "cancelled"
+      }
+    ]
+  },
+  "8": {
+    "date": "6:44 pm on 17 April, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s8_e1",
+        "name": "reading books",
+        "status": "occurred",
+        "date_wording": "in the past week",
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D8:4"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s8_e2",
+        "name": "discovered hiking trail",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-04-16",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D8:4"
+        ],
+        "date_model": "2022-04-16",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s8_e3",
+        "name": "hiking with Nate",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna",
+          "Nate"
+        ],
+        "evidence": [
+          "D8:6",
+          "D8:7"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s8_e4",
+        "name": "hiking with turtles",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate",
+          "turtles"
+        ],
+        "evidence": [
+          "D8:15"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s8_e5",
+        "name": "making ice cream",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D8:17",
+          "D8:19"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s8_e6",
+        "name": "making ice cream with recipe",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D8:22"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s8_e7",
+        "name": "ice cream recipe",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D8:19"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s8_e8",
+        "name": "ice cream tasting",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D8:20"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "9": {
+    "date": "7:44 pm on 21 April, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s9_e1",
+        "name": "writers group",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D9:1",
+          "D9:3"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s9_e2",
+        "name": "4th gaming tournament",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2022-05",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D9:4"
+        ],
+        "date_model": "2022-05",
+        "date_source": "rule",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s9_e3",
+        "name": "first play",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D9:5"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s9_e4",
+        "name": "trilogy",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D9:12"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s9_e5",
+        "name": "series",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D9:14"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s9_e6",
+        "name": "Finding Home script",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D9:3"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "11": {
+    "date": "3:35 pm on 12 May, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s11_e1",
+        "name": "hiking at Whispering Falls",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D11:3",
+          "D11:7",
+          "D11:11"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "12": {
+    "date": "7:49 pm on 20 May, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s12_e1",
+        "name": "writing about loss, identity, and connection",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D12:12",
+          "D12:14",
+          "D12:16"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s12_e2",
+        "name": "adopting Max",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D12:3",
+          "D12:5"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s12_e3",
+        "name": "supportive friends",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D12:10",
+          "D12:18"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "13": {
+    "date": "3:00 pm on 25 May, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s13_e1",
+        "name": "doggy playdates",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate",
+          "couple"
+        ],
+        "evidence": [
+          "D13:1"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s13_e2",
+        "name": "new stuffed animal gift",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate",
+          "Joanna"
+        ],
+        "evidence": [
+          "D13:9",
+          "D13:10"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "14": {
+    "date": "5:44 pm on 3 June, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s14_e1",
+        "name": "screenplay rejection",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D14:1",
+          "D14:5"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s14_e2",
+        "name": "regional video game tournament win",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-05-23/2022-05-29",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D14:8",
+          "D14:10"
+        ],
+        "date_model": "2022-06-03/2022-06-09",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s14_e3",
+        "name": "gaming party",
+        "status": "planned",
+        "date_wording": "two weekends later",
+        "date_resolved": "2022-06-17/2022-06-23",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D14:20",
+          "D14:22"
+        ],
+        "date_model": "2022-06-17/2022-06-23",
+        "date_source": "model",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s14_e4",
+        "name": "hiking with buddies",
+        "status": "planned",
+        "date_wording": "this weekend",
+        "date_resolved": "2022-06-04/2022-06-05",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D14:19"
+        ],
+        "date_model": "2022-06-11/2022-06-12",
+        "date_source": "rule",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "15": {
+    "date": "2:12 pm on 5 June, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s15_e1",
+        "name": "screenplay appearance",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-06-04",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D15:1"
+        ],
+        "date_model": "2022-06-04",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s15_e2",
+        "name": "Spider-Man pin on purse",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D15:2",
+          "D15:3"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s15_e3",
+        "name": "Iron Man figure",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D15:4",
+          "D15:5"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s15_e4",
+        "name": "cork board with quotes and photos",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D15:7",
+          "D15:9"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s15_e5",
+        "name": "family picture on cork board",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D15:11",
+          "D15:17"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s15_e6",
+        "name": "starting a cork board",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D15:14"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "16": {
+    "date": "10:55 am on 24 June, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s16_e1",
+        "name": "screenplay submission to film contest",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D16:1"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s16_e2",
+        "name": "gaming party",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D16:2",
+          "D16:6"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s16_e3",
+        "name": "vegan ice cream sharing",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2022-06-17",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D16:8",
+          "D16:10"
+        ],
+        "date_model": "2022-06-17",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s16_e4",
+        "name": "vegan ice cream recipe sharing",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate",
+          "Joanna"
+        ],
+        "evidence": [
+          "D16:10",
+          "D16:11"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "17": {
+    "date": "2:34 pm on 10 July, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s17_e1",
+        "name": "Nate's fourth video game tournament win",
+        "status": "occurred",
+        "date_wording": "on Friday",
+        "date_resolved": "2022-07-08",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D17:1"
+        ],
+        "date_model": "2022-07-08",
+        "date_source": "model",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s17_e2",
+        "name": "Joanna's road trip to Woodhaven",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D17:2",
+          "D17:4",
+          "D17:6",
+          "D17:8",
+          "D17:10"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s17_e3",
+        "name": "Joanna's next movie script",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D17:10",
+          "D17:14",
+          "D17:16"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s17_e4",
+        "name": "Joanna's book writing",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D17:14",
+          "D17:16",
+          "D17:18"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "18": {
+    "date": "6:12 pm on 14 August, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s18_e1",
+        "name": "letter from reader after blog post",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-08-01/2022-08-07",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D18:5"
+        ],
+        "date_model": "2022-08-07/2022-08-13",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s18_e2",
+        "name": "sharing dairy-free dessert recipe",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D18:10",
+          "D18:12"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "19": {
+    "date": "10:57 am on 22 August, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s19_e1",
+        "name": "Nate won an international tournament",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-08-21",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D19:1"
+        ],
+        "date_model": null,
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s19_e2",
+        "name": "Joanna shared her book with her writers group",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-08-15/2022-08-21",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D19:6"
+        ],
+        "date_model": "2022-08-14/2022-08-20",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s19_e3",
+        "name": "tank expansion for Nate's pets",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D19:3",
+          "D19:5"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s19_e4",
+        "name": "Joanna's book received positive feedback",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-08-15/2022-08-21",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D19:6"
+        ],
+        "date_model": "2022-08-14/2022-08-20",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s19_e5",
+        "name": "Nate took time off with his pets",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D19:9"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s19_e6",
+        "name": "Joanna took a weekend break",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D19:10"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s19_e7",
+        "name": "Nate recommended a book series",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D19:17",
+          "D19:19"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s19_e8",
+        "name": "Joanna recommended a book series",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D19:14"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "20": {
+    "date": "6:03 pm on 5 September, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s20_e1",
+        "name": "video game tourney",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D20:1"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s20_e2",
+        "name": "recipe revision",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D20:4"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s20_e3",
+        "name": "making dairy-free chocolate coconut cupcakes with raspberry frosting",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D20:10"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s20_e4",
+        "name": "sharing recipes",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna",
+          "Nate"
+        ],
+        "evidence": [
+          "D20:12",
+          "D20:14"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s20_e5",
+        "name": "baking and cooking together",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate",
+          "Joanna"
+        ],
+        "evidence": [
+          "D20:13"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s20_e6",
+        "name": "tips for dairy-free baking",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D20:15"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "21": {
+    "date": "1:43 pm on 14 September, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s21_e1",
+        "name": "laptop crash",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-09-05/2022-09-11",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D21:1"
+        ],
+        "date_model": "2022-09-07/2022-09-13",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s21_e2",
+        "name": "teaching vegan ice cream recipes",
+        "status": "occurred",
+        "date_wording": "last Monday",
+        "date_resolved": "2022-09-12",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D21:4"
+        ],
+        "date_model": "2022-09-12",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s21_e3",
+        "name": "coconut milk ice cream recipe",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D21:6",
+          "D21:8"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s21_e4",
+        "name": "coconut milk ice cream recipe",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D21:17"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s21_e5",
+        "name": "cooking show",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D21:4"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s21_e6",
+        "name": "making almond milk dessert",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2022-09-09",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D21:9"
+        ],
+        "date_model": "2022-09-09",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s21_e7",
+        "name": "making chocolate raspberry tart",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D21:11"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s21_e8",
+        "name": "making dairy-free chocolate cake with raspberries",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D21:13"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s21_e9",
+        "name": "making blueberry dessert with coconut milk and gluten-free crust",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D21:17"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "22": {
+    "date": "11:15 am on 6 October, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s22_e1",
+        "name": "talking about dairy-free recipe",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-10-05",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D22:1"
+        ],
+        "date_model": null,
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s22_e2",
+        "name": "video game tournament win",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-09-26/2022-10-02",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D22:2"
+        ],
+        "date_model": "2022-10-03/2022-10-09",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s22_e3",
+        "name": "writing book",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-09-26/2022-10-02",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D22:9"
+        ],
+        "date_model": "2022-10-03/2022-10-09",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s22_e4",
+        "name": "watching movie 'Little Women'",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D22:8"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s22_e5",
+        "name": "DIY bookmark for writing club",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D22:19"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "23": {
+    "date": "10:58 am on 9 October, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s23_e1",
+        "name": "game convention",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2022-10-07",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D23:1",
+          "D23:3",
+          "D23:5",
+          "D23:7",
+          "D23:13"
+        ],
+        "date_model": "2022-10-07",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s23_e2",
+        "name": "gaming session with new friends",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D23:3"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s23_e3",
+        "name": "playing Catan",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D23:7",
+          "D23:9"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s23_e4",
+        "name": "watching a classic movie",
+        "status": "occurred",
+        "date_wording": "the other day",
+        "date_resolved": "2022-10-02",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D23:18"
+        ],
+        "date_model": "2022-10-02",
+        "date_source": "model",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s23_e5",
+        "name": "setting up a comfy living room",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D23:25",
+          "D23:27"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "24": {
+    "date": "2:01 pm on 21 October, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s24_e1",
+        "name": "recipe revision",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D24:2"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s24_e2",
+        "name": "turtles cheering Nate up",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D24:3"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s24_e3",
+        "name": "giving Joanna a stuffed animal dog",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D24:4"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s24_e4",
+        "name": "rejection from a production company",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D24:12"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s24_e5",
+        "name": "practicing for the next video game tournament",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D24:11"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s24_e6",
+        "name": "sending a script to a film contest",
+        "status": "cancelled",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D24:13"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "cancelled"
+      }
+    ]
+  },
+  "25": {
+    "date": "8:16 pm on 25 October, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s25_e1",
+        "name": "movie script shown on the big screen",
+        "status": "occurred",
+        "date_wording": "last Sunday",
+        "date_resolved": "2022-10-23",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D25:2",
+          "D25:3",
+          "D25:4",
+          "D25:6"
+        ],
+        "date_model": "2022-10-16",
+        "date_source": "rule",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "26": {
+    "date": "3:56 pm on 4 November, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s26_e1",
+        "name": "movie producer meetings",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-10-24/2022-10-30",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D26:1",
+          "D26:3"
+        ],
+        "date_model": "2022-10-30/2022-11-05",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s26_e2",
+        "name": "writing early stories",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-10-24/2022-10-30",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D26:5",
+          "D26:7"
+        ],
+        "date_model": "2022-10-30/2022-11-05",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s26_e3",
+        "name": "resetting high scores at the international tournament",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D26:12"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s26_e4",
+        "name": "coconut milk dessert",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-11-03",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D26:16",
+          "D26:18",
+          "D26:20"
+        ],
+        "date_model": "2022-11-03",
+        "date_source": "rule",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s26_e5",
+        "name": "Joanna's chocolate and rasberry cake",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D26:22"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "27": {
+    "date": "8:10 pm on 7 November, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s27_e1",
+        "name": "Nate's Valorant tournament win",
+        "status": "occurred",
+        "date_wording": "last Saturday",
+        "date_resolved": "2022-11-05",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D27:1"
+        ],
+        "date_model": "2022-11-05",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s27_e2",
+        "name": "Joanna's movie script",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-10-31/2022-11-06",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D27:6",
+          "D27:12"
+        ],
+        "date_model": "2022-11-01",
+        "date_source": "rule",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s27_e3",
+        "name": "Nate's upgraded gaming equipment",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D27:15",
+          "D27:16",
+          "D27:17",
+          "D27:18",
+          "D27:19",
+          "D27:20",
+          "D27:21"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s27_e4",
+        "name": "Nate's Xeonoblade Chronicles game",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D27:23",
+          "D27:24",
+          "D27:25"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s27_e5",
+        "name": "Joanna's childhood memory letter",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D27:30",
+          "D27:34",
+          "D27:35",
+          "D27:36",
+          "D27:37",
+          "D27:38"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s27_e6",
+        "name": "Nate's pet day at the park",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D27:33",
+          "D27:34",
+          "D27:35",
+          "D27:36",
+          "D27:37",
+          "D27:38"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "28": {
+    "date": "5:54 pm on 9 November, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s28_e1",
+        "name": "game tournament",
+        "status": "cancelled",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D28:1",
+          "D28:3"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "cancelled"
+      },
+      {
+        "event_id": "conv-42_s28_e2",
+        "name": "cooking homemade coconut ice cream",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D28:1"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s28_e3",
+        "name": "joining a new gaming team",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D28:5"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s28_e4",
+        "name": "pitching script to producers",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-11-08",
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D28:8"
+        ],
+        "date_model": "2022-11-08",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s28_e5",
+        "name": "creating gaming content for YouTube",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D28:13"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-42_s28_e6",
+        "name": "getting a third turtle",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D28:25"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "29": {
+    "date": "12:06 am on 11 November, 2022",
+    "events": [
+      {
+        "event_id": "conv-42_s29_e1",
+        "name": "filming movie from road-trip script",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D29:1"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s29_e2",
+        "name": "actor complimenting Joanna's script",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Joanna"
+        ],
+        "evidence": [
+          "D29:5"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s29_e3",
+        "name": "Nate taking turtles to the beach in Tampa",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-11-10",
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D29:6"
+        ],
+        "date_model": "2022-11-10",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-42_s29_e4",
+        "name": "Nate making coconut milk ice cream",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "Nate"
+        ],
+        "evidence": [
+          "D29:10"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  }
+}

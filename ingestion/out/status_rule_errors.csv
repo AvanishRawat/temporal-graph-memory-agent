@@ -1,0 +1,56 @@
+event_id,event_name,found_in,rule_said,should_be,rule_reason,turn,sentence,error_type,fixed_in
+conv-30_s3_e3,dance studio opening,v1,occurred,planned,past or ongoing words,,i'm still searching for a place to open my dance studio,plan word missing,v2
+conv-30_s3_e2,expanding clothing store,v1,occurred,planned,shared a photo,,now i can expand,plan word missing,v2
+conv-42_s13_e1,doggy playdates,v2,occurred,planned,past or ongoing words,D13:1,"we decided to do doggy playdates, which is awesome considering we all need friends for our pets.",plan word missing,v3
+conv-42_s14_e3,gaming party,v2,occurred,planned,past or ongoing words,D14:20,i'm organizing a gaming party two weekends later,future time with -ing,v3
+conv-42_s14_e4,hiking with buddies,v2,occurred,planned,past or ongoing words,D14:19,"yep, i'm hiking with some buddies this weekend.",future time with -ing,v3
+conv-42_s19_e5,Nate took time off with his pets,v2,occurred,planned,past or ongoing words,D19:9,i'm taking some time off this weekend to chill with my pets.,future time with -ing,v3
+conv-42_s19_e6,Joanna took a weekend break,v2,occurred,planned,past or ongoing words,D19:10,i'm relaxing and recharging this weekend with a long walk and some reading.,future time with -ing,v3
+conv-42_s23_e2,gaming session with new friends,v2,occurred,planned,shared a photo,D23:3,we already planned a gaming session together,plan word missing,v3
+conv-30_s5_e4,starting a business,v3,occurred,planned,past or ongoing words,D5:10,"now, i'm aiming to turn my dancing passion into a business.",plan word missing,v4
+conv-41_s9_e5,going into policymaking,v3,occurred,planned,past or ongoing words,D9:6,i'm considering going into policymaking because of my degree and my passion for making a positive impact.,plan word missing,v4
+conv-41_s16_e4,chili cook-off at fundraiser,v3,occurred,planned,past or ongoing words (v3); shared a photo (v4),D16:4,we need to get the word out about the chili cook-off at the fundraiser.,past-tense bug (need); photo rule still fires after fix,not fixed
+conv-41_s17_e2,adopting a rescue dog,v3,occurred,planned,past or ongoing words,D17:11,we're considering adopting a rescue dog,plan word missing,v4
+conv-44_s2_e3,finding dog-friendly apartment,v3,occurred,planned,past or ongoing words,D2:8,"i'm considering getting a dog too, but it can be challenging finding a dog-friendly place in the city.",plan word missing,v4
+conv-47_s11_e2,searching for non-profit organizations,v3,occurred,planned,past or ongoing words,D11:13,i think it won't be difficult for me to find the organization i need.,past-tense bug (need),v4
+conv-47_s11_e3,making a positive impact,v3,occurred,planned,past or ongoing words,D11:15,i'm hoping to make a positive impact there.,plan word missing,v4
+conv-47_s21_e2,creating a strategy game,v3,occurred,planned,past or ongoing words,D21:9,"as for me, i've been trying out different genres of games and now i'm dying to create a strategy game like civilization",plan word missing,v4
+conv-48_s14_e1,yoga retreat,v3,occurred,planned,shared a photo,D14:1,i've been busy getting ready for a yoga retreat with some buddies.,plan word missing,v4
+conv-48_s24_e6,finals,v3,occurred,planned,past or ongoing words,D24:14,"got a lot of finals coming up this month, so i've been studying real hard.",plan word missing,v4
+conv-50_s15_e5,tour in Boston,v3,occurred,planned,past or ongoing words,D15:10,my tour ends soon and i'm heading to boston.,plan word missing,v4
+conv-42_s8_e3,hiking with Nate,v3,occurred,planned,past or ongoing words,D8:4,"on a different note, i found an awesome hiking trail in my hometown yesterday!",wrong sentence matched,not fixed
+conv-42_s17_e3,Joanna's next movie script,v3,occurred,planned,past or ongoing words,D17:14,i actually started on a book recently since my movie did well!,wrong sentence matched,not fixed
+conv-43_s1_e3,improving shooting percentage,v3,occurred,planned,shared a photo,D1:9,"yeah, my goal is to improve my shooting percentage.",plan word missing,not fixed
+conv-43_s15_e7,visiting family,v3,occurred,planned,shared a photo,D15:26,my team is like my second family too.,wrong sentence matched,not fixed
+conv-43_s15_e12,visiting friends and family,v3,occurred,planned,shared a photo,D15:26,my team is like my second family too.,wrong sentence matched,not fixed
+conv-43_s15_e16,visiting teammates,v3,occurred,planned,shared a photo,D15:18,"my teammates believing in me and my love for improving my skills keep me going, even when things get tough.",wrong sentence matched,not fixed
+conv-43_s26_e2,trek through the Himalayas,v3,occurred,planned,shared a photo,D26:8,"one of them is about two hikers who trekked through the himalayas, sounds awesome!",wrong sentence matched,not fixed
+conv-44_s11_e3,hike with Audrey and her dogs,v3,occurred,planned,shared a photo,D11:7,i'm down for a hike with you and your furry friends.,subtle wording,not fixed
+conv-44_s14_e1,camping trip with girlfriend,v3,occurred,planned,shared a photo,D14:1,"my girlfriend, toby and i are going camping.",future time with -ing,not fixed
+conv-44_s14_e4,hiking with German Shepherd Toby,v3,occurred,planned,shared a photo,D14:21,"i shold take him hiking with me, they would be great hiking buddies, so smart and loyal.",subtle wording (typo 'shold'),not fixed
+conv-44_s18_e5,hiking with Toby,v3,occurred,planned,past or ongoing words,D18:17,"yeah, i've been wanting to for a while, but it's a bit difficult since toby is still so young.",subtle wording,not fixed
+conv-44_s26_e3,picnic with girlfriend,v3,occurred,planned,past or ongoing words,D26:20,because on sunday i am going on a picnic date with my girlfriend.,future time with -ing,not fixed
+conv-48_s5_e2,volunteer program for STEM education,v3,occurred,planned,past or ongoing words,D5:7,"hey, speaking of helping out, i had an idea: a volunteer program where engineers teach stem to underprivileged kids.",subtle wording,not fixed
+conv-48_s10_e1,surfing lesson,v3,occurred,planned,past or ongoing words,D10:20,"i've been gathering information, watching videos, and i even got a beginners' guide to surfing.","preparing, not done",not fixed
+conv-49_s21_e4,painting gifted by Sam,v3,occurred,planned,past or ongoing words,D21:17,here's a painting that inspired me when i went to an exhibit few days ago.,wrong sentence matched,not fixed
+conv-50_s9_e3,tour with Frank Ocean,v3,occurred,planned,shared a photo,D9:15,"i haven't been there before, but it's on my to-do list for after my tour with frank ocean ends.",subtle wording,not fixed
+conv-30_s8_e1,dance competition,v3,occurred,unclear,shared a photo,D8:17,my dance studio and some other schools are bringing their best moves for an awesome night of performances and judging.,may be upcoming,needs review
+conv-30_s11_e1,opening dance studio,v3,occurred,unclear,past or ongoing words,D11:1,since we last spoke i am still working on the dance studio and things are looking up!,"preparing, not done",needs review
+conv-41_s23_e1,community meeting to discuss flood solutions,v3,occurred,unclear,past or ongoing words,D23:3,i'm getting people together to chat about this and discuss potential solutions.,"preparing, not done",needs review
+conv-42_s21_e4,coconut milk ice cream recipe,v3,occurred,unclear,shared a photo,D21:17,"it's a delicious dessert made with blueberries, coconut milk, and a gluten-free crust.",wrong sentence matched,needs review
+conv-43_s15_e8,going on road trips,v3,occurred,unclear,shared a photo,D15:29,"i love going on road trips with friends and family, exploring and hiking or playing board games.","habit, not an event",needs review
+conv-43_s15_e9,playing board games,v3,occurred,unclear,shared a photo,D15:29,"i love going on road trips with friends and family, exploring and hiking or playing board games.","habit, not an event",needs review
+conv-43_s15_e10,hiking,v3,occurred,unclear,shared a photo,D15:29,"i love going on road trips with friends and family, exploring and hiking or playing board games.","habit, not an event",needs review
+conv-44_s10_e4,sharing Chicken Pot Pie recipe,v3,occurred,unclear,shared a photo,D10:23,roasted chicken is one of my favorites,wrong sentence matched,needs review
+conv-44_s10_e5,sharing Roasted Chicken recipe,v3,occurred,unclear,shared a photo,D10:13,my favorite recipe is chicken pot pie.,wrong sentence matched,needs review
+conv-44_s10_e6,cooking Roasted Chicken,v3,occurred,unclear,past or ongoing words,D10:12,i've been getting into cooking more and trying out new recipes,too general,needs review
+conv-44_s10_e7,cooking Chicken Pot Pie,v3,occurred,unclear,past or ongoing words,D10:12,i've been getting into cooking more and trying out new recipes,too general,needs review
+conv-44_s16_e3,dog walk in the park,v3,occurred,unclear,past or ongoing words,D16:12,i'm taking them out for a stroll in the park,now or soon?,needs review
+conv-47_s9_e7,trying prosciutto pizza,v3,occurred,unclear,shared a photo,D9:19,"cool, but my favorite thing is hawaiian pizza.",wrong sentence matched,needs review
+conv-47_s24_e4,playing drums,v3,occurred,unclear,past or ongoing words,D24:13,"i used to play drums when i was younger, but haven't in a while.","old habit, not this event",needs review
+conv-47_s25_e3,launching a mobile game,v3,occurred,unclear,shared a photo,D25:7,making my first mobile game!,"making, not launched",needs review
+conv-48_s7_e3,yoga with partner,v3,occurred,unclear,shared a photo,D7:3,i chill out and gain perspective when i do yoga.,"habit, not an event",needs review
+conv-48_s10_e2,Eisenhower Matrix method,v3,occurred,unclear,shared a photo,D10:13,"the eisenhower matrix sorts tasks into four boxes, categorizing them based on their urgency and importance.","explains it, may not use it",needs review
+conv-50_s10_e2,regular park walks with friends,v3,occurred,unclear,past or ongoing words,D10:3,i arranged with friends for regular walks together in the park.,subtle wording,needs review
+conv-50_s13_e1,car mod workshop,v3,occurred,unclear,past or ongoing words,D13:1,i got picked for a car mod workshop.,subtle wording,needs review
+conv-50_s17_e2,flight to Boston,v3,occurred,unclear,past or ongoing words,D17:6,i booked a flight ticket to boston last week!,subtle wording,needs review

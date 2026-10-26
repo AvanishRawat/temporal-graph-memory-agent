@@ -59,29 +59,36 @@ def find_sentences(event, turn_ids):
 # Words that mean "this hasn't happened yet"
 FUTURE = (r"\b(gonna|going to|plan|planning|thinking (about|of)|next (week|month|year|summer)"
           r"|wanna|want to|hope to|look forward|looking forward|can't wait|will|ready to"
-          r"|when i have|could|let's|signed up|looking into|researching)\b")
-
+          r"|when i have|could|let's|signed up|looking into|researching"
+          r"|to (open|start|launch|expand|build|grow)|(now )?i can|we can"
+          r"|consider|considering|hoping to|aiming|dying to|getting ready|coming up|soon|heading to"
+          r"|this (weekend|week)|tomorrow|tonight|weekends? later|planned|decided to)\b")
+          
 # Words that mean "this already happened"
-PAST = (r"\b(i|we) (just |finally |recently )?(\w+ed|went|took|had|made|did|got|ran|saw|met|found|began|bought)\b"
+PAST = (r"\b(i|we) (just |finally |recently )?((?!need\b)\w+ed|went|took|had|made|did|got|ran|saw|met|found|began|bought)\b"
         r"|\b(yesterday|last (week|weekend|month|year|night|friday|saturday|sunday)|recently|ago)\b")
+
 
 # Words that mean "this is happening now"
 ONGOING = r"\b(i'm|i am|we're|we are|i've been|we've been|been) (still |just |now |really )?\w+ing\b"
 
 def decide(found):
-    """Return (new_status, reason) from the best-matching sentences."""
+    """Return (new_status, reason, why) from the best-matching sentences."""
     if not found:
-        return "planned", "no matching sentence"
+        return "planned", "no matching sentence", ""
     best_hits = max(hits for hits, _, _ in found)
     best = [(sentence.lower(), tid) for hits, sentence, tid in found if hits == best_hits]
 
-    if any(re.search(FUTURE, s) for s, _ in best):
-        return "planned", "future words"
-    if any(re.search(PAST, s) or re.search(ONGOING, s) for s, _ in best):
-        return "occurred", "past or ongoing words"
-    if any(turn_photo[tid] for _, tid in best):
-        return "occurred", "shared a photo"
-    return "planned", "no signal"
+    for s, tid in best:
+        if re.search(FUTURE, s):
+            return "planned", "future words", ""
+    for s, tid in best:
+        if re.search(PAST, s) or re.search(ONGOING, s):
+            return "occurred", "past or ongoing words", f"{tid}: {s}"
+    for s, tid in best:
+        if turn_photo[tid]:
+            return "occurred", "shared a photo", f"{tid}: {s}"
+    return "planned", "no signal", ""
 
 # Load your hand-checked answers to compare against
 hand = {}
@@ -91,6 +98,7 @@ if CONV == "conv-26":
             hand[row["event_id"]] = row["new_status"]
 
 caught = missed = wrong_flags = 0
+planned_total = changed_total = 0
 
 # 3. For each planned event, show the sentences the rules will look at
 for session_key, session in sessions.items():
@@ -101,9 +109,14 @@ for session_key, session in sessions.items():
         found = find_sentences(event, event["evidence"])
         if not found:  # nothing in the evidence: search the whole session
             found = find_sentences(event, session_turns[int(session_key)])
-        new_status, reason = decide(found)
+        new_status, reason, why = decide(found)
         event["status"] = new_status
+        planned_total += 1
+        if new_status == "occurred":
+            changed_total += 1
         print(event["event_id"], "-", event["name"], "->", new_status, f"({reason})")
+        if new_status == "occurred":
+            print("      ", why)
         right_answer = hand.get(event["event_id"], "planned")
         if right_answer == "occurred" and new_status == "occurred":
             caught += 1
@@ -123,4 +136,6 @@ else:
 
 with open(output_path, "w", encoding="utf-8") as f:
     json.dump(sessions, f, indent=2, ensure_ascii=False)
+
+print(f"{CONV}: changed {changed_total} of {planned_total} planned events to occurred")
 print("Saved:", output_path)

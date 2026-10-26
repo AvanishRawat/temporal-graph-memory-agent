@@ -1,0 +1,2466 @@
+{
+  "1": {
+    "date": "3:47 pm on 17 March, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s1_e1",
+        "name": "programming class",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D1:5"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s1_e2",
+        "name": "The Witcher 3",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D1:4"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s1_e3",
+        "name": "programming experience",
+        "status": "occurred",
+        "date_wording": "a few years back",
+        "date_resolved": "2018",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D1:7"
+        ],
+        "date_model": "2018",
+        "date_source": "model",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s1_e4",
+        "name": "programming languages",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D1:10"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s1_e5",
+        "name": "dog walking and pet care app",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D1:14"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s1_e6",
+        "name": "The Witcher 3",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D1:20"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s1_e7",
+        "name": "own game project",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D1:21"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s1_e8",
+        "name": "bowling",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-03-16",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D1:26"
+        ],
+        "date_model": "2022-03-16",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s1_e9",
+        "name": "VR gaming",
+        "status": "planned",
+        "date_wording": "next Saturday",
+        "date_resolved": "2022-03-19",
+        "people": [
+          "John",
+          "James"
+        ],
+        "evidence": [
+          "D1:36",
+          "D1:37"
+        ],
+        "date_model": "2022-03-26",
+        "date_source": "rule",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "2": {
+    "date": "9:26 pm on 20 March, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s2_e1",
+        "name": "making a game avatar and joining a new platform",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D2:1"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s2_e2",
+        "name": "exploring and chatting with other gamers",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D2:1"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s2_e3",
+        "name": "sharing tips, strategies, and stories about gaming",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James",
+          "other gamers"
+        ],
+        "evidence": [
+          "D2:3",
+          "D2:4"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s2_e4",
+        "name": "finding bottle caps, coins, and a gold ring",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D2:12"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s2_e5",
+        "name": "training dogs to do tricks",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D2:17"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "3": {
+    "date": "12:40 am on 27 March, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s3_e1",
+        "name": "game win",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-03-14/2022-03-20",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:1"
+        ],
+        "date_model": "2022-03-20/2022-03-26",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s3_e2",
+        "name": "learning to play drums",
+        "status": "occurred",
+        "date_wording": "a month ago",
+        "date_resolved": "2022-02",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:5"
+        ],
+        "date_model": "2022-02-27/2022-03-27",
+        "date_source": "rule",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s3_e3",
+        "name": "learning to play an instrument",
+        "status": "occurred",
+        "date_wording": "a few days ago",
+        "date_resolved": "2022-03-23/2022-03-29",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D3:6"
+        ],
+        "date_model": "2022-03-23/2022-03-29",
+        "date_source": "model",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s3_e4",
+        "name": "gaming convention",
+        "status": "occurred",
+        "date_wording": "since we last spoke",
+        "date_resolved": "2022-03-20/2022-03-26",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:9"
+        ],
+        "date_model": "2022-03-20/2022-03-26",
+        "date_source": "model",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s3_e5",
+        "name": "CS:GO tournament",
+        "status": "occurred",
+        "date_wording": "in an intense tournament",
+        "date_resolved": "2022-03-20/2022-03-26",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D3:11"
+        ],
+        "date_model": "2022-03-20/2022-03-26",
+        "date_source": "model",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s3_e6",
+        "name": "gaming system purchase",
+        "status": "occurred",
+        "date_wording": "a few days ago",
+        "date_resolved": "2022-03-23/2022-03-29",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D3:8"
+        ],
+        "date_model": "2022-03-23/2022-03-29",
+        "date_source": "model",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s3_e7",
+        "name": "exploring RPGs and strategy games",
+        "status": "occurred",
+        "date_wording": "now",
+        "date_resolved": "2022-03-27",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D3:18"
+        ],
+        "date_model": "2022-03-27",
+        "date_source": "model",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "4": {
+    "date": "2:13 pm on 4 April, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s4_e1",
+        "name": "online gaming tournament",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-04-03",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D4:2",
+          "D4:4",
+          "D4:6"
+        ],
+        "date_model": null,
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s4_e2",
+        "name": "gaming tips from a famous player",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James",
+          "famous player"
+        ],
+        "evidence": [
+          "D4:8"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s4_e3",
+        "name": "autographs from the team",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James",
+          "team"
+        ],
+        "evidence": [
+          "D4:10"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s4_e4",
+        "name": "playing Apex Legends",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D4:16"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s4_e5",
+        "name": "trying RPGs and MOBAs",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D4:20"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "5": {
+    "date": "9:52 am on 12 April, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s5_e1",
+        "name": "adopted a pup from a shelter in Stamford",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-04-04/2022-04-10",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D5:1"
+        ],
+        "date_model": "2022-04-05/2022-04-11",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s5_e2",
+        "name": "playing new RPG",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-04-11",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D5:6"
+        ],
+        "date_model": "2022-04-11",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s5_e3",
+        "name": "sending game link",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D5:10"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s5_e4",
+        "name": "trying new RPG",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D5:9"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "6": {
+    "date": "9:32 pm on 20 April, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s6_e1",
+        "name": "meeting new friends in programming course",
+        "status": "occurred",
+        "date_wording": "last Tuesday",
+        "date_resolved": "2022-04-19",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D6:1"
+        ],
+        "date_model": "2022-04-12",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s6_e2",
+        "name": "working with gaming pal on programming project",
+        "status": "occurred",
+        "date_wording": "last Thursday",
+        "date_resolved": "2022-04-14",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D6:2"
+        ],
+        "date_model": "2022-04-14",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s6_e3",
+        "name": "creating virtual world inspired by Witcher 3",
+        "status": "occurred",
+        "date_wording": "last Thursday",
+        "date_resolved": "2022-04-14",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D6:2",
+          "D6:4"
+        ],
+        "date_model": "2022-04-14",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s6_e4",
+        "name": "walking with dogs in neighborhood",
+        "status": "occurred",
+        "date_wording": "two weeks ago",
+        "date_resolved": "2022-04-04/2022-04-10",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D6:6"
+        ],
+        "date_model": "2022-03-29",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s6_e5",
+        "name": "finding canyon in surrounding area",
+        "status": "occurred",
+        "date_wording": "two days ago",
+        "date_resolved": "2022-04-18",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D6:7"
+        ],
+        "date_model": "2022-04-07",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s6_e6",
+        "name": "visiting Italy",
+        "status": "occurred",
+        "date_wording": "last year",
+        "date_resolved": "2021",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D6:12"
+        ],
+        "date_model": "2021",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s6_e7",
+        "name": "visiting Turkey",
+        "status": "occurred",
+        "date_wording": "null",
+        "date_resolved": "null",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D6:14"
+        ],
+        "date_model": "null",
+        "date_source": "model",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s6_e8",
+        "name": "visiting Mexico",
+        "status": "occurred",
+        "date_wording": "null",
+        "date_resolved": "null",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D6:14"
+        ],
+        "date_model": "null",
+        "date_source": "model",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s6_e9",
+        "name": "visiting Japan",
+        "status": "occurred",
+        "date_wording": "null",
+        "date_resolved": "null",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D6:15"
+        ],
+        "date_model": "null",
+        "date_source": "model",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s6_e10",
+        "name": "traveling with James",
+        "status": "planned",
+        "date_wording": "null",
+        "date_resolved": "null",
+        "people": [
+          "John",
+          "James"
+        ],
+        "evidence": [
+          "D6:16",
+          "D6:18",
+          "D6:19"
+        ],
+        "date_model": "null",
+        "date_source": "model",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "7": {
+    "date": "11:04 am on 23 April, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s7_e1",
+        "name": "hike with dogs",
+        "status": "occurred",
+        "date_wording": "Last Thursday",
+        "date_resolved": "2022-04-21",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D7:2",
+          "D7:6"
+        ],
+        "date_model": "2022-04-14",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s7_e2",
+        "name": "work project",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D7:11",
+          "D7:13",
+          "D7:15",
+          "D7:17",
+          "D7:19"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "8": {
+    "date": "2:36 pm on 29 April, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s8_e1",
+        "name": "freelance programming project for a local small business",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D8:4"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s8_e2",
+        "name": "purchase of an adventure book with fantasy novels and cool arts",
+        "status": "occurred",
+        "date_wording": "three days ago",
+        "date_resolved": "2022-04-26",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D8:11"
+        ],
+        "date_model": "2022-04-26",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s8_e3",
+        "name": "playing AC Valhalla",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D8:20"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s8_e4",
+        "name": "playing Civilization VI",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D8:29"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s8_e5",
+        "name": "playing a strategy board game with friends",
+        "status": "occurred",
+        "date_wording": "two days ago",
+        "date_resolved": "2022-04-27",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D8:30"
+        ],
+        "date_model": "2022-04-27",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s8_e6",
+        "name": "playing a game to figure out who the impostors are",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D8:36"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s8_e7",
+        "name": "playing a game with Daisy",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D8:17"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "9": {
+    "date": "7:01 pm on 4 May, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s9_e1",
+        "name": "bug in the code",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D9:4",
+          "D9:6"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s9_e2",
+        "name": "group debugging session",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James",
+          "friends"
+        ],
+        "evidence": [
+          "D9:6"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s9_e3",
+        "name": "watching movies with friends",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "friends"
+        ],
+        "evidence": [
+          "D9:9"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s9_e4",
+        "name": "spending time with pets",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D9:10",
+          "D9:14"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s9_e5",
+        "name": "travel",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D9:16"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s9_e6",
+        "name": "eating pizza",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D9:16",
+          "D9:18",
+          "D9:20"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s9_e7",
+        "name": "trying prosciutto pizza",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D9:22",
+          "D9:23"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "10": {
+    "date": "12:45 am on 8 May, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s10_e1",
+        "name": "CS:GO tournament for charity",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D10:4",
+          "D10:6",
+          "D10:8",
+          "D10:10",
+          "D10:12"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "11": {
+    "date": "5:00 pm on 11 May, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s11_e1",
+        "name": "volunteering to create software for charitable foundation",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D11:1",
+          "D11:3",
+          "D11:5",
+          "D11:7",
+          "D11:9",
+          "D11:11"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s11_e2",
+        "name": "searching for non-profit organizations",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D11:12",
+          "D11:13",
+          "D11:15"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s11_e3",
+        "name": "making a positive impact",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D11:15"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "12": {
+    "date": "7:33 pm on 23 May, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s12_e1",
+        "name": "amusement park visit",
+        "status": "occurred",
+        "date_wording": "last weekend",
+        "date_resolved": "2022-05-21/2022-05-22",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D12:1"
+        ],
+        "date_model": "2022-05-21/2022-05-22",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s12_e2",
+        "name": "local tournament",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2022-05-20",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D12:4"
+        ],
+        "date_model": "2022-05-20",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s12_e3",
+        "name": "2nd place in tournament",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2022-05-20",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D12:4",
+          "D12:6"
+        ],
+        "date_model": "2022-05-20",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s12_e4",
+        "name": "trophy received",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2022-05-20",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D12:8"
+        ],
+        "date_model": "2022-05-20",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s12_e5",
+        "name": "big project completion",
+        "status": "occurred",
+        "date_wording": "last month",
+        "date_resolved": "2022-04",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D12:9",
+          "D12:11"
+        ],
+        "date_model": "2022-04",
+        "date_source": "rule",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "13": {
+    "date": "4:30 pm on 13 June, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s13_e1",
+        "name": "getting dream job",
+        "status": "occurred",
+        "date_wording": "next month",
+        "date_resolved": "2022-07",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D13:5"
+        ],
+        "date_model": "2022-07",
+        "date_source": "rule",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s13_e2",
+        "name": "course on gaming and programming",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D13:6",
+          "D13:8"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "14": {
+    "date": "5:07 pm on 16 June, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s14_e1",
+        "name": "blog about coding",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-06-06/2022-06-12",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D14:2"
+        ],
+        "date_model": "2022-06-09",
+        "date_source": "rule",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s14_e2",
+        "name": "purchase of new books",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D14:6"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s14_e3",
+        "name": "dog Max",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D14:13",
+          "D14:25"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "15": {
+    "date": "9:59 pm on 19 June, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s15_e1",
+        "name": "introducing pets",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2022-06-17",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D15:1"
+        ],
+        "date_model": "2022-06-10",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s15_e2",
+        "name": "John's thoughts on future",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D15:5",
+          "D15:6",
+          "D15:7",
+          "D15:8"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s15_e3",
+        "name": "volunteering with nonprofit",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D15:12",
+          "D15:13",
+          "D15:14",
+          "D15:15",
+          "D15:16",
+          "D15:17",
+          "D15:18",
+          "D15:19"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s15_e4",
+        "name": "James's volunteering experience",
+        "status": "occurred",
+        "date_wording": "last month",
+        "date_resolved": "2022-05",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D15:9"
+        ],
+        "date_model": "2022-05",
+        "date_source": "rule",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "16": {
+    "date": "5:13 pm on 9 July, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s16_e1",
+        "name": "gaming tournament win",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-06-27/2022-07-03",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D16:1"
+        ],
+        "date_model": "2022-06-26/2022-07-01",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s16_e2",
+        "name": "rope jumping",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-07-08",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D16:5"
+        ],
+        "date_model": "2022-07-08",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s16_e3",
+        "name": "surfing",
+        "status": "occurred",
+        "date_wording": "three days ago",
+        "date_resolved": "2022-07-06",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D16:7"
+        ],
+        "date_model": "2022-07-05",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s16_e4",
+        "name": "Toronto visit",
+        "status": "planned",
+        "date_wording": "day after tomorrow evening",
+        "date_resolved": "2022-07-10",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D16:9"
+        ],
+        "date_model": "2022-07-10",
+        "date_source": "rule",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s16_e5",
+        "name": "Vancouver visit",
+        "status": "planned",
+        "date_wording": "maybe",
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D16:11"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s16_e6",
+        "name": "return to home",
+        "status": "planned",
+        "date_wording": "July 20",
+        "date_resolved": "2022-07-20",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D16:13"
+        ],
+        "date_model": "2022-07-20",
+        "date_source": "model",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "17": {
+    "date": "9:49 am on 22 July, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s17_e1",
+        "name": "playing chess",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D17:1",
+          "D17:5",
+          "D17:9"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s17_e2",
+        "name": "skateboarding in elementary school",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "James"
+        ],
+        "evidence": [
+          "D17:13",
+          "D17:15",
+          "D17:16"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s17_e3",
+        "name": "trip to Nuuk",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D17:22"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s17_e4",
+        "name": "sunset by the ocean",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D17:32"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "18": {
+    "date": "1:45 pm on 6 August, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s18_e1",
+        "name": "leaving IT job",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D18:1",
+          "D18:7"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s18_e2",
+        "name": "becoming a gaming tournament organizer",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D18:7",
+          "D18:9"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s18_e3",
+        "name": "puppy clinic visit",
+        "status": "occurred",
+        "date_wording": "Yesterday",
+        "date_resolved": "2022-08-05",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D18:14"
+        ],
+        "date_model": "2022-08-05",
+        "date_source": "rule",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "19": {
+    "date": "9:16 am on 10 August, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s19_e1",
+        "name": "playing 'The Witcher 3'",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D19:7"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s19_e2",
+        "name": "taking dogs to beach outing",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-08-09",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D19:12"
+        ],
+        "date_model": "2022-08-09",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s19_e3",
+        "name": "meeting Samantha",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D19:14",
+          "D19:16"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s19_e4",
+        "name": "asking Samantha out on a date",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D19:14",
+          "D19:16"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "20": {
+    "date": "3:57 pm on 21 August, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s20_e1",
+        "name": "joining a programming group online",
+        "status": "occurred",
+        "date_wording": "last Friday",
+        "date_resolved": "2022-08-19",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D20:1",
+          "D20:3",
+          "D20:5"
+        ],
+        "date_model": "2022-08-19",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s20_e2",
+        "name": "working on a project with someone from the group",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-08-08/2022-08-14",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D20:5"
+        ],
+        "date_model": "2022-08-13/2022-08-19",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s20_e3",
+        "name": "hosting eSports competitions",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D20:5"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s20_e4",
+        "name": "gaming marathon with friends",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D20:12"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s20_e5",
+        "name": "gaming night with siblings",
+        "status": "planned",
+        "date_wording": "next month",
+        "date_resolved": "2022-09",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D20:17"
+        ],
+        "date_model": "2022-09",
+        "date_source": "rule",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "21": {
+    "date": "9:18 pm on 26 August, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s21_e1",
+        "name": "working on a game project with siblings",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D21:6"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s21_e2",
+        "name": "creating a strategy game",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D21:9"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s21_e3",
+        "name": "meeting at McGee's Pub",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James",
+          "John"
+        ],
+        "evidence": [
+          "D21:18"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "22": {
+    "date": "6:53 pm on 1 September, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s22_e1",
+        "name": "Unity strategy game finished",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D22:1",
+          "D22:3"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s22_e2",
+        "name": "teaching siblings coding",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D22:10",
+          "D22:12"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s22_e3",
+        "name": "sibling creating programs",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D22:12",
+          "D22:13"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s22_e4",
+        "name": "support and encouragement",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "James"
+        ],
+        "evidence": [
+          "D22:1",
+          "D22:16"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s22_e5",
+        "name": "difficult times",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D22:18",
+          "D22:19"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "23": {
+    "date": "9:23 pm on 4 September, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s23_e1",
+        "name": "asked Samantha to be girlfriend",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-09-03",
+        "people": [
+          "James",
+          "Samantha"
+        ],
+        "evidence": [
+          "D23:1"
+        ],
+        "date_model": null,
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s23_e2",
+        "name": "parents learning coding",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D23:2"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s23_e3",
+        "name": "baseball game with Samantha",
+        "status": "planned",
+        "date_wording": "next Sunday",
+        "date_resolved": "2022-09-11",
+        "people": [
+          "James",
+          "Samantha"
+        ],
+        "evidence": [
+          "D23:5"
+        ],
+        "date_model": "2022-09-11",
+        "date_source": "rule",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s23_e4",
+        "name": "Samantha and James at McGee's bar",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-09-03",
+        "people": [
+          "James",
+          "Samantha"
+        ],
+        "evidence": [
+          "D23:3"
+        ],
+        "date_model": null,
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s23_e5",
+        "name": "gaming equipment purchase",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D23:8",
+          "D23:10"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s23_e6",
+        "name": "cooking class",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D23:13"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "24": {
+    "date": "6:02 pm on 18 September, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s24_e1",
+        "name": "trying Dungeons of the Dragon board game",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-09-05/2022-09-11",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D24:1"
+        ],
+        "date_model": "2022-09-11/2022-09-17",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s24_e2",
+        "name": "writing down tasks in a notebook",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D24:2"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s24_e3",
+        "name": "having a castle dream",
+        "status": "occurred",
+        "date_wording": "a few weeks ago",
+        "date_resolved": "2022-08-21/2022-09-04",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D24:6"
+        ],
+        "date_model": "2022-08-21/2022-08-27",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s24_e4",
+        "name": "playing drums",
+        "status": "occurred",
+        "date_wording": "when I was younger",
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D24:13"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s24_e5",
+        "name": "jamming with friends",
+        "status": "occurred",
+        "date_wording": "before",
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D24:17"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s24_e6",
+        "name": "streaming games",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D24:20"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "25": {
+    "date": "8:56 pm on 20 September, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s25_e1",
+        "name": "starting a new startup - portable smokers",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:3"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s25_e2",
+        "name": "streaming a game",
+        "status": "occurred",
+        "date_wording": "last night",
+        "date_resolved": "2022-09-19",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D25:4"
+        ],
+        "date_model": "2022-09-07",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s25_e3",
+        "name": "launching a mobile game",
+        "status": "occurred",
+        "date_wording": "next month",
+        "date_resolved": "2022-10",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:7"
+        ],
+        "date_model": "2022-10",
+        "date_source": "rule",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s25_e4",
+        "name": "creating a 2D adventure game with puzzles and exploration",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:7",
+          "D25:9"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s25_e5",
+        "name": "reading a book on game design",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D25:11",
+          "D25:15"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s25_e6",
+        "name": "reading a magazine on game development",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "James"
+        ],
+        "evidence": [
+          "D25:17",
+          "D25:25"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "26": {
+    "date": "9:20 am on 3 October, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s26_e1",
+        "name": "programming mentor for game developers",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D26:3",
+          "D26:5"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "27": {
+    "date": "2:14 pm on 13 October, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s27_e1",
+        "name": "online comp organized by John",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D27:1"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s27_e2",
+        "name": "James released his first game",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D27:2",
+          "D27:4"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s27_e3",
+        "name": "future game development plans",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D27:8"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s27_e4",
+        "name": "support from John",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John",
+          "James"
+        ],
+        "evidence": [
+          "D27:14"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "28": {
+    "date": "7:36 pm on 21 October, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s28_e1",
+        "name": "apartment power loss",
+        "status": "occurred",
+        "date_wording": "three days ago",
+        "date_resolved": "2022-10-18",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D28:3"
+        ],
+        "date_model": "2022-10-18",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s28_e2",
+        "name": "programming seminar",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2022-10-10/2022-10-16",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D28:6"
+        ],
+        "date_model": "2022-10-14/2022-10-20",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s28_e3",
+        "name": "mother's visit with army friend",
+        "status": "occurred",
+        "date_wording": "two days ago",
+        "date_resolved": "2022-10-19",
+        "people": [
+          "James",
+          "James' mother",
+          "James' mother's army friend"
+        ],
+        "evidence": [
+          "D28:19",
+          "D28:21",
+          "D28:22"
+        ],
+        "date_model": "2022-10-19",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s28_e4",
+        "name": "Cyberpunk 2077 game",
+        "status": "occurred",
+        "date_wording": "yesterday",
+        "date_resolved": "2022-10-20",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D28:27"
+        ],
+        "date_model": "2022-10-20",
+        "date_source": "rule",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "29": {
+    "date": "12:37 am on 31 October, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s29_e1",
+        "name": "gaming tourney",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D29:1",
+          "D29:3"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s29_e2",
+        "name": "move in together",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D29:8"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      }
+    ]
+  },
+  "30": {
+    "date": "5:20 pm on 5 November, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s30_e1",
+        "name": "road trip",
+        "status": "occurred",
+        "date_wording": "Yesterday",
+        "date_resolved": "2022-11-04",
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D30:1"
+        ],
+        "date_model": "2022-11-04",
+        "date_source": "rule",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s30_e2",
+        "name": "won the regional chess tournament",
+        "status": "occurred",
+        "date_wording": "this Tuesday",
+        "date_resolved": "2022-11-01",
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D30:4"
+        ],
+        "date_model": "2022-11-01",
+        "date_source": "model",
+        "status_original": "occurred"
+      }
+    ]
+  },
+  "31": {
+    "date": "8:57 pm on 7 November, 2022",
+    "events": [
+      {
+        "event_id": "conv-47_s31_e1",
+        "name": "road trip to visit friends",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D31:1"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s31_e2",
+        "name": "worked on a game project",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D31:4",
+          "D31:6"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      },
+      {
+        "event_id": "conv-47_s31_e3",
+        "name": "released a demo of the game",
+        "status": "planned",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "John"
+        ],
+        "evidence": [
+          "D31:6"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "planned"
+      },
+      {
+        "event_id": "conv-47_s31_e4",
+        "name": "visited an animal sanctuary",
+        "status": "occurred",
+        "date_wording": null,
+        "date_resolved": null,
+        "people": [
+          "James"
+        ],
+        "evidence": [
+          "D31:9",
+          "D31:11"
+        ],
+        "date_model": null,
+        "date_source": "none",
+        "status_original": "occurred"
+      }
+    ]
+  }
+}
