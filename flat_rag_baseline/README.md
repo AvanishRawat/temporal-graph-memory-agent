@@ -10,7 +10,11 @@ scores all three the same way.
 |---|---|
 | `build_turn_table.py` | Cleans `data/locomo10.json` into `data/locomo_turns_all.csv`, one row per dialogue turn |
 | `flat_store.py` | The flat vector memory. Every turn is one vector, searched by cosine similarity. No graph, no temporal logic |
-| `evaluate.py` | Scores any system on LoCoMo's QA evidence, per question category |
+| `evaluate.py` | Retrieval scoring: does a system find the evidence turns? (hit@k, recall@k) |
+| `generate_answers.py` | Retrieves turns for each question and asks an LLM for a short answer |
+| `answer_scoring.py` | Answer scoring: `score_answer` (one answer) and `evaluate_answers` (a predictions file), F1 and BLEU-1 per category, matching LoCoMo's official code |
+| `test_answer_scoring.py` | Tests for the scorer |
+| `compare_answers.py` | Scores several systems' predictions files into one table (CSV + Markdown) and one F1 chart |
 
 ## Setup
 
@@ -53,7 +57,84 @@ the dialogue turn(s) of its source episode.
 Adversarial questions are meant to be unanswerable, so retrieval scores don't
 mean much for them. They need an answer-level check (did the agent abstain?).
 
-## Baseline results (TF-IDF, top 10, all 10 conversations)
+## Answer-level scoring (F1, BLEU-1)
+
+```bash
+python generate_answers.py --system flat_tfidf --conversations conv-26 --dry-run   # check prompts, no API calls
+python generate_answers.py --system flat_tfidf --conversations conv-26             # needs an LLM key in .env
+python answer_scoring.py results/predictions_flat_tfidf_conv-26.jsonl
+```
+
+LLM settings in `.env`: `LLM_API_KEY` (or `OPENAI_API_KEY`), `LLM_MODEL`
+(default `gpt-4o-mini`, one of GAM's models), and `LLM_BASE_URL` for other
+OpenAI-compatible providers. Generation resumes if interrupted.
+
+- F1 reproduces LoCoMo's `task_eval/evaluation.py` exactly (checked on 6,000
+  answer pairs, 0 mismatches): stemmed token F1, multi-hop split on commas,
+  open-domain gold cut at the first `;`, adversarial scored 1 for abstaining.
+- BLEU-1 is smoothed unigram BLEU, as Mem0 and GAM report it.
+- Prompts follow LoCoMo's official QA prompts, including the date hint on
+  temporal questions and the multiple-choice format for adversarial ones.
+- Scores are on a 0-100 scale, like the GAM paper.
+
+The graph system can reuse both scripts: register its `retrieve` function in
+`SYSTEMS`, then run the same two commands with `--system graph`.
+
+```bash
+python -m pytest test_answer_scoring.py     # scorer tests
+```
+
+### Shared predictions format (every system)
+
+One file per system and configuration, named
+`predictions_<system>_<conversations>.jsonl` (or `.csv`), e.g.
+`predictions_full_all.jsonl`, `predictions_full_noplan_conv-26.jsonl`.
+
+| Column | Required | Meaning |
+|---|---|---|
+| `conversation_id` | yes | e.g. `conv-26` |
+| `qa_index` | yes | position of the question in that conversation's `qa` list (0-based, as in `evaluate.load_questions`) |
+| `prediction` | yes | the short answer text, exactly what gets scored |
+| `question` | recommended | question text; the scorer checks it against the dataset to catch a shifted `qa_index` |
+| `category`, `model`, `retrieved` | optional | ignored by the scorer, useful for debugging |
+
+One row per question. Every question in a conversation that appears in the
+file gets scored; a missing row counts as an empty answer (score 0), so cover
+all of them. Adversarial questions score 1 only if the prediction contains
+"Not mentioned in the conversation" (or "no information available").
+
+### Shared answer prompt
+
+To compare memory systems and not prompts, every system answers with the same
+prompt and model. Only the context block changes. Reuse `build_prompt` from
+`generate_answers.py`:
+
+```python
+from generate_answers import build_prompt, resolve_choice
+import random, zlib
+rng = random.Random(zlib.crc32(f"{q.conversation_id}:{q.qa_index}".encode()))  # same option order as the flat run
+prompt, options = build_prompt(q, context_text, rng)   # q: a row of evaluate.load_questions()
+prediction = resolve_choice(llm(prompt), options)       # maps a bare "(a)"/"(b)" back to the option text
+```
+
+- `context_text`: whatever the system retrieved, as plain text with dates
+  (the flat system uses `DATE: ...` / `CONVERSATION:` blocks of turns).
+- Model: `gpt-4o-mini`, `temperature=0`, `max_tokens=60`.
+- Temporal questions get LoCoMo's date hint; adversarial questions are a
+  two-option choice that includes "Not mentioned in the conversation".
+
+### Comparing systems
+
+```bash
+python compare_answers.py results/predictions_flat_tfidf_all.jsonl \
+    full=path/to/predictions_full_all.jsonl  no_router=path/to/predictions_full_norouter_all.jsonl
+```
+
+Writes `results/answer_comparison.{csv,md,png}`: F1 and BLEU-1 per category
+for each system, and a grouped bar chart of F1 (up to 5 systems). It warns if
+the systems were scored on different question sets.
+
+## Retrieval results (TF-IDF, top 10, all 10 conversations)
 
 | Category | Questions | Hit@10 | Recall@10 |
 |---|---|---|---|
