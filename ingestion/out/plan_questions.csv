@@ -1,0 +1,41 @@
+question_id,conv,question,gold_answer,evidence,plan_id,question_type
+pq-001,conv-26,Did Melanie end up taking her kids camping after mentioning it in May 2023?,Yes - she took her family camping in the mountains in June 2023.,D2:7;D4:6,conv-26_s2_e2,happened
+pq-002,conv-26,Did Melanie actually take the pottery class she signed up for?,Yes - by late August 2023 she was making pieces in her pottery class.,D5:4;D14:4,conv-26_s5_e2,happened
+pq-003,conv-26,Did Caroline go to the transgender conference she planned to attend in July 2023?,"Yes - she went to an LGBTQ conference around July 10, 2023.",D5:13;D7:1,conv-26_s5_e4,happened
+pq-004,conv-26,"After calling the family camping trip the highlight of their summer, did Melanie's family go camping again?",Yes - in September 2023 she said they had gone camping in the forest a few weeks earlier.,D10:12;D16:2,conv-26_s10_e4,happened
+pq-005,conv-30,Did Gina get her online clothing store open?,Yes - her online clothing store opened in March 2023.,D3:2;D6:6,conv-30_s3_e6,happened
+pq-006,conv-41,Did John go to the beginner's yoga class his colleague invited him to?,Yes - by April 2023 he had started a weekend yoga class with his colleague.,D7:16;D10:1,conv-41_s7_e5,happened
+pq-007,conv-42,Did Joanna submit her screenplay after saying she would send it to film festivals?,Yes - in June 2022 she submitted her screenplay to a film contest.,D2:7;D16:1,conv-42_s2_e2,happened
+pq-008,conv-43,Did Tim ever visit a castle after dreaming about the UK castles he read about?,Yes - he visited a castle during his trip to the UK in November 2023.,D15:1;D18:1,conv-43_s15_e3,happened
+pq-009,conv-47,Did James finish the strategy game he said he wanted to create?,Yes - about a week later he said his Unity strategy game was finished.,D21:9;D22:1,conv-47_s21_e2,happened
+pq-010,conv-48,Did Deborah go on the yoga retreat she was getting ready for?,Yes - in August 2023 she said she went to a yoga retreat near her mom's place.,D14:1;D21:1,conv-48_s14_e1,happened
+pq-011,conv-48,Did Jolene and her partner go on the meditation retreat they were planning?,Yes - they went to a meditation retreat in Phuket in September 2023.,D22:16;D27:1,conv-48_s22_e2,happened
+pq-012,conv-50,Did Calvin's planned stay in Japan happen?,Yes - he later said his trip to Japan was incredible.,D1:15;D20:4,conv-50_s1_e4,happened
+pq-013,conv-50,Did Calvin's car get repaired after he was waiting on insurance?,Yes - it took about a week to sort out and the car was repaired at an auto shop.,D6:5;D9:5,conv-50_s6_e2,happened
+pq-014,conv-50,Did Calvin go on tour with Frank Ocean?,Yes - he described performing in Tokyo while touring with Frank Ocean.,D3:9;D7:1,conv-50_s3_e3,happened
+pq-015,conv-50,Did Calvin make it to Boston after his time in Japan?,Yes - he later performed in Boston.,D1:15;D29:1,conv-50_s1_e5,happened
+pq-016,conv-26,Did Caroline's LGBTQ art show take place?,Not confirmed - she planned it for September 2023 but never said it happened.,D14:33,conv-26_s14_e8,only_planned
+pq-017,conv-26,Did the kids' talent show Caroline was organizing happen?,Not confirmed - she planned it for September 2023 and never mentioned it again.,D15:11,conv-26_s15_e2,only_planned
+pq-018,conv-41,Did John's family adopt a rescue dog?,Not confirmed - in June 2023 they were only considering it.,D17:11,conv-41_s17_e2,only_planned
+pq-019,conv-42,Did Nate join a new gaming team?,Not confirmed - he was only thinking about it and had not decided.,D28:5,conv-42_s28_e3,only_planned
+pq-020,conv-43,Did Tim go on his trip to Universal Studios?,Not confirmed - he planned it for the following month but never said he went.,D10:9;D10:11,conv-43_s10_e5,only_planned
+pq-021,conv-44,Did Andrew try the sushi rolls he planned to order?,Not confirmed - he said he would let Audrey know how it went but never did.,D25:9,conv-44_s25_e3,only_planned
+pq-022,conv-47,Did James visit Vancouver?,Not confirmed - he only said he planned to visit and might go somewhere else.,D16:11,conv-47_s16_e5,only_planned
+pq-023,conv-47,Was the demo of John's game released?,Not confirmed - in the last session he said it was about to be released.,D31:6,conv-47_s31_e3,only_planned
+pq-024,conv-47,Did James and Samantha move in together?,Not confirmed - they had decided to but moving in is never described.,D29:8,conv-47_s29_e2,only_planned
+pq-025,conv-48,Did Jolene and her partner go on the camping trip they planned?,Not confirmed - it was never mentioned after September 2023.,D26:4,conv-48_s26_e2,only_planned
+pq-026,conv-49,Did Evan go on his honeymoon to Canada?,Not confirmed - it was planned for February 2024 which is after the last conversation.,D23:23,conv-49_s23_e5,only_planned
+pq-027,conv-49,Did Evan's big family reunion take place?,Not confirmed - it was planned for summer 2024 which is after the conversations end.,D19:11,conv-49_s19_e2,only_planned
+pq-028,conv-49,Did Sam and Evan go kayaking together?,No - Evan offered to plan a kayaking trip together but it never happened; his later kayaking story is from the summer before.,D13:11;D25:10,conv-49_s13_e5,only_planned
+pq-029,conv-50,Did Calvin try ramen in Tokyo?,Not confirmed - he only said he would give it a shot.,D24:21,conv-50_s24_e5,only_planned
+pq-030,conv-26,Has Caroline adopted a child?,No - she applied to adoption agencies and passed the interviews but no adoption is described.,D13:1;D19:1,conv-26_s13_e3,only_planned
+pq-031,conv-26,"As of late August 2023, had Caroline held the art show she originally planned for August?",No - she was still putting it together and now planned it for September.,D9:12;D14:33,conv-26_s9_e4,current_stage
+pq-032,conv-26,"As of October 2023, how far along was Caroline's plan to adopt?",She had applied to adoption agencies and passed the agency interviews but had not adopted yet.,D2:8;D13:1;D19:1,conv-26_s2_e3,current_stage
+pq-033,conv-30,"As of late July 2023, how was Jon's dance studio doing?",It was on tenuous grounds - he took a temp job and was looking for investors.,D1:2;D18:2,conv-30_s1_e1,current_stage
+pq-034,conv-30,"As of June 19, 2023, what stage was Jon's dance studio at?",The grand opening was the next day.,D15:13,conv-30_s15_e1,current_stage
+pq-035,conv-42,What was the latest news about the screenplay Joanna submitted to a film contest?,It was rejected - in October 2022 she told Nate about another rejection and confirmed it was the one she sent to the contest.,D16:1;D24:12;D24:13;D24:14,conv-42_s2_e2,current_stage
+pq-036,conv-47,"By October 2022, where was James with making his own game?",He had finished it and released it to the gaming community.,D22:1;D27:2,conv-47_s1_e7,current_stage
+pq-037,conv-50,"As of late August 2023, what was Calvin's next step after his tour?",His tour was ending soon and he was heading to Boston.,D15:10,conv-50_s15_e5,current_stage
+pq-038,conv-30,"In July 2023, what was Jon doing to attract investors for his dance studio?",Improving his business plan and pitch and building an online platform to show off the studio.,D18:10,conv-30_s18_e5,current_stage
+pq-039,conv-41,"As of May 2023, what had John decided about running for office?",He had decided to run for office again even though he had not won before.,D14:1,conv-41_s14_e1,current_stage
+pq-040,conv-48,"As of September 6, 2023, what had Jolene done about learning meditation?",She had signed up for a meditation course at a retreat near a lake.,D25:1,conv-48_s25_e1,current_stage

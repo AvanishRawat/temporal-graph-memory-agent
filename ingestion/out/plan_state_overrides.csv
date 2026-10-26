@@ -5,3 +5,6 @@ conv-48_s14_e1,fulfilled,D21:1 says she went to the yoga retreat last week.,D14:
 conv-26_s10_e4,fulfilled,Yearly family camping trip - D16:2 says they went camping with the kids a few weeks before Sept 13.,D10:12;D16:2
 conv-26_s9_e4,open,Art show planned for August but in D14:33 she is still planning it for September; never said to happen.,D9:12;D14:33
 conv-26_s14_e8,open,Art show planned for September; never mentioned again so it is not known if it happened.,D14:33
+conv-26_s2_e3,open,She applied to agencies and passed the interviews but has not adopted yet.,D2:8;D13:1;D19:1
+conv-47_s21_e2,fulfilled,D22:1 says his Unity strategy game is finished.,D21:9;D22:1
+conv-47_s1_e7,fulfilled,He finished his game (D22:1) and released it (D27:2).,D1:21;D22:1;D27:2
