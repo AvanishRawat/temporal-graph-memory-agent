@@ -120,6 +120,18 @@ def test_duplicate_predictions_rejected():
         score(preds, QUESTIONS)
 
 
+@pytest.mark.parametrize("raw,expected", [
+    ("DATE: 8 May, 2023", "8 May, 2023"),
+    ("Short answer: Not mentioned in the conversation", "Not mentioned in the conversation"),
+    ("(b)", "Paris"),
+    ("b. Paris", "Paris"),
+    ("Better late than never", "Better late than never"),   # starts with "b" but isn't a choice
+])
+def test_resolve_choice_cleans_replies(raw, expected):
+    from generate_answers import resolve_choice
+    assert resolve_choice(raw, ["Not mentioned in the conversation", "Paris"]) == expected
+
+
 def test_gold_answers_score_perfectly_on_real_data():
     """Every gold answer scored against itself gets F1 = 1 (adversarial: the abstain phrase;
     open-domain: the gold up to its first ';', since the reasoning after it isn't scored)."""

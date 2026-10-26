@@ -153,3 +153,19 @@ the systems were scored on different question sets.
 | open-domain | 92 | 40% | 29% |
 | multi-hop | 282 | 48% | 25% |
 | all except adversarial | 1,536 | 60% | 54% |
+
+## Answer results (TF-IDF top 10 + qwen2.5-7b-16k, conv-26)
+
+| Category | Questions | F1 | BLEU-1 |
+|---|---|---|---|
+| single-hop | 70 | 45.7 | 39.3 |
+| multi-hop | 32 | 14.8 | 8.6 |
+| temporal | 37 | 44.3 | 35.0 |
+| open-domain | 13 | 21.2 | 9.0 |
+| adversarial (abstained) | 47 | 72.3 | - |
+| all except adversarial | 152 | 36.7 | 29.2 |
+
+Retrieval drives most errors: F1 is 53.6 when an evidence turn is in the top 10
+(88 questions) and 13.1 when none is (62 questions). Temporal answers often give
+the session date instead of resolving "the day before" / "last year", and
+multi-hop answers usually list only one of the gold items.

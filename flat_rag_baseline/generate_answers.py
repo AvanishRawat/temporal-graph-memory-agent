@@ -74,8 +74,13 @@ def build_prompt(q, context: str, rng: random.Random):
     return header + context + "\n\n" + QA_PROMPT.format(question), None
 
 
+_ECHOED_LABEL = re.compile(r"^\s*(?:short answer|answer|date)\s*:\s*", re.I)
+
+
 def resolve_choice(answer: str, options) -> str:
-    """If the model replied with just a letter, e.g. "(b)", swap in that option's text."""
+    """Clean the model's reply: drop a label copied from the prompt ("Short answer:", "DATE:"),
+    and if it replied with just a letter, e.g. "(b)", swap in that option's text."""
+    answer = _ECHOED_LABEL.sub("", answer.strip())
     m = re.match(r"^\(?([ab])\)?[.:]?(\s|$)", answer.strip().lower())
     if options and m:
         return options["ab".index(m.group(1))]
@@ -162,7 +167,8 @@ if __name__ == "__main__":
             if a.dry_run:
                 row["prompt"] = prompt
             else:
-                row["prediction"] = resolve_choice(ask(prompt), options)
+                row["raw_prediction"] = ask(prompt)
+                row["prediction"] = resolve_choice(row["raw_prediction"], options)
                 row["model"] = model
             f.write(json.dumps(row) + "\n")
             f.flush()
