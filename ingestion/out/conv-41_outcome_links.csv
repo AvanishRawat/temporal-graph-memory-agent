@@ -1,9 +1,9 @@
 plan_id,plan_name,plan_session,outcome_id,outcome_name,outcome_session,outcome_date,shared_people,shared_words,outcome_note,flag,correct
 conv-41_s1_e7,gathering ideas for the next move in politics,1,conv-41_s12_e1,blogging about politics and the government,12,2023-04-18 (session),john,politic,blogging and the government,,
 conv-41_s4_e2,community meeting about education and infrastructure upgrades,4,,,,,,,duplicate of conv-41_s1_e5 (improving education and infrastructure in the community),possible_duplicate_plan,
-conv-41_s5_e2,fight for more money and resources for schools,5,conv-41_s26_e3,training for fire-fighting brigade,26,2023-07-31 (session),john,fight,training for fire-fighting brigade,,
+conv-41_s5_e2,fight for more money and resources for schools,5,conv-41_s26_e3,training for fire-fighting brigade,26,2023-07-31 (session),john,fight,training for fire-fighting brigade,,n
 conv-41_s5_e2,fight for more money and resources for schools,5,conv-41_s26_e4,first call-out with fire-fighting brigade,26,2023-07-30,john,fight,first call-out with fire-fighting brigade,,
-conv-41_s5_e2,fight for more money and resources for schools,5,conv-41_s32_e1,joining the fire-fighting brigade,32,2023-08-16 (session),john,fight,joining the fire-fighting brigade,,
+conv-41_s5_e2,fight for more money and resources for schools,5,conv-41_s32_e1,joining the fire-fighting brigade,32,2023-08-16 (session),john,fight,joining the fire-fighting brigade,,n
 conv-41_s7_e5,beginner's yoga class,7,conv-41_s10_e1,weekend yoga class,10,2023-04-07 (session),john,class;yoga,weekend yoga class,,
 conv-41_s7_e5,beginner's yoga class,7,conv-41_s25_e3,yoga classes at the studio,25,2023-07-22 (session),john,yoga,classes at the studio,,
 conv-41_s13_e1,boot camps with family,13,conv-41_s18_e6,camps with family,18,2023-06-05/2023-06-11,john,camp;family,camps with family,,

@@ -1,0 +1,31 @@
+plan_id,plan_name,outcome_id,outcome_name,shared_words,correct,reason
+conv-30_s1_e1,starting a dance studio,conv-30_s11_e1,opening dance studio,dance;studio,y,same plan in progress
+conv-30_s1_e1,starting a dance studio,conv-30_s17_e1,dance studio,dance;studio,y,studio is open and running by then
+conv-30_s1_e1,starting a dance studio,conv-30_s2_e2,dance studio hunt,dance;studio,y,clear step of the plan - looking for a location
+conv-30_s3_e10,clothing store opening,conv-30_s6_e3,opening online clothes store,open;store,y,she says her online clothes store is open
+conv-30_s3_e4,clothing store expansion,conv-30_s14_e2,working on an online store,store,y,opening the online store is how she expanded and got closer to customers
+conv-30_s3_e5,designing store space,conv-30_s11_e2,interview for design internship,design,n,only shares the word design
+conv-30_s3_e6,opening clothing store,conv-30_s5_e2,opening of new fashion piece in store,open;store,n,a new item in the store - not the store opening
+conv-30_s3_e8,clothing store opening,conv-30_s14_e5,opening an online clothing store,cloth;open;store,y,the store opened
+conv-30_s3_e8,clothing store opening,conv-30_s5_e3,online store collaboration with local artist,store,n,something done at the store later - not the opening
+conv-30_s5_e4,starting a business,conv-30_s10_e3,business project trouble,business,y,he says it is hard to run a business - so the business exists
+conv-41_s5_e2,fight for more money and resources for schools,conv-41_s26_e3,training for fire-fighting brigade,fight,n,only shares the word fight
+conv-41_s5_e2,fight for more money and resources for schools,conv-41_s32_e1,joining the fire-fighting brigade,fight,n,only shares the word fight
+conv-42_s2_e2,submit screenplay to film festivals,conv-42_s29_e1,filming movie from road-trip script,film,n,different script and filming is not submitting
+conv-42_s2_e3,hang out with people outside of circle at tournament,conv-42_s19_e1,Nate won an international tournament,tournament,n,winning is not hanging out with new people
+conv-42_s6_e3,writing advice,conv-42_s26_e2,writing early stories,writ,n,only shares the word writing
+conv-42_s8_e6,making ice cream with recipe,conv-42_s21_e8,making dairy-free chocolate cake with raspberries,mak,n,cake is not ice cream
+conv-44_s1_e3,hiking on Fox Hollow trail,conv-44_s4_e3,hiking with dogs,hik,n,dog hikes never mention Fox Hollow
+conv-44_s1_e5,hiking on Fox Hollow trail,conv-44_s9_e3,hiking with friends,hik,n,plan is only a trail suggestion and the hike does not name the trail
+conv-47_s5_e3,sending game link,conv-47_s25_e4,creating a 2D adventure game with puzzles and exploration,game,n,only shares the word game
+conv-47_s5_e3,sending game link,conv-47_s25_e6,reading a magazine on game development,game,n,only shares the word game
+conv-47_s5_e3,sending game link,conv-47_s8_e5,playing a strategy board game with friends,game,n,only shares the word game
+conv-48_s1_e6,teaching yoga,conv-48_s4_e2,yoga class,yoga,y,she says she spends her time teaching yoga and mentions yesterday's class
+conv-48_s22_e2,meditation retreat,conv-48_s27_e1,meditation retreat in Phuket,meditat;retreat,y,the planned retreat happened
+conv-48_s3_e3,planning to play the console with partner,conv-48_s12_e4,playing video games with partner,partner;play,y,the plan happened
+conv-50_s1_e4,stay in Japan,conv-50_s20_e3,trip to Japan,japan,y,he later says his trip to Japan was incredible
+conv-50_s1_e5,trip to Boston,conv-50_s29_e1,performance in Boston,boston,y,borderline - he went to Boston and performed but it may be a later visit
+conv-50_s3_e3,Frank Ocean tour,conv-50_s7_e1,touring with Frank Ocean,frank;ocean;tour,y,the tour happened
+conv-50_s5_e3,building a custom car,conv-50_s12_e3,restoring an old car with dad,car,n,a different car project
+conv-50_s5_e3,building a custom car,conv-50_s22_e1,car show visit,car,n,visiting a show is not building the car
+conv-50_s5_e3,building a custom car,conv-50_s26_e3,car project,car,n,plan is a custom car from scratch someday - car project is not shown to be that

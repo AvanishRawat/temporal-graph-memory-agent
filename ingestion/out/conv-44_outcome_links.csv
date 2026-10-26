@@ -1,11 +1,11 @@
 plan_id,plan_name,plan_session,outcome_id,outcome_name,outcome_session,outcome_date,shared_people,shared_words,outcome_note,flag,correct
 conv-44_s1_e3,hiking on Fox Hollow trail,1,conv-44_s2_e4,hiking with dogs,2,2023-04-02 (session),audrey,hik,hiking with dogs,,
-conv-44_s1_e3,hiking on Fox Hollow trail,1,conv-44_s4_e3,hiking with dogs,4,2023-05-03 (session),audrey,hik,hiking with dogs,,
+conv-44_s1_e3,hiking on Fox Hollow trail,1,conv-44_s4_e3,hiking with dogs,4,2023-05-03 (session),audrey,hik,hiking with dogs,,n
 conv-44_s1_e3,hiking on Fox Hollow trail,1,conv-44_s7_e2,hiking trip to national park,7,2023-05-22/2023-05-28,audrey,hik,trip to national park,,
 conv-44_s1_e3,hiking on Fox Hollow trail,1,conv-44_s14_e3,trail hike,14,2023-08-04 (session),audrey,trail,trail hike,,
 conv-44_s1_e3,hiking on Fox Hollow trail,1,conv-44_s23_e7,hiking with Audrey's dogs,23,2023-10-13 (session),audrey,hik,Audrey's dogs,,
 conv-44_s1_e5,hiking on Fox Hollow trail,1,conv-44_s2_e4,hiking with dogs,2,2023-04-02 (session),andrew,hik,hiking with dogs,,
-conv-44_s1_e5,hiking on Fox Hollow trail,1,conv-44_s9_e3,hiking with friends,9,2023-06-23,andrew,hik,hiking with friends,,
+conv-44_s1_e5,hiking on Fox Hollow trail,1,conv-44_s9_e3,hiking with friends,9,2023-06-23,andrew,hik,hiking with friends,,n
 conv-44_s1_e5,hiking on Fox Hollow trail,1,conv-44_s14_e4,hiking with German Shepherd Toby,14,2023-08-04 (session),andrew,hik,German Shepherd Toby,,
 conv-44_s1_e5,hiking on Fox Hollow trail,1,conv-44_s18_e5,hiking with Toby,18,2023-09-06 (session),andrew,hik,hiking with Toby,,
 conv-44_s2_e3,finding dog-friendly apartment,2,conv-44_s5_e1,searching for a dog to adopt,5,2023-05-06 (session),andrew,dog,searching to adopt,,

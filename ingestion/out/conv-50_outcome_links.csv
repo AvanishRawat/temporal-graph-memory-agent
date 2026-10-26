@@ -1,12 +1,12 @@
 plan_id,plan_name,plan_session,outcome_id,outcome_name,outcome_session,outcome_date,shared_people,shared_words,outcome_note,flag,correct
-conv-50_s1_e4,stay in Japan,1,conv-50_s20_e3,trip to Japan,20,2023-09-22 (session),calvin,japan,trip to Japan,,
+conv-50_s1_e4,stay in Japan,1,conv-50_s20_e3,trip to Japan,20,2023-09-22 (session),calvin,japan,trip to Japan,,y
 conv-50_s1_e5,trip to Boston,1,conv-50_s17_e2,flight to Boston,17,2023-08-21/2023-08-27,calvin,boston,flight to Boston,,
 conv-50_s1_e5,trip to Boston,1,conv-50_s21_e1,meeting with artists in Boston,21,2023-10-03,calvin,boston,meeting with artists,,
 conv-50_s1_e5,trip to Boston,1,conv-50_s26_e1,visit to Boston with a high school friend,26,2023-10-24,calvin,boston,visit with a high school friend,,
-conv-50_s1_e5,trip to Boston,1,conv-50_s29_e1,performance in Boston,29,2023-11-13 (session),calvin,boston,performance in Boston,,
+conv-50_s1_e5,trip to Boston,1,conv-50_s29_e1,performance in Boston,29,2023-11-13 (session),calvin,boston,performance in Boston,,y
 conv-50_s1_e5,trip to Boston,1,conv-50_s30_e1,gala in Boston,30,2023-11-16,calvin,boston,gala in Boston,,
 conv-50_s3_e2,upcoming trip to Boston,3,,,,,,,duplicate of conv-50_s1_e5 (trip to Boston),possible_duplicate_plan,
-conv-50_s3_e3,Frank Ocean tour,3,conv-50_s7_e1,touring with Frank Ocean,7,2023-05-22/2023-05-28,calvin,frank;ocean;tour,touring with Frank Ocean,,
+conv-50_s3_e3,Frank Ocean tour,3,conv-50_s7_e1,touring with Frank Ocean,7,2023-05-22/2023-05-28,calvin,frank;ocean;tour,touring with Frank Ocean,,y
 conv-50_s3_e3,Frank Ocean tour,3,conv-50_s9_e3,tour with Frank Ocean,9,2023-06-21 (session),calvin,frank;ocean;tour,tour with Frank Ocean,,
 conv-50_s3_e3,Frank Ocean tour,3,conv-50_s14_e2,touring with a well-known artist,14,2023-08-14 (session),calvin,tour,well-known artist,,
 conv-50_s3_e3,Frank Ocean tour,3,conv-50_s15_e2,collaboration with Frank Ocean,15,2023-08-22 (session),calvin,frank;ocean,collaboration with Frank Ocean,,
@@ -18,15 +18,15 @@ conv-50_s5_e3,building a custom car,5,conv-50_s6_e3,opening of car shop,6,2023-0
 conv-50_s5_e3,building a custom car,5,conv-50_s7_e2,engine repair for neighbor's car,7,2023-05-31 (session),dave,car,engine repair for neighbor's,,
 conv-50_s5_e3,building a custom car,5,conv-50_s7_e5,engine repair for friend's car,7,2023-05-31 (session),dave,car,engine repair for friend's,,
 conv-50_s5_e3,building a custom car,5,conv-50_s12_e2,working on cars with dad,12,2023-07,dave,car,working with dad,,
-conv-50_s5_e3,building a custom car,5,conv-50_s12_e3,restoring an old car with dad,12,2023-07,dave,car,restoring an old with dad,,
+conv-50_s5_e3,building a custom car,5,conv-50_s12_e3,restoring an old car with dad,12,2023-07,dave,car,restoring an old with dad,,n
 conv-50_s5_e3,building a custom car,5,conv-50_s13_e1,car mod workshop,13,2023-08-11 (session),dave,car,mod workshop,,
 conv-50_s5_e3,building a custom car,5,conv-50_s14_e1,car workshop in San Francisco,14,2023-08-14 (session),dave,car,workshop in San Francisco,,
 conv-50_s5_e3,building a custom car,5,conv-50_s14_e4,restoring a car,14,2023-09,dave,car,restoring a car,,
 conv-50_s5_e3,building a custom car,5,conv-50_s17_e1,car modification insights,17,2023-09-01,dave,car,modification insights,,
 conv-50_s5_e3,building a custom car,5,conv-50_s19_e3,car restoration,19,2023-09-15 (session),dave,car,car restoration,,
-conv-50_s5_e3,building a custom car,5,conv-50_s22_e1,car show visit,22,2023-10-06,dave,car,show visit,,
+conv-50_s5_e3,building a custom car,5,conv-50_s22_e1,car show visit,22,2023-10-06,dave,car,show visit,,n
 conv-50_s5_e3,building a custom car,5,conv-50_s22_e2,restored and modified car,22,2023-10-08 (session),dave,car,restored and modified,,
-conv-50_s5_e3,building a custom car,5,conv-50_s26_e3,car project,26,2023-10-25 (session),dave,car,car project,,
+conv-50_s5_e3,building a custom car,5,conv-50_s26_e3,car project,26,2023-10-25 (session),dave,car,car project,,n
 conv-50_s5_e3,building a custom car,5,conv-50_s27_e3,restoring a car,27,2023-10-29 (session),dave,car,restoring a car,,
 conv-50_s5_e3,building a custom car,5,conv-50_s28_e2,blog on car mods,28,2023-11-02 (session),dave,car,blog mods,,
 conv-50_s6_e2,insurance claim for repairs,6,conv-50_s9_e2,insurance and repairs,9,2023-06-23,calvin,insurance;repair,insurance and repairs,,
