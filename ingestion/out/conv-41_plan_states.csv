@@ -1,0 +1,24 @@
+plan_id,plan_name,plan_state,outcome_ids,evidence,reason
+conv-41_s1_e5,improving education and infrastructure in the community,open,,D1:8;D1:14,No outcome found later in the conversation.
+conv-41_s1_e6,chatting with local leaders and organizations,open,,D1:14,No outcome found later in the conversation.
+conv-41_s1_e7,gathering ideas for the next move in politics,open,,D1:14,No outcome found later in the conversation.
+conv-41_s2_e5,doing taekwondo,open,,D2:28,No outcome found later in the conversation.
+conv-41_s3_e4,brainstorming future projects,open,,D3:7,No outcome found later in the conversation.
+conv-41_s4_e2,community meeting about education and infrastructure upgrades,open,,D4:16,No outcome found later in the conversation.
+conv-41_s4_e3,Maria and John working together on community projects,open,,D4:23;D4:24;D4:25;D4:26,No outcome found later in the conversation.
+conv-41_s5_e2,fight for more money and resources for schools,open,,D5:1;D5:2,No outcome found later in the conversation.
+conv-41_s7_e5,beginner's yoga class,fulfilled,conv-41_s10_e1,D7:16;D10:1;D10:3;D10:5;D10:7;D10:9,Linked outcome conv-41_s10_e1 (weekend yoga class) shows it happened.
+conv-41_s9_e5,going into policymaking,open,,D9:6;D9:7;D9:8;D9:10;D9:12;D9:13;D9:14;D9:16,No outcome found later in the conversation.
+conv-41_s13_e1,boot camps with family,fulfilled,conv-41_s18_e6,D13:3;D18:21,Linked outcome conv-41_s18_e6 (camps with family) shows it happened.
+conv-41_s14_e1,run for office,open,,D14:1,No outcome found later in the conversation.
+conv-41_s14_e6,community project regarding infrastructure,open,,D14:17,No outcome found later in the conversation.
+conv-41_s14_e7,improving West County,open,,D14:21,No outcome found later in the conversation.
+conv-41_s15_e1,project to support military veterans,open,,D15:1;D15:3;D15:9;D15:11;D15:15;D15:17,No outcome found later in the conversation.
+conv-41_s15_e2,ring-toss tournament for the homeless shelter's fundraiser,open,,D15:18,No outcome found later in the conversation.
+conv-41_s16_e3,fundraiser for shelter,open,,D16:2;D16:6,No outcome found later in the conversation.
+conv-41_s17_e2,adopting a rescue dog,open,,D17:11,No outcome found later in the conversation.
+conv-41_s19_e3,rock climbing,open,,D19:4,No outcome found later in the conversation.
+conv-41_s25_e2,volunteer at shelters,open,,D25:8,No outcome found later in the conversation.
+conv-41_s26_e2,joining fire-fighting brigade,open,,D26:2,No outcome found later in the conversation.
+conv-41_s28_e2,searching for tech industry opportunities,open,,D28:3,No outcome found later in the conversation.
+conv-41_s28_e3,job opportunity at tech company,open,,D28:5,No outcome found later in the conversation.

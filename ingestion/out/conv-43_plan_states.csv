@@ -1,0 +1,33 @@
+plan_id,plan_name,plan_state,outcome_ids,evidence,reason
+conv-43_s1_e1,signing with Minnesota Wolves,open,,D1:5;D1:7,No outcome found later in the conversation.
+conv-43_s1_e2,season opener with Minnesota Wolves,open,,D1:7,No outcome found later in the conversation.
+conv-43_s2_e3,collaborating with sports brands,open,,D2:4,No outcome found later in the conversation.
+conv-43_s2_e4,visiting HP spots,open,,D2:13,No outcome found later in the conversation.
+conv-43_s3_e5,Nike endorsement deal,open,,D3:9;D3:13,No outcome found later in the conversation.
+conv-43_s3_e6,Gatorade sponsorship talks,open,,D3:9;D3:13,No outcome found later in the conversation.
+conv-43_s3_e7,Seattle game next month,open,,D3:19,No outcome found later in the conversation.
+conv-43_s6_e7,winning a championship,open,,D6:14;D6:17,No outcome found later in the conversation.
+conv-43_s7_e2,book conference,open,,D7:6,No outcome found later in the conversation.
+conv-43_s8_e4,learning to play the piano,open,conv-43_s21_e3,D8:12,The linked outcome is learning violin - a different instrument; no sign he learned piano.
+conv-43_s9_e5,NYC visit,open,,D9:9;D9:11,No outcome found later in the conversation.
+conv-43_s10_e5,Universal Studios trip,open,,D10:9;D10:11,No outcome found later in the conversation.
+conv-43_s11_e2,"team trip to Edinburgh, Scotland",open,,D11:7,No outcome found later in the conversation.
+conv-43_s13_e4,new shoes purchase,open,,D13:14,No outcome found later in the conversation.
+conv-43_s15_e2,writing a fantasy novel,open,,D15:3,No outcome found later in the conversation.
+conv-43_s15_e3,visiting castles,fulfilled,conv-43_s18_e1,D15:1;D18:1,Linked outcome conv-43_s18_e1 (castle visit) shows it happened.
+conv-43_s15_e4,motivational quotes on whiteboard,open,,D15:14,No outcome found later in the conversation.
+conv-43_s15_e6,sharing recipe,open,,D15:33;D15:34,No outcome found later in the conversation.
+conv-43_s15_e14,sharing recipe for honey garlic chicken,open,,D15:32;D15:33,No outcome found later in the conversation.
+conv-43_s16_e4,European vacation,open,,D16:14,No outcome found later in the conversation.
+conv-43_s18_e3,exams,open,,D18:3;D18:5;D18:7,No outcome found later in the conversation.
+conv-43_s22_e6,reading George R. R. Martin's books,open,,D22:14;D22:16,No outcome found later in the conversation.
+conv-43_s23_e6,supporting each other on dreams,open,,D23:13;D23:15;D23:16,No outcome found later in the conversation.
+conv-43_s25_e4,bonding and communication growth in team,open,,D25:14,No outcome found later in the conversation.
+conv-43_s25_e7,supporting each other,open,,D25:16,No outcome found later in the conversation.
+conv-43_s25_e8,seeing results of team's efforts,open,,D25:12,No outcome found later in the conversation.
+conv-43_s25_e9,seeing team's growth in communication and bonding,open,,D25:14,No outcome found later in the conversation.
+conv-43_s25_e10,assistance from Tim,open,,D25:16,No outcome found later in the conversation.
+conv-43_s25_e11,believing in self,open,,D25:15,No outcome found later in the conversation.
+conv-43_s25_e15,nature photoshoot,open,,D25:8,No outcome found later in the conversation.
+conv-43_s26_e6,The Wheel of Time TV series,open,,D26:34;D26:36,No outcome found later in the conversation.
+conv-43_s29_e3,visiting Barcelona,open,,D29:12;D29:13,No outcome found later in the conversation.

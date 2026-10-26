@@ -1,0 +1,7 @@
+plan_id,plan_state,reason,evidence
+conv-43_s8_e4,open,The linked outcome is learning violin - a different instrument; no sign he learned piano.,D8:12
+conv-47_s1_e5,open,Walking his dogs is not building the dog walking app; no sign the app was made.,D1:14
+conv-48_s14_e1,fulfilled,D21:1 says she went to the yoga retreat last week.,D14:1;D21:1
+conv-26_s10_e4,fulfilled,Yearly family camping trip - D16:2 says they went camping with the kids a few weeks before Sept 13.,D10:12;D16:2
+conv-26_s9_e4,open,Art show planned for August but in D14:33 she is still planning it for September; never said to happen.,D9:12;D14:33
+conv-26_s14_e8,open,Art show planned for September; never mentioned again so it is not known if it happened.,D14:33

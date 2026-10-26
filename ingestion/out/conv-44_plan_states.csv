@@ -1,0 +1,34 @@
+plan_id,plan_name,plan_state,outcome_ids,evidence,reason
+conv-44_s1_e3,hiking on Fox Hollow trail,open,,D1:21,No outcome found later in the conversation.
+conv-44_s1_e4,bird-watching,open,,D1:17,No outcome found later in the conversation.
+conv-44_s1_e5,hiking on Fox Hollow trail,open,,D1:20,No outcome found later in the conversation.
+conv-44_s2_e3,finding dog-friendly apartment,open,,D2:8;D2:9;D2:12;D2:22,No outcome found later in the conversation.
+conv-44_s3_e2,pastry party,open,,D3:21;D3:22;D3:23;D3:26;D3:29;D3:30,No outcome found later in the conversation.
+conv-44_s6_e2,workshop about bonding with pets,open,,D6:2;D6:4,No outcome found later in the conversation.
+conv-44_s7_e4,email exchange for pet-friendly spot,open,,D7:11;D7:12,No outcome found later in the conversation.
+conv-44_s9_e5,visiting a doggy daycare near Andrew's place,open,,D9:7;D9:16,No outcome found later in the conversation.
+conv-44_s12_e1,hike with Toby and Audrey's dogs,open,,D12:5,No outcome found later in the conversation.
+conv-44_s16_e2,hike at nature reserve,open,,D16:13,No outcome found later in the conversation.
+conv-44_s18_e4,searching for dog-friendly place to live,open,,D18:18;D18:19,No outcome found later in the conversation.
+conv-44_s20_e1,beach trip with gf and Toby,open,,D20:1,No outcome found later in the conversation.
+conv-44_s20_e2,hike with the dogs,open,,D20:2,No outcome found later in the conversation.
+conv-44_s20_e4,birdwatching,open,,D20:17;D20:20,No outcome found later in the conversation.
+conv-44_s20_e5,bike routes near the river,open,,D20:39,No outcome found later in the conversation.
+conv-44_s21_e2,Andrew's work life balance,open,,D21:5;D21:7,No outcome found later in the conversation.
+conv-44_s21_e3,getting plants for Andrew's house,open,,D21:9,No outcome found later in the conversation.
+conv-44_s22_e4,donating profits to an animal shelter,open,,D22:7;D22:9,No outcome found later in the conversation.
+conv-44_s23_e2,cozy cafe visit,open,,D23:3,No outcome found later in the conversation.
+conv-44_s24_e3,Buddy and Toby getting along,open,,D24:4,No outcome found later in the conversation.
+conv-44_s24_e5,exploring new hiking trails,open,,D24:12;D24:13,No outcome found later in the conversation.
+conv-44_s24_e6,hike with the furry friends,open,,D24:13;D24:14,No outcome found later in the conversation.
+conv-44_s24_e7,researching hiking spots,open,,D24:21,No outcome found later in the conversation.
+conv-44_s25_e3,sushi tasting,open,,D25:9;D25:11,No outcome found later in the conversation.
+conv-44_s25_e4,sushi tasting,open,,D25:14,No outcome found later in the conversation.
+conv-44_s26_e2,hiking with dogs,open,,D26:19,No outcome found later in the conversation.
+conv-44_s26_e4,hiking with dogs,open,,D26:36,No outcome found later in the conversation.
+conv-44_s27_e2,dog owners group meetings,open,,D27:4;D27:5,No outcome found later in the conversation.
+conv-44_s27_e3,taking care of multiple dogs,open,,D27:5;D27:6;D27:7,No outcome found later in the conversation.
+conv-44_s28_e2,adopting a dog named Scout,open,,D28:6;D28:8;D28:10,No outcome found later in the conversation.
+conv-44_s28_e3,"taking Scout, Toby, and Buddy to the park",open,,D28:10,No outcome found later in the conversation.
+conv-44_s28_e4,creating a safe and fun space for Scout,open,,D28:12,No outcome found later in the conversation.
+conv-44_s28_e5,introducing Scout to Toby and Buddy,open,,D28:13,No outcome found later in the conversation.

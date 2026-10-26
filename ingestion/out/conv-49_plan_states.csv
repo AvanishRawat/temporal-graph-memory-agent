@@ -1,0 +1,34 @@
+plan_id,plan_name,plan_state,outcome_ids,evidence,reason
+conv-49_s1_e3,painting hobby,open,,D1:11;D1:13,No outcome found later in the conversation.
+conv-49_s2_e4,painting hobby,open,,D2:10;D2:12,No outcome found later in the conversation.
+conv-49_s2_e5,exercise routine,open,,D2:11,No outcome found later in the conversation.
+conv-49_s3_e2,diet change - soda to flavored seltzer water,open,,D3:6;D3:12,No outcome found later in the conversation.
+conv-49_s3_e3,diet change - candy to dark chocolate,open,,D3:6,No outcome found later in the conversation.
+conv-49_s3_e4,exercise session with Evan,open,,D3:15,No outcome found later in the conversation.
+conv-49_s4_e4,Sam's dietary changes,open,,D4:7;D4:15,No outcome found later in the conversation.
+conv-49_s4_e6,Sam's gym exercise plan,open,,D4:15,No outcome found later in the conversation.
+conv-49_s5_e4,hiking,open,,D5:13,No outcome found later in the conversation.
+conv-49_s7_e3,cooking class,open,,D7:3;D7:4;D7:5;D7:6;D7:7;D7:8;D7:12,No outcome found later in the conversation.
+conv-49_s7_e5,roasted veg recipe,open,,D7:6;D7:7;D7:8;D7:9;D7:10;D7:11;D7:12;D7:13;D7:14;D7:15;D7:16,No outcome found later in the conversation.
+conv-49_s9_e4,visit to a lake nearby the Rocky Mountains,open,,D9:13;D9:16,No outcome found later in the conversation.
+conv-49_s10_e1,painting session,open,,D10:11;D10:13;D10:14,No outcome found later in the conversation.
+conv-49_s13_e3,trying kayaking,open,,D13:6;D13:8;D13:10,No outcome found later in the conversation.
+conv-49_s13_e5,kayaking trip with Evan,open,,D13:11,No outcome found later in the conversation.
+conv-49_s14_e2,hike with Evan,open,,D14:6;D14:7;D14:9;D14:11;D14:12;D14:13;D14:14;D14:15;D14:16,No outcome found later in the conversation.
+conv-49_s15_e7,small victories,open,,D15:14;D15:15,No outcome found later in the conversation.
+conv-49_s16_e4,watching sunsets by the beach,open,,D16:20;D16:24,No outcome found later in the conversation.
+conv-49_s17_e3,movie watching,open,,D17:5,No outcome found later in the conversation.
+conv-49_s17_e4,gym workout,open,,D17:14,No outcome found later in the conversation.
+conv-49_s17_e5,car ride,open,,D17:14,No outcome found later in the conversation.
+conv-49_s18_e3,yoga,open,,D18:7;D18:9,No outcome found later in the conversation.
+conv-49_s19_e2,family reunion next summer,open,,D19:11,No outcome found later in the conversation.
+conv-49_s21_e2,running in the mornings,open,,D21:9,No outcome found later in the conversation.
+conv-49_s21_e5,losing keys,open,,D21:20,No outcome found later in the conversation.
+conv-49_s22_e3,marriage announcement,open,,D22:4,No outcome found later in the conversation.
+conv-49_s22_e5,energy balls recipe,open,,D22:16,No outcome found later in the conversation.
+conv-49_s23_e3,new diet - limiting ginger snaps,open,,D23:15,No outcome found later in the conversation.
+conv-49_s23_e5,honeymoon to Canada,open,,D23:23;D23:25,No outcome found later in the conversation.
+conv-49_s23_e6,skiing in Canada,open,,D23:25,No outcome found later in the conversation.
+conv-49_s23_e7,trying poutine in Canada,open,,D23:27,No outcome found later in the conversation.
+conv-49_s24_e3,meal plan and workout schedule,open,,D24:10;D24:12;D24:14,No outcome found later in the conversation.
+conv-49_s24_e4,doctor's appointment,open,,D24:12;D24:14,No outcome found later in the conversation.

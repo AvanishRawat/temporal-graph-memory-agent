@@ -1,0 +1,131 @@
+import csv
+import json
+import os
+import re
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
+
+CONVS = ["conv-26", "conv-30", "conv-41", "conv-42", "conv-43",
+         "conv-44", "conv-47", "conv-48", "conv-49", "conv-50"]
+OUT = "ingestion/out"
+
+with open("flat_rag_baseline/data/locomo10.json", "r", encoding="utf-8") as f:
+    all_convs = {c["sample_id"]: c["conversation"] for c in json.load(f)}
+
+SKIP_WORDS = {"with", "the", "and", "for", "from", "that", "this", "have", "about"}
+
+def get_keywords(name):
+    words = re.findall(r"[a-z]+", name.lower())
+    return [w[:5] for w in words if len(w) >= 4 and w not in SKIP_WORDS]
+
+def session_of(event_id):
+    """'conv-30_s12_e3' -> 12"""
+    return int(event_id.split("_")[1][1:])
+
+# Words that mean "this plan fell through"
+CANCEL = (r"\b(cancel|cancell?ed|called off|call(ed)? it off|fell through|couldn't make it"
+          r"|could not make it|didn't happen|never happened|gave up on)\b")
+
+# Hand decisions (B6 and fixes from review) win over the rules.
+# File columns: plan_id, plan_state, reason, evidence
+overrides = {}
+override_path = f"{OUT}/plan_state_overrides.csv"
+if os.path.exists(override_path):
+    with open(override_path, "r", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            overrides[row["plan_id"]] = row
+
+for conv_id in CONVS:
+    # Events (the corrected file; conv-26's is frozen but reading it is fine)
+    with open(f"{OUT}/{conv_id}_events_corrected.json", "r", encoding="utf-8") as f:
+        sessions = json.load(f)
+    events = {e["event_id"]: e for s in sessions.values() for e in s["events"]}
+
+    # Links: use the hand-checked file if there is one
+    links_path = f"{OUT}/{conv_id}_outcome_links_checked.csv"
+    if not os.path.exists(links_path):
+        links_path = f"{OUT}/{conv_id}_outcome_links.csv"
+    links = {}
+    with open(links_path, "r", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            if row["outcome_id"]:
+                links.setdefault(row["plan_id"], []).append(row)
+
+    # All turns in order: (session, turn ID, speaker, text)
+    turns = []
+    for key, value in all_convs[conv_id].items():
+        if key.startswith("session_") and not key.endswith("date_time"):
+            for t in value:
+                turns.append((int(key.split("_")[1]), t["dia_id"], t["speaker"], t["text"]))
+
+    rows = []
+    counts = {"fulfilled": 0, "open": 0, "cancelled": 0}
+
+    for e in events.values():
+        if e["status"] != "planned":
+            continue
+        pid = e["event_id"]
+        evidence = list(e["evidence"])
+
+        # Rule 1: outcomes we trust = marked y, or unchecked but sharing 2+ words
+        good = []
+        for link in links.get(pid, []):
+            label = link["correct"].strip().lower()
+            if label == "y" or (label == "" and len(link["shared_words"].split(";")) >= 2):
+                good.append(link["outcome_id"])
+
+        if good:
+            outcome_events = [events[o] for o in good if o in events]
+            for o in outcome_events:
+                evidence += o["evidence"]
+            if any(o["status"] == "cancelled" for o in outcome_events):
+                state, reason = "cancelled", f"Linked outcome {good[0]} says it was cancelled."
+            else:
+                state, reason = "fulfilled", f"Linked outcome {good[0]} ({events[good[0]]['name']}) shows it happened."
+        else:
+            # Rule 2: a later turn by the same person mentions it with a cancel word
+            keywords = get_keywords(e["name"])
+            hit = None
+            for s, tid, speaker, text in turns:
+                if s <= session_of(pid) or speaker not in e["people"]:
+                    continue
+                for sentence in re.split(r"(?<=[.!?])\s+", text.lower()):
+                    hits = sum(1 for k in keywords if k in sentence)
+                    if re.search(CANCEL, sentence) and hits >= min(2, len(keywords)):
+                        hit = tid
+                        break
+                if hit:
+                    break
+            if hit:
+                state, reason = "cancelled", f"Later turn {hit} says it was called off."
+                evidence.append(hit)
+            else:
+                # Rule 3: nothing found
+                state, reason = "open", "No outcome found later in the conversation."
+
+        # Hand decision wins
+        if pid in overrides:
+            o = overrides[pid]
+            state, reason = o["plan_state"], o["reason"]
+            if o.get("evidence"):
+                evidence = o["evidence"].split(";")
+
+        counts[state] += 1
+        rows.append({
+            "plan_id": pid,
+            "plan_name": e["name"],
+            "plan_state": state,
+            "outcome_ids": ";".join(good),
+            "evidence": ";".join(dict.fromkeys(evidence)),  # remove repeats, keep order
+            "reason": reason,
+        })
+
+    out_path = f"{OUT}/{conv_id}_plan_states.csv"
+    with open(out_path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=["plan_id", "plan_name", "plan_state",
+                                               "outcome_ids", "evidence", "reason"])
+        writer.writeheader()
+        writer.writerows(rows)
+
+    print(f"{conv_id}: {len(rows)} plans -> {counts['fulfilled']} fulfilled, "
+          f"{counts['open']} open, {counts['cancelled']} cancelled")

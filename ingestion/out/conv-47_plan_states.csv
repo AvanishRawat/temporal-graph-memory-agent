@@ -1,0 +1,33 @@
+plan_id,plan_name,plan_state,outcome_ids,evidence,reason
+conv-47_s1_e1,programming class,open,,D1:5,No outcome found later in the conversation.
+conv-47_s1_e5,dog walking and pet care app,open,conv-47_s6_e4,D1:14,Walking his dogs is not building the dog walking app; no sign the app was made.
+conv-47_s1_e7,own game project,open,,D1:21,No outcome found later in the conversation.
+conv-47_s1_e9,VR gaming,open,,D1:36;D1:37,No outcome found later in the conversation.
+conv-47_s4_e5,trying RPGs and MOBAs,open,,D4:20,No outcome found later in the conversation.
+conv-47_s5_e3,sending game link,open,,D5:10,No outcome found later in the conversation.
+conv-47_s5_e4,trying new RPG,open,,D5:9,No outcome found later in the conversation.
+conv-47_s6_e10,traveling with James,open,,D6:16;D6:18;D6:19,No outcome found later in the conversation.
+conv-47_s8_e1,freelance programming project for a local small business,open,,D8:4,No outcome found later in the conversation.
+conv-47_s8_e3,playing AC Valhalla,open,,D8:20,No outcome found later in the conversation.
+conv-47_s8_e6,playing a game to figure out who the impostors are,open,,D8:36,No outcome found later in the conversation.
+conv-47_s9_e5,travel,open,,D9:16,No outcome found later in the conversation.
+conv-47_s11_e2,searching for non-profit organizations,open,,D11:12;D11:13;D11:15,No outcome found later in the conversation.
+conv-47_s11_e3,making a positive impact,open,,D11:15,No outcome found later in the conversation.
+conv-47_s15_e2,John's thoughts on future,open,,D15:5;D15:6;D15:7;D15:8,No outcome found later in the conversation.
+conv-47_s15_e3,volunteering with nonprofit,open,,D15:12;D15:13;D15:14;D15:15;D15:16;D15:17;D15:18;D15:19,No outcome found later in the conversation.
+conv-47_s16_e4,Toronto visit,open,,D16:9,No outcome found later in the conversation.
+conv-47_s16_e5,Vancouver visit,open,,D16:11,No outcome found later in the conversation.
+conv-47_s16_e6,return to home,open,,D16:13,No outcome found later in the conversation.
+conv-47_s18_e2,becoming a gaming tournament organizer,open,,D18:7;D18:9,No outcome found later in the conversation.
+conv-47_s19_e4,asking Samantha out on a date,open,,D19:14;D19:16,No outcome found later in the conversation.
+conv-47_s20_e3,hosting eSports competitions,open,,D20:5,No outcome found later in the conversation.
+conv-47_s20_e5,gaming night with siblings,open,,D20:17,No outcome found later in the conversation.
+conv-47_s21_e2,creating a strategy game,open,,D21:9,No outcome found later in the conversation.
+conv-47_s21_e3,meeting at McGee's Pub,open,,D21:18,No outcome found later in the conversation.
+conv-47_s22_e3,sibling creating programs,open,,D22:12;D22:13,No outcome found later in the conversation.
+conv-47_s23_e3,baseball game with Samantha,open,,D23:5,No outcome found later in the conversation.
+conv-47_s23_e6,cooking class,open,,D23:13,No outcome found later in the conversation.
+conv-47_s26_e1,programming mentor for game developers,open,,D26:3;D26:5,No outcome found later in the conversation.
+conv-47_s27_e3,future game development plans,open,,D27:8,No outcome found later in the conversation.
+conv-47_s29_e2,move in together,open,,D29:8,No outcome found later in the conversation.
+conv-47_s31_e3,released a demo of the game,open,,D31:6,No outcome found later in the conversation.

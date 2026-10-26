@@ -1,0 +1,25 @@
+plan_id,plan_name,plan_state,outcome_ids,evidence,reason
+conv-48_s1_e6,teaching yoga,fulfilled,conv-48_s4_e2,D1:13;D4:12,Linked outcome conv-48_s4_e2 (yoga class) shows it happened.
+conv-48_s1_e7,passionate about sharing peace and joy through yoga,open,,D1:15,No outcome found later in the conversation.
+conv-48_s2_e9,playing 'Walking Dead',open,,D2:30,No outcome found later in the conversation.
+conv-48_s3_e3,planning to play the console with partner,fulfilled,conv-48_s12_e4,D3:11;D12:6,Linked outcome conv-48_s12_e4 (playing video games with partner) shows it happened.
+conv-48_s8_e4,planners or schedulers for time management,open,,D8:19;D8:20,No outcome found later in the conversation.
+conv-48_s8_e5,mug gift,open,,D8:21;D8:22,No outcome found later in the conversation.
+conv-48_s13_e5,mindful breathing practice,open,,D13:24,No outcome found later in the conversation.
+conv-48_s14_e1,yoga retreat,fulfilled,,D14:1;D21:1,D21:1 says she went to the yoga retreat last week.
+conv-48_s17_e4,prototyping new aerial surveillance system,open,,D17:10;D17:12,No outcome found later in the conversation.
+conv-48_s19_e3,yoga with partner,open,,D19:10;D19:11,No outcome found later in the conversation.
+conv-48_s20_e5,taking time to appreciate simple moments,open,,D20:9;D20:10,No outcome found later in the conversation.
+conv-48_s21_e3,planning for more internships,open,,D21:8,No outcome found later in the conversation.
+conv-48_s22_e1,talk about loved ones' influence,open,,D22:1;D22:3;D22:4;D22:5;D22:6;D22:7;D22:8;D22:9;D22:10;D22:11;D22:12;D22:13;D22:14;D22:16;D22:18;D22:20;D22:23;D22:25;D22:27;D22:29,No outcome found later in the conversation.
+conv-48_s22_e2,meditation retreat,fulfilled,conv-48_s27_e1,D22:16;D27:1;D27:3;D27:5,Linked outcome conv-48_s27_e1 (meditation retreat in Phuket) shows it happened.
+conv-48_s24_e6,finals,open,,D24:14,No outcome found later in the conversation.
+conv-48_s24_e7,relaxation trip,open,,D24:14,No outcome found later in the conversation.
+conv-48_s25_e1,meditation course at a retreat near a lake,open,,D25:1,No outcome found later in the conversation.
+conv-48_s26_e2,camping trip,open,,D26:4,No outcome found later in the conversation.
+conv-48_s26_e3,coffee date,open,,D26:9;D26:10,No outcome found later in the conversation.
+conv-48_s26_e4,coffee date,open,,D26:12,No outcome found later in the conversation.
+conv-48_s26_e5,coffee date,open,,D26:18,No outcome found later in the conversation.
+conv-48_s26_e6,book sorting,open,,D26:18,No outcome found later in the conversation.
+conv-48_s29_e7,surfing,open,,D29:34,No outcome found later in the conversation.
+conv-48_s30_e4,nature trip next month,open,,D30:10,No outcome found later in the conversation.

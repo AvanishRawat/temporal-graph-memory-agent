@@ -1,0 +1,18 @@
+plan_id,plan_name,plan_state,outcome_ids,evidence,reason
+conv-26_s1_e2,edu continuation,open,,D1:9,No outcome found later in the conversation.
+conv-26_s1_e3,career exploration,open,,D1:9,No outcome found later in the conversation.
+conv-26_s1_e5,swimming with the kids,open,,D1:18,No outcome found later in the conversation.
+conv-26_s2_e2,camping trip,fulfilled,conv-26_s4_e3,D2:7;D4:6;D4:8,Linked outcome conv-26_s4_e3 (camping trip with family) shows it happened.
+conv-26_s2_e3,adoption of children,fulfilled,conv-26_s8_e3;conv-26_s13_e1;conv-26_s13_e2;conv-26_s17_e1;conv-26_s19_e1,D2:8;D2:10;D2:12;D2:14;D8:9;D13:1;D17:1;D19:1,Linked outcome conv-26_s8_e3 (council meeting for adoption) shows it happened.
+conv-26_s5_e2,pottery class,fulfilled,conv-26_s8_e1;conv-26_s12_e2,D5:4;D8:2;D12:4;D12:16;D12:18,Linked outcome conv-26_s8_e1 (pottery workshop) shows it happened.
+conv-26_s5_e4,transgender conference,fulfilled,conv-26_s7_e1,D5:13;D7:1,Linked outcome conv-26_s7_e1 (LGBTQ conference) shows it happened.
+conv-26_s6_e1,counseling or mental health work,open,,D6:3,No outcome found later in the conversation.
+conv-26_s6_e3,reading to kids,open,,D6:7,No outcome found later in the conversation.
+conv-26_s7_e2,counseling and mental health jobs,open,,D7:5;D7:7,No outcome found later in the conversation.
+conv-26_s9_e4,LGBTQ art show,open,,D9:12;D14:33,Art show planned for August but in D14:33 she is still planning it for September; never said to happen.
+conv-26_s10_e4,family camping trip,fulfilled,,D10:12;D16:2,Yearly family camping trip - D16:2 says they went camping with the kids a few weeks before Sept 13.
+conv-26_s12_e4,family outing,open,,D12:16;D12:18,No outcome found later in the conversation.
+conv-26_s12_e5,catch up and explore nature,open,,D12:17,No outcome found later in the conversation.
+conv-26_s13_e3,adopting a child,open,,D13:1,No outcome found later in the conversation.
+conv-26_s14_e8,LGBTQ art show,open,,D14:33,Art show planned for September; never mentioned again so it is not known if it happened.
+conv-26_s15_e2,talent show for the kids,open,,D15:11,No outcome found later in the conversation.

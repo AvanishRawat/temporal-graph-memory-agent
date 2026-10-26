@@ -1,0 +1,33 @@
+plan_id,plan_name,plan_state,outcome_ids,evidence,reason
+conv-50_s1_e3,trip to Japan,open,,D1:9;D1:15,No outcome found later in the conversation.
+conv-50_s1_e4,stay in Japan,fulfilled,conv-50_s20_e3,D1:15;D20:4,Linked outcome conv-50_s20_e3 (trip to Japan) shows it happened.
+conv-50_s1_e5,trip to Boston,fulfilled,conv-50_s29_e1,D1:15;D29:1,Linked outcome conv-50_s29_e1 (performance in Boston) shows it happened.
+conv-50_s3_e2,upcoming trip to Boston,open,,D3:9,No outcome found later in the conversation.
+conv-50_s3_e3,Frank Ocean tour,fulfilled,conv-50_s7_e1;conv-50_s9_e3;conv-50_s15_e2;conv-50_s25_e1,D3:9;D7:1;D9:15;D15:4;D15:12;D25:1;D25:2;D25:3;D25:4;D25:5;D25:6;D25:7;D25:8;D25:9;D25:10;D25:11;D25:12;D25:13;D25:14;D25:15;D25:16;D25:17;D25:18;D25:19;D25:20;D25:21;D25:22;D25:23;D25:24;D25:25;D25:26;D25:27;D25:28;D25:29;D25:30;D25:31,Linked outcome conv-50_s7_e1 (touring with Frank Ocean) shows it happened.
+conv-50_s3_e5,visit to Boston with Calvin,open,,D3:15;D3:16;D3:17,No outcome found later in the conversation.
+conv-50_s3_e6,exploring Boston with Dave,open,,D3:15;D3:16;D3:17,No outcome found later in the conversation.
+conv-50_s5_e3,building a custom car,open,,D5:5,No outcome found later in the conversation.
+conv-50_s6_e2,insurance claim for repairs,fulfilled,conv-50_s9_e2,D6:5;D6:3;D9:5;D9:9,Linked outcome conv-50_s9_e2 (insurance and repairs) shows it happened.
+conv-50_s6_e4,upcoming performance in Tokyo,open,,D6:11,No outcome found later in the conversation.
+conv-50_s7_e4,tour with Frank Ocean in Boston,open,,D7:15,No outcome found later in the conversation.
+conv-50_s8_e2,walk in Boston parks,open,,D8:5,No outcome found later in the conversation.
+conv-50_s8_e3,mountain trip,open,,D8:10,No outcome found later in the conversation.
+conv-50_s9_e5,skiing,open,,D9:16,No outcome found later in the conversation.
+conv-50_s10_e6,sharing music clips,open,,D10:14,No outcome found later in the conversation.
+conv-50_s10_e7,Japan visit,open,,D10:11,No outcome found later in the conversation.
+conv-50_s15_e5,tour in Boston,open,,D15:10,No outcome found later in the conversation.
+conv-50_s17_e3,meeting in Boston,open,,D17:7;D17:10,No outcome found later in the conversation.
+conv-50_s18_e2,tour,open,,D18:7;D18:9,No outcome found later in the conversation.
+conv-50_s20_e5,jam session with Dave,open,,D20:9;D20:10;D20:11;D20:12;D20:13;D20:14;D20:15;D20:16;D20:17,No outcome found later in the conversation.
+conv-50_s21_e3,collaboration on new music,open,,D21:1,No outcome found later in the conversation.
+conv-50_s22_e3,support from Calvin,open,,D22:12;D22:13;D22:14,No outcome found later in the conversation.
+conv-50_s24_e3,visit to Tokyo,open,,D24:17,No outcome found later in the conversation.
+conv-50_s24_e5,trying ramen in Tokyo,open,,D24:21,No outcome found later in the conversation.
+conv-50_s27_e2,photography,open,,D27:6;D27:8,No outcome found later in the conversation.
+conv-50_s27_e6,catch-up meeting,open,,D27:11;D27:12,No outcome found later in the conversation.
+conv-50_s28_e3,restoring a car,open,,D28:20;D28:21;D28:22,No outcome found later in the conversation.
+conv-50_s28_e4,rock band logo creation,open,,D28:23;D28:24,No outcome found later in the conversation.
+conv-50_s28_e6,writing lyrics and notes,open,,D28:34;D28:35,No outcome found later in the conversation.
+conv-50_s29_e3,supporting young musicians,open,,D29:9;D29:11,No outcome found later in the conversation.
+conv-50_s30_e2,perform at an upcoming show in Boston,open,,D30:20,No outcome found later in the conversation.
+conv-50_s30_e6,photo of bench under tree with pink flowers,open,,D30:17,No outcome found later in the conversation.
