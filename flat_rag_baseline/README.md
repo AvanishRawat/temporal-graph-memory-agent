@@ -65,8 +65,17 @@ python generate_answers.py --system flat_tfidf --conversations conv-26          
 python answer_scoring.py results/predictions_flat_tfidf_conv-26.jsonl
 ```
 
-LLM settings in `.env`: `LLM_API_KEY` (or `OPENAI_API_KEY`), `LLM_MODEL`
-(default `gpt-4o-mini`, one of GAM's models), and `LLM_BASE_URL` for other
+LLM settings in `.env`. The team uses a local Ollama model, the same settings
+the ingestion scripts read:
+
+```
+LLM_PROVIDER=ollama
+OLLAMA_MODEL=qwen2.5-7b-16k        # built once: ollama create qwen2.5-7b-16k -f ../Modelfile
+OLLAMA_BASE_URL=http://127.0.0.1:11434/v1
+```
+
+Without `LLM_PROVIDER=ollama` it uses `LLM_API_KEY` (or `OPENAI_API_KEY`),
+`LLM_MODEL` (default `gpt-4o-mini`) and `LLM_BASE_URL` for other
 OpenAI-compatible providers. Generation resumes if interrupted.
 
 - F1 reproduces LoCoMo's `task_eval/evaluation.py` exactly (checked on 6,000
@@ -119,7 +128,8 @@ prediction = resolve_choice(llm(prompt), options)       # maps a bare "(a)"/"(b)
 
 - `context_text`: whatever the system retrieved, as plain text with dates
   (the flat system uses `DATE: ...` / `CONVERSATION:` blocks of turns).
-- Model: `gpt-4o-mini`, `temperature=0`, `max_tokens=60`.
+- Model: the team's Ollama `qwen2.5-7b-16k` (qwen2.5:7b with a 16k context,
+  see `../Modelfile`), `temperature=0`, `max_tokens=60`.
 - Temporal questions get LoCoMo's date hint; adversarial questions are a
   two-option choice that includes "Not mentioned in the conversation".
 

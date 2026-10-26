@@ -9,7 +9,11 @@ official QA prompts (snap-research/locomo, task_eval/gpt_utils.py):
   - adversarial questions are multiple choice between the distractor answer
     and "Not mentioned in the conversation"
 
-LLM settings come from .env (any OpenAI-compatible provider):
+LLM settings come from .env. The team's local model (same settings as ingestion/):
+    LLM_PROVIDER=ollama
+    OLLAMA_MODEL      e.g. qwen2.5-7b-16k (built from the repo's Modelfile)
+    OLLAMA_BASE_URL   default http://localhost:11434/v1
+Or any OpenAI-compatible provider:
     LLM_API_KEY   (falls back to OPENAI_API_KEY)
     LLM_MODEL     default gpt-4o-mini, one of the models GAM reports
     LLM_BASE_URL  optional, for non-OpenAI providers
@@ -86,11 +90,16 @@ def make_llm():
         pass
     from openai import OpenAI
 
-    key = os.getenv("LLM_API_KEY") or os.getenv("OPENAI_API_KEY")
-    if not key or key == "placeholder":
-        raise SystemExit("No LLM key: set LLM_API_KEY or OPENAI_API_KEY in .env (or use --dry-run).")
-    client = OpenAI(api_key=key, base_url=os.getenv("LLM_BASE_URL") or None)
-    model = os.getenv("LLM_MODEL", "gpt-4o-mini")
+    if os.getenv("LLM_PROVIDER", "openai").lower() == "ollama":  # the team's local model, as in ingestion/
+        client = OpenAI(api_key="ollama", base_url=os.getenv("OLLAMA_BASE_URL", "http://localhost:11434/v1"))
+        model = os.getenv("OLLAMA_MODEL", "qwen2.5:7b")
+    else:
+        key = os.getenv("LLM_API_KEY") or os.getenv("OPENAI_API_KEY")
+        if not key or key == "placeholder":
+            raise SystemExit("No LLM key: set LLM_API_KEY or OPENAI_API_KEY in .env, "
+                             "or LLM_PROVIDER=ollama (or use --dry-run).")
+        client = OpenAI(api_key=key, base_url=os.getenv("LLM_BASE_URL") or None)
+        model = os.getenv("LLM_MODEL", "gpt-4o-mini")
 
     def ask(prompt: str) -> str:
         for attempt in range(5):
@@ -126,7 +135,17 @@ if __name__ == "__main__":
     out = Path(f"results/{'prompts' if a.dry_run else 'predictions'}_{tag}.jsonl")
     done = set()
     if out.exists() and not a.dry_run:  # resume after an interruption
-        done = {(r["conversation_id"], r["qa_index"]) for r in map(json.loads, out.read_text().splitlines())}
+        lines = out.read_text().splitlines()
+        rows = []
+        for i, line in enumerate(lines):
+            try:
+                rows.append(json.loads(line))
+            except json.JSONDecodeError:
+                if i < len(lines) - 1:
+                    raise
+                print("dropping a half-written last line (interrupted run)")  # power loss mid-write
+        out.write_text("".join(json.dumps(r) + "\n" for r in rows))
+        done = {(r["conversation_id"], r["qa_index"]) for r in rows}
     ask, model = (None, None) if a.dry_run else make_llm()
 
     mode = "w" if a.dry_run else "a"
