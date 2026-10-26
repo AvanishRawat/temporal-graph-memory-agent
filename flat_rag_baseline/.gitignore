@@ -1,3 +1,4 @@
 .env
 __pycache__/
 results/flat_store_*/
+results/prompts_*.jsonl

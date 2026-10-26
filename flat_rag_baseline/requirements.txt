@@ -4,4 +4,6 @@ scipy
 scikit-learn
 matplotlib
 python-dotenv
-openai  # only needed for --embedder openai
+nltk
+openai  # for --embedder openai and generate_answers.py
+pytest
