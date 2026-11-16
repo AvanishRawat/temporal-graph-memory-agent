@@ -1,0 +1,71 @@
+﻿score  label | plan | outcome
+0.851      y | insurance claim for repairs | insurance and repairs
+0.793      n | boot camps with family | camps with family
+0.767      y | asking Samantha out on a date | asked Samantha to be girlfriend
+0.745      y | expanding clothing store | opening online clothes store
+0.742      y | clothing store opening | starting online clothing store
+0.710      y | photography | nature photography
+0.705      y | clothing store expansion | starting online clothing store
+0.697      n | meditation retreat | meditation spot
+0.673      y | starting a dance studio | turning dance passion into a business
+0.660      n | hiking on Fox Hollow trail | trail hike
+0.633      n | dog walking and pet care app | walking with dogs in neighborhood
+0.631      n | sharing dairy-free dessert recipe | teaching vegan ice cream recipes
+0.629      n | teaching yoga | Deborah's favorite yoga routine
+0.626      n | ice cream tasting | coconut milk ice cream recipe
+0.624      n | meeting at McGee's Pub | Samantha and James at McGee's bar
+0.615      n | mindful breathing practice | meditation practice
+0.614      y | passionate about sharing peace and joy through yoga | yoga class
+0.578      n | dog walking and pet care app | spending time with pets
+0.576      y | starting a dance studio | balancing dance and business
+0.567      y | starting a business | promoting business
+0.562      n | teaching yoga | tree pose yoga pose
+0.558      n | project to support military veterans | marching event for veterans' rights
+0.554      y | European vacation | road trip on European coastline
+0.545      y | Frank Ocean tour | touring with a well-known artist
+0.539      n | building a custom car | restored and modified car
+0.537      y | submit screenplay to film festivals | screenplay rejection
+0.516      n | own game project | reading a magazine on game development
+0.503      n | building a custom car | restoring a car
+0.490      n | building a custom car | working on cars with dad
+0.490      n | passionate about sharing peace and joy through yoga | yoga and reflection at park
+0.485      y | support each other | support from Gina
+0.478      y | Nike endorsement deal | endorsement with a popular beverage company
+0.476      n | sharing music clips | collaborations in music
+0.475      y | starting a dance studio | fair to show off studio
+0.473      n | hang out with people outside of circle at tournament | video game tournament win
+0.462      n | writing advice | writing project
+0.459      n | hiking on Fox Hollow trail | hiking with dogs
+0.452      y | starting a business | getting mentored by a business dude
+0.445      n | hang out with people outside of circle at tournament | regional video game tournament win
+0.445      n | passionate about sharing peace and joy through yoga | bought candle for yoga practice
+0.435      n | learning to play the piano | learning German
+0.420      n | own game project | making a game avatar and joining a new platform
+0.412      y | clothing store opening | working on an online store
+0.409      n | donating profits to an animal shelter | appointment with animal behaviorist
+0.403      n | building a custom car | engine repair for friend's car
+0.389      n | building a custom car | blog on car mods
+0.370      n | building a custom car | engine repair for neighbor's car
+0.366      y | passionate about sharing peace and joy through yoga | bought new props for yoga class
+0.366      n | making ice cream with recipe | making chocolate raspberry tart
+0.364      n | hiking on Fox Hollow trail | hiking with German Shepherd Toby
+0.351      n | dog walking and pet care app | training dogs to do tricks
+0.349      n | own game project | playing a game with Daisy
+0.343      n | hang out with people outside of circle at tournament | Nate's fourth video game tournament win
+0.321      n | clothing store opening | online store collaboration with local artist
+0.302      n | writing advice | DIY bookmark for writing club
+0.291      n | hang out with people outside of circle at tournament | Nate's Valorant tournament win
+0.288      n | baking and cooking together | cooking homemade coconut ice cream
+0.246      n | planning to play the console with partner | yoga with partner
+0.204      n | sending game link | working on a game project with siblings
+0.078      n | fight for more money and resources for schools | first call-out with fire-fighting brigade
+
+Before (all links kept): 19/60 correct = 32%
+cutoff  kept  correct  precision  correct_lost
+0.3      55       19        35%             0
+0.4      45       18        40%             1
+0.5      28       13        46%             6
+0.6      17        8        47%            11
+0.7       7        6        86%            13
+
+2-word rule: kept 6, correct 3, precision 50%, correct_lost 16

@@ -1,0 +1,31 @@
+plan_id,plan_name,outcome_id,outcome_name,shared_words,correct,reason
+conv-30_s3_e10,clothing store opening,conv-30_s5_e2,opening of new fashion piece in store,open;store,n,"new fashion piece, not the store opening"
+conv-47_s1_e7,own game project,conv-47_s24_e6,streaming games,game,n,"streaming games, not building his own game"
+conv-30_s3_e5,designing store space,conv-30_s14_e2,working on an online store,store,n,"online store, not designing the physical space"
+conv-30_s1_e1,starting a dance studio,conv-30_s9_e2,dance classes with Gina,dance,n,"childhood dance classes, not starting the studio"
+conv-49_s22_e3,marriage announcement,conv-49_s23_e1,announced marriage to extended family,marriage,y,same marriage announcement plan
+conv-43_s2_e3,collaborating with sports brands,conv-43_s6_e3,sports game,sport,n,"attending a game, not a brand collaboration"
+conv-44_s9_e5,visiting a doggy daycare near Andrew's place,conv-44_s10_e2,doggy playdate,doggy,n,"doggy playdate, not visiting the daycare"
+conv-48_s26_e6,book sorting,conv-48_s29_e6,reading a self-discovery book,book,n,"reading a book, not sorting books"
+conv-41_s15_e1,project to support military veterans,conv-41_s27_e4,military memorial visit,military,n,"memorial visit, not the veterans project"
+conv-44_s2_e3,finding dog-friendly apartment,conv-44_s11_e3,hike with Audrey and her dogs,dog,n,"planning a hike, not finding the apartment"
+conv-50_s5_e3,building a custom car,conv-50_s19_e3,car restoration,car,n,"restoring a car, not building a custom one"
+conv-43_s15_e2,writing a fantasy novel,conv-43_s16_e1,writing issue resolved,writ,y,progress on the same novel
+conv-48_s1_e7,passionate about sharing peace and joy through yoga,conv-48_s22_e3,yoga session,yoga,n,"her own yoga session, not sharing yoga"
+conv-41_s15_e1,project to support military veterans,conv-41_s27_e1,virtual support group advocacy,support,n,"different veterans activity, not the petition project"
+conv-42_s8_e6,making ice cream with recipe,conv-42_s22_e1,talking about dairy-free recipe,recipe,n,"a newer recipe, not the ice cream"
+conv-42_s18_e2,sharing dairy-free dessert recipe,conv-42_s20_e6,tips for dairy-free baking,dairy;free,n,"baking tips, not sharing the recipe"
+conv-48_s8_e5,mug gift,conv-48_s19_e2,video game gift,gift,n,different gift by a different person
+conv-30_s3_e5,designing store space,conv-30_s10_e2,starting online clothing store,store,n,"online store, not designing the physical space"
+conv-49_s3_e3,diet change - candy to dark chocolate,conv-49_s8_e1,diet and living healthier,diet,y,same diet-change goal
+conv-50_s1_e5,trip to Boston,conv-50_s21_e1,meeting with artists in Boston,boston,y,
+conv-43_s8_e4,learning to play the piano,conv-43_s21_e3,learning to play the violin,learn;play,n,"violin, not piano"
+conv-42_s19_e5,Nate took time off with his pets,conv-42_s27_e6,Nate's pet day at the park,pet,n,"a later park day, not that weekend off"
+conv-30_s3_e5,designing store space,conv-30_s5_e2,opening of new fashion piece in store,store,n,"new fashion piece, not designing the space"
+conv-42_s8_e6,making ice cream with recipe,conv-42_s20_e3,making dairy-free chocolate coconut cupcakes with raspberry frosting,mak,n,"cupcakes, not the ice cream"
+conv-49_s9_e4,visit to a lake nearby the Rocky Mountains,conv-49_s22_e2,long drive to the mountains,mountain,n,"Evan's mountain drive, not Sam's lake visit"
+conv-47_s1_e1,programming class,conv-47_s20_e1,joining a programming group online,programm,n,"online group, not the class he signed up for"
+conv-48_s1_e6,teaching yoga,conv-48_s2_e4,yoga at old home,yoga,n,"visiting her old home, not teaching"
+conv-42_s6_e3,writing advice,conv-42_s17_e4,Joanna's book writing,writ,n,"Joanna's book, not Nate's writing"
+conv-41_s7_e5,beginner's yoga class,conv-41_s25_e3,yoga classes at the studio,yoga,y,he now goes to a yoga studio regularly
+conv-43_s3_e7,Seattle game next month,conv-43_s6_e3,sports game,game,n,"general comment on stadium games, not the Seattle game"

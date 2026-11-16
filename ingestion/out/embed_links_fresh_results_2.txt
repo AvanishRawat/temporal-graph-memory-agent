@@ -1,0 +1,41 @@
+﻿score  label | plan | outcome
+0.775      n | clothing store opening | opening of new fashion piece in store
+0.769      y | beginner's yoga class | yoga classes at the studio
+0.721      n | Nate took time off with his pets | Nate's pet day at the park
+0.697      n | teaching yoga | yoga at old home
+0.685      n | sharing dairy-free dessert recipe | tips for dairy-free baking
+0.658      n | passionate about sharing peace and joy through yoga | yoga session
+0.647      y | marriage announcement | announced marriage to extended family
+0.646      n | learning to play the piano | learning to play the violin
+0.588      n | project to support military veterans | military memorial visit
+0.568      n | making ice cream with recipe | making dairy-free chocolate coconut cupcakes with raspberry frosting
+0.563      y | trip to Boston | meeting with artists in Boston
+0.562      n | visit to a lake nearby the Rocky Mountains | long drive to the mountains
+0.542      n | starting a dance studio | dance classes with Gina
+0.510      n | making ice cream with recipe | talking about dairy-free recipe
+0.506      n | Seattle game next month | sports game
+0.504      n | mug gift | video game gift
+0.486      n | building a custom car | car restoration
+0.476      n | visiting a doggy daycare near Andrew's place | doggy playdate
+0.436      n | designing store space | working on an online store
+0.421      n | finding dog-friendly apartment | hike with Audrey and her dogs
+0.418      n | designing store space | starting online clothing store
+0.413      n | project to support military veterans | virtual support group advocacy
+0.393      n | designing store space | opening of new fashion piece in store
+0.392      n | collaborating with sports brands | sports game
+0.376      n | writing advice | Joanna's book writing
+0.345      n | programming class | joining a programming group online
+0.295      n | own game project | streaming games
+0.286      n | book sorting | reading a self-discovery book
+0.276      y | writing a fantasy novel | writing issue resolved
+0.266      y | diet change - candy to dark chocolate | diet and living healthier
+
+Before (all links kept): 5/30 correct = 17%
+cutoff  kept  correct  precision  correct_lost
+0.3      26        3        12%             2
+0.4      22        3        14%             2
+0.5      16        3        19%             2
+0.6       8        2        25%             3
+0.7       3        1        33%             4
+
+2-word rule: kept 3, correct 0, precision 0%, correct_lost 5

@@ -1,0 +1,31 @@
+plan_id,plan_name,outcome_id,outcome_name,shared_words,correct,reason
+conv-30_s3_e8,clothing store opening,conv-30_s6_e3,opening online clothes store,open;store,y,
+conv-42_s8_e8,ice cream tasting,conv-42_s16_e4,vegan ice cream recipe sharing,cream;ice,n,"new recipe plan, not the session 8 one happening"
+conv-47_s1_e5,dog walking and pet care app,conv-47_s15_e1,introducing pets,pet,n,"introducing pets, not the app"
+conv-47_s1_e7,own game project,conv-47_s3_e7,exploring RPGs and strategy games,game,n,"playing other games, not building his own"
+conv-48_s1_e7,passionate about sharing peace and joy through yoga,conv-48_s9_e1,yoga class,yoga,y,
+conv-30_s3_e6,opening clothing store,conv-30_s10_e2,starting online clothing store,cloth;store,y,
+conv-42_s2_e2,submit screenplay to film festivals,conv-42_s16_e1,screenplay submission to film contest,film;screenplay,y,
+conv-48_s1_e6,teaching yoga,conv-48_s14_e4,Dancer Pose (Natarajasana) yoga pose,yoga,n,"trying a pose, not teaching"
+conv-48_s1_e6,teaching yoga,conv-48_s21_e1,yoga retreat,yoga,n,"attending a retreat, not teaching"
+conv-47_s5_e3,sending game link,conv-47_s25_e5,reading a book on game design,game,n,"game design book, not sending the link"
+conv-44_s1_e3,hiking on Fox Hollow trail,conv-44_s23_e7,hiking with Audrey's dogs,hik,n,"general hiking memory, not Fox Hollow trail"
+conv-50_s3_e3,Frank Ocean tour,conv-50_s15_e2,collaboration with Frank Ocean,frank;ocean,n,"recording a song with Frank Ocean, not the tour"
+conv-47_s22_e3,sibling creating programs,conv-47_s25_e4,creating a 2D adventure game with puzzles and exploration,creat,n,"John's own game, not the siblings' programs"
+conv-47_s5_e3,sending game link,conv-47_s24_e1,trying Dungeons of the Dragon board game,game,n,"board game, not sending the link"
+conv-49_s3_e2,diet change - soda to flavored seltzer water,conv-49_s9_e1,new diet and exercise routine,diet,y,same diet-change goal; seltzer not mentioned
+conv-50_s3_e3,Frank Ocean tour,conv-50_s9_e3,tour with Frank Ocean,frank;ocean;tour,y,
+conv-50_s1_e5,trip to Boston,conv-50_s26_e1,visit to Boston with a high school friend,boston,y,
+conv-47_s1_e5,dog walking and pet care app,conv-47_s7_e1,hike with dogs,dog,n,"hiking with dogs, not the app"
+conv-49_s9_e4,visit to a lake nearby the Rocky Mountains,conv-49_s25_e4,pic of sunset on lake,lake,n,"Evan's past kayaking, not Sam's lake visit"
+conv-50_s1_e5,trip to Boston,conv-50_s30_e1,gala in Boston,boston,y,
+conv-48_s1_e6,teaching yoga,conv-48_s11_e2,bought new props for yoga class,yoga,y,
+conv-44_s2_e3,finding dog-friendly apartment,conv-44_s7_e3,search for pet-friendly place,friendly,y,still searching; progress on same plan
+conv-42_s2_e3,hang out with people outside of circle at tournament,conv-42_s24_e5,practicing for the next video game tournament,tournament,n,"practicing for a new tournament, not hanging out"
+conv-30_s1_e1,starting a dance studio,conv-30_s5_e1,dance performance at festival,dance,n,"dance performance, not starting the studio"
+conv-48_s1_e6,teaching yoga,conv-48_s19_e1,yoga event,yoga,y,
+conv-30_s3_e5,designing store space,conv-30_s6_e3,opening online clothes store,store,n,"online store opening, not designing the physical space"
+conv-30_s3_e6,opening clothing store,conv-30_s14_e5,opening an online clothing store,cloth;open;store,y,
+conv-42_s8_e6,making ice cream with recipe,conv-42_s20_e2,recipe revision,recipe,n,unclear which recipe; not clearly the ice cream
+conv-30_s3_e6,opening clothing store,conv-30_s6_e3,opening online clothes store,open;store,y,
+conv-44_s2_e3,finding dog-friendly apartment,conv-44_s24_e2,adopting a new dog from a shelter,dog,n,"adopting a dog, not finding the apartment"

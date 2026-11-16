@@ -1,0 +1,41 @@
+﻿score  label | plan | outcome
+0.968      y | Frank Ocean tour | tour with Frank Ocean
+0.883      y | opening clothing store | opening an online clothing store
+0.875      y | opening clothing store | opening online clothes store
+0.820      y | opening clothing store | starting online clothing store
+0.813      y | clothing store opening | opening online clothes store
+0.768      n | Frank Ocean tour | collaboration with Frank Ocean
+0.752      y | submit screenplay to film festivals | screenplay submission to film contest
+0.746      y | trip to Boston | visit to Boston with a high school friend
+0.729      n | teaching yoga | yoga retreat
+0.727      y | finding dog-friendly apartment | search for pet-friendly place
+0.689      y | teaching yoga | yoga event
+0.624      n | ice cream tasting | vegan ice cream recipe sharing
+0.614      y | passionate about sharing peace and joy through yoga | yoga class
+0.565      n | teaching yoga | Dancer Pose (Natarajasana) yoga pose
+0.556      n | starting a dance studio | dance performance at festival
+0.540      n | dog walking and pet care app | hike with dogs
+0.526      n | finding dog-friendly apartment | adopting a new dog from a shelter
+0.526      n | hang out with people outside of circle at tournament | practicing for the next video game tournament
+0.522      y | trip to Boston | gala in Boston
+0.508      n | dog walking and pet care app | introducing pets
+0.505      y | teaching yoga | bought new props for yoga class
+0.454      n | designing store space | opening online clothes store
+0.453      n | visit to a lake nearby the Rocky Mountains | pic of sunset on lake
+0.431      n | hiking on Fox Hollow trail | hiking with Audrey's dogs
+0.430      n | own game project | exploring RPGs and strategy games
+0.363      n | making ice cream with recipe | recipe revision
+0.355      n | sending game link | reading a book on game design
+0.253      y | diet change - soda to flavored seltzer water | new diet and exercise routine
+0.246      n | sending game link | trying Dungeons of the Dragon board game
+0.225      n | sibling creating programs | creating a 2D adventure game with puzzles and exploration
+
+Before (all links kept): 13/30 correct = 43%
+cutoff  kept  correct  precision  correct_lost
+0.3      27       12        44%             1
+0.4      25       12        48%             1
+0.5      21       12        57%             1
+0.6      13       10        77%             3
+0.7      10        8        80%             5
+
+2-word rule: kept 8, correct 6, precision 75%, correct_lost 7

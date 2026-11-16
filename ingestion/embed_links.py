@@ -1,7 +1,8 @@
 import csv
 from sentence_transformers import SentenceTransformer, util
 
-SAMPLE = "ingestion/out/b4_link_sample.csv"
+import sys
+SAMPLE = sys.argv[1] if len(sys.argv) > 1 else "ingestion/out/b4_link_sample.csv"
 
 # 1. Read the 30 labeled links
 with open(SAMPLE, encoding="utf-8") as f:

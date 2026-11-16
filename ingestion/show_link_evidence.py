@@ -21,7 +21,7 @@ def load(conv_id):
     return events, turns
 
 # Only the rows you haven't labeled yet
-with open("ingestion/out/b4_link_sample.csv", "r", encoding="utf-8") as f:
+with open("ingestion/out/fresh_link_sample_3.csv", "r", encoding="utf-8") as f:
     rows = [r for r in csv.DictReader(f) if not r["correct"]]
 
 for r in rows:
