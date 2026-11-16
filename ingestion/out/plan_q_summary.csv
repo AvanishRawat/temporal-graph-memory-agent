@@ -1,0 +1,13 @@
+category,system,hit@5,recall@5,hit@10,recall@10
+current_stage,flat_tfidf,0.4,0.35,0.5,0.45
+happened,flat_tfidf,0.933,0.667,1.0,0.8
+only_planned,flat_tfidf,0.933,0.867,1.0,0.933
+ALL,flat_tfidf,0.8,0.662,0.875,0.762
+current_stage,graph_hybrid,0.6,0.417,0.7,0.6
+happened,graph_hybrid,1.0,0.867,1.0,0.933
+only_planned,graph_hybrid,0.933,0.867,1.0,0.967
+ALL,graph_hybrid,0.875,0.754,0.925,0.862
+current_stage,graph_noplan,0.6,0.417,0.7,0.6
+happened,graph_noplan,1.0,0.867,1.0,0.933
+only_planned,graph_noplan,0.933,0.867,1.0,0.967
+ALL,graph_noplan,0.875,0.754,0.925,0.862
