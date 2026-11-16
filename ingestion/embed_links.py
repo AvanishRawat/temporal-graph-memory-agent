@@ -1,0 +1,37 @@
+import csv
+from sentence_transformers import SentenceTransformer, util
+
+SAMPLE = "ingestion/out/b4_link_sample.csv"
+
+# 1. Read the 30 labeled links
+with open(SAMPLE, encoding="utf-8") as f:
+    rows = list(csv.DictReader(f))
+
+# 2. Score each plan/outcome pair (1.0 = same meaning, 0 = unrelated)
+model = SentenceTransformer("all-MiniLM-L6-v2")
+plans = model.encode([r["plan_name"] for r in rows])
+outcomes = model.encode([r["outcome_name"] for r in rows])
+for i, r in enumerate(rows):
+    r["score"] = util.cos_sim(plans[i], outcomes[i]).item()
+    r["is_y"] = r["correct"].strip().lower() == "y"
+
+# Print every link, highest score first
+rows.sort(key=lambda r: r["score"], reverse=True)
+print("score  label | plan | outcome")
+for r in rows:
+    print(f"{r['score']:.3f}  {r['correct']:>5} | {r['plan_name']} | {r['outcome_name']}")
+
+# 3. Precision at different cutoffs
+total_y = sum(r["is_y"] for r in rows)
+print(f"\nBefore (all links kept): {total_y}/{len(rows)} correct = {total_y/len(rows):.0%}")
+print("cutoff  kept  correct  precision  correct_lost")
+for cutoff in [0.3, 0.4, 0.5, 0.6, 0.7]:
+    kept = [r for r in rows if r["score"] >= cutoff]
+    y = sum(r["is_y"] for r in kept)
+    prec = y / len(kept) if kept else 0
+    print(f"{cutoff:.1f}    {len(kept):4}  {y:7}  {prec:9.0%}  {total_y - y:12}")
+
+# 2-word rule on the same 30, for comparison
+two = [r for r in rows if len(r["shared_words"].split(";")) >= 2]
+y2 = sum(r["is_y"] for r in two)
+print(f"\n2-word rule: kept {len(two)}, correct {y2}, precision {y2/len(two):.0%}, correct_lost {total_y - y2}")

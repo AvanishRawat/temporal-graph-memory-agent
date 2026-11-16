@@ -1,0 +1,41 @@
+﻿score  label | plan | outcome
+0.896      y | Frank Ocean tour | touring with Frank Ocean
+0.893      y | starting a dance studio | opening dance studio
+0.856      y | teaching yoga | yoga class
+0.831      y | starting a dance studio | dance studio
+0.820      y | stay in Japan | trip to Japan
+0.813      y | clothing store opening | opening online clothes store
+0.813      y | clothing store opening | opening an online clothing store
+0.780      y | meditation retreat | meditation retreat in Phuket
+0.739      n | opening clothing store | opening of new fashion piece in store
+0.713      n | building a custom car | car project
+0.712      y | planning to play the console with partner | playing video games with partner
+0.684      y | starting a dance studio | dance studio hunt
+0.636      y | trip to Boston | performance in Boston
+0.508      n | making ice cream with recipe | making dairy-free chocolate cake with raspberries
+0.506      y | starting a business | business project trouble
+0.488      n | hiking on Fox Hollow trail | hiking with friends
+0.464      n | writing advice | writing early stories
+0.459      n | hiking on Fox Hollow trail | hiking with dogs
+0.445      n | submit screenplay to film festivals | filming movie from road-trip script
+0.417      y | clothing store expansion | working on an online store
+0.411      n | building a custom car | restoring an old car with dad
+0.381      n | sending game link | reading a magazine on game development
+0.355      n | sending game link | playing a strategy board game with friends
+0.353      n | building a custom car | car show visit
+0.336      n | hang out with people outside of circle at tournament | Nate won an international tournament
+0.321      n | clothing store opening | online store collaboration with local artist
+0.177      n | fight for more money and resources for schools | joining the fire-fighting brigade
+0.152      n | fight for more money and resources for schools | training for fire-fighting brigade
+0.150      n | sending game link | creating a 2D adventure game with puzzles and exploration
+0.135      n | designing store space | interview for design internship
+
+Before (all links kept): 13/30 correct = 43%
+cutoff  kept  correct  precision  correct_lost
+0.3      26       13        50%             0
+0.4      21       13        62%             0
+0.5      15       12        80%             1
+0.6      13       11        85%             2
+0.7      11        9        82%             4
+
+2-word rule: kept 9, correct 8, precision 89%, correct_lost 5
