@@ -4,8 +4,8 @@ Plain Cypher, no Graphiti. <conv> is the --conv value (default conv-26).
 Inputs
     flat_rag_baseline/data/locomo10.json        turns and session dates
     ingestion/out/<conv>_events_corrected.json  events (falls back to <conv>_events_resolved.json if missing)
-    ingestion/out/<conv>_outcome_links.csv      OutcomeOf edges: rows with an outcome_id; if any row has the
-                                                `correct` column filled, only rows marked "y"
+    ingestion/out/<conv>_outcome_links.csv      OutcomeOf edges: rows with an outcome_id, except rows whose `correct`
+                                                label says wrong ("n"); "y" and unlabeled rows are kept (usable_links)
     ingestion/out/<conv>_plan_states.csv        optional (--plan-states to override): plan_id, plan_name, plan_state,
                                                 outcome_ids, evidence, reason; sets Event.plan_state (fulfilled | open |
                                                 cancelled) and Event.plan_state_reason. Never creates OutcomeOf edges.
@@ -141,6 +141,28 @@ def read_plan_states(path: Path, events: list[dict]) -> list[dict]:
     return kept
 
 
+RIGHT_LABELS = {"y", "yes", "correct"}
+WRONG_LABELS = {"n", "no", "wrong"}
+
+
+def usable_links(rows: list[dict]) -> list[dict]:
+    """OutcomeOf rows to use: rows with an outcome_id whose `correct` label is right (y) or empty (an unchecked
+    candidate); rows labeled wrong (n) are dropped. Labels are per row, so a partly labeled file keeps its unchecked
+    links. (Before 2026-11-19 any filled label in a file dropped every unlabeled row of that file.)"""
+    out = []
+    for r in rows:
+        if not r["outcome_id"]:
+            continue
+        label = (r.get("correct") or "").strip().lower()
+        if label in WRONG_LABELS:
+            continue
+        if label and label not in RIGHT_LABELS:
+            raise ValueError(f"OutcomeOf {r['plan_id']} -> {r['outcome_id']}: unknown correct label {r['correct']!r}; "
+                             f"use y, n or leave it empty")
+        out.append(r)
+    return out
+
+
 def build_rows(conv_id: str, plan_states_path: Path) -> dict[str, list[dict]]:
     events_path, links_path = input_paths(conv_id)
     match = [c for c in json.loads(DATA_PATH.read_text(encoding="utf-8")) if c["sample_id"] == conv_id]
@@ -168,9 +190,7 @@ def build_rows(conv_id: str, plan_states_path: Path) -> dict[str, list[dict]]:
             people |= {(ev["event_id"], p.strip()) for p in ev["people"] if p.strip()}
 
     with links_path.open(encoding="utf-8") as f:
-        links = [r for r in csv.DictReader(f) if r["outcome_id"]]
-    if any(r["correct"].strip() for r in links):
-        links = [r for r in links if r["correct"].strip().lower() == "y"]
+        links = usable_links(list(csv.DictReader(f)))
 
     return {
         "sessions": sessions,

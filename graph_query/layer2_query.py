@@ -2,8 +2,8 @@
 
 Inputs (same files and rules as ingestion/load_layer2.py)
     ingestion/out/<conv>_events_corrected.json  events (falls back to <conv>_events_resolved.json)
-    ingestion/out/<conv>_outcome_links.csv      OutcomeOf edges: rows with an outcome_id; if any row has the `correct`
-                                                column filled, only rows marked "y". Missing file -> no links.
+    ingestion/out/<conv>_outcome_links.csv      OutcomeOf edges: rows with an outcome_id, except rows labeled wrong
+                                                (load_layer2.usable_links). Missing file -> no links.
     ingestion/out/<conv>_plan_states.csv        optional; validated by load_layer2.read_plan_states
     flat_rag_baseline/data/locomo10.json        turn text and session dates (Layer 1)
 
@@ -37,7 +37,7 @@ sys.path.insert(0, str(ROOT / "ingestion"))  # ingestion scripts import each oth
 
 from date_resolver import session_day  # noqa: E402
 from event_probe import resolved_span  # noqa: E402
-from load_layer2 import read_plan_states  # noqa: E402
+from load_layer2 import read_plan_states, usable_links  # noqa: E402
 from outcome_linker import STOPWORDS, stem  # noqa: E402
 
 OUT_DIR = ROOT / "ingestion" / "out"
@@ -72,10 +72,7 @@ def read_links(path: Path) -> list[dict]:
         log.warning("no outcome links file %s; running with no OutcomeOf links", path)
         return []
     with path.open(encoding="utf-8") as f:
-        links = [r for r in csv.DictReader(f) if r["outcome_id"]]
-    if any(r["correct"].strip() for r in links):
-        links = [r for r in links if r["correct"].strip().lower() == "y"]
-    return links
+        return usable_links(list(csv.DictReader(f)))
 
 
 def date_bounds(date_from: Optional[str], date_to: Optional[str]) -> tuple[date, date]:

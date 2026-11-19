@@ -1,0 +1,7 @@
+,questions,hit@5,recall@5,hit@10,recall@10
+single-hop,70,0.543,0.543,0.629,0.621
+multi-hop,32,0.531,0.32,0.625,0.385
+temporal,37,0.838,0.838,0.865,0.865
+open-domain,11,0.545,0.409,0.545,0.409
+adversarial,47,0.617,0.617,0.723,0.713
+ALL (excl. adversarial),150,0.613,0.558,0.68,0.616

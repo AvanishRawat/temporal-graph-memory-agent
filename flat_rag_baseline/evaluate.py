@@ -88,6 +88,24 @@ SYSTEMS = {
 }
 
 
+
+# Graph systems (graph_systems.py; imported on use, so the flat systems never load graph_query/).
+def graph_system(name: str):
+    import graph_systems
+
+    if name == "graph_hybrid_ev":       # graph_hybrid's turns + event lines (date, status, OutcomeOf)
+        return graph_systems.EventSystem(use_plan_status=True)
+    if name == "graph_hybrid_ev_noplan":  # graph_noplan's turns + event lines without status/OutcomeOf
+        return graph_systems.EventSystem(use_plan_status=False)
+    return graph_systems.turns_only(name)  # turns only, like flat_tfidf
+
+
+for _name in ("graph", "graph_hybrid", "graph_noplan", "graph_hybrid_ev", "graph_hybrid_ev_noplan",
+              "graph_hybrid_ev2", "graph_hybrid_ev2_noplan", "graph_hybrid_ev3", "graph_hybrid_ev3_noplan",
+              "graph_hybrid_emb", "graph_hybrid_ev2_emb"):
+    SYSTEMS[_name] = lambda _name=_name: graph_system(_name)
+
+
 # --------------------------------------------------------------- evaluation
 def evaluate(retrieve, questions: pd.DataFrame, ks=(5, 10)) -> pd.DataFrame:
     max_k = max(ks)

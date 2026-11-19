@@ -1,0 +1,7 @@
+category,questions,f1,bleu1
+single-hop,841,0.0,0.0
+multi-hop,282,0.0,0.0
+temporal,321,33.46,27.39
+open-domain,96,0.0,0.0
+adversarial,446,0.0,
+ALL (excl. adversarial),1540,6.98,5.71

@@ -120,3 +120,39 @@ def test_use_plan_status_false_hides_status_and_links():
 def test_results_are_json_serializable(mem):
     json.dumps([mem.find_events(text="adoption"), mem.plan_outcomes("conv-26_s2_e3"), mem.open_plans(),
                 mem.evidence_turns("conv-26_s19_e1"), mem.get_event("nope"), mem.plan_outcomes("nope")])
+
+
+# ---- OutcomeOf labels: per-row rule (load_layer2.usable_links, used by read_links and the loader) ----
+LINK_COLUMNS = "plan_id,outcome_id,outcome_note,correct\n"
+
+
+def test_partial_labels_keep_unlabeled_links(tmp_path):
+    from graph_query.layer2_query import read_links
+    path = tmp_path / "links.csv"
+    path.write_text(LINK_COLUMNS + "p1,o1,right,y\np2,o2,wrong,n\np3,o3,unchecked,\np4,,no outcome,\np5,o5,caps, Y \n",
+                    encoding="utf-8")
+    assert [r["plan_id"] for r in read_links(path)] == ["p1", "p3", "p5"]
+
+
+def test_all_wrong_labels_drop_everything_and_unknown_label_fails(tmp_path):
+    from graph_query.layer2_query import read_links
+    path = tmp_path / "links.csv"
+    path.write_text(LINK_COLUMNS + "p1,o1,a,n\np2,o2,b,N\n", encoding="utf-8")
+    assert read_links(path) == []
+    path.write_text(LINK_COLUMNS + "p1,o1,a,maybe\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="unknown correct label"):
+        read_links(path)
+
+
+def test_partly_labeled_conversation_keeps_unchecked_links():
+    """conv-41 has only 'n' labels (2) and 12 unchecked links: the old rule kept 0 links, the per-row rule keeps 12."""
+    import csv
+    from graph_query.layer2_query import OUT_DIR
+    path = OUT_DIR / "conv-41_outcome_links.csv"
+    if not path.exists():
+        pytest.skip("no conv-41 links")
+    rows = [r for r in csv.DictReader(path.open(encoding="utf-8")) if r["outcome_id"]]
+    expected = sum(1 for r in rows if r["correct"].strip().lower() != "n")
+    mem = Layer2Memory("conv-41")
+    assert expected > 0
+    assert sum(len(v) for v in mem._outcomes.values()) == expected

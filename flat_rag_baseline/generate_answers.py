@@ -22,6 +22,13 @@ Run:
     python generate_answers.py --system flat_tfidf --conversations conv-26 --dry-run
     python generate_answers.py --system flat_tfidf --conversations conv-26
     python answer_scoring.py results/predictions_flat_tfidf_conv-26.jsonl
+
+Only some questions (output file gets a suffix, e.g. predictions_graph_hybrid_ev_conv-26_temporal.jsonl):
+    python generate_answers.py --system graph_hybrid_ev --conversations conv-26 --category temporal
+    python generate_answers.py --system flat_tfidf --conversations conv-26 --question-ids conv-26:0 conv-26:5
+
+Systems with an event_context method (graph_hybrid_ev, graph_hybrid_ev_noplan) get their event lines added
+after the retrieved turns; everything else in the prompt is the same for every system.
 """
 from __future__ import annotations
 
@@ -36,7 +43,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from evaluate import SYSTEMS, load_questions
+from evaluate import CATEGORY_NAMES, SYSTEMS, load_questions
 
 QA_PROMPT = ("Based on the above context, write an answer in the form of a short phrase for the "
              "following question. Answer with exact words from the context whenever possible.\n\n"
@@ -121,6 +128,47 @@ def make_llm():
     return ask, model
 
 
+def parse_question_ids(items) -> set[tuple[str, int]]:
+    """['conv-26:0', 'conv-26:5,conv-30:2'] -> {('conv-26', 0), ('conv-26', 5), ('conv-30', 2)}."""
+    out = set()
+    for item in items or []:
+        for part in str(item).split(","):
+            if part.strip():
+                cid, sep, idx = part.strip().rpartition(":")
+                if not sep or not cid or not idx.isdigit():
+                    raise ValueError(f"bad question id {part!r}; use conversation_id:qa_index, e.g. conv-26:5")
+                out.add((cid, int(idx)))
+    return out
+
+
+def filter_questions(qs: pd.DataFrame, category=None, question_ids=None) -> pd.DataFrame:
+    """Keep one category and/or the listed (conversation_id, qa_index) pairs; no filters -> qs unchanged."""
+    if category:
+        qs = qs[qs.category == category]
+    if question_ids:
+        wanted = parse_question_ids(question_ids)
+        qs = qs[[(c, i) in wanted for c, i in zip(qs.conversation_id, qs.qa_index)]]
+    return qs
+
+
+def filter_tag(category=None, question_ids=None) -> str:
+    """Suffix for the output file name, so filtered runs never mix with (or resume from) a full run."""
+    tag = f"_{category}" if category else ""
+    if question_ids:
+        ids = sorted(parse_question_ids(question_ids))
+        tag += "_q" + "-".join(f"{c}.{i}" for c, i in ids) if len(ids) <= 5 else f"_q{len(ids)}ids{zlib.crc32(str(ids).encode()):08x}"
+    return tag
+
+
+def context_for(retrieve, turns: pd.DataFrame, q, ids: list[str], k: int) -> str:
+    """The turns block from build_context; systems with event_context also get their event lines after it."""
+    context = build_context(turns, q.conversation_id, ids)
+    if hasattr(retrieve, "event_context"):
+        from graph_systems import with_events
+        context = with_events(context, retrieve.event_context(q.question, q.conversation_id, k))
+    return context
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--system", default="flat_tfidf", choices=list(SYSTEMS))
@@ -128,15 +176,21 @@ if __name__ == "__main__":
     ap.add_argument("--k", type=int, default=10, help="turns retrieved per question")
     ap.add_argument("--limit", type=int, default=None, help="only the first N questions (for testing)")
     ap.add_argument("--dry-run", action="store_true", help="write prompts, don't call the LLM")
+    ap.add_argument("--category", default=None, choices=sorted(set(CATEGORY_NAMES.values())),
+                    help="only questions of this category, e.g. temporal")
+    ap.add_argument("--question-ids", nargs="+", default=None,
+                    help="only these questions, as conversation_id:qa_index (e.g. conv-26:0 conv-26:5)")
     a = ap.parse_args()
 
     turns = pd.read_csv("data/locomo_turns_all.csv")
     qs = load_questions(conversations=a.conversations)
+    qs = filter_questions(qs, a.category, a.question_ids)
     if a.limit:
         qs = qs.head(a.limit)
     retrieve = SYSTEMS[a.system]()
 
     tag = a.system + ("_" + "_".join(a.conversations) if a.conversations else "_all")
+    tag += filter_tag(a.category, a.question_ids)
     out = Path(f"results/{'prompts' if a.dry_run else 'predictions'}_{tag}.jsonl")
     done = set()
     if out.exists() and not a.dry_run:  # resume after an interruption
@@ -161,7 +215,7 @@ if __name__ == "__main__":
             if (q.conversation_id, q.qa_index) in done:
                 continue
             ids = retrieve(q.question, q.conversation_id, a.k)
-            prompt, options = build_prompt(q, build_context(turns, q.conversation_id, ids), prompt_rng)
+            prompt, options = build_prompt(q, context_for(retrieve, turns, q, ids, a.k), prompt_rng)
             row = {"conversation_id": q.conversation_id, "qa_index": q.qa_index,
                    "question": q.question, "category": q.category, "retrieved": ids}
             if a.dry_run:

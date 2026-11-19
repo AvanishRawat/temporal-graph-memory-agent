@@ -5,3 +5,6 @@ venv/
 env/
 __pycache__/
 *.pyc
+
+# Embedding cache (graph_query/embed_match.py)
+graph_query/cache/

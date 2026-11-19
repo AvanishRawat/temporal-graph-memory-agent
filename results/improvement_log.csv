@@ -1,0 +1,11 @@
+date,change,system,temporal_F1,temporal_BLEU1,dates_right_of_37,session_date_copies,plan_q_score,notes
+2026-11-19,flat baseline,flat_tfidf,44.30,34.96,3,23,,conv-26 temporal (37 q); qwen2.5-7b-16k
+2026-11-19,graph turns only,graph_hybrid,42.87,34.47,3,23,,conv-26 temporal (37 q); qwen2.5-7b-16k
+2026-11-19,turns + event lines (ISO dates),graph_hybrid_ev,10.07,8.82,16,9,,conv-26 temporal (37 q); 27/37 answers copied ISO dates -> F1 0 even when date right
+2026-11-19,turns + event lines (ISO dates) no status/OutcomeOf,graph_hybrid_ev_noplan,9.49,8.22,18,9,,conv-26 temporal (37 q); same ISO-date issue
+2026-11-19,events with gold-style dates,graph_hybrid_ev2,50.95,42.77,11,14,,conv-26 temporal; beats flat +6.65 F1
+2026-11-19,ev2 without plan status,graph_hybrid_ev2_noplan,46.19,39.12,10,15,,conv-26 temporal
+2026-11-19,ev2 rerun all categories,graph_hybrid_ev2,49.60,41.42,11,14,,conv-26 all 199 q: overall 40.90 vs flat 36.74 (single-hop 49.88 vs 45.67; multi-hop 19.61 vs 14.77; open-domain 20.15 vs 21.18; adversarial 78.72 vs 72.34); run-to-run noise ~1.3 F1 vs temporal-only run
+2026-11-19,event date only (no said date),graph_hybrid_ev3,47.44,39.60,13,14,,"session-date copies unchanged -> copying comes from turn date headers, not event lines"
+2026-11-19,ev3 without plan status,graph_hybrid_ev3_noplan,48.21,41.29,12,14,,
+2026-11-19,ev2 all 10 conversations,graph_hybrid_ev2,42.72,37.78,,,,"all-10 temporal (321 q): flat 33.46/27.39; dates 101/261 vs 55/261; session-date copies 74 vs 115"

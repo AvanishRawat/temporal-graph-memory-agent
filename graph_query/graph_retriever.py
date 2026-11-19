@@ -19,6 +19,8 @@ Systems (see SYSTEMS)
     graph_hybrid   graph evidence first, then flat TF-IDF turns up to k
     graph_nodates  graph_hybrid with Layer2Memory(use_dates=False) and no date logic
     graph_noplan   graph_hybrid with Layer2Memory(use_plan_status=False) and no plan logic
+    graph_emb, graph_hybrid_emb   graph / graph_hybrid with embedding match on events (embed_match.py; needs
+                   sentence-transformers, imported only when these systems are built)
 
     from graph_query.graph_retriever import GraphRetriever
     retrieve = GraphRetriever()
@@ -198,11 +200,19 @@ def tfidf_retriever() -> Retriever:
     return retrieve
 
 
+def _emb_retriever():
+    from .embed_match import EmbGraphRetriever  # lazy: embed_match imports this module and sentence-transformers
+
+    return EmbGraphRetriever()
+
+
 SYSTEMS: dict[str, Callable[[], Retriever]] = {
     "graph": lambda: GraphRetriever(),
     "graph_hybrid": lambda: hybrid(GraphRetriever(), tfidf_retriever()),
     "graph_nodates": lambda: hybrid(GraphRetriever(use_dates=False), tfidf_retriever()),
     "graph_noplan": lambda: hybrid(GraphRetriever(use_plan_status=False), tfidf_retriever()),
+    "graph_emb": lambda: _emb_retriever(),
+    "graph_hybrid_emb": lambda: hybrid(_emb_retriever(), tfidf_retriever()),
 }
 
 __all__ = ["GraphRetriever", "SYSTEMS", "hybrid", "plan_question", "question_dates", "tfidf_retriever", "DATA_PATH"]

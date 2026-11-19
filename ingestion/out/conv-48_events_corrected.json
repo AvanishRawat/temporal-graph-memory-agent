@@ -1410,6 +1410,27 @@
       }
     ]
   },
+  "18": {
+    "date": "2:58 pm on 16 August, 2023",
+    "events": [
+      {
+        "event_id": "conv-48_s18_e1",
+        "name": "meditation yoga session to the elderly",
+        "status": "occurred",
+        "date_wording": "last week",
+        "date_resolved": "2023-08-07/2023-08-13",
+        "people": [
+          "Deborah"
+        ],
+        "evidence": [
+          "D18:8"
+        ],
+        "date_model": "2023-08-09/2023-08-15",
+        "date_source": "rule",
+        "status_original": "occurred"
+      }
+    ]
+  },
   "19": {
     "date": "12:52 am on 19 August, 2023",
     "events": [

@@ -7,5 +7,6 @@ pydantic
 pandas
 
 httpx==0.28.1
-
+# Answer scoring (F1 / BLEU-1) and embeddings
+nltk
 sentence-transformers
