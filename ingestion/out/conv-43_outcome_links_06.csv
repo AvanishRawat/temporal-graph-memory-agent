@@ -1,0 +1,9 @@
+plan_id,plan_name,plan_session,outcome_id,outcome_name,outcome_session,outcome_date,shared_people,shared_words,outcome_note,flag,correct
+conv-43_s2_e3,collaborating with sports brands,2,conv-43_s26_e1,seminars on sports and marketing,26,2023-12-26 (session),john,sport,seminars and marketing,,
+conv-43_s8_e4,learning to play the piano,8,conv-43_s21_e3,learning to play the violin,21,2023-12-06 (session),tim,learn;play,learning to play the violin,,
+conv-43_s15_e3,visiting castles,15,conv-43_s18_e1,castle visit,18,2023-11-10,tim,castle;visit,castle visit,,
+conv-43_s18_e3,exams,18,conv-43_s20_e1,exam success,20,2023-11-20/2023-11-26,tim,exam,exam success,,
+conv-43_s25_e4,bonding and communication growth in team,25,,,,,,,"duplicate of conv-43_s11_e2 (team trip to Edinburgh, Scotland)",possible_duplicate_plan,
+conv-43_s25_e7,supporting each other,25,,,,,,,duplicate of conv-43_s23_e6 (supporting each other on dreams),possible_duplicate_plan,
+conv-43_s25_e8,seeing results of team's efforts,25,,,,,,,"duplicate of conv-43_s11_e2 (team trip to Edinburgh, Scotland)",possible_duplicate_plan,
+conv-43_s25_e9,seeing team's growth in communication and bonding,25,,,,,,,"duplicate of conv-43_s11_e2 (team trip to Edinburgh, Scotland)",possible_duplicate_plan,

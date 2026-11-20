@@ -1,0 +1,12 @@
+plan_id,plan_name,plan_session,outcome_id,outcome_name,outcome_session,outcome_date,shared_people,shared_words,outcome_note,flag,correct
+conv-42_s2_e2,submit screenplay to film festivals,2,conv-42_s16_e1,screenplay submission to film contest,16,2022-06-24 (session),joanna,film;screenplay,submission contest,,
+conv-42_s6_e2,video game tournament,6,,,,,,,duplicate of conv-42_s2_e3 (hang out with people outside of circle at tournament),possible_duplicate_plan,
+conv-42_s9_e2,4th gaming tournament,9,,,,,,,duplicate of conv-42_s2_e3 (hang out with people outside of circle at tournament); conv-42_s6_e2 (video game tournament),possible_duplicate_plan,
+conv-42_s14_e3,gaming party,14,,,,,,,duplicate of conv-42_s9_e2 (4th gaming tournament),possible_duplicate_plan,
+conv-42_s18_e2,sharing dairy-free dessert recipe,18,conv-42_s20_e6,tips for dairy-free baking,20,2022-09-05 (session),nate,dairy;free,tips baking,,
+conv-42_s18_e2,sharing dairy-free dessert recipe,18,conv-42_s21_e2,teaching vegan ice cream recipes,21,2022-09-12,nate,recipe,teaching vegan ice cream,,
+conv-42_s18_e2,sharing dairy-free dessert recipe,18,conv-42_s21_e3,coconut milk ice cream recipe,21,2022-09-14 (session),nate,recipe,coconut milk ice cream,,
+conv-42_s20_e4,sharing recipes,20,,,,,,,duplicate of conv-42_s8_e6 (making ice cream with recipe); conv-42_s18_e2 (sharing dairy-free dessert recipe),possible_duplicate_plan,
+conv-42_s20_e5,baking and cooking together,20,conv-42_s21_e5,cooking show,21,2022-09-14 (session),nate,cook,cooking show,,
+conv-42_s23_e2,gaming session with new friends,23,,,,,,,duplicate of conv-42_s9_e2 (4th gaming tournament); conv-42_s14_e3 (gaming party),possible_duplicate_plan,
+conv-42_s28_e3,joining a new gaming team,28,,,,,,,duplicate of conv-42_s9_e2 (4th gaming tournament); conv-42_s14_e3 (gaming party); conv-42_s23_e2 (gaming session with new friends),possible_duplicate_plan,

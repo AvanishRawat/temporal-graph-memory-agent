@@ -1,7 +1,6 @@
-"""Task 2: run the 40 plan questions through flat_tfidf, graph_hybrid and graph_noplan,
-plus an extra test (graph_hybrid_broad) with a wider plan-question detector.
+"""Task 2: the 40 plan questions through flat_tfidf, graph_noplan, and graph_hybrid
+with three versions of the outcome links: original, names >= 0.6, and the cascade.
 Reuses Avanish's graph_query code and Sebastian's evaluate.py without editing them."""
-import re
 import sys
 from pathlib import Path
 
@@ -11,6 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 import graph_query.graph_retriever as gr
+import graph_query.layer2_query as l2
 from graph_query.run_eval import load_harness
 from graph_query.graph_retriever import SYSTEMS, TFIDF_STORE
 
@@ -45,32 +45,33 @@ def run(name, retrieve):
     by_type.insert(0, "system", name)
     tables.append(by_type)
 
-# 2. The three systems Avanish asked for
+# 2. Point the retriever at a link file version, without touching the originals
+original_read_links = l2.read_links
+
+def use_links(suffix):
+    """suffix None = original <conv>_outcome_links.csv, else <conv>_outcome_links_<suffix>.csv"""
+    def read(path):
+        p = Path(path)
+        if suffix and p.name.endswith("_outcome_links.csv"):
+            p = p.with_name(p.name.replace("_outcome_links.csv", f"_outcome_links_{suffix}.csv"))
+        return original_read_links(p)
+    l2.read_links = read
+    gr.GraphRetriever._cache.clear()   # rebuild memories so the new links are loaded
+
+# 3. Run everything
 run("flat_tfidf", harness.flat_retriever(TFIDF_STORE))
-run("graph_hybrid", SYSTEMS["graph_hybrid"]())
+
+use_links(None)
 run("graph_noplan", SYSTEMS["graph_noplan"]())
+run("graph_hybrid", SYSTEMS["graph_hybrid"]())
 
-# 3. Extra test: graph_hybrid with a wider plan-question detector
-original_detector = gr.plan_question
-STAGE_RE = re.compile(r"\b(as of|what stage|how far|latest|next step|where was)\b|^(in|by) \w+ \d{4},", re.I)
-DID_RE = re.compile(r"(^|,\s*)(did|has|have|was|were)\b", re.I)
+use_links("06")
+run("graph_hybrid_links06", SYSTEMS["graph_hybrid"]())
 
-def broad_plan_question(question):
-    mode = original_detector(question)   # keep everything Avanish's detector already catches
-    if mode:
-        return mode
-    if STAGE_RE.search(question):        # "As of June 2023, what stage...", "By October 2022, where was..."
-        return "plan"
-    if DID_RE.search(question):          # "Did X...?", "Has X...?", "Was X...?"
-        return "happen"
-    return None
+use_links("cascade")
+run("graph_hybrid_cascade", SYSTEMS["graph_hybrid"]())
 
-print("Original detector:", qs.question.map(original_detector).value_counts(dropna=False).to_dict())
-print("Broad detector:   ", qs.question.map(broad_plan_question).value_counts(dropna=False).to_dict())
-
-gr.plan_question = broad_plan_question       # swap in, only inside this script
-run("graph_hybrid_broad", SYSTEMS["graph_hybrid"]())
-gr.plan_question = original_detector         # put Avanish's back
+use_links(None)   # back to the originals
 
 summary = pd.concat(tables).round(3)
 summary.to_csv(OUT / "plan_q_summary.csv")

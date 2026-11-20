@@ -1,0 +1,9 @@
+plan_id,plan_name,plan_session,outcome_id,outcome_name,outcome_session,outcome_date,shared_people,shared_words,outcome_note,flag,correct
+conv-49_s2_e4,painting hobby,2,,,,,,,duplicate of conv-49_s1_e3 (painting hobby),possible_duplicate_plan,
+conv-49_s3_e4,exercise session with Evan,3,,,,,,,duplicate of conv-49_s2_e5 (exercise routine),possible_duplicate_plan,
+conv-49_s4_e4,Sam's dietary changes,4,,,,,,,duplicate of conv-49_s3_e2 (diet change - soda to flavored seltzer water); conv-49_s3_e3 (diet change - candy to dark chocolate),possible_duplicate_plan,
+conv-49_s4_e6,Sam's gym exercise plan,4,,,,,,,duplicate of conv-49_s3_e4 (exercise session with Evan),possible_duplicate_plan,
+conv-49_s9_e4,visit to a lake nearby the Rocky Mountains,9,conv-49_s13_e4,traveling through Lake Tahoe,13,2023-10-14 (session),sam,lake,traveling through Tahoe,,
+conv-49_s10_e1,painting session,10,,,,,,,duplicate of conv-49_s1_e3 (painting hobby); conv-49_s2_e4 (painting hobby); conv-49_s3_e4 (exercise session with Evan),possible_duplicate_plan,
+conv-49_s17_e3,movie watching,17,,,,,,,duplicate of conv-49_s16_e4 (watching sunsets by the beach),possible_duplicate_plan,
+conv-49_s22_e3,marriage announcement,22,conv-49_s23_e1,announced marriage to extended family,23,2024-01-06 (session),evan,marriage,announced to extended family,,

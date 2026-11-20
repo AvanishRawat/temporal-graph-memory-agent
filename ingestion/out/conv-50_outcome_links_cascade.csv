@@ -1,0 +1,28 @@
+plan_id,plan_name,plan_session,outcome_id,outcome_name,outcome_session,outcome_date,shared_people,shared_words,outcome_note,flag,correct
+conv-50_s1_e4,stay in Japan,1,conv-50_s20_e3,trip to Japan,20,2023-09-22 (session),calvin,japan,trip to Japan,,y
+conv-50_s1_e5,trip to Boston,1,conv-50_s17_e2,flight to Boston,17,2023-08-21/2023-08-27,calvin,boston,flight to Boston,,
+conv-50_s1_e5,trip to Boston,1,conv-50_s21_e1,meeting with artists in Boston,21,2023-10-03,calvin,boston,meeting with artists,,
+conv-50_s1_e5,trip to Boston,1,conv-50_s26_e1,visit to Boston with a high school friend,26,2023-10-24,calvin,boston,visit with a high school friend,,
+conv-50_s1_e5,trip to Boston,1,conv-50_s29_e1,performance in Boston,29,2023-11-13 (session),calvin,boston,performance in Boston,,y
+conv-50_s1_e5,trip to Boston,1,conv-50_s30_e1,gala in Boston,30,2023-11-16,calvin,boston,gala in Boston,,
+conv-50_s3_e2,upcoming trip to Boston,3,,,,,,,duplicate of conv-50_s1_e5 (trip to Boston),possible_duplicate_plan,
+conv-50_s3_e3,Frank Ocean tour,3,conv-50_s7_e1,touring with Frank Ocean,7,2023-05-22/2023-05-28,calvin,frank;ocean;tour,touring with Frank Ocean,,y
+conv-50_s3_e3,Frank Ocean tour,3,conv-50_s9_e3,tour with Frank Ocean,9,2023-06-21 (session),calvin,frank;ocean;tour,tour with Frank Ocean,,
+conv-50_s3_e5,visit to Boston with Calvin,3,,,,,,,duplicate of conv-50_s1_e5 (trip to Boston),possible_duplicate_plan,
+conv-50_s3_e6,exploring Boston with Dave,3,,,,,,,duplicate of conv-50_s1_e5 (trip to Boston),possible_duplicate_plan,
+conv-50_s5_e3,building a custom car,5,conv-50_s22_e2,restored and modified car,22,2023-10-08 (session),dave,car,restored and modified,,
+conv-50_s6_e4,upcoming performance in Tokyo,6,,,,,,,duplicate of conv-50_s3_e2 (upcoming trip to Boston),possible_duplicate_plan,
+conv-50_s7_e4,tour with Frank Ocean in Boston,7,,,,,,,duplicate of conv-50_s1_e5 (trip to Boston); conv-50_s3_e2 (upcoming trip to Boston); conv-50_s3_e3 (Frank Ocean tour); conv-50_s3_e5 (visit to Boston with Calvin); conv-50_s3_e6 (exploring Boston with Dave),possible_duplicate_plan,
+conv-50_s8_e2,walk in Boston parks,8,,,,,,,duplicate of conv-50_s1_e5 (trip to Boston); conv-50_s3_e2 (upcoming trip to Boston); conv-50_s3_e5 (visit to Boston with Calvin); conv-50_s3_e6 (exploring Boston with Dave); conv-50_s7_e4 (tour with Frank Ocean in Boston),possible_duplicate_plan,
+conv-50_s10_e6,sharing music clips,10,conv-50_s27_e4,collaborations in music,27,2023-10-29 (session),calvin,music,collaborations in music,,
+conv-50_s15_e5,tour in Boston,15,,,,,,,duplicate of conv-50_s1_e5 (trip to Boston); conv-50_s3_e2 (upcoming trip to Boston); conv-50_s3_e3 (Frank Ocean tour); conv-50_s3_e5 (visit to Boston with Calvin); conv-50_s3_e6 (exploring Boston with Dave); conv-50_s7_e4 (tour with Frank Ocean in Boston); conv-50_s8_e2 (walk in Boston parks),possible_duplicate_plan,
+conv-50_s17_e3,meeting in Boston,17,,,,,,,duplicate of conv-50_s1_e5 (trip to Boston); conv-50_s3_e2 (upcoming trip to Boston); conv-50_s3_e5 (visit to Boston with Calvin); conv-50_s3_e6 (exploring Boston with Dave); conv-50_s7_e4 (tour with Frank Ocean in Boston); conv-50_s8_e2 (walk in Boston parks); conv-50_s15_e5 (tour in Boston),possible_duplicate_plan,
+conv-50_s18_e2,tour,18,,,,,,,duplicate of conv-50_s3_e3 (Frank Ocean tour); conv-50_s7_e4 (tour with Frank Ocean in Boston); conv-50_s15_e5 (tour in Boston),possible_duplicate_plan,
+conv-50_s21_e3,collaboration on new music,21,,,,,,,duplicate of conv-50_s10_e6 (sharing music clips),possible_duplicate_plan,
+conv-50_s24_e3,visit to Tokyo,24,,,,,,,duplicate of conv-50_s6_e4 (upcoming performance in Tokyo),possible_duplicate_plan,
+conv-50_s24_e5,trying ramen in Tokyo,24,,,,,,,duplicate of conv-50_s6_e4 (upcoming performance in Tokyo),possible_duplicate_plan,
+conv-50_s27_e2,photography,27,conv-50_s30_e3,nature photography,30,2023-11-17 (session),dave,photography,nature photography,,
+conv-50_s27_e6,catch-up meeting,27,,,,,,,duplicate of conv-50_s17_e3 (meeting in Boston),possible_duplicate_plan,
+conv-50_s28_e3,restoring a car,28,,,,,,,duplicate of conv-50_s5_e3 (building a custom car),possible_duplicate_plan,
+conv-50_s29_e3,supporting young musicians,29,,,,,,,duplicate of conv-50_s22_e3 (support from Calvin),possible_duplicate_plan,
+conv-50_s30_e2,perform at an upcoming show in Boston,30,,,,,,,duplicate of conv-50_s1_e5 (trip to Boston); conv-50_s3_e2 (upcoming trip to Boston); conv-50_s3_e5 (visit to Boston with Calvin); conv-50_s3_e6 (exploring Boston with Dave); conv-50_s6_e4 (upcoming performance in Tokyo); conv-50_s7_e4 (tour with Frank Ocean in Boston); conv-50_s8_e2 (walk in Boston parks); conv-50_s15_e5 (tour in Boston); conv-50_s17_e3 (meeting in Boston),possible_duplicate_plan,

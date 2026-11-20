@@ -1,0 +1,41 @@
+plan_id,plan_name,plan_session,outcome_id,outcome_name,outcome_session,outcome_date,shared_people,shared_words,outcome_note,flag,correct
+conv-30_s1_e1,starting a dance studio,1,conv-30_s2_e2,dance studio hunt,2,2023-01-29 (session),jon,dance;studio,dance studio hunt,,y
+conv-30_s1_e1,starting a dance studio,1,conv-30_s9_e1,turning dance passion into a business,9,2023-04-09 (session),jon,dance,turning passion into a business,,
+conv-30_s1_e1,starting a dance studio,1,conv-30_s11_e1,opening dance studio,11,2023-05-11 (session),jon,dance;studio,opening dance studio,,y
+conv-30_s1_e1,starting a dance studio,1,conv-30_s17_e1,dance studio,17,2023-07-09 (session),jon,dance;studio,dance studio,,y
+conv-30_s1_e1,starting a dance studio,1,conv-30_s18_e3,dance studio on tenuous grounds,18,2023-07-21 (session),jon,dance;studio,tenuous grounds,,
+conv-30_s2_e4,dance studio flooring decision,2,,,,,,,duplicate of conv-30_s1_e1 (starting a dance studio); conv-30_s1_e2 (dance class),possible_duplicate_plan,
+conv-30_s3_e1,dance studio search,3,,,,,,,duplicate of conv-30_s1_e1 (starting a dance studio); conv-30_s1_e2 (dance class); conv-30_s2_e4 (dance studio flooring decision),possible_duplicate_plan,
+conv-30_s3_e2,expanding clothing store,3,conv-30_s6_e3,opening online clothes store,6,2023-03-16 (session),gina,store,opening online clothes,,
+conv-30_s3_e2,expanding clothing store,3,conv-30_s10_e2,starting online clothing store,10,2023-04-25 (session),gina,cloth;store,starting online,,
+conv-30_s3_e2,expanding clothing store,3,conv-30_s14_e5,opening an online clothing store,14,2023-06-16 (session),gina,cloth;store,opening an online,,
+conv-30_s3_e3,dance studio opening,3,,,,,,,duplicate of conv-30_s1_e1 (starting a dance studio); conv-30_s1_e2 (dance class); conv-30_s2_e4 (dance studio flooring decision),possible_duplicate_plan,
+conv-30_s3_e4,clothing store expansion,3,conv-30_s6_e3,opening online clothes store,6,2023-03-16 (session),gina,store,opening online clothes,,
+conv-30_s3_e4,clothing store expansion,3,conv-30_s10_e2,starting online clothing store,10,2023-04-25 (session),gina,cloth;store,starting online,,
+conv-30_s3_e4,clothing store expansion,3,conv-30_s14_e2,working on an online store,14,2023-06-16 (session),gina,store,working on an online,,y
+conv-30_s3_e4,clothing store expansion,3,conv-30_s14_e5,opening an online clothing store,14,2023-06-16 (session),gina,cloth;store,opening an online,,
+conv-30_s3_e6,opening clothing store,3,conv-30_s5_e2,opening of new fashion piece in store,5,2023-02-08 (session),gina,open;store,fashion piece,,n
+conv-30_s3_e6,opening clothing store,3,conv-30_s6_e3,opening online clothes store,6,2023-03-16 (session),gina,open;store,online clothes,,
+conv-30_s3_e6,opening clothing store,3,conv-30_s10_e2,starting online clothing store,10,2023-04-25 (session),gina,cloth;store,starting online,,
+conv-30_s3_e6,opening clothing store,3,conv-30_s14_e5,opening an online clothing store,14,2023-06-16 (session),gina,cloth;open;store,opening an online clothing store,,
+conv-30_s3_e7,dance studio opening,3,,,,,,,duplicate of conv-30_s1_e1 (starting a dance studio); conv-30_s1_e2 (dance class); conv-30_s2_e4 (dance studio flooring decision),possible_duplicate_plan,
+conv-30_s3_e8,clothing store opening,3,conv-30_s5_e2,opening of new fashion piece in store,5,2023-02-08 (session),gina,open;store,fashion piece,,
+conv-30_s3_e8,clothing store opening,3,conv-30_s6_e3,opening online clothes store,6,2023-03-16 (session),gina,open;store,online clothes,,
+conv-30_s3_e8,clothing store opening,3,conv-30_s10_e2,starting online clothing store,10,2023-04-25 (session),gina,cloth;store,starting online,,
+conv-30_s3_e8,clothing store opening,3,conv-30_s14_e5,opening an online clothing store,14,2023-06-16 (session),gina,cloth;open;store,opening an online clothing store,,y
+conv-30_s3_e9,dance studio opening,3,,,,,,,duplicate of conv-30_s1_e1 (starting a dance studio); conv-30_s1_e2 (dance class); conv-30_s2_e4 (dance studio flooring decision),possible_duplicate_plan,
+conv-30_s3_e10,clothing store opening,3,conv-30_s5_e2,opening of new fashion piece in store,5,2023-02-08 (session),gina,open;store,fashion piece,,
+conv-30_s3_e10,clothing store opening,3,conv-30_s6_e3,opening online clothes store,6,2023-03-16 (session),gina,open;store,online clothes,,y
+conv-30_s3_e10,clothing store opening,3,conv-30_s10_e2,starting online clothing store,10,2023-04-25 (session),gina,cloth;store,starting online,,
+conv-30_s3_e10,clothing store opening,3,conv-30_s14_e5,opening an online clothing store,14,2023-06-16 (session),gina,cloth;open;store,opening an online clothing store,,
+conv-30_s4_e1,dance comp near Jon,4,,,,,,,duplicate of conv-30_s1_e1 (starting a dance studio); conv-30_s1_e2 (dance class); conv-30_s2_e4 (dance studio flooring decision); conv-30_s3_e1 (dance studio search); conv-30_s3_e3 (dance studio opening); conv-30_s3_e7 (dance studio opening); conv-30_s3_e9 (dance studio opening),possible_duplicate_plan,
+conv-30_s5_e4,starting a business,5,conv-30_s10_e3,business project trouble,10,2023-04-25 (session),jon,business,project trouble,,y
+conv-30_s6_e4,starting business,6,,,,,,,duplicate of conv-30_s5_e4 (starting a business),possible_duplicate_plan,
+conv-30_s10_e4,dance business,10,,,,,,,duplicate of conv-30_s1_e2 (dance class),possible_duplicate_plan,
+conv-30_s11_e3,sending dance routine video,11,,,,,,,duplicate of conv-30_s1_e1 (starting a dance studio); conv-30_s1_e2 (dance class); conv-30_s2_e4 (dance studio flooring decision); conv-30_s3_e1 (dance studio search); conv-30_s3_e3 (dance studio opening); conv-30_s3_e7 (dance studio opening); conv-30_s3_e9 (dance studio opening); conv-30_s4_e1 (dance comp near Jon),possible_duplicate_plan,
+conv-30_s12_e3,business plan,12,,,,,,,duplicate of conv-30_s5_e4 (starting a business); conv-30_s6_e4 (starting business),possible_duplicate_plan,
+conv-30_s13_e1,dance studio opening,13,,,,,,,duplicate of conv-30_s1_e1 (starting a dance studio); conv-30_s1_e2 (dance class); conv-30_s2_e4 (dance studio flooring decision); conv-30_s3_e1 (dance studio search); conv-30_s3_e3 (dance studio opening); conv-30_s3_e7 (dance studio opening); conv-30_s3_e9 (dance studio opening); conv-30_s4_e1 (dance comp near Jon); conv-30_s11_e3 (sending dance routine video),possible_duplicate_plan,
+conv-30_s14_e4,posting dance videos online,14,,,,,,,duplicate of conv-30_s1_e1 (starting a dance studio); conv-30_s1_e2 (dance class); conv-30_s2_e4 (dance studio flooring decision); conv-30_s3_e1 (dance studio search); conv-30_s3_e3 (dance studio opening); conv-30_s3_e7 (dance studio opening); conv-30_s3_e9 (dance studio opening); conv-30_s4_e1 (dance comp near Jon); conv-30_s11_e3 (sending dance routine video); conv-30_s13_e1 (dance studio opening),possible_duplicate_plan,
+conv-30_s15_e1,dance studio grand opening,15,,,,,,,duplicate of conv-30_s1_e1 (starting a dance studio); conv-30_s1_e2 (dance class); conv-30_s2_e4 (dance studio flooring decision); conv-30_s3_e1 (dance studio search); conv-30_s3_e3 (dance studio opening); conv-30_s3_e6 (opening clothing store); conv-30_s3_e7 (dance studio opening); conv-30_s3_e8 (clothing store opening); conv-30_s3_e9 (dance studio opening); conv-30_s3_e10 (clothing store opening); conv-30_s4_e1 (dance comp near Jon); conv-30_s10_e4 (dance business); conv-30_s11_e3 (sending dance routine video); conv-30_s13_e1 (dance studio opening); conv-30_s14_e4 (posting dance videos online),possible_duplicate_plan,
+conv-30_s18_e5,online platform for dance studio,18,,,,,,,duplicate of conv-30_s1_e1 (starting a dance studio); conv-30_s1_e2 (dance class); conv-30_s2_e4 (dance studio flooring decision); conv-30_s3_e1 (dance studio search); conv-30_s3_e3 (dance studio opening); conv-30_s3_e7 (dance studio opening); conv-30_s3_e9 (dance studio opening); conv-30_s4_e1 (dance comp near Jon); conv-30_s11_e3 (sending dance routine video); conv-30_s13_e1 (dance studio opening); conv-30_s14_e4 (posting dance videos online); conv-30_s15_e1 (dance studio grand opening),possible_duplicate_plan,
+conv-30_s18_e6,collaboration with Gina on marketing,18,,,,,,,duplicate of conv-30_s17_e3 (learning marketing and analytics tools),possible_duplicate_plan,

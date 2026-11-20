@@ -1,0 +1,7 @@
+plan_id,plan_name,plan_session,outcome_id,outcome_name,outcome_session,outcome_date,shared_people,shared_words,outcome_note,flag,correct
+conv-41_s4_e2,community meeting about education and infrastructure upgrades,4,,,,,,,duplicate of conv-41_s1_e5 (improving education and infrastructure in the community),possible_duplicate_plan,
+conv-41_s14_e6,community project regarding infrastructure,14,,,,,,,duplicate of conv-41_s1_e5 (improving education and infrastructure in the community); conv-41_s4_e2 (community meeting about education and infrastructure upgrades),possible_duplicate_plan,
+conv-41_s14_e7,improving West County,14,,,,,,,duplicate of conv-41_s1_e5 (improving education and infrastructure in the community),possible_duplicate_plan,
+conv-41_s16_e3,fundraiser for shelter,16,,,,,,,duplicate of conv-41_s15_e2 (ring-toss tournament for the homeless shelter's fundraiser),possible_duplicate_plan,
+conv-41_s25_e2,volunteer at shelters,25,,,,,,,duplicate of conv-41_s15_e2 (ring-toss tournament for the homeless shelter's fundraiser); conv-41_s16_e3 (fundraiser for shelter),possible_duplicate_plan,
+conv-41_s26_e2,joining fire-fighting brigade,26,,,,,,,duplicate of conv-41_s5_e2 (fight for more money and resources for schools),possible_duplicate_plan,
