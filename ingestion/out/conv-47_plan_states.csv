@@ -1,6 +1,6 @@
 plan_id,plan_name,plan_state,outcome_ids,evidence,reason
-conv-47_s1_e1,programming class,open,,D1:5,No outcome found later in the conversation.
-conv-47_s1_e5,dog walking and pet care app,open,conv-47_s6_e4,D1:14,Walking his dogs is not building the dog walking app; no sign the app was made.
+conv-47_s1_e1,programming class,fulfilled,conv-47_s6_e1;conv-47_s28_e2,D1:5;D6:1;D28:6,Linked outcome conv-47_s6_e1 (meeting new friends in programming course) shows it happened.
+conv-47_s1_e5,dog walking and pet care app,open,,D1:14,Walking his dogs is not building the dog walking app; no sign the app was made.
 conv-47_s1_e7,own game project,fulfilled,,D1:21;D22:1;D27:2,He finished his game (D22:1) and released it (D27:2).
 conv-47_s1_e9,VR gaming,open,,D1:36;D1:37,No outcome found later in the conversation.
 conv-47_s4_e5,trying RPGs and MOBAs,open,,D4:20,No outcome found later in the conversation.
@@ -23,7 +23,7 @@ conv-47_s19_e4,asking Samantha out on a date,open,,D19:14;D19:16,No outcome foun
 conv-47_s20_e3,hosting eSports competitions,open,,D20:5,No outcome found later in the conversation.
 conv-47_s20_e5,gaming night with siblings,open,,D20:17,No outcome found later in the conversation.
 conv-47_s21_e2,creating a strategy game,fulfilled,,D21:9;D22:1,D22:1 says his Unity strategy game is finished.
-conv-47_s21_e3,meeting at McGee's Pub,open,,D21:18,No outcome found later in the conversation.
+conv-47_s21_e3,meeting at McGee's Pub,fulfilled,conv-47_s23_e4,D21:18;D23:3,Linked outcome conv-47_s23_e4 (Samantha and James at McGee's bar) shows it happened.
 conv-47_s22_e3,sibling creating programs,open,,D22:12;D22:13,No outcome found later in the conversation.
 conv-47_s23_e3,baseball game with Samantha,open,,D23:5,No outcome found later in the conversation.
 conv-47_s23_e6,cooking class,open,,D23:13,No outcome found later in the conversation.

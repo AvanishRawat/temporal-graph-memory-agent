@@ -21,6 +21,8 @@ graph_hybrid_ev / graph_hybrid_ev_noplan keep ISO dates so old results stay repr
                              that as the week; "the week of 19 June 2023" only as 19 June).
     graph_hybrid_ev2_emb     graph_hybrid_ev2 with embedding match on events (graph_query/embed_match.py): turns of
                              graph_hybrid_emb, event lines of the events EmbGraphRetriever found, ev2 dates.
+    graph_hybrid_ev2_emb_noplan     graph_hybrid_ev2_emb with status and OutcomeOf hidden (use_plan_status=False)
+    graph_hybrid_ev2_emb_origlinks  graph_hybrid_ev2_emb with the original (unfiltered) outcome links (link ablation)
 
 "Retrieved events" are the events whose evidence filled the graph part of the top-k turns, walked in the same
 order and with the same plan logic as GraphRetriever.__call__. Each planned event is followed by its OutcomeOf
@@ -41,7 +43,7 @@ from graph_query.graph_retriever import SYSTEMS as GRAPH_SYSTEMS  # noqa: E402
 from graph_query.graph_retriever import GraphRetriever, hybrid, plan_question, tfidf_retriever  # noqa: E402
 
 EVENTS_HEADER = "EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):"
-TURNS_ONLY = ("graph", "graph_hybrid", "graph_noplan", "graph_hybrid_emb")
+TURNS_ONLY = ("graph", "graph_hybrid", "graph_noplan", "graph_hybrid_emb", "graph_hybrid_origlinks")
 EV2 = {"graph_hybrid_ev2": True, "graph_hybrid_ev2_noplan": False}  # name -> use_plan_status
 EV3 = {"graph_hybrid_ev3": True, "graph_hybrid_ev3_noplan": False}
 
@@ -62,6 +64,14 @@ def turns_only(name: str):
     if name == "graph_hybrid_ev2_emb":
         from graph_query.embed_match import EmbGraphRetriever
         return GoldDateEventSystem(use_plan_status=True, graph=EmbGraphRetriever(use_plan_status=True))
+    if name == "graph_hybrid_ev2_emb_noplan":   # ev2_emb with status and OutcomeOf hidden
+        from graph_query.embed_match import EmbGraphRetriever
+        return GoldDateEventSystem(use_plan_status=False, graph=EmbGraphRetriever(use_plan_status=False))
+    if name == "graph_hybrid_ev2_emb_origlinks":   # ev2_emb with the original (unfiltered) links, for the ablation
+        from graph_query.embed_match import EmbGraphRetriever
+        graph = EmbGraphRetriever(use_plan_status=True)
+        graph.links = "original"
+        return GoldDateEventSystem(use_plan_status=True, graph=graph)
     if name not in TURNS_ONLY:
         raise ValueError(f"unknown turns-only graph system {name!r}; expected one of {TURNS_ONLY}")
     return GRAPH_SYSTEMS[name]()

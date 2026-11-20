@@ -41,8 +41,8 @@ for conv_id in CONVS:
         sessions = json.load(f)
     events = {e["event_id"]: e for s in sessions.values() for e in s["events"]}
 
-    # Links: use the hand-checked file if there is one
-    links_path = f"{OUT}/{conv_id}_outcome_links_checked.csv"
+    # Links: the cascade-filtered file (embedding >= 0.4, then NLI >= 0.306), same as the retriever's default
+    links_path = f"{OUT}/{conv_id}_outcome_links_cascade.csv"
     if not os.path.exists(links_path):
         links_path = f"{OUT}/{conv_id}_outcome_links.csv"
     links = {}
@@ -67,11 +67,10 @@ for conv_id in CONVS:
         pid = e["event_id"]
         evidence = list(e["evidence"])
 
-        # Rule 1: outcomes we trust = marked y, or unchecked but sharing 2+ words
+        # Rule 1: outcomes we trust = every cascade link, except ones hand-labeled wrong
         good = []
         for link in links.get(pid, []):
-            label = link["correct"].strip().lower()
-            if label == "y" or (label == "" and len(link["shared_words"].split(";")) >= 2):
+            if link["correct"].strip().lower() != "n" and link["outcome_id"] in events:
                 good.append(link["outcome_id"])
 
         if good:

@@ -2,7 +2,8 @@
 
 Inputs (same files and rules as ingestion/load_layer2.py)
     ingestion/out/<conv>_events_corrected.json  events (falls back to <conv>_events_resolved.json)
-    ingestion/out/<conv>_outcome_links.csv      OutcomeOf edges: rows with an outcome_id, except rows labeled wrong
+    ingestion/out/<conv>_outcome_links_cascade.csv  OutcomeOf edges (default; links="original" reads
+                                                <conv>_outcome_links.csv): rows with an outcome_id, except rows labeled wrong                                                
                                                 (load_layer2.usable_links). Missing file -> no links.
     ingestion/out/<conv>_plan_states.csv        optional; validated by load_layer2.read_plan_states
     flat_rag_baseline/data/locomo10.json        turn text and session dates (Layer 1)
@@ -42,6 +43,24 @@ from outcome_linker import STOPWORDS, stem  # noqa: E402
 
 OUT_DIR = ROOT / "ingestion" / "out"
 DATA_PATH = ROOT / "flat_rag_baseline" / "data" / "locomo10.json"
+
+
+# Which OutcomeOf links Layer2Memory loads (see ingestion/write_filtered_links.py):
+#   "cascade"   <conv>_outcome_links_cascade.csv  embedding >= 0.4, then NLI >= 0.306 (89% precise on held-out links)
+#   "original"  <conv>_outcome_links.csv          every linker link (~33% precise), kept for the ablation
+DEFAULT_LINKS = "cascade"
+
+
+def links_path(conv_id: str, links: str = DEFAULT_LINKS) -> Path:
+    """The outcome-links file for a link version; falls back to the original file if a filtered copy is missing."""
+    original = OUT_DIR / f"{conv_id}_outcome_links.csv"
+    if links == "original":
+        return original
+    filtered = OUT_DIR / f"{conv_id}_outcome_links_{links}.csv"
+    if filtered.exists():
+        return filtered
+    logging.getLogger(__name__).warning("no %s; using the original links", filtered.name)
+    return original
 
 log = logging.getLogger(__name__)
 
@@ -95,8 +114,9 @@ class Layer2Memory:
     """Events, OutcomeOf links and plan states of one conversation, with keyword search. Loads everything at init."""
 
     def __init__(self, conv_id: str, use_dates: bool = True, use_plan_status: bool = True, *,
-                 plan_states_path: Optional[Path] = None):
+                    plan_states_path: Optional[Path] = None, links: str = DEFAULT_LINKS):
         self.conv_id = conv_id
+        self.links = links
         self.use_dates = use_dates
         self.use_plan_status = use_plan_status
 
@@ -135,7 +155,7 @@ class Layer2Memory:
 
         # OutcomeOf: plan_id -> [(outcome_id, outcome_note)]
         self._outcomes: dict[str, list[tuple[str, str]]] = {}
-        for r in read_links(OUT_DIR / f"{conv_id}_outcome_links.csv"):
+        for r in read_links(links_path(conv_id, links)):
             if r["plan_id"] in self._events and r["outcome_id"] in self._events:
                 self._outcomes.setdefault(r["plan_id"], []).append((r["outcome_id"], r["outcome_note"]))
             else:

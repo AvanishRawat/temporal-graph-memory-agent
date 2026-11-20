@@ -1,6 +1,6 @@
 plan_id,plan_name,plan_state,outcome_ids,evidence,reason
-conv-48_s1_e6,teaching yoga,fulfilled,conv-48_s4_e2,D1:13;D4:12,Linked outcome conv-48_s4_e2 (yoga class) shows it happened.
-conv-48_s1_e7,passionate about sharing peace and joy through yoga,open,,D1:15,No outcome found later in the conversation.
+conv-48_s1_e6,teaching yoga,fulfilled,conv-48_s4_e2;conv-48_s11_e2;conv-48_s11_e3;conv-48_s16_e5;conv-48_s17_e1;conv-48_s18_e1;conv-48_s19_e1;conv-48_s22_e3,D1:13;D4:12;D11:2;D11:4;D16:15;D17:1;D18:8;D19:3;D19:5;D22:13,Linked outcome conv-48_s4_e2 (yoga class) shows it happened.
+conv-48_s1_e7,passionate about sharing peace and joy through yoga,fulfilled,conv-48_s4_e2;conv-48_s16_e5,D1:15;D4:12;D16:15,Linked outcome conv-48_s4_e2 (yoga class) shows it happened.
 conv-48_s2_e9,playing 'Walking Dead',open,,D2:30,No outcome found later in the conversation.
 conv-48_s3_e3,planning to play the console with partner,fulfilled,conv-48_s12_e4,D3:11;D12:6,Linked outcome conv-48_s12_e4 (playing video games with partner) shows it happened.
 conv-48_s8_e4,planners or schedulers for time management,open,,D8:19;D8:20,No outcome found later in the conversation.

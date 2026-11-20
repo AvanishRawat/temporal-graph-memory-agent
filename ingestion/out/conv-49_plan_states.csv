@@ -1,5 +1,5 @@
 plan_id,plan_name,plan_state,outcome_ids,evidence,reason
-conv-49_s1_e3,painting hobby,open,,D1:11;D1:13,No outcome found later in the conversation.
+conv-49_s1_e3,painting hobby,fulfilled,conv-49_s21_e4,D1:11;D1:13;D21:17,Linked outcome conv-49_s21_e4 (painting gifted by Sam) shows it happened.
 conv-49_s2_e4,painting hobby,open,,D2:10;D2:12,No outcome found later in the conversation.
 conv-49_s2_e5,exercise routine,open,,D2:11,No outcome found later in the conversation.
 conv-49_s3_e2,diet change - soda to flavored seltzer water,open,,D3:6;D3:12,No outcome found later in the conversation.
@@ -24,7 +24,7 @@ conv-49_s18_e3,yoga,open,,D18:7;D18:9,No outcome found later in the conversation
 conv-49_s19_e2,family reunion next summer,open,,D19:11,No outcome found later in the conversation.
 conv-49_s21_e2,running in the mornings,open,,D21:9,No outcome found later in the conversation.
 conv-49_s21_e5,losing keys,open,,D21:20,No outcome found later in the conversation.
-conv-49_s22_e3,marriage announcement,open,,D22:4,No outcome found later in the conversation.
+conv-49_s22_e3,marriage announcement,fulfilled,conv-49_s23_e1,D22:4;D23:1,Linked outcome conv-49_s23_e1 (announced marriage to extended family) shows it happened.
 conv-49_s22_e5,energy balls recipe,open,,D22:16,No outcome found later in the conversation.
 conv-49_s23_e3,new diet - limiting ginger snaps,open,,D23:15,No outcome found later in the conversation.
 conv-49_s23_e5,honeymoon to Canada,open,,D23:23;D23:25,No outcome found later in the conversation.

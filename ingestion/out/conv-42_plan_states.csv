@@ -1,17 +1,34 @@
 plan_id,plan_name,plan_state,outcome_ids,evidence,reason
-conv-42_s2_e2,submit screenplay to film festivals,fulfilled,conv-42_s16_e1,D2:7;D16:1,Linked outcome conv-42_s16_e1 (screenplay submission to film contest) shows it happened.
+conv-42_s2_e2,submit screenplay to film festivals,fulfilled,conv-42_s3_e1;conv-42_s16_e1,D2:7;D3:1;D3:2;D16:1,Linked outcome conv-42_s3_e1 (screenplay submission to film festival) shows it happened.
 conv-42_s2_e3,hang out with people outside of circle at tournament,open,,D2:16;D2:18,No outcome found later in the conversation.
+conv-42_s3_e2,coconut milk ice cream,fulfilled,conv-42_s8_e5;conv-42_s8_e7;conv-42_s21_e3;conv-42_s28_e2;conv-42_s29_e4,D3:4;D3:6;D3:7;D3:8;D8:17;D8:19;D21:6;D21:8;D28:1;D29:10,Linked outcome conv-42_s8_e5 (making ice cream) shows it happened.
+conv-42_s3_e3,coconut milk ice cream with different flavors and toppings,fulfilled,conv-42_s28_e2;conv-42_s29_e4,D3:8;D28:1;D29:10,Linked outcome conv-42_s28_e2 (cooking homemade coconut ice cream) shows it happened.
+conv-42_s4_e2,screenplay writing,open,,D4:10;D4:12;D4:14,No outcome found later in the conversation.
+conv-42_s4_e3,screenplay journey of self-discovery,open,,D4:12;D4:14,No outcome found later in the conversation.
+conv-42_s4_e4,first screenplay,open,,D4:10;D4:18,No outcome found later in the conversation.
+conv-42_s4_e5,second screenplay,open,,D4:12;D4:16,No outcome found later in the conversation.
+conv-42_s4_e6,support for Joanna's screenplay,open,,D4:17;D4:19,No outcome found later in the conversation.
+conv-42_s4_e8,ice cream recipe using coconut milk,open,,D4:5,No outcome found later in the conversation.
+conv-42_s4_e9,sending ice cream recipe,open,,D4:5,No outcome found later in the conversation.
+conv-42_s4_e10,receiving ice cream recipe,open,,D4:6,No outcome found later in the conversation.
+conv-42_s4_e11,trying ice cream recipe,open,,D4:6,No outcome found later in the conversation.
+conv-42_s4_e12,reading Joanna's screenplay,open,,D4:17,No outcome found later in the conversation.
+conv-42_s4_e13,screenplay first draft,open,,D4:10;D4:18,No outcome found later in the conversation.
+conv-42_s4_e14,screenplay second draft,open,,D4:12;D4:16,No outcome found later in the conversation.
+conv-42_s4_e15,screenplay first draft success,open,,D4:17,No outcome found later in the conversation.
+conv-42_s4_e16,screenplay second draft success,open,,D4:17,No outcome found later in the conversation.
 conv-42_s6_e2,video game tournament,open,,D6:7,No outcome found later in the conversation.
 conv-42_s6_e3,writing advice,open,,D6:9;D6:10;D6:11,No outcome found later in the conversation.
 conv-42_s8_e4,hiking with turtles,open,,D8:15,No outcome found later in the conversation.
-conv-42_s8_e6,making ice cream with recipe,fulfilled,conv-42_s16_e4;conv-42_s21_e4,D8:22;D16:10;D16:11;D21:17,Linked outcome conv-42_s16_e4 (vegan ice cream recipe sharing) shows it happened.
-conv-42_s8_e8,ice cream tasting,fulfilled,conv-42_s16_e4;conv-42_s21_e4,D8:20;D16:10;D16:11;D21:17,Linked outcome conv-42_s16_e4 (vegan ice cream recipe sharing) shows it happened.
+conv-42_s8_e6,making ice cream with recipe,open,,D8:22,No outcome found later in the conversation.
+conv-42_s8_e8,ice cream tasting,open,,D8:20,No outcome found later in the conversation.
 conv-42_s9_e2,4th gaming tournament,open,,D9:4,No outcome found later in the conversation.
+conv-42_s10_e6,cooking challenge,open,,D10:13,No outcome found later in the conversation.
 conv-42_s13_e1,doggy playdates,open,,D13:1,No outcome found later in the conversation.
 conv-42_s14_e3,gaming party,open,,D14:20;D14:22,No outcome found later in the conversation.
 conv-42_s14_e4,hiking with buddies,open,,D14:19,No outcome found later in the conversation.
 conv-42_s15_e6,starting a cork board,open,,D15:14,No outcome found later in the conversation.
-conv-42_s18_e2,sharing dairy-free dessert recipe,fulfilled,conv-42_s20_e6,D18:10;D18:12;D20:15,Linked outcome conv-42_s20_e6 (tips for dairy-free baking) shows it happened.
+conv-42_s18_e2,sharing dairy-free dessert recipe,open,,D18:10;D18:12,No outcome found later in the conversation.
 conv-42_s19_e5,Nate took time off with his pets,open,,D19:9,No outcome found later in the conversation.
 conv-42_s19_e6,Joanna took a weekend break,open,,D19:10,No outcome found later in the conversation.
 conv-42_s19_e8,Joanna recommended a book series,open,,D19:14,No outcome found later in the conversation.

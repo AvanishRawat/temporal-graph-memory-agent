@@ -19,6 +19,7 @@ Systems (see SYSTEMS)
     graph_hybrid   graph evidence first, then flat TF-IDF turns up to k
     graph_nodates  graph_hybrid with Layer2Memory(use_dates=False) and no date logic
     graph_noplan   graph_hybrid with Layer2Memory(use_plan_status=False) and no plan logic
+    graph_hybrid_origlinks   graph_hybrid with the original (unfiltered) outcome links, for the link ablation
     graph_emb, graph_hybrid_emb   graph / graph_hybrid with embedding match on events (embed_match.py; needs
                    sentence-transformers, imported only when these systems are built)
 
@@ -34,7 +35,7 @@ import sys
 from pathlib import Path
 from typing import Callable, Optional
 
-from .layer2_query import DATA_PATH, ROOT, Layer2Memory, events_path, tokens
+from .layer2_query import DATA_PATH, DEFAULT_LINKS, ROOT, Layer2Memory, events_path, tokens
 
 FLAT_DIR = ROOT / "flat_rag_baseline"
 TFIDF_STORE = FLAT_DIR / "results" / "flat_store_tfidf"
@@ -125,21 +126,23 @@ def plan_question(question: str) -> Optional[str]:
 class GraphRetriever:
     """retrieve(question, conversation_id, k) over Layer 2 events. One Layer2Memory per conversation (and flags)."""
 
-    _cache: dict[tuple[str, bool, bool], Layer2Memory] = {}
+    _cache: dict[tuple[str, bool, bool, str], Layer2Memory] = {}
 
-    def __init__(self, use_dates: bool = True, use_plan_status: bool = True):
+    def __init__(self, use_dates: bool = True, use_plan_status: bool = True, links: str = DEFAULT_LINKS):
         self.use_dates = use_dates
         self.use_plan_status = use_plan_status
+        self.links = links  # "cascade" (default) or "original" (ablation); see layer2_query.DEFAULT_LINKS
 
     def memory(self, conv_id: str) -> Layer2Memory:
-        key = (conv_id, self.use_dates, self.use_plan_status)
+        key = (conv_id, self.use_dates, self.use_plan_status, getattr(self, "links", DEFAULT_LINKS))
         if key not in self._cache:
             if not events_path(conv_id).exists():
                 raise FileNotFoundError(
                     f"graph retriever: no Layer 2 events for {conv_id} (expected ingestion/out/"
                     f"{conv_id}_events_corrected.json or {conv_id}_events_resolved.json). "
                     f"Run the graph systems on conversations that have been extracted, e.g. --conversations conv-26.")
-            self._cache[key] = Layer2Memory(conv_id, use_dates=self.use_dates, use_plan_status=self.use_plan_status)
+            self._cache[key] = Layer2Memory(conv_id, use_dates=self.use_dates, use_plan_status=self.use_plan_status,
+                                            links=getattr(self, "links", DEFAULT_LINKS))
         return self._cache[key]
 
     def events(self, question: str, conv_id: str) -> list[dict]:
@@ -221,6 +224,7 @@ SYSTEMS: dict[str, Callable[[], Retriever]] = {
     "graph_hybrid": lambda: hybrid(GraphRetriever(), tfidf_retriever()),
     "graph_nodates": lambda: hybrid(GraphRetriever(use_dates=False), tfidf_retriever()),
     "graph_noplan": lambda: hybrid(GraphRetriever(use_plan_status=False), tfidf_retriever()),
+    "graph_hybrid_origlinks": lambda: hybrid(GraphRetriever(links="original"), tfidf_retriever()),
     "graph_emb": lambda: _emb_retriever(),
     "graph_hybrid_emb": lambda: hybrid(_emb_retriever(), tfidf_retriever()),
 }

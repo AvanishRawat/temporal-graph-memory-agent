@@ -8,7 +8,7 @@ conv-43_s3_e6,Gatorade sponsorship talks,open,,D3:9;D3:13,No outcome found later
 conv-43_s3_e7,Seattle game next month,open,,D3:19,No outcome found later in the conversation.
 conv-43_s6_e7,winning a championship,open,,D6:14;D6:17,No outcome found later in the conversation.
 conv-43_s7_e2,book conference,open,,D7:6,No outcome found later in the conversation.
-conv-43_s8_e4,learning to play the piano,open,conv-43_s21_e3,D8:12,The linked outcome is learning violin - a different instrument; no sign he learned piano.
+conv-43_s8_e4,learning to play the piano,open,,D8:12,The linked outcome is learning violin - a different instrument; no sign he learned piano.
 conv-43_s9_e5,NYC visit,open,,D9:9;D9:11,No outcome found later in the conversation.
 conv-43_s10_e5,Universal Studios trip,open,,D10:9;D10:11,No outcome found later in the conversation.
 conv-43_s11_e2,"team trip to Edinburgh, Scotland",open,,D11:7,No outcome found later in the conversation.
@@ -18,7 +18,7 @@ conv-43_s15_e3,visiting castles,fulfilled,conv-43_s18_e1,D15:1;D18:1,Linked outc
 conv-43_s15_e4,motivational quotes on whiteboard,open,,D15:14,No outcome found later in the conversation.
 conv-43_s15_e6,sharing recipe,open,,D15:33;D15:34,No outcome found later in the conversation.
 conv-43_s15_e14,sharing recipe for honey garlic chicken,open,,D15:32;D15:33,No outcome found later in the conversation.
-conv-43_s16_e4,European vacation,open,,D16:14,No outcome found later in the conversation.
+conv-43_s16_e4,European vacation,fulfilled,conv-43_s17_e1,D16:14;D17:3,Linked outcome conv-43_s17_e1 (road trip on European coastline) shows it happened.
 conv-43_s18_e3,exams,open,,D18:3;D18:5;D18:7,No outcome found later in the conversation.
 conv-43_s22_e6,reading George R. R. Martin's books,open,,D22:14;D22:16,No outcome found later in the conversation.
 conv-43_s23_e6,supporting each other on dreams,open,,D23:13;D23:15;D23:16,No outcome found later in the conversation.
