@@ -101,12 +101,22 @@ PLAN_RE = re.compile(
     r"will|upcoming)\b", re.I)
 
 
+# Wider plan questions: plain "Did/Has/Was X...?" and "As of ..., what stage ..." questions.
+# Without these, plan_question() fired on only 10 of the 40 plan questions.
+STAGE_RE = re.compile(r"\b(as of|what stage|how far|latest|next step|where was .+ with)\b|^(in|by) \w+ \d{4},", re.I)
+DID_RE = re.compile(r"(^|,\s*)(did|has|have|was|were)\b", re.I)
+
+
 def plan_question(question: str) -> Optional[str]:
     """'happen' (outcomes first), 'plan' (plan first), or None."""
     if HAPPEN_RE.search(question):
         return "happen"
     if PLAN_RE.search(question):
         return "plan"
+    if STAGE_RE.search(question):
+        return "plan"
+    if DID_RE.search(question):
+        return "happen"
     return None
 
 
