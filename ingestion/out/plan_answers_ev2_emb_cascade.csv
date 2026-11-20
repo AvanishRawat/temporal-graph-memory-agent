@@ -1,0 +1,1659 @@
+question_id,conv,question_type,question,gold_answer,prediction,prompt
+pq-001,conv-26,happened,Did Melanie end up taking her kids camping after mentioning it in May 2023?,Yes - she took her family camping in the mountains in June 2023.,"Yes, she did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:14 pm on 25 May, 2023
+CONVERSATION:
+Melanie said, ""Thanks, Caroline. It's still a work in progress, but I'm doing my best. My kids are so excited about summer break! We're thinking about going camping next month. Any fun plans for the summer?""
+
+DATE: 10:37 am on 27 June, 2023
+CONVERSATION:
+Melanie said, ""That sounds great, Caroline! It's awesome having stuff around that make us think of good connections and times. Actually, I just took my fam camping in the mountains last week - it was a really nice time together!""
+Melanie said, ""It was an awesome time, Caroline! We explored nature, roasted marshmallows around the campfire and even went on a hike. The view from the top was amazing! The 2 younger kids love nature. It was so special having these moments together as a family - I'll never forget it!""
+
+DATE: 8:18 pm on 6 July, 2023
+CONVERSATION:
+Melanie said, ""Glad you have support, Caroline! Unconditional love is so important. Here's a pic of my family camping at the beach. We love it, it brings us closer!"" and shared a photo of a family sitting around a campfire on the beach.
+
+DATE: 1:51 pm on 15 July, 2023
+CONVERSATION:
+Melanie said, ""Yeah, Caroline, my family's been great - their love and support really helped me through tough times. It's awesome! We even went on another camping trip in the forest."" and shared a photo of a man and two children sitting around a campfire.
+
+DATE: 2:31 pm on 17 July, 2023
+CONVERSATION:
+Melanie said, ""Hey Caroline, hope all's good! I had a quiet weekend after we went camping with my fam two weekends ago. It was great to unplug and hang with the kids. What've you been up to? Anything fun over the weekend?""
+
+DATE: 8:56 pm on 20 July, 2023
+CONVERSATION:
+Melanie said, ""We always look forward to our family camping trip. We roast marshmallows, tell stories around the campfire and just enjoy each other's company. It's the highlight of our summer!"" and shared a photo of a fire pit with a lot of fire and sparks.
+
+DATE: 1:50 pm on 17 August, 2023
+CONVERSATION:
+Caroline said, ""Right, it was so much fun! We could do a family outting, or wanna plan something special for this summer, just us two? It'd be a great chance to catch up and explore nature! What do you think?""
+
+DATE: 3:19 pm on 28 August, 2023
+CONVERSATION:
+Melanie said, ""Hey Caroline! Since we last spoke, I took my kids to a park yesterday. They had fun exploring and playing. It was nice seeing them have a good time outdoors. Time flies, huh? What's new with you?"" and shared a photo of a playground with a climbing net and a slide.
+
+DATE: 12:09 am on 13 September, 2023
+CONVERSATION:
+Melanie said, ""Hey Caroline! It's so good to hear from you! That pic is so beautiful, the colors really pop. Biking sounds like a great way to get out in nature. We went camping with the kids a few weeks ago, had a blast exploring the forest and hiking. Nature can be so refreshing for your soul. Any plans coming up?"" and shared a photo of a dirt road surrounded by trees with yellow leaves.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-26_s16_e2] camping trip with kids | status: occurred | date: 16-30 August 2023 (""a few weeks ago"") | said: 13 September 2023 | people: Melanie | turns: D16:2
+- [conv-26_s2_e2] camping trip | status: planned (fulfilled) | date: June 2023 (""next month"") | said: 25 May 2023 | people: Melanie, family | turns: D2:7
+  OutcomeOf [conv-26_s2_e2]: [conv-26_s4_e3] camping trip with family | status: occurred | date: the week of 19 June 2023 (""last week"") | said: 27 June 2023 | people: Melanie | turns: D4:6, D4:8 | outcome: camping trip with family
+- [conv-26_s6_e6] family camping at the beach | status: occurred | said: 6 July 2023 | people: Melanie | turns: D6:16
+- [conv-26_s10_e4] family camping trip | status: planned (fulfilled) | date: unresolved (""usually only once or twice a year"") | said: 20 July 2023 | people: Melanie | turns: D10:12
+- [conv-26_s15_e3] park visit with kids | status: occurred | date: 27 August 2023 (""yesterday"") | said: 28 August 2023 | people: Melanie | turns: D15:2
+- [conv-26_s9_e1] camping with family | status: occurred | date: the weekend of 8 July 2023 (""two weekends ago"") | said: 17 July 2023 | people: Melanie | turns: D9:1
+- [conv-26_s8_e5] camping trip in the forest | status: occurred | date: 14 July 2023 (""recently"") | said: 15 July 2023 | people: Melanie, Melanie's family | turns: D8:32
+- [conv-26_s12_e5] catch up and explore nature | status: planned (open) | said: 17 August 2023 | people: Caroline, Melanie | turns: D12:17
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Melanie end up taking her kids camping after mentioning it in May 2023? Short answer:"
+pq-002,conv-26,happened,Did Melanie actually take the pottery class she signed up for?,Yes - by late August 2023 she was making pieces in her pottery class.,"Yes, she did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:36 pm on 3 July, 2023
+CONVERSATION:
+Melanie said, ""Wow, Caroline! That's great! I just signed up for a pottery class yesterday. It's like therapy for me, letting me express myself and get creative. Have you found any activities that make you feel the same way?"" and shared a photo of a person holding a frisbee in their hand.
+Caroline said, ""That bowl is gorgeous! The black and white design looks so fancy. Did you make it?""
+Melanie said, ""Thanks, Caroline! Yeah, I made this bowl in my class. It took some work, but I'm pretty proud of it.""
+Caroline said, ""Nice job! You really put in the work and it definitely shows. Your creativity looks great!""
+Melanie said, ""Thanks, Caroline! Your kind words mean a lot. Pottery is a huge part of my life, not just a hobby - it helps me express my emotions. Clay is incredible, it brings me so much joy!""
+Caroline said, ""Wow, Mel, I'm so stoked for you that art is helping you express yourself and bring you joy! Keep it up!""
+
+DATE: 1:51 pm on 15 July, 2023
+CONVERSATION:
+Melanie said, ""Hey Caroline, it's been super busy here. So much since we talked! Last Fri I finally took my kids to a pottery workshop. We all made our own pots, it was fun and therapeutic!"" and shared a photography of a group of children making clay sculptures in a classroom.
+
+DATE: 1:50 pm on 17 August, 2023
+CONVERSATION:
+Melanie said, ""Here it is. Pretty proud of it! It was a great experience. Thoughts?"" and shared a photo of a bowl with a colorful design on it.
+Melanie said, ""That was a blast! So much fun with the whole gang! Wanna do a family outing this summer?""
+Melanie said, ""Sounds great, Caroline! Let's plan something special!""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-26_s5_e5] pottery class | status: occurred | said: 3 July 2023 | people: Melanie | turns: D5:7, D5:8, D5:9, D5:10, D5:11
+- [conv-26_s5_e2] pottery class | status: planned (fulfilled) | date: 2 July 2023 (""yesterday"") | said: 3 July 2023 | people: Melanie | turns: D5:4
+  OutcomeOf [conv-26_s5_e2]: [conv-26_s8_e1] pottery workshop | status: occurred | date: 14 July 2023 (""last Fri"") | said: 15 July 2023 | people: Melanie, Melanie's kids | turns: D8:2 | outcome: pottery workshop
+  OutcomeOf [conv-26_s5_e2]: [conv-26_s12_e2] pottery project | status: occurred | said: 17 August 2023 | people: Melanie | turns: D12:4, D12:16, D12:18 | outcome: pottery project
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Melanie actually take the pottery class she signed up for? Short answer:"
+pq-003,conv-26,happened,Did Caroline go to the transgender conference she planned to attend in July 2023?,"Yes - she went to an LGBTQ conference around July 10, 2023.","Yes, she did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:56 pm on 8 May, 2023
+CONVERSATION:
+Caroline said, ""The transgender stories were so inspiring! I was so happy and thankful for all the support."" and shared a photo of a dog walking past a wall with a painting of a woman.
+
+DATE: 7:55 pm on 9 June, 2023
+CONVERSATION:
+Caroline said, ""Hey Melanie! How's it going? I wanted to tell you about my school event last week. It was awesome! I talked about my transgender journey and encouraged students to get involved in the LGBTQ community. It was great to see their reactions. It made me reflect on how far I've come since I started transitioning three years ago.""
+Caroline said, ""Thanks, Mel! Your backing really means a lot. I felt super powerful giving my talk. I shared my own journey, the struggles I had and how much I've developed since coming out. It was wonderful to see how the audience related to what I said and how it inspired them to be better allies. Conversations about gender identity and inclusion are so necessary and I'm thankful for being able to give a voice to the trans community.""
+Caroline said, ""Thanks Mel! Your kind words mean a lot. Sharing our experiences isn't always easy, but I feel it's important to help promote understanding and acceptance. I've been blessed with loads of love and support throughout this journey, and I want to pass it on to others. By sharing our stories, we can build a strong, supportive community of hope.""
+Caroline said, ""Your words mean a lot to me. I'm grateful for the chance to share my story and give others hope. We all have unique paths, and by working together we can build a more inclusive and understanding world. I'm going to keep using my voice to make a change and lift others up. And you're part of that!""
+Caroline said, ""Yeah Mel, let's spread love and understanding! Thanks for the support and encouragement. We can tackle life's challenges together! We got this!""
+
+DATE: 1:36 pm on 3 July, 2023
+CONVERSATION:
+Caroline said, ""Thanks Mel! I'm going to a transgender conference this month. I'm so excited to meet other people in the community and learn more about advocacy. It's gonna be great!""
+
+DATE: 4:33 pm on 12 July, 2023
+CONVERSATION:
+Caroline said, ""Hey Mel, great to chat with you again! So much has happened since we last spoke - I went to an LGBTQ conference two days ago and it was really special. I got the chance to meet and connect with people who've gone through similar journeys. It was such a welcoming environment and I felt totally accepted. I'm really thankful for this amazing community - it's shown me how important it is to fight for trans rights and spread awareness.""
+
+DATE: 1:33 pm on 25 August, 2023
+CONVERSATION:
+Melanie said, ""Thanks, Caroline! I really appreciate your help and motivation. What made you decide to transition and join the transgender community?"" and shared a photo of a bulletin board with a rainbow flag and a don't ever be afraid to.
+Caroline said, ""Finding a community where I'm accepted, loved and supported has really meant a lot to me. It's made a huge difference to have people who get what I'm going through. Stuff like this mural are really special to me!"" and shared a photo of a building with a large eagle painted on it.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-26_s7_e1] LGBTQ conference | status: occurred | date: 10 July 2023 (""two days ago"") | said: 12 July 2023 | people: Caroline | turns: D7:1
+- [conv-26_s5_e4] transgender conference | status: planned (fulfilled) | said: 3 July 2023 | people: Caroline | turns: D5:13
+  OutcomeOf [conv-26_s5_e4]: [conv-26_s7_e1] LGBTQ conference | status: occurred | date: 10 July 2023 (""two days ago"") | said: 12 July 2023 | people: Caroline | turns: D7:1 | outcome: LGBTQ conference
+- [conv-26_s3_e1] talk about transgender journey at school | status: occurred | date: the week of 29 May 2023 (""last week"") | said: 9 June 2023 | people: Caroline | turns: D3:1, D3:3, D3:5, D3:7, D3:9
+- [conv-26_s14_e4] transition and joining transgender community | status: occurred | said: 25 August 2023 | people: Caroline | turns: D14:12, D14:13
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Caroline go to the transgender conference she planned to attend in July 2023? Short answer:"
+pq-004,conv-26,happened,"After calling the family camping trip the highlight of their summer, did Melanie's family go camping again?",Yes - in September 2023 she said they had gone camping in the forest a few weeks earlier.,"Yes, Melanie's family went camping again.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:14 pm on 25 May, 2023
+CONVERSATION:
+Melanie said, ""Thanks, Caroline. It's still a work in progress, but I'm doing my best. My kids are so excited about summer break! We're thinking about going camping next month. Any fun plans for the summer?""
+
+DATE: 10:37 am on 27 June, 2023
+CONVERSATION:
+Melanie said, ""That sounds great, Caroline! It's awesome having stuff around that make us think of good connections and times. Actually, I just took my fam camping in the mountains last week - it was a really nice time together!""
+Melanie said, ""It was an awesome time, Caroline! We explored nature, roasted marshmallows around the campfire and even went on a hike. The view from the top was amazing! The 2 younger kids love nature. It was so special having these moments together as a family - I'll never forget it!""
+
+DATE: 8:18 pm on 6 July, 2023
+CONVERSATION:
+Melanie said, ""Glad you have support, Caroline! Unconditional love is so important. Here's a pic of my family camping at the beach. We love it, it brings us closer!"" and shared a photo of a family sitting around a campfire on the beach.
+
+DATE: 1:51 pm on 15 July, 2023
+CONVERSATION:
+Melanie said, ""Yeah, Caroline, my family's been great - their love and support really helped me through tough times. It's awesome! We even went on another camping trip in the forest."" and shared a photo of a man and two children sitting around a campfire.
+
+DATE: 2:31 pm on 17 July, 2023
+CONVERSATION:
+Melanie said, ""Hey Caroline, hope all's good! I had a quiet weekend after we went camping with my fam two weekends ago. It was great to unplug and hang with the kids. What've you been up to? Anything fun over the weekend?""
+
+DATE: 8:56 pm on 20 July, 2023
+CONVERSATION:
+Melanie said, ""We always look forward to our family camping trip. We roast marshmallows, tell stories around the campfire and just enjoy each other's company. It's the highlight of our summer!"" and shared a photo of a fire pit with a lot of fire and sparks.
+
+DATE: 1:50 pm on 17 August, 2023
+CONVERSATION:
+Melanie said, ""That was a blast! So much fun with the whole gang! Wanna do a family outing this summer?""
+Melanie said, ""Sounds great, Caroline! Let's plan something special!""
+
+DATE: 12:09 am on 13 September, 2023
+CONVERSATION:
+Melanie said, ""Hey Caroline! It's so good to hear from you! That pic is so beautiful, the colors really pop. Biking sounds like a great way to get out in nature. We went camping with the kids a few weeks ago, had a blast exploring the forest and hiking. Nature can be so refreshing for your soul. Any plans coming up?"" and shared a photo of a dirt road surrounded by trees with yellow leaves.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-26_s10_e4] family camping trip | status: planned (fulfilled) | date: unresolved (""usually only once or twice a year"") | said: 20 July 2023 | people: Melanie | turns: D10:12
+- [conv-26_s2_e2] camping trip | status: planned (fulfilled) | date: June 2023 (""next month"") | said: 25 May 2023 | people: Melanie, family | turns: D2:7
+  OutcomeOf [conv-26_s2_e2]: [conv-26_s4_e3] camping trip with family | status: occurred | date: the week of 19 June 2023 (""last week"") | said: 27 June 2023 | people: Melanie | turns: D4:6, D4:8 | outcome: camping trip with family
+- [conv-26_s8_e5] camping trip in the forest | status: occurred | date: 14 July 2023 (""recently"") | said: 15 July 2023 | people: Melanie, Melanie's family | turns: D8:32
+- [conv-26_s6_e6] family camping at the beach | status: occurred | said: 6 July 2023 | people: Melanie | turns: D6:16
+- [conv-26_s9_e1] camping with family | status: occurred | date: the weekend of 8 July 2023 (""two weekends ago"") | said: 17 July 2023 | people: Melanie | turns: D9:1
+- [conv-26_s16_e2] camping trip with kids | status: occurred | date: 16-30 August 2023 (""a few weeks ago"") | said: 13 September 2023 | people: Melanie | turns: D16:2
+- [conv-26_s12_e4] family outing | status: planned (open) | said: 17 August 2023 | people: Caroline, Melanie | turns: D12:16, D12:18
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: After calling the family camping trip the highlight of their summer, did Melanie's family go camping again? Short answer:"
+pq-005,conv-30,happened,Did Gina get her online clothing store open?,Yes - her online clothing store opened in March 2023.,"Yes, she did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 2:32 pm on 29 January, 2023
+CONVERSATION:
+Gina said, ""Hey Jon! Long time no see! Things have been hectic lately. I just launched an ad campaign for my clothing store in hopes of growing the business. Starting my own store and taking risks is both scary and rewarding. I'm excited to see where it takes me!"" and shared a photo of a clothing store with a variety of clothes on display.
+
+DATE: 12:48 am on 1 February, 2023
+CONVERSATION:
+Gina said, ""Hi Jon! So happy you're pushing forward with dancing! Inspiring 💪 I emailed some wholesalers and one replied and said yes today! I'm over the moon because now I can expand my clothing store and get closer to my customers. Check it out - here's a pic!"" and shared a photography of a shopping mall with a glass entrance and a sign.
+Jon said, ""Wow, Gina! You found the perfect spot for your store. Way to go, hard work's paying off!"" and shared a photo of a room with a mirror and a wooden floor.
+Gina said, ""Thanks, Jon! I'll try my best. You're gonna do great with your dance studio, just keep going and stay positive! We'll get through this!""
+Gina said, ""Sure thing, Jon! Stay motivated and keep going. Hard work pays off eventually. We can do this!""
+
+DATE: 9:32 am on 8 February, 2023
+CONVERSATION:
+Gina said, ""Hey Jon! Great hearing from you again. How have you been? BTW, I found a cool new fashion piece for my store. Can't wait to share with my customers."" and shared a photo of a group of women posing with a giant balloon.
+
+DATE: 2:35 pm on 16 March, 2023
+CONVERSATION:
+Gina said, ""Yay! My online clothes store is open! I've been dreaming of this for a while now - can't wait to see what happens!"" and shared a photo of a computer screen showing a book and a pair of shoes.
+
+DATE: 11:24 am on 25 April, 2023
+CONVERSATION:
+Gina said, ""Hey Jon, congrats on the fair! It's awesome to see your hard work paying off. Keep on pushing, pal, you're headed for greatness. Oh, and BTW, I started my own online clothing store not so long ago - pretty cool, huh?"" and shared a photography of a laptop with a sale ad on the screen.
+Gina said, ""Thanks, Jon! After losing my job, I wanted to take control of my own destiny and this seemed like the perfect way to do it. It's been a tough journey, but very rewarding.""
+
+DATE: 9:38 pm on 16 June, 2023
+CONVERSATION:
+Gina said, ""Ha, yeah, Jon. I've been one 'cause I lost my job. I opened an online clothing store and it's been great! Being my own boss and doing something I love is awesome.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-30_s6_e3] opening online clothes store | status: occurred | said: 16 March 2023 | people: Gina | turns: D6:6
+- [conv-30_s14_e5] opening an online clothing store | status: occurred | said: 16 June 2023 | people: Gina | turns: D14:8
+- [conv-30_s3_e6] opening clothing store | status: planned (fulfilled) | said: 1 February 2023 | people: Gina | turns: D3:3
+  OutcomeOf [conv-30_s3_e6]: [conv-30_s6_e3] opening online clothes store | status: occurred | said: 16 March 2023 | people: Gina | turns: D6:6 | outcome: online clothes
+  OutcomeOf [conv-30_s3_e6]: [conv-30_s10_e2] starting online clothing store | status: occurred | date: unresolved (""not so long ago"") | said: 25 April 2023 | people: Gina | turns: D10:2, D10:4 | outcome: starting online
+  OutcomeOf [conv-30_s3_e6]: [conv-30_s14_e2] working on an online store | status: occurred | said: 16 June 2023 | people: Gina | turns: D14:8 | outcome: working on an online
+  OutcomeOf [conv-30_s3_e6]: [conv-30_s14_e5] opening an online clothing store | status: occurred | said: 16 June 2023 | people: Gina | turns: D14:8 | outcome: opening an online clothing store
+- [conv-30_s3_e10] clothing store opening | status: planned (fulfilled) | said: 1 February 2023 | people: Gina | turns: D3:14
+  OutcomeOf [conv-30_s3_e10]: [conv-30_s6_e3] opening online clothes store | status: occurred | said: 16 March 2023 | people: Gina | turns: D6:6 | outcome: online clothes
+  OutcomeOf [conv-30_s3_e10]: [conv-30_s10_e2] starting online clothing store | status: occurred | date: unresolved (""not so long ago"") | said: 25 April 2023 | people: Gina | turns: D10:2, D10:4 | outcome: starting online
+  OutcomeOf [conv-30_s3_e10]: [conv-30_s14_e2] working on an online store | status: occurred | said: 16 June 2023 | people: Gina | turns: D14:8 | outcome: working on an online
+  OutcomeOf [conv-30_s3_e10]: [conv-30_s14_e5] opening an online clothing store | status: occurred | said: 16 June 2023 | people: Gina | turns: D14:8 | outcome: opening an online clothing store
+- [conv-30_s3_e8] clothing store opening | status: planned (fulfilled) | said: 1 February 2023 | people: Gina | turns: D3:12
+  OutcomeOf [conv-30_s3_e8]: [conv-30_s6_e3] opening online clothes store | status: occurred | said: 16 March 2023 | people: Gina | turns: D6:6 | outcome: online clothes
+  OutcomeOf [conv-30_s3_e8]: [conv-30_s10_e2] starting online clothing store | status: occurred | date: unresolved (""not so long ago"") | said: 25 April 2023 | people: Gina | turns: D10:2, D10:4 | outcome: starting online
+  OutcomeOf [conv-30_s3_e8]: [conv-30_s14_e2] working on an online store | status: occurred | said: 16 June 2023 | people: Gina | turns: D14:8 | outcome: working on an online
+  OutcomeOf [conv-30_s3_e8]: [conv-30_s14_e5] opening an online clothing store | status: occurred | said: 16 June 2023 | people: Gina | turns: D14:8 | outcome: opening an online clothing store
+- [conv-30_s5_e2] opening of new fashion piece in store | status: occurred | said: 8 February 2023 | people: Gina | turns: D5:1
+- [conv-30_s3_e4] clothing store expansion | status: planned (fulfilled) | said: 1 February 2023 | people: Gina | turns: D3:2
+  OutcomeOf [conv-30_s3_e4]: [conv-30_s6_e3] opening online clothes store | status: occurred | said: 16 March 2023 | people: Gina | turns: D6:6 | outcome: opening online clothes
+  OutcomeOf [conv-30_s3_e4]: [conv-30_s10_e2] starting online clothing store | status: occurred | date: unresolved (""not so long ago"") | said: 25 April 2023 | people: Gina | turns: D10:2, D10:4 | outcome: starting online
+  OutcomeOf [conv-30_s3_e4]: [conv-30_s14_e2] working on an online store | status: occurred | said: 16 June 2023 | people: Gina | turns: D14:8 | outcome: working on an online
+  OutcomeOf [conv-30_s3_e4]: [conv-30_s14_e5] opening an online clothing store | status: occurred | said: 16 June 2023 | people: Gina | turns: D14:8 | outcome: opening an online
+- [conv-30_s3_e2] expanding clothing store | status: planned (fulfilled) | said: 1 February 2023 | people: Gina | turns: D3:2
+  OutcomeOf [conv-30_s3_e2]: [conv-30_s6_e3] opening online clothes store | status: occurred | said: 16 March 2023 | people: Gina | turns: D6:6 | outcome: opening online clothes
+  OutcomeOf [conv-30_s3_e2]: [conv-30_s10_e2] starting online clothing store | status: occurred | date: unresolved (""not so long ago"") | said: 25 April 2023 | people: Gina | turns: D10:2, D10:4 | outcome: starting online
+  OutcomeOf [conv-30_s3_e2]: [conv-30_s14_e2] working on an online store | status: occurred | said: 16 June 2023 | people: Gina | turns: D14:8 | outcome: working on an online
+  OutcomeOf [conv-30_s3_e2]: [conv-30_s14_e5] opening an online clothing store | status: occurred | said: 16 June 2023 | people: Gina | turns: D14:8 | outcome: opening an online
+- [conv-30_s2_e1] ad campaign for clothing store | status: occurred | said: 29 January 2023 | people: Gina | turns: D2:1
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Gina get her online clothing store open? Short answer:"
+pq-006,conv-41,happened,Did John go to the beginner's yoga class his colleague invited him to?,Yes - by April 2023 he had started a weekend yoga class with his colleague.,"Yes, he did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 8:55 pm on 25 February, 2023
+CONVERSATION:
+John said, ""Let's do it, Maria! Together, we can make a real difference and bring a brighter future. And nothing too soon, but my colleague Rob invited me to a beginner's yoga class.""
+
+DATE: 12:24 am on 7 April, 2023
+CONVERSATION:
+John said, ""Hey Maria, I'm so excited to tell you I started a weekend yoga class with a colleague - it's awesome! I feel great, both mentally and physically after each session. I'd been wanting to try yoga for a while and finally took the plunge. Simple stretching and breathing is having such a positive effect on my wellbeing. And the instructor is great too.""
+John said, ""They're awesome - they make sure we do the poses properly and encourage us to listen to our bodies. They create a great, relaxed environment that makes everyone feel welcome. Here's a photo from our last class."" and shared a photography of a man doing yoga outside on a blue mat.
+John said, ""It's a beginner yoga class, focusing on fundamentals like poses and breathing. I find it helps me relax and increase my flexibility.""
+John said, ""I feel great. It really helps me relax and feel more connected. It's been a great way to improve my mind and body.""
+John said, ""Thanks, Maria! I'm gonna keep it up. Not only for the physical benefits, but also for the peace of mind and mindfulness it brings. It's part of my daily routine now. Have you tried anything new lately that's had an impact on you?""
+
+DATE: 6:21 pm on 22 July, 2023
+CONVERSATION:
+John said, ""Yup, it's a yoga studio I go to often. The vibe is really chill and the instructors are awesome.""
+John said, ""Yeah, they offer a a bunch, like yoga, kickboxing, and circuit training. It keeps things interesting!""
+Maria said, ""Cool, John! Trying new classes sounds like a fun way to switch up your exercise routine - I should give it a go!""
+John said, ""Yeah, Maria! Trying new stuff is a great way to push yourself and mix things up. Let me know if you need any suggestions!"" and shared a photo of a group of people doing yoga in a gym.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-41_s7_e5] beginner's yoga class | status: planned (fulfilled) | said: 25 February 2023 | people: John | turns: D7:16
+- [conv-41_s10_e1] weekend yoga class | status: occurred | said: 7 April 2023 | people: John | turns: D10:1, D10:3, D10:5, D10:7, D10:9
+- [conv-41_s25_e3] yoga classes at the studio | status: occurred | said: 22 July 2023 | people: John | turns: D25:11, D25:13, D25:14, D25:15, D25:17
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did John go to the beginner's yoga class his colleague invited him to? Short answer:"
+pq-007,conv-42,happened,Did Joanna submit her screenplay after saying she would send it to film festivals?,Yes - in June 2022 she submitted her screenplay to a film contest.,"Yes, she submitted her screenplay to a film festival.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 2:01 pm on 23 January, 2022
+CONVERSATION:
+Joanna said, ""Woohoo, Nate! I'm feeling a rollercoaster of emotions - relief, excitement, some anxiety - over finishing this project. Now I'm gonna submit it to some film festivals and (hopefully) get producers and directors to check it out. Here's hoping!""
+
+DATE: 9:27 am on 7 February, 2022
+CONVERSATION:
+Joanna said, ""Hey Nate, long time no see! The screenplay I sent in to the film festival has been on my mind all day everyday. I keep bouncing between crazy emotions like relief, excitement and worry! Fingers crossed a producer or director falls in love with it and it ends up on the big screen - that would be awesome!""
+Nate said, ""Hey Joanna! It is a big deal! I'm sure its been a wild ride. Sending some positive vibes and hoping someone likes it enough to get it on the big screen - that would be awesome!""
+
+DATE: 1:07 pm on 25 February, 2022
+CONVERSATION:
+Nate said, ""Wow, Joanna, that takes guts! I can't wait to see it all come together. I'm also pumped to see how your first one will do!""
+Nate said, ""Crossing my fingers for you! Hope your screenplay finds a fan and is given its due. Good luck!""
+
+DATE: 5:44 pm on 3 June, 2022
+CONVERSATION:
+Joanna said, ""Nate, after finishing my screenplay I got a rejection letter from a major company. It really bummed me out.""
+Joanna said, ""They just sent me a generic rejection letter without much feedback. It's disheartening not knowing why it didn't work out.""
+
+DATE: 10:55 am on 24 June, 2022
+CONVERSATION:
+Joanna said, ""Hey Nate, long time no see! How have you been? I just got done submitting my recent screenplay to a film contest just to see how others might like it!""
+
+DATE: 2:01 pm on 21 October, 2022
+CONVERSATION:
+Nate said, ""Bummer, Joanna. Is this the one you sent to a film contest? Rejections suck, but don't forget they don't define you. Keep at it and you'll find the perfect opportunity.""
+
+DATE: 12:06 am on 11 November, 2022
+CONVERSATION:
+Joanna said, ""Nate, can you believe it? I'm finally filming my own movie from the road-trip script!"" and shared a photo of a person holding a clap board with a dog sleeping in a dog bed.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-42_s2_e2] submit screenplay to film festivals | status: planned (fulfilled) | said: 23 January 2022 | people: Joanna | turns: D2:7
+  OutcomeOf [conv-42_s2_e2]: [conv-42_s16_e1] screenplay submission to film contest | status: occurred | said: 24 June 2022 | people: Joanna | turns: D16:1 | outcome: submission contest
+- [conv-42_s3_e1] screenplay submission to film festival | status: occurred | said: 7 February 2022 | people: Joanna | turns: D3:1, D3:2
+- [conv-42_s24_e6] sending a script to a film contest | status: cancelled | said: 21 October 2022 | people: Joanna | turns: D24:13
+- [conv-42_s14_e1] screenplay rejection | status: occurred | said: 3 June 2022 | people: Joanna | turns: D14:1, D14:5
+- [conv-42_s4_e6] support for Joanna's screenplay | status: planned | said: 25 February 2022 | people: Nate | turns: D4:17, D4:19
+- [conv-42_s4_e15] screenplay first draft success | status: planned | said: 25 February 2022 | people: Joanna | turns: D4:17
+- [conv-42_s4_e16] screenplay second draft success | status: planned | said: 25 February 2022 | people: Joanna | turns: D4:17
+- [conv-42_s29_e1] filming movie from road-trip script | status: occurred | said: 11 November 2022 | people: Joanna | turns: D29:1
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Joanna submit her screenplay after saying she would send it to film festivals? Short answer:"
+pq-008,conv-43,happened,Did Tim ever visit a castle after dreaming about the UK castles he read about?,Yes - he visited a castle during his trip to the UK in November 2023.,"Yes, Tim visited a castle after dreaming about the UK castles he read about.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:17 pm on 2 August, 2023
+CONVERSATION:
+John said, ""I've been reading this inspiring book, it reminds me to keep dreaming.""
+
+DATE: 10:29 am on 9 August, 2023
+CONVERSATION:
+Tim said, ""Thanks for asking! I'm reading a fantasy book that really captivates me. It takes me to another world where I'm on the edge of my seat and my imagination soars. It's amazing how books can transport us like that.""
+Tim said, ""It's a book by Patrick Rothfuss and it's awesome! The way the author builds the world and characters is amazing. You should read it!""
+
+DATE: 6:59 pm on 26 August, 2023
+CONVERSATION:
+Tim said, ""Nope, never been on a sports team. I'm more into reading and fantasy novels. I love sinking into different magical worlds. It's one of the reasons I love traveling to new places, to experience a different kind of magic."" and shared a photo of a book shelf with books and a clock.
+
+DATE: 1:50 pm on 13 October, 2023
+CONVERSATION:
+Tim said, ""Hey John! It's been ages since we last talked. Guess what? Last week I went to a Harry Potter conference in the UK - it was incredible! There were so many people who shared the same love of HP as me, it was like a magical family. I felt so inspired and like I got a new lease of life. I love how my passion for fantasy stuff brings me closer to people from all over the world, it's pretty cool.""
+
+DATE: 5:51 pm on 21 October, 2023
+CONVERSATION:
+Tim said, ""Hey John! Haven't talked to you in a bit but wanted to let you know I read this awesome book about castles in the UK. It was so interesting and blew me away! I dream of visiting them one day.""
+
+DATE: 3:59 pm on 16 November, 2023
+CONVERSATION:
+Tim said, ""Hey John! Hope you're doing good. Guess what? I went to a castle during my trip to the UK last Friday and it was unbelievable! The architecture and the history were amazing!"" and shared a photo of a castle with a river running through it.
+
+DATE: 5:26 pm on 2 January, 2024
+CONVERSATION:
+Tim said, ""I love traveling too. That picture is awesome. Have you been to Paris? The Eiffel Tower is so cool!"" and shared a photo of a group of people climbing up a stone wall.
+John said, ""Thanks! Yeah, I've been there before and loved it! That place is amazing and the view from there is incredible!"" and shared a photo of a view of a city from a bird's eye view.
+Tim said, ""Wow, John, it looks amazing! Can't wait to see it for myself. Traveling is so eye-opening!""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-43_s15_e1] reading about castles in the UK | status: occurred | said: 21 October 2023 | people: Tim | turns: D15:1
+- [conv-43_s15_e3] visiting castles | status: planned (fulfilled) | said: 21 October 2023 | people: Tim, John | turns: D15:1
+  OutcomeOf [conv-43_s15_e3]: [conv-43_s18_e1] castle visit | status: occurred | date: 10 November 2023 (""last Friday"") | said: 16 November 2023 | people: Tim | turns: D18:1 | outcome: castle visit
+- [conv-43_s13_e1] Harry Potter conference in the UK | status: occurred | date: the week of 2 October 2023 (""last week"") | said: 13 October 2023 | people: Tim | turns: D13:1
+- [conv-43_s4_e4] reading an inspiring book | status: occurred | said: 2 August 2023 | people: John | turns: D4:10
+- [conv-43_s9_e3] fantasy reading hobby | status: occurred | said: 26 August 2023 | people: Tim | turns: D9:5
+- [conv-43_s5_e3] fantasy book reading | status: occurred | said: 9 August 2023 | people: Tim | turns: D5:13, D5:15
+- [conv-43_s27_e7] visiting Paris | status: occurred | said: 2 January 2024 | people: John | turns: D27:37, D27:38, D27:39
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Tim ever visit a castle after dreaming about the UK castles he read about? Short answer:"
+pq-009,conv-47,happened,Did James finish the strategy game he said he wanted to create?,Yes - about a week later he said his Unity strategy game was finished.,"Yes, he did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 3:47 pm on 17 March, 2022
+CONVERSATION:
+John said, ""Wow, James! That's amazing. What made you decide to work on it and create your own game?""
+
+DATE: 12:40 am on 27 March, 2022
+CONVERSATION:
+James said, ""I'm getting into different types of games now, like RPGs and strategy games. It's really exciting!""
+
+DATE: 2:36 pm on 29 April, 2022
+CONVERSATION:
+John said, ""Wow, that's impressive! I'm really enjoying games like this, they really make me think. What do you think of strategy board games? I played one with friends two days ago, it's very exciting!"" and shared a photo of a board game with a lot of cards on it.
+
+DATE: 9:18 pm on 26 August, 2022
+CONVERSATION:
+James said, ""Wow, sounds cool John! Learning coding with a text-based adventure game is impressive stuff. As for me, I've been trying out different genres of games and now I'm dying to create a strategy game like Civilization - love how complicated and in-depth they are. Fingers crossed, one day I'll make my own awesome strategy game!""
+
+DATE: 6:53 pm on 1 September, 2022
+CONVERSATION:
+James said, ""Hey John! Been a while, but hope you're doing well. My Unity strategy game is finally finished—it took loads of time and effort, but I'm really proud. Your support and encouragement made a real difference. Thanks for believing in me!"" and shared a photography of a screenshot of a stone building with a giant creature.
+James said, ""I appreciate your support. Check out this screenshot from it."" and shared a photo of a video game screen showing a person on a horse.
+
+DATE: 8:56 pm on 20 September, 2022
+CONVERSATION:
+John said, ""Yeah, that magazine looks great! Have you also found it to be a good resource?""
+John said, ""Thanks, man! I'll definitely take your advice. You're the best!""
+
+DATE: 2:14 pm on 13 October, 2022
+CONVERSATION:
+James said, ""Hey John, congrats! Something cool happened to me recently. I made my first game and released it for the gaming community - it was so exciting!"" and shared a photography of a game of thrones with a dragon and a dragon.
+James said, "" It was so fulfilling to see players engage with the game world I created. I'm really happy they're having fun with something I put so much work into.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-47_s22_e1] Unity strategy game finished | status: occurred | said: 1 September 2022 | people: James | turns: D22:1, D22:3
+- [conv-47_s21_e2] creating a strategy game | status: planned (fulfilled) | said: 26 August 2022 | people: James | turns: D21:9
+- [conv-47_s8_e5] playing a strategy board game with friends | status: occurred | date: 27 April 2022 (""two days ago"") | said: 29 April 2022 | people: John | turns: D8:30
+- [conv-47_s3_e7] exploring RPGs and strategy games | status: occurred | date: 27 March 2022 (""now"") | said: 27 March 2022 | people: James | turns: D3:18
+- [conv-47_s27_e2] James released his first game | status: occurred | said: 13 October 2022 | people: James | turns: D27:2, D27:4
+- [conv-47_s1_e7] own game project | status: planned (fulfilled) | said: 17 March 2022 | people: James | turns: D1:21
+- [conv-47_s25_e6] reading a magazine on game development | status: occurred | said: 20 September 2022 | people: John, James | turns: D25:17, D25:25
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did James finish the strategy game he said he wanted to create? Short answer:"
+pq-010,conv-48,happened,Did Deborah go on the yoga retreat she was getting ready for?,Yes - in August 2023 she said she went to a yoga retreat near her mom's place.,"No, the yoga getaway was cancelled.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 9:17 am on 26 June, 2023
+CONVERSATION:
+Deborah said, ""Hey Jolene! How's it going? We haven't talked in a while. I've been busy getting ready for a yoga retreat with some buddies. A chance to hang out with people who think like me and find peace and understanding. Sounds awesome!"" and shared a photo of a group of people doing yoga in a park.
+Jolene said, ""Wow, it looks gorgeous! I'd love to visit a retreat like that. It seems like the ideal spot to find peace and refreshment.""
+Deborah said, ""Yeah, we all need some peaceful time to relax.""
+
+DATE: 9:26 am on 1 August, 2023
+CONVERSATION:
+Deborah said, ""One of my favorite yoga routines is a gentle flow that's all about breathing and grounding. It helps me find my chill. I'll send you a tutorial video with the poses. This is me in the process :)"" and shared a photo of a woman in a pink shirt doing a yoga pose.
+
+DATE: 8:50 pm on 12 August, 2023
+CONVERSATION:
+Deborah said, ""Since we last spoke, I made a meditation guide for my yoga retreat. How about you?""
+
+DATE: 12:52 am on 19 August, 2023
+CONVERSATION:
+Deborah said, "" Well done! As for me, I've been focusing on teaching yoga and spending time with the community. Organizing a yoga event last month was really cool.""
+Deborah said, "" I reached out to different nearby businesses and places to make it happen. We had yoga, food stalls, and even some live music - it was amazing! As for balancing hobbies and studies, I find it helpful to prioritize and manage my time effectively. Making a schedule and setting aside specific time for studying and pursuing hobbies can go a long way in maintaining balance.""
+
+DATE: 9:34 am on 24 August, 2023
+CONVERSATION:
+Deborah said, ""Hey Jolene! Good to hear from you! A lot's happened since we talked - last week I got to go to this yoga retreat near my mom's place. It was so cool - I got to hang with nature and really get to know myself. Definitely life-changing! That's how beautiful it was there!"" and shared a photo of a trail in a forest with moss and trees.
+
+DATE: 7:39 pm on 8 September, 2023
+CONVERSATION:
+Deborah said, ""Hey Jolene, had a tough week. Storm forced us to cancel our yoga getaway.""
+
+DATE: 10:17 am on 20 September, 2023
+CONVERSATION:
+Jolene said, ""Thanks! We had an awesome yoga retreat. The place was so peaceful and the view during yoga was amazing - the sunrise lit up the whole sky with bright colors. It was so beautiful, it made us feel so alive and grateful."" and shared a photo of a sunset over a valley with a horse.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-48_s14_e1] yoga retreat | status: planned (fulfilled) | said: 26 June 2023 | people: Deborah | turns: D14:1, D14:18, D14:21
+- [conv-48_s21_e1] yoga retreat | status: occurred | date: the week of 14 August 2023 (""last week"") | said: 24 August 2023 | people: Deborah | turns: D21:1
+- [conv-48_s30_e2] yoga retreat | status: occurred | said: 20 September 2023 | people: Jolene | turns: D30:4
+- [conv-48_s17_e1] meditation guide for yoga retreat | status: occurred | said: 12 August 2023 | people: Deborah | turns: D17:1
+- [conv-48_s16_e5] Deborah's favorite yoga routine | status: occurred | said: 1 August 2023 | people: Deborah | turns: D16:15
+- [conv-48_s26_e1] yoga getaway | status: cancelled | date: unresolved (""a tough week"") | said: 8 September 2023 | people: Deborah, Jolene | turns: D26:1
+- [conv-48_s19_e1] yoga event | status: occurred | date: July 2023 (""last month"") | said: 19 August 2023 | people: Deborah | turns: D19:3, D19:5
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Deborah go on the yoga retreat she was getting ready for? Short answer:"
+pq-011,conv-48,happened,Did Jolene and her partner go on the meditation retreat they were planning?,Yes - they went to a meditation retreat in Phuket in September 2023.,"Yes, they went on the meditation retreat in Phuket.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 7:03 pm on 1 February, 2023
+CONVERSATION:
+Jolene said, ""Well... we planned to play the console with my partner.""
+
+DATE: 9:03 pm on 9 February, 2023
+CONVERSATION:
+Jolene said, ""Hey Deborah! Been a few days since we last talked so I wanted to fill you in on something cool. Last Wednesday I did a mini retreat to assess where I'm at in life. It was a dope experience that totally gave me a new outlook.""
+
+DATE: 4:30 pm on 9 April, 2023
+CONVERSATION:
+Jolene said, ""Even though my snakes can't chat or understand what I'm going through, our time together is valuable and teaches me to take time and be in tune with myself. Similarly, playing video games with my partner after a long day is a great way for me to relax.""
+
+DATE: 8:50 pm on 12 August, 2023
+CONVERSATION:
+Deborah said, ""Since we last spoke, I made a meditation guide for my yoga retreat. How about you?""
+
+DATE: 5:33 pm on 26 August, 2023
+CONVERSATION:
+Jolene said, ""I've been into yoga and meditation lately. It helps me recharge. Doing different poses relieves tension and calms my mind. I've already shared my newfound love for yoga with my partner, and we're planning to go on a meditation retreat together to enhance our practice together."" and shared a photo of a woman in a pink shirt doing a yoga pose.
+
+DATE: 8:31 pm on 6 September, 2023
+CONVERSATION:
+Jolene said, ""Woohoo! I signed up for a meditation course at a retreat near a lake. Can't wait to share this experience with my partner and learn some new techniques. Sooo excited!"" and shared a photo of a building with a curved roof on a hill.
+
+DATE: 2:18 pm on 12 September, 2023
+CONVERSATION:
+Jolene said, ""Hey Deb! So sorry for the late reply, been super busy. Last weekend my partner and I traveled to a meditation retreat for a few weeks in Phuket. Amazing experience! Nature, reflection and a break from engineering studies were awesome - it helped me find inner peace."" and shared a photo of a woman doing a yoga pose on the beach.
+Jolene said, ""At the retreat, I had time to reflect on what makes me happy. It made me realize the importance of incorporating relaxation, self-care, and balance in life alongside my engineering studies. The beauty of nature there was so inspiring and refreshing!""
+Jolene said, ""The one session that really stood out was about releasing expectations and judgments and just savoring the present. It was a strong reminder to not just dwell on the finish line, but to appreciate the journey too. I usually get too consumed with hitting my goals that I forget to appreciate the ride.""
+
+DATE: 10:17 am on 20 September, 2023
+CONVERSATION:
+Jolene said, ""Thanks! We had an awesome yoga retreat. The place was so peaceful and the view during yoga was amazing - the sunrise lit up the whole sky with bright colors. It was so beautiful, it made us feel so alive and grateful."" and shared a photo of a sunset over a valley with a horse.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-48_s22_e2] meditation retreat | status: planned (fulfilled) | said: 26 August 2023 | people: Jolene, partner | turns: D22:16
+  OutcomeOf [conv-48_s22_e2]: [conv-48_s27_e1] meditation retreat in Phuket | status: occurred | date: the weekend of 9 September 2023 (""last weekend"") | said: 12 September 2023 | people: Jolene | turns: D27:1, D27:3, D27:5 | outcome: meditation retreat in Phuket
+- [conv-48_s25_e1] meditation course at a retreat near a lake | status: planned (open) | said: 6 September 2023 | people: Jolene | turns: D25:1
+- [conv-48_s17_e1] meditation guide for yoga retreat | status: occurred | said: 12 August 2023 | people: Deborah | turns: D17:1
+- [conv-48_s3_e3] planning to play the console with partner | status: planned (fulfilled) | said: 1 February 2023 | people: Jolene | turns: D3:11
+  OutcomeOf [conv-48_s3_e3]: [conv-48_s12_e4] playing video games with partner | status: occurred | said: 9 April 2023 | people: Jolene | turns: D12:6 | outcome: video games
+- [conv-48_s30_e2] yoga retreat | status: occurred | said: 20 September 2023 | people: Jolene | turns: D30:4
+- [conv-48_s5_e1] mini retreat | status: occurred | date: 8 February 2023 (""Last Wednesday"") | said: 9 February 2023 | people: Jolene | turns: D5:1
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Jolene and her partner go on the meditation retreat they were planning? Short answer:"
+pq-012,conv-50,happened,Did Calvin's planned stay in Japan happen?,Yes - he later said his trip to Japan was incredible.,"Yes, it happened.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 11:53 am on 23 March, 2023
+CONVERSATION:
+Calvin said, ""That event sounds great! Something really exciting happened to me - I just had a big life change! Here's my new mansion - pretty cool huh?"" and shared a photo of a building with a sign on the front of it.
+Calvin said, ""I'm heading there next month. I'll be staying in such a nice place while I'm there.
+
+"" and shared a photo of a living room with a couch, table, and television.
+Calvin said, ""I'm gonna be in Japan for a few months then off to Boston! I can't wait!""
+
+DATE: 4:15 pm on 20 April, 2023
+CONVERSATION:
+Calvin said, ""Not yet, been pretty busy with rehearsals and traveling. But I'm looking forward to exploring the city, trying out some delicious food, and visiting the popular attractions. Maybe we can grab a bite together when I'm there?""
+Dave said, ""Definitely, Cal! Let's grab some food and I'll show you my favorite spots in the city. Can't wait to show them to you!""
+Calvin said, ""Sounds great, Dave! Can't wait to try out the food there with you. It'll be fun!""
+
+DATE: 7:56 pm on 7 July, 2023
+CONVERSATION:
+Dave said, ""Nope, never been to Japan but I'm so keen to go one day. I've heard it's full of vibes, good eats and awesome tech. Plus, being able to experience the culture would be amazing - I'm hooked on their music!""
+
+DATE: 1:12 pm on 3 August, 2023
+CONVERSATION:
+Calvin said, ""Aww, that's cool, Dave. Reminiscing is always fun! That pic you shared takes me back to my trip to the Ferrari dealership. I saw a lot of amazing cars, but as for me, my car is the best and  I'm pretty proud of this. Sure, it's just material, but it reminds me of my hard work and dedication. It really inspires me. Take a look at this beauty!"" and shared a photography of a red car is lifted on a lift in a garage.
+Calvin said, ""My plan for now is to expand my brand worldwide and grow my fanbase. I want my music to reach more people and make an impact. Working with artists from around the globe and challenging myself to create special music are goals of mine too. Look at the photo of how I performed with the boys last night, they are great at the music!"" and shared a photo of a band playing on stage with lights on.
+
+DATE: 8:57 pm on 22 September, 2023
+CONVERSATION:
+Calvin said, ""Yeah, Dave, I had an amazing drive one summer day. The wind blowing through my hair and the rush of freedom - it was unforgettable. I've pondered the intricacies of life, taking a moment to truly appreciate the path I've chosen and the decisions that have shaped my journey. Also, my trip to Japan was incredible - the culture, the people, everything was so cool. I'm already longing to go back, it was an experience that made all the hard work worth it.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-50_s1_e4] stay in Japan | status: planned (fulfilled) | date: unresolved (""for a few months"") | said: 23 March 2023 | people: Calvin | turns: D1:15
+  OutcomeOf [conv-50_s1_e4]: [conv-50_s20_e3] trip to Japan | status: occurred | said: 22 September 2023 | people: Calvin | turns: D20:4 | outcome: trip to Japan
+- [conv-50_s1_e3] trip to Japan | status: planned (open) | date: April 2023 (""next month"") | said: 23 March 2023 | people: Calvin | turns: D1:9, D1:15
+- [conv-50_s10_e7] Japan visit | status: planned (open) | said: 7 July 2023 | people: Dave | turns: D10:11
+- [conv-50_s1_e2] Calvin's new mansion | status: occurred | said: 23 March 2023 | people: Calvin | turns: D1:3
+- [conv-50_s3_e5] visit to Boston with Calvin | status: planned (open) | said: 20 April 2023 | people: Dave, Calvin | turns: D3:15, D3:16, D3:17
+- [conv-50_s12_e5] Calvin's performance with artists | status: occurred | date: 2 August 2023 (""last night"") | said: 3 August 2023 | people: Calvin | turns: D12:11
+- [conv-50_s12_e4] Calvin's trip to Ferrari dealership | status: occurred | said: 3 August 2023 | people: Calvin | turns: D12:7
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Calvin's planned stay in Japan happen? Short answer:"
+pq-013,conv-50,happened,Did Calvin's car get repaired after he was waiting on insurance?,Yes - it took about a week to sort out and the car was repaired at an auto shop.,"Yes, it took a week to sort everything out after the car accident.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 11:50 am on 16 May, 2023
+CONVERSATION:
+Calvin said, ""Hey Dave, not everything has been going smoothly. I had an incident last week where my place got flooded, but thankfully, I managed to save my music gear and favorite microphone. It's been tough, but I'm staying positive and looking forward to getting everything fixed up.""
+Calvin said, ""Thanks, Dave. Appreciate the support. Waiting on insurance to kick in so I can start repairs - fingers crossed it won't take too long. Take a look at my creative haven, where I pour my heart into the music."" and shared a photo of a music studio with a keyboard, synthesizer, and other musical equipment.
+
+DATE: 6:06 pm on 31 May, 2023
+CONVERSATION:
+Dave said, ""Wow, that's awesome, Cal! I bet it was an incredible experience. Congrats! Look what I've been up to recently, that's my neighbor's car. He's been having some trouble with the engine, but now it's done by myself!"" and shared a photo of a man working on a car engine in a garage.
+Calvin said, ""Thanks, Dave! It was an amazing experience - the energy and love from the fans was crazy. The car in the pic? It's the one you were fixing up the engine for a friend? Working on cars helps me chill and clear my head.""
+Dave said, ""Yes, Cal! It's not difficult for me to help my neighbors with their cars. Working on cars is definitely therapeutic. Does it relax you as much as it does me?""
+Dave said, ""I'm passionate about fixing up things. It's more than just a hobby - it gives me a sense of achievement and purpose. I get a real buzz transforming something that's not working into something that runs smoothly - it's like giving it a second chance.""
+
+DATE: 3:15 pm on 21 June, 2023
+CONVERSATION:
+Calvin said, ""Hi Dave! Nice to hear from you. Since last chat, some things have happened. I had a lil car accident last Friday, kinda upsetting but no one was hurt. I've been dealing with insurance and repairs - taking up a lot of time and energy. Look at this photo!"" and shared a photo of a red car with a black rim parked on a sidewalk.
+Calvin said, ""It only took a week to sort everything out. I was worried about the cost, but it wasn't too bad. Look at this photo from the auto repair shop. "" and shared a photography of a man working on a car in a garage.
+Calvin said, ""Feeling way more confident and excited to show off my car! Trusting their expertise.""
+
+DATE: 7:56 pm on 7 July, 2023
+CONVERSATION:
+Dave said, ""Hey Calvin, how's the car doing after the crash? You were stoked to get back on the road, right?""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-50_s9_e2] insurance and repairs | status: occurred | date: 23 June 2023 (""a week"") | said: 21 June 2023 | people: Calvin | turns: D9:5, D9:9
+- [conv-50_s10_e1] car crash repair | status: occurred | said: 7 July 2023 | people: Calvin | turns: D10:1
+- [conv-50_s6_e2] insurance claim for repairs | status: planned (fulfilled) | said: 16 May 2023 | people: Calvin | turns: D6:5, D6:3
+- [conv-50_s7_e2] engine repair for neighbor's car | status: occurred | said: 31 May 2023 | people: Dave | turns: D7:2, D7:3, D7:4, D7:6
+- [conv-50_s7_e5] engine repair for friend's car | status: occurred | said: 31 May 2023 | people: Dave | turns: D7:3, D7:4, D7:6
+- [conv-50_s9_e1] car accident | status: occurred | date: 16 June 2023 (""last Friday"") | said: 21 June 2023 | people: Calvin | turns: D9:1
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Calvin's car get repaired after he was waiting on insurance? Short answer:"
+pq-014,conv-50,happened,Did Calvin go on tour with Frank Ocean?,Yes - he described performing in Tokyo while touring with Frank Ocean.,"Yes, Calvin went on tour with Frank Ocean.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:15 pm on 20 April, 2023
+CONVERSATION:
+Calvin said, ""Thanks, Dave! I'm dreaming of touring the world, performing for different people and connecting with them. I hope my music can reach a global audience and make an impact. I'm also looking forward to my upcoming trip to Boston after I finish the Frank Ocean tour. I've heard that the music scene there is awesome, so I can't wait to check it out!""
+
+DATE: 6:06 pm on 31 May, 2023
+CONVERSATION:
+Calvin said, ""Hey Dave! Been ages since we chatted. So much has gone down. Touring with Frank Ocean last week was wild. Tokyo was unreal -- the crowd was insane. I felt so alive when performing, can't find the words to express it.""
+Calvin said, ""Cool, can't wait for the tour with Frank! I'm buzzing to perform in Boston and see what it's like. Gonna be great playing for folks from home. What do you think of the music scene there?""
+
+DATE: 3:15 pm on 21 June, 2023
+CONVERSATION:
+Calvin said, ""Nope, not yet! I haven't been there before, but it's on my to-do list for after my tour with Frank Ocean ends. Can't wait to see them in person! Look at that snowy peak."" and shared a photo of a person on skis on a snowy mountain.
+
+DATE: 10:11 am on 19 October, 2023
+CONVERSATION:
+Calvin said, ""It all started August last year when we met at a festival and he said he wanted to collaborate. We clicked right away and the chemistry on stage was incredible. I'm so lucky! Check the photo, of how we perfectly look together on stage!"" and shared a photo of a band performing on stage with a projection of a man on the wall.
+Calvin said, ""Cool, Dave! I'm actually going to Tokyo next month after the tour ends. Sometimes I wish I could go back to places like the one in the photo below. What a great view!"" and shared a photo of a city at night with a tall building in the background.
+
+DATE: 2:17 pm on 23 October, 2023
+CONVERSATION:
+Dave said, ""Hey Calvin, how's the tour with Frank Ocean? I was pondering our chat the other day about fame and its impact on relationships. It must be awesome but it must have its own struggles too. How are you juggling your job plus your personal life?""
+Calvin said, ""The tour's been incredible! Performing and connecting with the crowd has been so energizing. Yeah, fame has its own challenges. It's been tough trying to balance everything.""
+Dave said, ""How are you managing everything? Do you ever feel overwhelmed?""
+Calvin said, ""I take it one day at a time, but it can get overwhelming with so many demands. Still, I enjoy what I do so I push on.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-50_s24_e1] touring with Frank Ocean | status: occurred | date: 2022 (""August last year"") | said: 19 October 2023 | people: Calvin | turns: D24:5, D24:17
+- [conv-50_s9_e3] tour with Frank Ocean | status: occurred | date: unresolved (""after my tour"") | said: 21 June 2023 | people: Calvin | turns: D9:15
+- [conv-50_s7_e1] touring with Frank Ocean | status: occurred | date: the week of 22 May 2023 (""last week"") | said: 31 May 2023 | people: Calvin | turns: D7:1
+- [conv-50_s7_e4] tour with Frank Ocean in Boston | status: planned (open) | said: 31 May 2023 | people: Calvin | turns: D7:15
+- [conv-50_s3_e3] Frank Ocean tour | status: planned (fulfilled) | said: 20 April 2023 | people: Calvin | turns: D3:9
+  OutcomeOf [conv-50_s3_e3]: [conv-50_s7_e1] touring with Frank Ocean | status: occurred | date: the week of 22 May 2023 (""last week"") | said: 31 May 2023 | people: Calvin | turns: D7:1 | outcome: touring with Frank Ocean
+  OutcomeOf [conv-50_s3_e3]: [conv-50_s9_e3] tour with Frank Ocean | status: occurred | date: unresolved (""after my tour"") | said: 21 June 2023 | people: Calvin | turns: D9:15 | outcome: tour with Frank Ocean
+- [conv-50_s25_e1] tour with Frank Ocean | status: occurred | said: 23 October 2023 | people: Calvin | turns: D25:1, D25:2, D25:3, D25:4, D25:5, D25:6, D25:7, D25:8, D25:9, D25:10, D25:11, D25:12, D25:13, D25:14, D25:15, D25:16, D25:17, D25:18, D25:19, D25:20, D25:21, D25:22, D25:23, D25:24, D25:25, D25:26, D25:27, D25:28, D25:29, D25:30, D25:31
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Calvin go on tour with Frank Ocean? Short answer:"
+pq-015,conv-50,happened,Did Calvin make it to Boston after his time in Japan?,Yes - he later performed in Boston.,"Yes, he did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 11:53 am on 23 March, 2023
+CONVERSATION:
+Calvin said, ""I'm gonna be in Japan for a few months then off to Boston! I can't wait!""
+
+DATE: 4:15 pm on 20 April, 2023
+CONVERSATION:
+Calvin said, ""Not yet, been pretty busy with rehearsals and traveling. But I'm looking forward to exploring the city, trying out some delicious food, and visiting the popular attractions. Maybe we can grab a bite together when I'm there?""
+Dave said, ""Definitely, Cal! Let's grab some food and I'll show you my favorite spots in the city. Can't wait to show them to you!""
+
+DATE: 9:19 am on 2 September, 2023
+CONVERSATION:
+Calvin said, ""Wow, Dave, that's awesome! You should be really proud of yourself for bringing joy to others. I booked a flight ticket to Boston last week! I'm so excited about my upcoming trip to Boston. Look at this! See you soon, buddy!"" and shared a photo of a book with a boarding pass and a boarding pass.
+
+DATE: 8:57 pm on 22 September, 2023
+CONVERSATION:
+Calvin said, ""Yeah, Dave, I had an amazing drive one summer day. The wind blowing through my hair and the rush of freedom - it was unforgettable. I've pondered the intricacies of life, taking a moment to truly appreciate the path I've chosen and the decisions that have shaped my journey. Also, my trip to Japan was incredible - the culture, the people, everything was so cool. I'm already longing to go back, it was an experience that made all the hard work worth it.""
+
+DATE: 2:44 pm on 4 October, 2023
+CONVERSATION:
+Calvin said, ""Hey Dave! Yesterday I met with some incredible artists in Boston and we talked about working together. It was such an inspiring and exciting experience - they all have individual styles and I'm stoked to collaborate with them on new music.""
+
+DATE: 8:25 pm on 25 October, 2023
+CONVERSATION:
+Calvin said, ""Hey Dave! Long time no talk! I had a great time yesterday, and visited some sights in Boston with a high school friend. It was really fun and eye-opening.""
+
+DATE: 9:15 pm on 13 November, 2023
+CONVERSATION:
+Calvin said, ""Hey Dave, I invited my old high school buddy to see me perform in Boston! It was insane. It got me thinking about how far I've come and reminded me how important relationships are in this biz. Felt so good!""
+
+DATE: 10:54 am on 17 November, 2023
+CONVERSATION:
+Calvin said, ""Hey Dave, it's great to hear from you! Can't wait to see your pics. I went to a fancy gala in Boston yesterday and met some interesting people. Check out this pic of me and the crew!"" and shared a photography of a group of men sitting on a rock next to a river.
+Calvin said, ""Thanks, Dave! Had an awesome time. I had a really interesting chat with this cool artist and we clicked over music and art. We talked about our favorite artists, art, and how the power of music connects us all. It was such an inspiring conversation - I feel like I'm on a creative high. We have a photo together, take a look!"" and shared a photography of two men sitting on a bench in the snow.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-50_s1_e5] trip to Boston | status: planned (fulfilled) | date: unresolved (""off to Boston"") | said: 23 March 2023 | people: Calvin | turns: D1:15
+  OutcomeOf [conv-50_s1_e5]: [conv-50_s17_e2] flight to Boston | status: occurred | date: the week of 21 August 2023 (""last week"") | said: 2 September 2023 | people: Calvin | turns: D17:6 | outcome: flight to Boston
+  OutcomeOf [conv-50_s1_e5]: [conv-50_s21_e1] meeting with artists in Boston | status: occurred | date: 3 October 2023 (""yesterday"") | said: 4 October 2023 | people: Calvin | turns: D21:1 | outcome: meeting with artists
+  OutcomeOf [conv-50_s1_e5]: [conv-50_s26_e1] visit to Boston with a high school friend | status: occurred | date: 24 October 2023 (""yesterday"") | said: 25 October 2023 | people: Calvin | turns: D26:1 | outcome: visit with a high school friend
+  OutcomeOf [conv-50_s1_e5]: [conv-50_s29_e1] performance in Boston | status: occurred | said: 13 November 2023 | people: Calvin | turns: D29:1 | outcome: performance in Boston
+  OutcomeOf [conv-50_s1_e5]: [conv-50_s30_e1] gala in Boston | status: occurred | date: 16 November 2023 (""yesterday"") | said: 17 November 2023 | people: Calvin | turns: D30:2, D30:4 | outcome: gala in Boston
+- [conv-50_s1_e4] stay in Japan | status: planned (fulfilled) | date: unresolved (""for a few months"") | said: 23 March 2023 | people: Calvin | turns: D1:15
+  OutcomeOf [conv-50_s1_e4]: [conv-50_s20_e3] trip to Japan | status: occurred | said: 22 September 2023 | people: Calvin | turns: D20:4 | outcome: trip to Japan
+- [conv-50_s3_e5] visit to Boston with Calvin | status: planned (open) | said: 20 April 2023 | people: Dave, Calvin | turns: D3:15, D3:16, D3:17
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Calvin make it to Boston after his time in Japan? Short answer:"
+pq-016,conv-26,only_planned,Did Caroline's LGBTQ art show take place?,Not confirmed - she planned it for September 2023 but never said it happened.,No,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:56 pm on 8 May, 2023
+CONVERSATION:
+Caroline said, ""I went to a LGBTQ support group yesterday and it was so powerful.""
+Caroline said, ""The transgender stories were so inspiring! I was so happy and thankful for all the support."" and shared a photo of a dog walking past a wall with a painting of a woman.
+
+DATE: 10:37 am on 27 June, 2023
+CONVERSATION:
+Caroline said, ""I'm still figuring out the details, but I'm thinking of working with trans people, helping them accept themselves and supporting their mental health. Last Friday, I went to an LGBTQ+ counseling workshop and it was really enlightening. They talked about different therapeutic methods and how to best work with trans people. Seeing how passionate these pros were about making a safe space for people like me was amazing.""
+
+DATE: 1:36 pm on 3 July, 2023
+CONVERSATION:
+Caroline said, ""Since we last spoke, some big things have happened. Last week I went to an LGBTQ+ pride parade. Everyone was so happy and it made me feel like I belonged. It showed me how much our community has grown, it was amazing!""
+
+DATE: 2:31 pm on 17 July, 2023
+CONVERSATION:
+Caroline said, ""I mentor a transgender teen just like me. We've been working on building up confidence and finding positive strategies, and it's really been paying off! We had a great time at the LGBT pride event last month.""
+Caroline said, ""The pride event was awesome! It was so encouraging to be surrounded by so much love and acceptance."" and shared a photo of a woman holding a rainbow umbrella in the air.
+Caroline said, ""Seeing my mentee's face light up when they saw the support was the best! Such a special moment.""
+Caroline said, ""Yay! Next month I'm having an LGBTQ art show with my paintings - can't wait!""
+
+DATE: 1:33 pm on 25 August, 2023
+CONVERSATION:
+Caroline said, ""I'm putting together an LGBTQ art show next month and I'm gonna show my paintings. Super stoked!""
+
+DATE: 3:19 pm on 28 August, 2023
+CONVERSATION:
+Caroline said, ""We're putting together a talent show for the kids next month. I'm looking forward to seeing how much fun everyone has and how proud they'll feel of their talents!""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-26_s9_e4] LGBTQ art show | status: planned (open) | date: August 2023 (""next month"") | said: 17 July 2023 | people: Caroline | turns: D9:12
+- [conv-26_s14_e8] LGBTQ art show | status: planned (open) | date: September 2023 (""next month"") | said: 25 August 2023 | people: Caroline | turns: D14:33
+- [conv-26_s15_e1] volunteering at an LGBTQ+ youth center | status: occurred | date: September 2023 (""next month"") | said: 28 August 2023 | people: Caroline | turns: D15:11
+- [conv-26_s4_e4] LGBTQ+ counseling workshop | status: occurred | date: 23 June 2023 (""last Friday"") | said: 27 June 2023 | people: Caroline | turns: D4:13
+- [conv-26_s9_e3] LGBTQ pride event | status: occurred | date: June 2023 (""last month"") | said: 17 July 2023 | people: Caroline | turns: D9:6, D9:8, D9:10
+- [conv-26_s5_e1] LGBTQ+ pride parade | status: occurred | date: the week of 26 June 2023 (""last week"") | said: 3 July 2023 | people: Caroline | turns: D5:1
+- [conv-26_s1_e1] LGBTQ support group | status: occurred | date: 7 May 2023 (""yesterday"") | said: 8 May 2023 | people: Caroline | turns: D1:3, D1:5, D1:7, D1:9, D1:11
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Caroline's LGBTQ art show take place? Short answer:"
+pq-017,conv-26,only_planned,Did the kids' talent show Caroline was organizing happen?,Not confirmed - she planned it for September 2023 and never mentioned it again.,"No, the status is planned (open).","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:56 pm on 8 May, 2023
+CONVERSATION:
+Melanie said, ""Yep, Caroline. Taking care of ourselves is vital. I'm off to go swimming with the kids. Talk to you soon!""
+
+DATE: 8:18 pm on 6 July, 2023
+CONVERSATION:
+Melanie said, ""That's awesome, Caroline! Congrats on following your dreams. Yesterday I took the kids to the museum - it was so cool spending time with them and seeing their eyes light up!"" and shared a photography of two children playing in a water play area.
+Caroline said, ""Being a mom is awesome. I'm creating a library for when I have kids. I'm really looking forward to reading to them and opening up their minds."" and shared a photo of a bookcase filled with books and toys.
+
+DATE: 2:31 pm on 17 July, 2023
+CONVERSATION:
+Caroline said, ""Yay! Next month I'm having an LGBTQ art show with my paintings - can't wait!""
+
+DATE: 1:33 pm on 25 August, 2023
+CONVERSATION:
+Caroline said, ""I'm putting together an LGBTQ art show next month and I'm gonna show my paintings. Super stoked!""
+
+DATE: 3:19 pm on 28 August, 2023
+CONVERSATION:
+Melanie said, ""Hey Caroline! Since we last spoke, I took my kids to a park yesterday. They had fun exploring and playing. It was nice seeing them have a good time outdoors. Time flies, huh? What's new with you?"" and shared a photo of a playground with a climbing net and a slide.
+Caroline said, ""We're putting together a talent show for the kids next month. I'm looking forward to seeing how much fun everyone has and how proud they'll feel of their talents!""
+Melanie said, ""Yeah, that pic was from a show I went to. It was so much fun and reminded me of how music brings us together."" and shared a photo of a crowd of people at a concert with their hands in the air.
+Melanie said, """"Summer Sounds""- The playing an awesome pop song that got everyone dancing and singing. It was so fun and lively!""
+
+DATE: 12:09 am on 13 September, 2023
+CONVERSATION:
+Melanie said, ""Hey Caroline! It's so good to hear from you! That pic is so beautiful, the colors really pop. Biking sounds like a great way to get out in nature. We went camping with the kids a few weeks ago, had a blast exploring the forest and hiking. Nature can be so refreshing for your soul. Any plans coming up?"" and shared a photo of a dirt road surrounded by trees with yellow leaves.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-26_s15_e2] talent show for the kids | status: planned (open) | date: September 2023 (""next month"") | said: 28 August 2023 | people: Caroline | turns: D15:11
+- [conv-26_s15_e1] volunteering at an LGBTQ+ youth center | status: occurred | date: September 2023 (""next month"") | said: 28 August 2023 | people: Caroline | turns: D15:11
+- [conv-26_s14_e8] LGBTQ art show | status: planned (open) | date: September 2023 (""next month"") | said: 25 August 2023 | people: Caroline | turns: D14:33
+- [conv-26_s9_e4] LGBTQ art show | status: planned (open) | date: August 2023 (""next month"") | said: 17 July 2023 | people: Caroline | turns: D9:12
+- [conv-26_s15_e3] park visit with kids | status: occurred | date: 27 August 2023 (""yesterday"") | said: 28 August 2023 | people: Melanie | turns: D15:2
+- [conv-26_s6_e4] museum visit with kids | status: occurred | date: 5 July 2023 (""yesterday"") | said: 6 July 2023 | people: Melanie | turns: D6:4
+- [conv-26_s6_e3] reading to kids | status: planned (open) | said: 6 July 2023 | people: Caroline | turns: D6:7
+- [conv-26_s1_e5] swimming with the kids | status: planned (open) | said: 8 May 2023 | people: Melanie | turns: D1:18
+- [conv-26_s15_e5] band performance | status: occurred | date: unresolved (""recently"") | said: 28 August 2023 | people: Melanie | turns: D15:14, D15:16
+- [conv-26_s16_e2] camping trip with kids | status: occurred | date: 16-30 August 2023 (""a few weeks ago"") | said: 13 September 2023 | people: Melanie | turns: D16:2
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did the kids' talent show Caroline was organizing happen? Short answer:"
+pq-018,conv-41,only_planned,Did John's family adopt a rescue dog?,Not confirmed - in June 2023 they were only considering it.,"No, but they are considering adopting a rescue dog.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 11:01 am on 17 December, 2022
+CONVERSATION:
+John said, ""Hey Maria! Good to see you. Just got back from a family road trip yesterday, it was fun! Anything exciting happening for you?""
+
+DATE: 6:10 pm on 22 December, 2022
+CONVERSATION:
+John said, ""We made pizza! We had so much fun making them together. It was great picking out toppings and sharing a tasty meal with family. Have you made anything lately?""
+
+DATE: 7:06 pm on 9 January, 2023
+CONVERSATION:
+Maria said, ""Agreed, John! Uniting is essential for making a difference. if we stand together we can tackle any problems and build a great community.""
+
+DATE: 3:18 pm on 4 May, 2023
+CONVERSATION:
+John said, ""I just started going to boot camps with my fam last month. It's good for bonding and getting fit.""
+
+DATE: 11:51 am on 3 June, 2023
+CONVERSATION:
+John said, ""We're considering adopting a rescue dog - for love and to teach our kids responsibility and compassion.""
+Maria said, ""John, that's such a great idea! It gives the pup a loving home and teaches your kids important values. If you need any help, let me know! I just started volunteering at a local dog shelter once a month.""
+
+DATE: 2:47 pm on 12 June, 2023
+CONVERSATION:
+Maria said, ""Glad you're finding comfort, John. That mountaineering trip sounds amazing. Did you reach the summit? When I was younger, my family and I went on a road trip to Oregon."" and shared a photo of a person standing on a cliff overlooking a canyon.
+Maria said, ""Wow! Looks like you had fun - what happened there?""
+
+DATE: 3:14 pm on 13 August, 2023
+CONVERSATION:
+Maria said, ""Wow, John! You're doing great things. Kudos for helping kids learn. On another note, I just adopted this cute pup from a shelter last week. She brings so much joy! I feel blessed to be able to give her a home."" and shared a photography of a black puppy sitting in the grass looking at the camera.
+Maria said, ""Her name is Shadow! She's full of energy and always puts a smile on my face. She's been a great addition to my life. They get along great."" and shared a photo of a dog sitting in the grass with a leash.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-41_s17_e2] adopting a rescue dog | status: planned (open) | said: 3 June 2023 | people: John | turns: D17:11
+- [conv-41_s31_e2] adopted pup from shelter | status: occurred | date: the week of 31 July 2023 (""last week"") | said: 13 August 2023 | people: Maria | turns: D31:2, D31:4
+- [conv-41_s18_e6] camps with family | status: occurred | date: the week of 5 June 2023 (""last week"") | said: 12 June 2023 | people: John | turns: D18:21
+- [conv-41_s17_e3] volunteering at a local dog shelter | status: occurred | date: June 2023 (""once a month"") | said: 3 June 2023 | people: Maria | turns: D17:12
+- [conv-41_s2_e3] making pizza with family | status: occurred | said: 22 December 2022 | people: John | turns: D2:24
+- [conv-41_s18_e3] road trip to Oregon with family | status: occurred | date: unresolved (""when Maria was younger"") | said: 12 June 2023 | people: Maria | turns: D18:3
+- [conv-41_s1_e1] family road trip | status: occurred | date: 16 December 2022 (""yesterday"") | said: 17 December 2022 | people: John | turns: D1:2
+- [conv-41_s13_e1] boot camps with family | status: planned (fulfilled) | date: April 2023 (""last month"") | said: 4 May 2023 | people: John | turns: D13:3
+- [conv-41_s4_e3] Maria and John working together on community projects | status: planned (open) | said: 9 January 2023 | people: John, Maria | turns: D4:23, D4:24, D4:25, D4:26
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did John's family adopt a rescue dog? Short answer:"
+pq-019,conv-42,only_planned,Did Nate join a new gaming team?,Not confirmed - he was only thinking about it and had not decided.,"No, Nate hasn't decided yet.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 11:54 am on 2 May, 2022
+CONVERSATION:
+Nate said, ""Gaming has been my focus - practicing a lot and even winning a few tournaments. Last week I won my second tournament!"" and shared a photo of a woman with purple hair and a black dress.
+
+DATE: 10:58 am on 9 October, 2022
+CONVERSATION:
+Nate said, ""Yeah, you're right! We can have great experiences if we take risks. I even made some friends at the convention who love games just like me. We already planned a gaming session together - it's cool to meet people who have the same interests!"" and shared a photo of two people dressed up in costumes posing for a picture.
+
+DATE: 8:10 pm on 7 November, 2022
+CONVERSATION:
+Nate said, ""Great to hear! On another note, I just upgraded some of my equipment at home. Check it out!"" and shared a photo of a desk with a computer monitor and a keyboard.
+Joanna said, ""Oh wow, ice set-up! Do you use that computer for gaming?""
+Nate said, ""Yep! This is where I practice and compete. Sometimes I even use it when I'm playing games with friends.""
+Joanna said, ""Cool! Having a dedicated space for practice and competition should help you stay focused.""
+Nate said, ""Yeah, I love it. It's like my own little haven to escape into the virtual world."" and shared a photo of a desk with two monitors and a laptop.
+Joanna said, ""Wow, that sounds great to have your own gaming setup at home. It must be really awesome!""
+Nate said, ""It really is! But it's also really important to have something like this for my career, otherwise I would never be able to beat my competition."" and shared a photo of a pair of headphones and a video game controller.
+
+DATE: 5:54 pm on 9 November, 2022
+CONVERSATION:
+Nate said, ""Thanks Joanna! Staying positive is key. I'm thinking of joining a new gaming team after this next tourney - I've had a few offers, but I haven't decided yet. It's gonna be a big step, but I'm ready for a shake up.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-42_s28_e3] joining a new gaming team | status: planned (open) | said: 9 November 2022 | people: Nate | turns: D28:5
+- [conv-42_s23_e2] gaming session with new friends | status: planned (open) | said: 9 October 2022 | people: Nate | turns: D23:3
+- [conv-42_s10_e2] gaming tournament win | status: occurred | date: the week of 25 April 2022 (""last week"") | said: 2 May 2022 | people: Nate | turns: D10:4
+- [conv-42_s27_e3] Nate's upgraded gaming equipment | status: occurred | said: 7 November 2022 | people: Nate | turns: D27:15, D27:16, D27:17, D27:18, D27:19, D27:20, D27:21
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Nate join a new gaming team? Short answer:"
+pq-020,conv-43,only_planned,Did Tim go on his trip to Universal Studios?,Not confirmed - he planned it for the following month but never said he went.,"No, but he plans to go.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:08 pm on 11 August, 2023
+CONVERSATION:
+Tim said, ""Hey John, no worries! I get how life can be busy. Where did you go? Glad you had a great time! Exploring new places can be so inspiring and fun. I recently went to an event and it was fantastic. Being with other fans who love it too was so special. Have you ever gone to an event related to something you like?""
+
+DATE: 6:59 pm on 26 August, 2023
+CONVERSATION:
+John said, ""Thanks! It was amazing. Everywhere you go there's something new and exciting. Exploring the city and trying all the restaurants was awesome. It's a must-visit!""
+
+DATE: 2:52 pm on 31 August, 2023
+CONVERSATION:
+Tim said, ""Thanks! Excited to try this. Love experimenting with spices. By the way, have you been to Universal Studios? Planning a trip there next month.""
+Tim said, ""Nope, but it's my first time going. I'm super stoked for the Harry Potter stuff. Can't wait!""
+
+DATE: 1:50 pm on 17 October, 2023
+CONVERSATION:
+Tim said, ""I snapped that pic on my trip to the Smoky Mountains last year. It was incredible seeing it in person. Nature's really something else!""
+
+DATE: 3:36 pm on 11 November, 2023
+CONVERSATION:
+John said, ""My wife and I were road tripping out on the European coastline, and it was amazing! The views were spectacular, and we had lots of fun bonding and creating amazing memories. It was such a nice change to my regular life."" and shared a photo of a group of people sitting on top of a mountain.
+
+DATE: 9:52 am on 1 December, 2023
+CONVERSATION:
+Tim said, ""Looks great! Where did you go camping?""
+John said, ""We went camping in the mountains and it was stunning! The air was so refreshing.""
+John said, ""I loved just chilling and taking in the beauty of nature. It was super peaceful and refreshing.""
+John said, ""Yeah, nature's great for clearing the mind and calming the soul. This was my Rocky Mountains trip last year and it was stunning. Seeing those mountains, fresh air - it makes you realize how incredible the world is."" and shared a photo of a mountain with a snow covered peak in the distance.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-43_s10_e5] Universal Studios trip | status: planned (open) | date: September 2023 (""next month"") | said: 31 August 2023 | people: Tim | turns: D10:9, D10:11
+- [conv-43_s14_e3] trip to the Smoky Mountains | status: occurred | date: 2022 (""last year"") | said: 17 October 2023 | people: Tim | turns: D14:16
+- [conv-43_s17_e1] road trip on European coastline | status: occurred | said: 11 November 2023 | people: John | turns: D17:3
+- [conv-43_s9_e4] trips to New York City | status: occurred | said: 26 August 2023 | people: John | turns: D9:8
+- [conv-43_s6_e2] event related to something John likes | status: occurred | said: 11 August 2023 | people: Tim | turns: D6:2
+- [conv-43_s20_e4] camping trip in the mountains | status: occurred | date: 2022 (""last year"") | said: 1 December 2023 | people: John | turns: D20:35, D20:36, D20:38, D20:40, D20:41, D20:42
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Tim go on his trip to Universal Studios? Short answer:"
+pq-021,conv-44,only_planned,Did Andrew try the sushi rolls he planned to order?,Not confirmed - he said he would let Audrey know how it went but never did.,"No, it wasn't mentioned that Andrew tried the sushi rolls he planned to order.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:19 pm on 16 April, 2023
+CONVERSATION:
+Andrew said, ""Definitely! They'll have a great time at the party! Can't wait for the party!""
+Audrey said, ""Same! Looking forward to it. This would be a good chance for you to hang out with them.""
+Andrew said, ""Yeah! It's gonna be awesome to see all of them together and chowing down. Super excited!""
+Audrey said, ""I know right? They mean the world to me. So much that I got tattoos of them on my arm."" and shared a photo of a woman with a tattoo of a dog and sunflowers.
+Andrew said, ""Aww, that's cute! What made you getting the tattoo?""
+
+DATE: 8:32 pm on 3 July, 2023
+CONVERSATION:
+Andrew said, ""Lately I've been finding new hobbies since I can't hike. I've been getting into cooking more and trying out new recipes - it's been enjoyable. Do you enjoy cooking? Any favorite recipes?""
+
+DATE: 4:18 pm on 4 October, 2023
+CONVERSATION:
+Andrew said, ""Yeah true. I should get some more plants for my house. Can't beat being outside tho, but they can still bring some peace. I'll look into it. Thanks for the tip!""
+
+DATE: 10:14 am on 24 October, 2023
+CONVERSATION:
+Andrew said, ""Thanks for the tips! Gonna go with a California or salmon roll and try out some sauces. I'll let you know how it goes."" and shared a photo of a person eating sushi on a wooden board.
+Andrew said, ""I'm really excited to try different sushi. It's going to be a great time!""
+Audrey said, ""Enjoy! Now I'm gonna order some sushi for tonight. Thanks!""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-44_s25_e3] sushi tasting | status: planned (open) | said: 24 October 2023 | people: Andrew | turns: D25:9, D25:11
+- [conv-44_s25_e4] sushi tasting | status: planned (open) | said: 24 October 2023 | people: Audrey | turns: D25:14
+- [conv-44_s10_e3] cooking more and trying out new recipes | status: occurred | said: 3 July 2023 | people: Andrew | turns: D10:12
+- [conv-44_s21_e3] getting plants for Andrew's house | status: planned (open) | said: 4 October 2023 | people: Andrew | turns: D21:9
+- [conv-44_s3_e2] pastry party | status: planned (open) | said: 16 April 2023 | people: Audrey, Andrew, Audrey's dogs | turns: D3:21, D3:22, D3:23, D3:26, D3:29, D3:30
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Andrew try the sushi rolls he planned to order? Short answer:"
+pq-022,conv-47,only_planned,Did James visit Vancouver?,Not confirmed - he only said he planned to visit and might go somewhere else.,"No, James planned to visit Vancouver but did not confirm the visit.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 9:32 pm on 20 April, 2022
+CONVERSATION:
+James said, ""I agree with you, I also love to travel. Last year I visited Italy, for example. A very beautiful country with delicious food.""
+James said, ""In fact, I haven't visited many countries. Besides Italy, I was also in Turkey and Mexico. What was the last country you visited?""
+
+DATE: 7:33 pm on 23 May, 2022
+CONVERSATION:
+James said, ""Hey John, last weekend I had an awesome time at the amusement park with my friends. It was a great break from the virtual world. I went on some awesome roller coasters and it reminded me of when I was a kid. Everything was so real and exciting; it felt like I was in a video game!""
+
+DATE: 5:13 pm on 9 July, 2022
+CONVERSATION:
+James said, ""I also love to read, especially while snuggled under the covers on a cold winter day. But now it’s summer and I want something more exciting! By the way, I bought air tickets to Toronto, and I’m leaving the day after tomorrow evening.""
+James said, ""I also plan to visit Vancouver. Maybe, I'll go somewhere else.""
+
+DATE: 9:49 am on 22 July, 2022
+CONVERSATION:
+James said, ""Everything went great! In addition, I even managed to get out to another country. The city of Nuuk, if you know. I stayed there quite a bit, but at least I had one more country to add to my bucket list!""
+
+DATE: 1:45 pm on 6 August, 2022
+CONVERSATION:
+James said, ""Yesterday I took my puppy to the clinic.""
+
+DATE: 8:57 pm on 7 November, 2022
+CONVERSATION:
+James said, ""Hey John! Guess what? Me and my family are currently on the road trip! We`ve already visited my friends Josh and Mark and had such a great time!"" and shared a photo of a group of people posing for a picture.
+James said, ""By the way, we did one good thing on the way to Mark and Josh.""
+James said, ""We visited an animal sanctuary on the road trip - there were so many cute rescue dogs! I thought of our love of furry pals."" and shared a photo of a man kneeling down next to a dog.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-47_s16_e5] Vancouver visit | status: planned (open) | date: unresolved (""maybe"") | said: 9 July 2022 | people: James | turns: D16:11
+- [conv-47_s16_e4] Toronto visit | status: planned (open) | date: 10 July 2022 (""day after tomorrow evening"") | said: 9 July 2022 | people: James | turns: D16:9
+- [conv-47_s18_e3] puppy clinic visit | status: occurred | date: 5 August 2022 (""Yesterday"") | said: 6 August 2022 | people: James | turns: D18:14
+- [conv-47_s31_e4] visited an animal sanctuary | status: occurred | said: 7 November 2022 | people: James | turns: D31:9, D31:11
+- [conv-47_s31_e1] road trip to visit friends | status: occurred | said: 7 November 2022 | people: James | turns: D31:1
+- [conv-47_s6_e8] visiting Mexico | status: occurred | date: null (""null"") | said: 20 April 2022 | people: James | turns: D6:14
+- [conv-47_s12_e1] amusement park visit | status: occurred | date: the weekend of 21 May 2022 (""last weekend"") | said: 23 May 2022 | people: James | turns: D12:1
+- [conv-47_s6_e7] visiting Turkey | status: occurred | date: null (""null"") | said: 20 April 2022 | people: James | turns: D6:14
+- [conv-47_s6_e6] visiting Italy | status: occurred | date: 2021 (""last year"") | said: 20 April 2022 | people: James | turns: D6:12
+- [conv-47_s17_e3] trip to Nuuk | status: occurred | said: 22 July 2022 | people: James | turns: D17:22
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did James visit Vancouver? Short answer:"
+pq-023,conv-47,only_planned,Was the demo of John's game released?,Not confirmed - in the last session he said it was about to be released.,"No, it was planned but not released yet.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 3:47 pm on 17 March, 2022
+CONVERSATION:
+John said, ""Wow, James! That's amazing. What made you decide to work on it and create your own game?""
+
+DATE: 9:52 am on 12 April, 2022
+CONVERSATION:
+John said, ""Cool, I'll send it to you. Let me know what you think after you check it out!""
+
+DATE: 8:56 pm on 20 September, 2022
+CONVERSATION:
+John said, ""I just achieved a major career milestone - making my first mobile game! It's launching next month."" and shared a photography of a demonic demon flying in the air with a sword.
+John said, ""Thanks James! I kept it a secret because I would have been very upset if I had told you about her in advance and then it wouldn't have worked out. I've been working on this for the past few months and I'm really proud of how it's turned out. It's a 2D adventure game with puzzles and exploration. Here's a screenshot."" and shared a photography of a video game with a bunch of different screens.
+John said, ""Yeah, that magazine looks great! Have you also found it to be a good resource?""
+John said, ""Thanks, man! I'll definitely take your advice. You're the best!""
+
+DATE: 2:14 pm on 13 October, 2022
+CONVERSATION:
+James said, ""Hey John, congrats! Something cool happened to me recently. I made my first game and released it for the gaming community - it was so exciting!"" and shared a photography of a game of thrones with a dragon and a dragon.
+James said, "" It was so fulfilling to see players engage with the game world I created. I'm really happy they're having fun with something I put so much work into.""
+
+DATE: 8:57 pm on 7 November, 2022
+CONVERSATION:
+John said, ""I collaborated with a game developer to create an online board game - it's a fun and unique experience!""
+John said, ""We're about to release a demo soon so others can try it out. Can't wait for their feedback and suggestions.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-47_s31_e3] released a demo of the game | status: planned (open) | said: 7 November 2022 | people: John | turns: D31:6
+- [conv-47_s27_e2] James released his first game | status: occurred | said: 13 October 2022 | people: James | turns: D27:2, D27:4
+- [conv-47_s25_e6] reading a magazine on game development | status: occurred | said: 20 September 2022 | people: John, James | turns: D25:17, D25:25
+- [conv-47_s25_e4] creating a 2D adventure game with puzzles and exploration | status: occurred | said: 20 September 2022 | people: John | turns: D25:7, D25:9
+- [conv-47_s25_e3] launching a mobile game | status: occurred | date: October 2022 (""next month"") | said: 20 September 2022 | people: John | turns: D25:7
+- [conv-47_s31_e2] worked on a game project | status: occurred | said: 7 November 2022 | people: John | turns: D31:4, D31:6
+- [conv-47_s1_e7] own game project | status: planned (fulfilled) | said: 17 March 2022 | people: James | turns: D1:21
+- [conv-47_s5_e3] sending game link | status: planned (open) | said: 12 April 2022 | people: John | turns: D5:10
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Was the demo of John's game released? Short answer:"
+pq-024,conv-47,only_planned,Did James and Samantha move in together?,Not confirmed - they had decided to but moving in is never described.,"Yes, they moved in together.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 9:32 pm on 20 April, 2022
+CONVERSATION:
+James said, ""It would be cool to go somewhere together next year, don't you think?""
+James said, ""Great, then I'll start looking for a country where we can go!""
+John said, ""Keep me posted, James! Let me know if you need help.""
+
+DATE: 9:16 am on 10 August, 2022
+CONVERSATION:
+James said, ""Yes, we had fun and I even met one beautiful girl. I'm thinking of asking her out on a date! She left me her phone number, I think I'll call tomorrow.""
+James said, "" She is Samantha. I'll definitely call her!""
+
+DATE: 9:23 pm on 4 September, 2022
+CONVERSATION:
+James said, ""Hey John, it's been a few days since we talked. So much has gone on, both good and bad. Yesterday, when we were at the theater, Samantha loves theater, I asked her to become my girlfriend, and she agreed. We have gone through a lot in this short period. There were good and bad, but I'm happy with her. All that ups and downs were a bit overwhelming, but it's part of life. What about you? Anything interesting lately?""
+James said, ""That's great, John! Looks like he's having a good time in the pic. Samantha and I were also at McGee's bar. It turned out that she loves a good lager beer. She and I have so much in common!""
+James said, ""Thanks, John. She and I are going to a baseball game next Sunday, want to join? I'll show you what Samantha looks like.""
+
+DATE: 2:14 pm on 13 October, 2022
+CONVERSATION:
+James said, ""Hey John, congrats! Something cool happened to me recently. I made my first game and released it for the gaming community - it was so exciting!"" and shared a photography of a game of thrones with a dragon and a dragon.
+
+DATE: 12:37 am on 31 October, 2022
+CONVERSATION:
+James said, ""I actually have something new, Samantha and I have decided to move in together!""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-47_s29_e2] move in together | status: planned (open) | said: 31 October 2022 | people: James | turns: D29:8
+- [conv-47_s23_e4] Samantha and James at McGee's bar | status: occurred | date: 3 September 2022 (""yesterday"") | said: 4 September 2022 | people: James, Samantha | turns: D23:3
+- [conv-47_s19_e3] meeting Samantha | status: occurred | said: 10 August 2022 | people: James | turns: D19:14, D19:16
+- [conv-47_s19_e4] asking Samantha out on a date | status: planned (open) | said: 10 August 2022 | people: James | turns: D19:14, D19:16
+- [conv-47_s23_e1] asked Samantha to be girlfriend | status: occurred | date: 3 September 2022 (""yesterday"") | said: 4 September 2022 | people: James, Samantha | turns: D23:1
+- [conv-47_s23_e3] baseball game with Samantha | status: planned (open) | date: 11 September 2022 (""next Sunday"") | said: 4 September 2022 | people: James, Samantha | turns: D23:5
+- [conv-47_s6_e10] traveling with James | status: planned (open) | date: null (""null"") | said: 20 April 2022 | people: John, James | turns: D6:16, D6:18, D6:19
+- [conv-47_s27_e2] James released his first game | status: occurred | said: 13 October 2022 | people: James | turns: D27:2, D27:4
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did James and Samantha move in together? Short answer:"
+pq-025,conv-48,only_planned,Did Jolene and her partner go on the camping trip they planned?,Not confirmed - it was never mentioned after September 2023.,Not mentioned to have occurred yet.,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 7:03 pm on 1 February, 2023
+CONVERSATION:
+Jolene said, ""Well... we planned to play the console with my partner.""
+
+DATE: 4:30 pm on 9 April, 2023
+CONVERSATION:
+Jolene said, ""Even though my snakes can't chat or understand what I'm going through, our time together is valuable and teaches me to take time and be in tune with myself. Similarly, playing video games with my partner after a long day is a great way for me to relax.""
+
+DATE: 7:37 pm on 9 July, 2023
+CONVERSATION:
+Jolene said, ""Gaming's been tough lately, but I'm grateful I have someone who's also into it. My partner helps me stay focused on our goals. We have a lot of cute photos, I want to share with you."" and shared a photo of a man and a woman sitting in a chair in front of a computer.
+Deborah said, "" What do you like best about gaming together?""
+Jolene said, ""We get to tackle challenges and have a shared experience. It's always a blast when we're into the same game and achieve something tough. Plus, it's a great way to bond and get closer.""
+Deborah said, ""Woah, that's cool! Gaming is so good for strengthening relationships. Do you two have a favorite game to play together?""
+
+DATE: 11:46 am on 30 August, 2023
+CONVERSATION:
+Jolene said, ""Hey Deborah, how's it going? Guess what? Yesterday my partner and I got back from an awesome trip to Rio de Janeiro- we checked out some cool yoga classes."" and shared a photo of a woman doing a yoga pose in a mirror.
+
+DATE: 2:14 pm on 3 September, 2023
+CONVERSATION:
+Jolene said, ""Hey Deb, great to hear from you! I've been focusing on studying and my relationship with my partner. We're taking little trips to the beach, it's a great way to relax. How about you, anything new going on?""
+
+DATE: 7:39 pm on 8 September, 2023
+CONVERSATION:
+Jolene said, ""My partner and I plan a camping trip to connect with nature and practice yoga.""
+
+DATE: 10:17 am on 20 September, 2023
+CONVERSATION:
+Jolene said, ""Yeah! I'm planning to get out in nature again next month. It's going to be great reconnecting with it!""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-48_s26_e2] camping trip | status: planned (open) | said: 8 September 2023 | people: Jolene | turns: D26:4
+- [conv-48_s3_e3] planning to play the console with partner | status: planned (fulfilled) | said: 1 February 2023 | people: Jolene | turns: D3:11
+  OutcomeOf [conv-48_s3_e3]: [conv-48_s12_e4] playing video games with partner | status: occurred | said: 9 April 2023 | people: Jolene | turns: D12:6 | outcome: video games
+- [conv-48_s23_e1] Rio de Janeiro trip | status: occurred | date: 29 August 2023 (""yesterday"") | said: 30 August 2023 | people: Jolene, Jolene's partner | turns: D23:1
+- [conv-48_s30_e4] nature trip next month | status: planned (open) | said: 20 September 2023 | people: Jolene | turns: D30:10
+- [conv-48_s24_e2] beach trips | status: occurred | said: 3 September 2023 | people: Jolene | turns: D24:2
+- [conv-48_s15_e3] gaming together with partner | status: occurred | said: 9 July 2023 | people: Jolene, partner | turns: D15:6, D15:7, D15:8, D15:9, D15:10
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Jolene and her partner go on the camping trip they planned? Short answer:"
+pq-026,conv-49,only_planned,Did Evan go on his honeymoon to Canada?,Not confirmed - it was planned for February 2024 which is after the last conversation.,"Yes, Evan is planning to go on his honeymoon to Canada next month.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 7:52 pm on 7 August, 2023
+CONVERSATION:
+Evan said, ""Hey Sam, how's it going? Last week I went on a trip to Canada and something unreal happened - I met this awesome Canadian woman and it was like something out of a movie. She's incredible and being with her makes me feel alive."" and shared a photography of a couple walking through the snow holding hands.
+
+DATE: 4:09 pm on 13 August, 2023
+CONVERSATION:
+Evan said, ""Hey Sam, long time no talk! Hope you're doing great. I just got back from a rad vacay with my new SO in Canada. Tried some awesome activities too - think hiking, biking... all that cool stuff. We loved exploring the outdoors together, it was so awesome!"" and shared a photo of a tent pitched up in a grassy field.
+
+DATE: 8:57 pm on 6 October, 2023
+CONVERSATION:
+Evan said, ""I do my favorite watercolor painting to keep me busy. It's a chill way to relax and get into the colors. By the way, something happened two weeks ago! You're not gonna believe this, I had a bit of an adventure recently. Helped a lost tourist find their way, and we ended up taking an unexpected tour around the city. It was a blast!""
+Sam said, ""Hey Evan, that sounds like a fun and unexpected event! It's always interesting how helping someone can turn into a little adventure of its own. And how's your watercolor painting going?""
+
+DATE: 4:07 pm on 14 October, 2023
+CONVERSATION:
+Evan said, ""Of course, let me know if you like it, we can plan a kayaking trip together, I'll pick a cool spot!""
+
+DATE: 1:50 pm on 17 October, 2023
+CONVERSATION:
+Evan said, ""Awesome, Sam! Getting started will get easier with time. And don't forget it's about feeling good and reaching goals, too. Let's plan a hike soon!""
+
+DATE: 1:45 pm on 9 December, 2023
+CONVERSATION:
+Evan said, ""Hey Sam, hope you're doing good. Wanted to share some amazing news - my partner is pregnant! We're so excited! It's been a while since we had a kiddo around.""
+
+DATE: 1:32 pm on 6 January, 2024
+CONVERSATION:
+Evan said, ""Thanks Sam! We're off to Canada next month for our honeymoon. So excited to create some awesome memories. Looking forward to exploring the beautiful snowy landscapes there."" and shared a photo of a stream running through a snowy forest filled with snow.
+Evan said, ""We're planning to ski, try the local cuisine, and enjoy the beautiful views. We're really excited!""
+Evan said, ""Yeah, Sam! Gonna try some poutine while we're there - can't wait!""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-49_s23_e5] honeymoon to Canada | status: planned (open) | date: February 2024 (""next month"") | said: 6 January 2024 | people: Evan | turns: D23:23, D23:25
+- [conv-49_s5_e1] trip to Canada | status: occurred | date: the week of 31 July 2023 (""Last week"") | said: 7 August 2023 | people: Evan | turns: D5:1
+- [conv-49_s6_e1] vacation in Canada with new SO | status: occurred | said: 13 August 2023 | people: Evan | turns: D6:1
+- [conv-49_s23_e6] skiing in Canada | status: planned (open) | date: February 2024 (""next month"") | said: 6 January 2024 | people: Evan | turns: D23:25
+- [conv-49_s23_e7] trying poutine in Canada | status: planned (open) | date: February 2024 (""next month"") | said: 6 January 2024 | people: Evan | turns: D23:27
+- [conv-49_s13_e5] kayaking trip with Evan | status: planned (open) | said: 14 October 2023 | people: Evan, Sam | turns: D13:11
+- [conv-49_s19_e1] Evan's partner pregnant | status: occurred | said: 9 December 2023 | people: Evan | turns: D19:1
+- [conv-49_s11_e3] Evan's adventure with the tourist | status: occurred | date: the week of 18 September 2023 (""two weeks ago"") | said: 6 October 2023 | people: Evan | turns: D11:6, D11:7
+- [conv-49_s14_e2] hike with Evan | status: planned (open) | said: 17 October 2023 | people: Sam, Evan | turns: D14:6, D14:7, D14:9, D14:11, D14:12, D14:13, D14:14, D14:15, D14:16
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Evan go on his honeymoon to Canada? Short answer:"
+pq-027,conv-49,only_planned,Did Evan's big family reunion take place?,Not confirmed - it was planned for summer 2024 which is after the conversations end.,"No, it is planned.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 8:57 pm on 6 October, 2023
+CONVERSATION:
+Evan said, ""Hey Sam! That's awesome about your healthier eating! For me, I had a setback last week - messed up my knee playing b-ball with the kids. It's been tough to stay active since. I really miss going on adventures like we did last year - good times with the family!"" and shared a photography of a person with a cast on their leg and a cast on their leg.
+Evan said, ""Thanks, Sam. PT has helped some. I can't do intense workouts, but I'm doing easy exercises to keep it strong. Not as good as being active outdoors, but still something.""
+Evan said, ""I do my favorite watercolor painting to keep me busy. It's a chill way to relax and get into the colors. By the way, something happened two weeks ago! You're not gonna believe this, I had a bit of an adventure recently. Helped a lost tourist find their way, and we ended up taking an unexpected tour around the city. It was a blast!""
+Sam said, ""Hey Evan, that sounds like a fun and unexpected event! It's always interesting how helping someone can turn into a little adventure of its own. And how's your watercolor painting going?""
+
+DATE: 1:45 pm on 9 December, 2023
+CONVERSATION:
+Evan said, ""Hey Sam, hope you're doing good. Wanted to share some amazing news - my partner is pregnant! We're so excited! It's been a while since we had a kiddo around.""
+Evan said, ""Thanks, Sam! Yeah, we're planning a big family reunion next summer. It's going to be a blast and a perfect opportunity to add to our collage.""
+
+DATE: 1:32 pm on 6 January, 2024
+CONVERSATION:
+Evan said, ""Hey Sam, guess what? My partner and I told our extended fam about our marriage yesterday – it was so special! We've been totally overwhelmed by all their love and support."" and shared a photo of a man and a woman standing on a rocky beach.
+Sam said, ""Wow, you guys are awesome! What's cooking tonight?""
+Evan said, ""Thanks, Sam! We're having a family get-together tonight and enjoying some homemade lasagna. Super excited! By the way, I've started a new diet—limiting myself to just two ginger snaps a day. What's on your menu tonight?	""
+
+DATE: 12:17 am on 10 January, 2024
+CONVERSATION:
+Evan said, ""Yeah, they were understanding, which was great. But it's a good reminder to be more careful. We all make mistakes, but it's important to learn from them. Speaking of, my partner and I tried snowshoeing this weekend. It was part of a new adventure for us and surprisingly fun.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-49_s19_e2] family reunion next summer | status: planned (open) | date: June 2024 (""next summer"") | said: 9 December 2023 | people: Evan | turns: D19:11
+- [conv-49_s23_e1] announced marriage to extended family | status: occurred | said: 6 January 2024 | people: Evan | turns: D23:1
+- [conv-49_s23_e2] family get-together with homemade lasagna | status: occurred | said: 6 January 2024 | people: Evan, Sam | turns: D23:14, D23:15
+- [conv-49_s24_e2] snowshoeing | status: occurred | date: the weekend of 13 January 2024 (""this weekend"") | said: 10 January 2024 | people: Evan | turns: D24:9
+- [conv-49_s11_e1] Evan's knee injury | status: occurred | date: the week of 25 September 2023 (""last week"") | said: 6 October 2023 | people: Evan | turns: D11:2, D11:4
+- [conv-49_s19_e1] Evan's partner pregnant | status: occurred | said: 9 December 2023 | people: Evan | turns: D19:1
+- [conv-49_s11_e3] Evan's adventure with the tourist | status: occurred | date: the week of 18 September 2023 (""two weeks ago"") | said: 6 October 2023 | people: Evan | turns: D11:6, D11:7
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Evan's big family reunion take place? Short answer:"
+pq-028,conv-49,only_planned,Did Sam and Evan go kayaking together?,No - Evan offered to plan a kayaking trip together but it never happened; his later kayaking story is from the summer before.,No.,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:07 pm on 14 October, 2023
+CONVERSATION:
+Sam said, ""Thinking about trying something different outdoors. Any suggestions?""
+Sam said, ""Kayaking sounds awesome! Haven't tried it yet, but it looks like a fun way to get in some exercise and enjoy nature. I'm definitely considering giving it a try. Thanks!""
+Sam said, ""Thanks for the idea, my mate and I are just around the corner from kayaking on the lake, we're going to try that now!""
+Evan said, ""Of course, let me know if you like it, we can plan a kayaking trip together, I'll pick a cool spot!""
+
+DATE: 1:50 pm on 17 October, 2023
+CONVERSATION:
+Evan said, ""Awesome, Sam! Getting started will get easier with time. And don't forget it's about feeling good and reaching goals, too. Let's plan a hike soon!""
+Sam said, ""Sounds awesome, Evan! Can't wait to go on a hike with you. It's going to be a fun challenge and a great opportunity to appreciate the beauty of nature.""
+Sam said, ""Super excited to get fit with ya. Let's hit the trails soon!"" and shared a photo of a person wearing hiking shoes on a couch.
+Sam said, ""Totally! I'm so pumped for this hike. Connecting with nature is exactly what I need. Thanks so much for the support and always being there. Means a lot.""
+Evan said, ""Sure thing! Our hike is going to be awesome, I can tell. I'm always here to support you.""
+Sam said, ""Thanks, Evan. I appreciate your support.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-49_s13_e5] kayaking trip with Evan | status: planned (open) | said: 14 October 2023 | people: Evan, Sam | turns: D13:11
+- [conv-49_s13_e3] trying kayaking | status: planned (open) | said: 14 October 2023 | people: Sam | turns: D13:6, D13:8, D13:10
+- [conv-49_s14_e2] hike with Evan | status: planned (open) | said: 17 October 2023 | people: Sam, Evan | turns: D14:6, D14:7, D14:9, D14:11, D14:12, D14:13, D14:14, D14:15, D14:16
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Sam and Evan go kayaking together? Short answer:"
+pq-029,conv-50,only_planned,Did Calvin try ramen in Tokyo?,Not confirmed - he only said he would give it a shot.,No,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:15 pm on 20 April, 2023
+CONVERSATION:
+Calvin said, ""Hey Dave! Long time no see. I just went to an awesome music thingy in Tokyo - so cool!""
+Calvin said, ""Hey Dave! The festival in Tokyo was awesome! Didn't see any bands, but met lots of talented artists and industry people. Totally enriching!""
+Calvin said, ""I learned a lot and got some great advice from professionals in the music industry. It was inspiring!""
+Calvin said, ""The producer gave me some advice to stay true to myself and sound unique. It got me thinking about where I want my music to go. It's really motivating!""
+Calvin said, ""Thanks, Dave! I'm dreaming of touring the world, performing for different people and connecting with them. I hope my music can reach a global audience and make an impact. I'm also looking forward to my upcoming trip to Boston after I finish the Frank Ocean tour. I've heard that the music scene there is awesome, so I can't wait to check it out!""
+
+DATE: 12:35 am on 14 August, 2023
+CONVERSATION:
+Calvin said, ""Thanks, Dave! That show in Tokyo was awesome! Everyone was so into it when I played one of my songs and sang along. It was a magical moment.""
+Calvin said, ""Yeah, here's a pic I took. It was so awesome - I loved how the crowd was into it. These moments are why I love my job."" and shared a photography of a crowd of people at a concert with their hands up.
+Calvin said, ""Yeah, that was buzzing! It's moments like these that make me so proud and motivated. I'm all about spreading joy with my art. So, how's your project going?""
+
+DATE: 10:11 am on 19 October, 2023
+CONVERSATION:
+Calvin said, ""Cool, Dave! I'm actually going to Tokyo next month after the tour ends. Sometimes I wish I could go back to places like the one in the photo below. What a great view!"" and shared a photo of a city at night with a tall building in the background.
+Calvin said, ""Thanks, Dave! Never tried it, but it's supposed to be awesome. Gonna give it a shot while in Tokyo!""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-50_s24_e5] trying ramen in Tokyo | status: planned (open) | date: November 2023 (""next month"") | said: 19 October 2023 | people: Calvin | turns: D24:21
+- [conv-50_s24_e3] visit to Tokyo | status: planned (open) | date: November 2023 (""next month"") | said: 19 October 2023 | people: Calvin | turns: D24:17
+- [conv-50_s3_e1] music festival in Tokyo | status: occurred | said: 20 April 2023 | people: Calvin | turns: D3:1, D3:3, D3:5, D3:7, D3:9
+- [conv-50_s14_e3] show in Tokyo | status: occurred | said: 14 August 2023 | people: Calvin | turns: D14:6, D14:8, D14:10
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Calvin try ramen in Tokyo? Short answer:"
+pq-030,conv-26,only_planned,Has Caroline adopted a child?,No - she applied to adoption agencies and passed the interviews but no adoption is described.,"No, Caroline has not adopted a child yet.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:14 pm on 25 May, 2023
+CONVERSATION:
+Caroline said, ""Researching adoption agencies — it's been a dream to have a family and give a loving home to kids who need it.""
+Caroline said, ""Thanks, Mel! My goal is to give kids a loving home. I'm truly grateful for all the support I've got from friends and mentors. Now the hard work starts to turn my dream into a reality. And here's one of the adoption agencies I'm looking into. It's a lot to take in, but I'm feeling hopeful and optimistic."" and shared a photography of a sign for a new arrival and an information and domestic building.
+Caroline said, ""I chose them 'cause they help LGBTQ+ folks with adoption. Their inclusivity and support really spoke to me.""
+Caroline said, ""I'm thrilled to make a family for kids who need one. It'll be tough as a single parent, but I'm up for the challenge!""
+
+DATE: 1:51 pm on 15 July, 2023
+CONVERSATION:
+Caroline said, ""That photo is stunning! So glad you bonded over our love of nature. Last Friday I went to a council meeting for adoption. It was inspiring and emotional - so many people wanted to create loving homes for children in need. It made me even more determined to adopt.""
+
+DATE: 8:56 pm on 20 July, 2023
+CONVERSATION:
+Melanie said, ""I'll never forget the day my youngest took her first steps. Seeing her wobble as she took those initial steps really put into perspective how fleeting life is and how lucky I am to be able to share these moments.""
+
+DATE: 3:31 pm on 23 August, 2023
+CONVERSATION:
+Caroline said, ""Hi Melanie! Hope you're doing good. Guess what I did this week? I took the first step towards becoming a mom - I applied to adoption agencies! It's a big decision, but I think I'm ready to give all my love to a child. I got lots of help from this adoption advice/assistance group I attended. It was great!"" and shared a photo of a sign with a picture of a guinea pig.
+
+DATE: 10:31 am on 13 October, 2023
+CONVERSATION:
+Caroline said, ""Hey Mel, what's up? Long time no see! I just contacted my mentor for adoption advice. I'm ready to be a mom and share my love and family. It's a great feeling. Anything new with you? Anything exciting going on?""
+Melanie said, ""Yeah, a buddy of mine adopted last year. It was a long process, but now they're super happy with their new kid. Makes me feel like maybe I should do it too!""
+
+DATE: 9:55 am on 22 October, 2023
+CONVERSATION:
+Caroline said, ""Woohoo Melanie! I passed the adoption agency interviews last Friday! I'm so excited and thankful. This is a big move towards my goal of having a family.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-26_s2_e3] adoption of children | status: planned (open) | said: 25 May 2023 | people: Caroline | turns: D2:8, D2:10, D2:12, D2:14
+  OutcomeOf [conv-26_s2_e3]: [conv-26_s8_e3] council meeting for adoption | status: occurred | date: 14 July 2023 (""last Friday"") | said: 15 July 2023 | people: Caroline | turns: D8:9 | outcome: council meeting
+  OutcomeOf [conv-26_s2_e3]: [conv-26_s13_e1] applied to adoption agencies | status: occurred | said: 23 August 2023 | people: Caroline | turns: D13:1 | outcome: applied agencies
+  OutcomeOf [conv-26_s2_e3]: [conv-26_s13_e2] took adoption advice/assistance group | status: occurred | said: 23 August 2023 | people: Caroline | turns: D13:1 | outcome: took advice/assistance group
+  OutcomeOf [conv-26_s2_e3]: [conv-26_s17_e1] adoption advice | status: occurred | said: 13 October 2023 | people: Caroline | turns: D17:1 | outcome: adoption advice
+  OutcomeOf [conv-26_s2_e3]: [conv-26_s19_e1] adoption agency interviews | status: occurred | date: 20 October 2023 (""last Friday"") | said: 22 October 2023 | people: Caroline | turns: D19:1 | outcome: agency interviews
+- [conv-26_s13_e3] adopting a child | status: planned (open) | said: 23 August 2023 | people: Caroline | turns: D13:1
+- [conv-26_s10_e6] youngest child's first steps | status: occurred | date: unresolved (""the day"") | said: 20 July 2023 | people: Melanie | turns: D10:20
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Has Caroline adopted a child? Short answer:"
+pq-031,conv-26,current_stage,"As of late August 2023, had Caroline held the art show she originally planned for August?",No - she was still putting it together and now planned it for September.,No,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:36 pm on 3 July, 2023
+CONVERSATION:
+Caroline said, ""Wow, Mel, I'm so stoked for you that art is helping you express yourself and bring you joy! Keep it up!""
+
+DATE: 2:31 pm on 17 July, 2023
+CONVERSATION:
+Caroline said, ""Yay! Next month I'm having an LGBTQ art show with my paintings - can't wait!""
+
+DATE: 3:31 pm on 23 August, 2023
+CONVERSATION:
+Melanie said, ""Wow, Caroline, that's great! Art's awesome for showing us who we really are and getting in touch with ourselves. What else helps you out?""
+
+DATE: 1:33 pm on 25 August, 2023
+CONVERSATION:
+Melanie said, ""Wow, Caroline, that's so nice! The colors are so bright and the flowers are so pretty. Art is such a source of joy.""
+Caroline said, ""I'm putting together an LGBTQ art show next month and I'm gonna show my paintings. Super stoked!""
+
+DATE: 3:19 pm on 28 August, 2023
+CONVERSATION:
+Caroline said, ""We're putting together a talent show for the kids next month. I'm looking forward to seeing how much fun everyone has and how proud they'll feel of their talents!""
+Melanie said, ""Yeah, that pic was from a show I went to. It was so much fun and reminded me of how music brings us together."" and shared a photo of a crowd of people at a concert with their hands in the air.
+Melanie said, """"Summer Sounds""- The playing an awesome pop song that got everyone dancing and singing. It was so fun and lively!""
+
+DATE: 12:09 am on 13 September, 2023
+CONVERSATION:
+Caroline said, ""Since I was 17 or so. I find it soempowering and cathartic. It's amazing how art can show things that are hard to put into words. How long have you been into art?""
+Caroline said, ""Thanks, Melanie! I made this painting to show my path as a trans woman. The red and blue are for the binary gender system, and the mix of colors means smashing that rigid thinking. It's a reminder to love my authentic self - it's taken a while to get here but I'm finally proud of who I am.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-26_s9_e4] LGBTQ art show | status: planned (open) | date: August 2023 (""next month"") | said: 17 July 2023 | people: Caroline | turns: D9:12
+- [conv-26_s14_e8] LGBTQ art show | status: planned (open) | date: September 2023 (""next month"") | said: 25 August 2023 | people: Caroline | turns: D14:33
+- [conv-26_s15_e2] talent show for the kids | status: planned (open) | date: September 2023 (""next month"") | said: 28 August 2023 | people: Caroline | turns: D15:11
+- [conv-26_s16_e4] creating art | status: occurred | date: 2006 (""since 17"") | said: 13 September 2023 | people: Caroline | turns: D16:7
+- [conv-26_s16_e6] painting to show path as a trans woman | status: occurred | said: 13 September 2023 | people: Caroline | turns: D16:13
+- [conv-26_s15_e5] band performance | status: occurred | date: unresolved (""recently"") | said: 28 August 2023 | people: Melanie | turns: D15:14, D15:16
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of late August 2023, had Caroline held the art show she originally planned for August? Short answer:"
+pq-032,conv-26,current_stage,"As of October 2023, how far along was Caroline's plan to adopt?",She had applied to adoption agencies and passed the agency interviews but had not adopted yet.,Caroline passed the adoption agency interviews.,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:14 pm on 25 May, 2023
+CONVERSATION:
+Caroline said, ""Researching adoption agencies — it's been a dream to have a family and give a loving home to kids who need it.""
+Caroline said, ""Thanks, Mel! My goal is to give kids a loving home. I'm truly grateful for all the support I've got from friends and mentors. Now the hard work starts to turn my dream into a reality. And here's one of the adoption agencies I'm looking into. It's a lot to take in, but I'm feeling hopeful and optimistic."" and shared a photography of a sign for a new arrival and an information and domestic building.
+Caroline said, ""I chose them 'cause they help LGBTQ+ folks with adoption. Their inclusivity and support really spoke to me.""
+Caroline said, ""I'm thrilled to make a family for kids who need one. It'll be tough as a single parent, but I'm up for the challenge!""
+
+DATE: 4:33 pm on 12 July, 2023
+CONVERSATION:
+Melanie said, ""Wow, Caroline. We've come so far, but there's more to do. Your drive to help is awesome! What's your plan to pitch in?""
+
+DATE: 1:51 pm on 15 July, 2023
+CONVERSATION:
+Caroline said, ""That photo is stunning! So glad you bonded over our love of nature. Last Friday I went to a council meeting for adoption. It was inspiring and emotional - so many people wanted to create loving homes for children in need. It made me even more determined to adopt.""
+
+DATE: 1:50 pm on 17 August, 2023
+CONVERSATION:
+Melanie said, ""Sounds great, Caroline! Let's plan something special!""
+
+DATE: 3:31 pm on 23 August, 2023
+CONVERSATION:
+Caroline said, ""Hi Melanie! Hope you're doing good. Guess what I did this week? I took the first step towards becoming a mom - I applied to adoption agencies! It's a big decision, but I think I'm ready to give all my love to a child. I got lots of help from this adoption advice/assistance group I attended. It was great!"" and shared a photo of a sign with a picture of a guinea pig.
+
+DATE: 10:31 am on 13 October, 2023
+CONVERSATION:
+Caroline said, ""Hey Mel, what's up? Long time no see! I just contacted my mentor for adoption advice. I'm ready to be a mom and share my love and family. It's a great feeling. Anything new with you? Anything exciting going on?""
+
+DATE: 9:55 am on 22 October, 2023
+CONVERSATION:
+Caroline said, ""Woohoo Melanie! I passed the adoption agency interviews last Friday! I'm so excited and thankful. This is a big move towards my goal of having a family.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-26_s19_e1] adoption agency interviews | status: occurred | date: 20 October 2023 (""last Friday"") | said: 22 October 2023 | people: Caroline | turns: D19:1
+- [conv-26_s2_e3] adoption of children | status: planned (open) | said: 25 May 2023 | people: Caroline | turns: D2:8, D2:10, D2:12, D2:14
+  OutcomeOf [conv-26_s2_e3]: [conv-26_s8_e3] council meeting for adoption | status: occurred | date: 14 July 2023 (""last Friday"") | said: 15 July 2023 | people: Caroline | turns: D8:9 | outcome: council meeting
+  OutcomeOf [conv-26_s2_e3]: [conv-26_s13_e1] applied to adoption agencies | status: occurred | said: 23 August 2023 | people: Caroline | turns: D13:1 | outcome: applied agencies
+  OutcomeOf [conv-26_s2_e3]: [conv-26_s13_e2] took adoption advice/assistance group | status: occurred | said: 23 August 2023 | people: Caroline | turns: D13:1 | outcome: took advice/assistance group
+  OutcomeOf [conv-26_s2_e3]: [conv-26_s17_e1] adoption advice | status: occurred | said: 13 October 2023 | people: Caroline | turns: D17:1 | outcome: adoption advice
+  OutcomeOf [conv-26_s2_e3]: [conv-26_s19_e1] adoption agency interviews | status: occurred | date: 20 October 2023 (""last Friday"") | said: 22 October 2023 | people: Caroline | turns: D19:1 | outcome: agency interviews
+- [conv-26_s13_e3] adopting a child | status: planned (open) | said: 23 August 2023 | people: Caroline | turns: D13:1
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of October 2023, how far along was Caroline's plan to adopt? Short answer:"
+pq-033,conv-30,current_stage,"As of late July 2023, how was Jon's dance studio doing?",It was on tenuous grounds - he took a temp job and was looking for investors.,Jon was working hard to make everything just right for the opening night.,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 3:14 pm on 11 May, 2023
+CONVERSATION:
+Jon said, ""Hi! Since we last spoke I am still working on the dance studio and things are looking up!"" and shared a photo of a woman in a short skirt with her hands on her hips.
+Jon said, ""Yep! Dancing is like second nature to me. I'm living my dream by having my own dance studio and teaching others.""
+Jon said, ""I hope so, Gina. I want to create a place for people to dance and express themselves - it's been a dream of mine.""
+
+DATE: 8:29 pm on 13 June, 2023
+CONVERSATION:
+Jon said, "" I'm prepping for my dance studio more than ever!""
+Jon said, ""Thanks, Gina! It's been so inspiring to work with our young dancers, seeing their passion and commitment. Opening the dance studio's been a great experience - I want it to be a place of support and encouragement for all our dancers. Will you show me this presentation?""
+Jon said, ""Besides the dance classes and workshops, I'm offering one-on-one mentoring and training to help dancers reach their full potential.""
+
+DATE: 10:04 am on 19 June, 2023
+CONVERSATION:
+Jon said, ""The official opening night is tomorrow. I'm working hard to make everything just right. Can't wait to see it all come together!"" and shared a photo of a group of young dancers in a dance studio.
+Gina said, ""Can't wait for tomorrow's grand opening!""
+Jon said, ""Woohoo! Tomorrow's opening will be so much fun. Can't wait for it - and for you to be there!""
+
+DATE: 1:25 pm on 9 July, 2023
+CONVERSATION:
+Gina said, ""Hey Jon! Long time no chat! How's the dance studio? Last week was wild, I got noticed by fashion editors and it's been amazing but kinda scary. Everything's exciting but it's a lot of pressure to keep going up!"" and shared a photo of a mannequin in a room with a wood wall.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-30_s17_e2] fashion editors reach-out | status: occurred | date: the week of 26 June 2023 (""last week"") | said: 9 July 2023 | people: Gina | turns: D17:1
+- [conv-30_s13_e1] dance studio opening | status: planned (open) | said: 13 June 2023 | people: Jon | turns: D13:3, D13:5, D13:7
+- [conv-30_s11_e1] opening dance studio | status: occurred | said: 11 May 2023 | people: Jon | turns: D11:1, D11:9, D11:11
+- [conv-30_s15_e1] dance studio grand opening | status: planned (open) | date: 20 June 2023 (""tomorrow"") | said: 19 June 2023 | people: Jon, Gina | turns: D15:5, D15:18, D15:19, D15:22
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of late July 2023, how was Jon's dance studio doing? Short answer:"
+pq-034,conv-30,current_stage,"As of June 19, 2023, what stage was Jon's dance studio at?",The grand opening was the next day.,opening dance studio,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 3:14 pm on 11 May, 2023
+CONVERSATION:
+Jon said, ""Hi! Since we last spoke I am still working on the dance studio and things are looking up!"" and shared a photo of a woman in a short skirt with her hands on her hips.
+Jon said, ""Yep! Dancing is like second nature to me. I'm living my dream by having my own dance studio and teaching others.""
+Jon said, ""I hope so, Gina. I want to create a place for people to dance and express themselves - it's been a dream of mine.""
+
+DATE: 8:29 pm on 13 June, 2023
+CONVERSATION:
+Jon said, "" I'm prepping for my dance studio more than ever!""
+Jon said, ""Thanks, Gina! It's been so inspiring to work with our young dancers, seeing their passion and commitment. Opening the dance studio's been a great experience - I want it to be a place of support and encouragement for all our dancers. Will you show me this presentation?""
+Jon said, ""Besides the dance classes and workshops, I'm offering one-on-one mentoring and training to help dancers reach their full potential.""
+
+DATE: 10:04 am on 19 June, 2023
+CONVERSATION:
+Jon said, ""The official opening night is tomorrow. I'm working hard to make everything just right. Can't wait to see it all come together!"" and shared a photo of a group of young dancers in a dance studio.
+Gina said, ""Can't wait for tomorrow's grand opening!""
+Jon said, ""Woohoo! Tomorrow's opening will be so much fun. Can't wait for it - and for you to be there!""
+Gina said, ""See you tomorrow. Bye!""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-30_s13_e1] dance studio opening | status: planned (open) | said: 13 June 2023 | people: Jon | turns: D13:3, D13:5, D13:7
+- [conv-30_s15_e1] dance studio grand opening | status: planned (open) | date: 20 June 2023 (""tomorrow"") | said: 19 June 2023 | people: Jon, Gina | turns: D15:5, D15:18, D15:19, D15:22
+- [conv-30_s11_e1] opening dance studio | status: occurred | said: 11 May 2023 | people: Jon | turns: D11:1, D11:9, D11:11
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of June 19, 2023, what stage was Jon's dance studio at? Short answer:"
+pq-035,conv-42,current_stage,What was the latest news about the screenplay Joanna submitted to a film contest?,It was rejected - in October 2022 she told Nate about another rejection and confirmed it was the one she sent to the contest.,"Joanna submitted her screenplay to a film contest on 24 June 2022, but the status is not mentioned whether it was accepted or rejected.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 2:01 pm on 23 January, 2022
+CONVERSATION:
+Joanna said, ""Woo! I finally finished my first full screenplay and printed it last Friday. I've been working on for a while, such a relief to have it all done!"" and shared a photography of a book with a page of text on it.
+Joanna said, ""Woohoo, Nate! I'm feeling a rollercoaster of emotions - relief, excitement, some anxiety - over finishing this project. Now I'm gonna submit it to some film festivals and (hopefully) get producers and directors to check it out. Here's hoping!""
+
+DATE: 9:27 am on 7 February, 2022
+CONVERSATION:
+Joanna said, ""Hey Nate, long time no see! The screenplay I sent in to the film festival has been on my mind all day everyday. I keep bouncing between crazy emotions like relief, excitement and worry! Fingers crossed a producer or director falls in love with it and it ends up on the big screen - that would be awesome!""
+Nate said, ""Hey Joanna! It is a big deal! I'm sure its been a wild ride. Sending some positive vibes and hoping someone likes it enough to get it on the big screen - that would be awesome!""
+
+DATE: 1:07 pm on 25 February, 2022
+CONVERSATION:
+Nate said, ""Wow, Joanna, that takes guts! I can't wait to see it all come together. I'm also pumped to see how your first one will do!""
+
+DATE: 5:44 pm on 3 June, 2022
+CONVERSATION:
+Joanna said, ""Nate, after finishing my screenplay I got a rejection letter from a major company. It really bummed me out.""
+Joanna said, ""They just sent me a generic rejection letter without much feedback. It's disheartening not knowing why it didn't work out.""
+
+DATE: 2:12 pm on 5 June, 2022
+CONVERSATION:
+Joanna said, ""Hey Nate! Yesterday was crazy cool - I wrote a few bits for a screenplay that appeared on the big screen yesterday! It was nerve-wracking but so inspiring to see my words come alive!"" and shared a photo of a spider - man poster hanging on a wall.
+
+DATE: 10:55 am on 24 June, 2022
+CONVERSATION:
+Joanna said, ""Hey Nate, long time no see! How have you been? I just got done submitting my recent screenplay to a film contest just to see how others might like it!""
+
+DATE: 2:01 pm on 21 October, 2022
+CONVERSATION:
+Nate said, ""Bummer, Joanna. Is this the one you sent to a film contest? Rejections suck, but don't forget they don't define you. Keep at it and you'll find the perfect opportunity.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-42_s16_e1] screenplay submission to film contest | status: occurred | said: 24 June 2022 | people: Joanna | turns: D16:1
+- [conv-42_s3_e1] screenplay submission to film festival | status: occurred | said: 7 February 2022 | people: Joanna | turns: D3:1, D3:2
+- [conv-42_s2_e2] submit screenplay to film festivals | status: planned (fulfilled) | said: 23 January 2022 | people: Joanna | turns: D2:7
+  OutcomeOf [conv-42_s2_e2]: [conv-42_s16_e1] screenplay submission to film contest | status: occurred | said: 24 June 2022 | people: Joanna | turns: D16:1 | outcome: submission contest
+- [conv-42_s24_e6] sending a script to a film contest | status: cancelled | said: 21 October 2022 | people: Joanna | turns: D24:13
+- [conv-42_s14_e1] screenplay rejection | status: occurred | said: 3 June 2022 | people: Joanna | turns: D14:1, D14:5
+- [conv-42_s2_e1] finished first full screenplay | status: occurred | date: 21 January 2022 (""last Friday"") | said: 23 January 2022 | people: Joanna | turns: D2:3, D2:7
+- [conv-42_s15_e1] screenplay appearance | status: occurred | date: 4 June 2022 (""yesterday"") | said: 5 June 2022 | people: Joanna | turns: D15:1
+- [conv-42_s4_e6] support for Joanna's screenplay | status: planned | said: 25 February 2022 | people: Nate | turns: D4:17, D4:19
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: What was the latest news about the screenplay Joanna submitted to a film contest? Short answer:"
+pq-036,conv-47,current_stage,"By October 2022, where was James with making his own game?",He had finished it and released it to the gaming community.,James had released his first game and was ready to make more games in different genres.,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 3:47 pm on 17 March, 2022
+CONVERSATION:
+John said, ""Wow, James! That's amazing. What made you decide to work on it and create your own game?""
+
+DATE: 9:26 pm on 20 March, 2022
+CONVERSATION:
+James said, ""Hey John, something awesome happened since we talked. I made a game avatar and joined a new platform. It's so fun exploring and chatting with other gamers - it's a whole new adventure every time! I feel like I'm part of a super cool online community.""
+
+DATE: 9:18 pm on 26 August, 2022
+CONVERSATION:
+James said, ""Wow, sounds cool John! Learning coding with a text-based adventure game is impressive stuff. As for me, I've been trying out different genres of games and now I'm dying to create a strategy game like Civilization - love how complicated and in-depth they are. Fingers crossed, one day I'll make my own awesome strategy game!""
+
+DATE: 8:56 pm on 20 September, 2022
+CONVERSATION:
+John said, ""I just achieved a major career milestone - making my first mobile game! It's launching next month."" and shared a photography of a demonic demon flying in the air with a sword.
+John said, ""Yeah, that magazine looks great! Have you also found it to be a good resource?""
+John said, ""Thanks, man! I'll definitely take your advice. You're the best!""
+
+DATE: 2:14 pm on 13 October, 2022
+CONVERSATION:
+James said, ""Hey John, congrats! Something cool happened to me recently. I made my first game and released it for the gaming community - it was so exciting!"" and shared a photography of a game of thrones with a dragon and a dragon.
+James said, "" It was so fulfilling to see players engage with the game world I created. I'm really happy they're having fun with something I put so much work into.""
+James said, ""I put in so much effort and it paid off - now, I'm ready to make more games in different genres and test out new ideas. I'm pumped to see where this journey leads!""
+
+DATE: 7:36 pm on 21 October, 2022
+CONVERSATION:
+James said, ""Those games introduced me to gaming and I've been hooked ever since. By the way, yesterday I tried Cyberpunk 2077. Great game, so addictive!"" and shared a photo of a video game cover of the witcher wild hunt.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-47_s25_e3] launching a mobile game | status: occurred | date: October 2022 (""next month"") | said: 20 September 2022 | people: John | turns: D25:7
+- [conv-47_s28_e4] Cyberpunk 2077 game | status: occurred | date: 20 October 2022 (""yesterday"") | said: 21 October 2022 | people: James | turns: D28:27
+- [conv-47_s1_e7] own game project | status: planned (fulfilled) | said: 17 March 2022 | people: James | turns: D1:21
+- [conv-47_s27_e2] James released his first game | status: occurred | said: 13 October 2022 | people: James | turns: D27:2, D27:4
+- [conv-47_s2_e1] making a game avatar and joining a new platform | status: occurred | said: 20 March 2022 | people: James | turns: D2:1
+- [conv-47_s27_e3] future game development plans | status: planned (open) | said: 13 October 2022 | people: James | turns: D27:8
+- [conv-47_s25_e6] reading a magazine on game development | status: occurred | said: 20 September 2022 | people: John, James | turns: D25:17, D25:25
+- [conv-47_s21_e2] creating a strategy game | status: planned (fulfilled) | said: 26 August 2022 | people: James | turns: D21:9
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: By October 2022, where was James with making his own game? Short answer:"
+pq-037,conv-50,current_stage,"As of late August 2023, what was Calvin's next step after his tour?",His tour was ending soon and he was heading to Boston.,touring to Boston,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:15 pm on 20 April, 2023
+CONVERSATION:
+Calvin said, ""Thanks, Dave! I'm dreaming of touring the world, performing for different people and connecting with them. I hope my music can reach a global audience and make an impact. I'm also looking forward to my upcoming trip to Boston after I finish the Frank Ocean tour. I've heard that the music scene there is awesome, so I can't wait to check it out!""
+
+DATE: 3:15 pm on 21 June, 2023
+CONVERSATION:
+Calvin said, ""Nope, not yet! I haven't been there before, but it's on my to-do list for after my tour with Frank Ocean ends. Can't wait to see them in person! Look at that snowy peak."" and shared a photo of a person on skis on a snowy mountain.
+
+DATE: 1:12 pm on 3 August, 2023
+CONVERSATION:
+Calvin said, ""My plan for now is to expand my brand worldwide and grow my fanbase. I want my music to reach more people and make an impact. Working with artists from around the globe and challenging myself to create special music are goals of mine too. Look at the photo of how I performed with the boys last night, they are great at the music!"" and shared a photo of a band playing on stage with lights on.
+
+DATE: 12:35 am on 14 August, 2023
+CONVERSATION:
+Calvin said, ""As you know, I had an amazing experience touring with a well-known artist. The feeling of performing and connecting with the audience was unreal. We ended with a show in Japan and then I had the opportunity to explore my new place - it's like a dream come true!""
+
+DATE: 11:06 am on 22 August, 2023
+CONVERSATION:
+Calvin said, ""Yeah Dave, someone even noticed my performance and now we're working together, which is wild. My tour ends soon and I'm heading to Boston. Maybe we can meet up then!""
+
+DATE: 2:55 pm on 31 August, 2023
+CONVERSATION:
+Dave said, ""Hey Calvin! Long time no chat! How was the end of your tour? I bet it was amazing!"" and shared a photo of a crowd of people at a concert with their hands in the air.
+
+DATE: 10:56 am on 13 September, 2023
+CONVERSATION:
+Calvin said, ""Thanks Dave! Lots of cool stuff happening. Next up, a tour - so excited! After that, I'm off to explore and grow my brand. Can't wait to see what the future has in store!""
+Calvin said, ""Yay! Dave! We're hitting some awesome spots - it's gonna be epic!""
+
+DATE: 10:11 am on 19 October, 2023
+CONVERSATION:
+Calvin said, ""It all started August last year when we met at a festival and he said he wanted to collaborate. We clicked right away and the chemistry on stage was incredible. I'm so lucky! Check the photo, of how we perfectly look together on stage!"" and shared a photo of a band performing on stage with a projection of a man on the wall.
+Calvin said, ""Cool, Dave! I'm actually going to Tokyo next month after the tour ends. Sometimes I wish I could go back to places like the one in the photo below. What a great view!"" and shared a photo of a city at night with a tall building in the background.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-50_s12_e5] Calvin's performance with artists | status: occurred | date: 2 August 2023 (""last night"") | said: 3 August 2023 | people: Calvin | turns: D12:11
+- [conv-50_s24_e1] touring with Frank Ocean | status: occurred | date: 2022 (""August last year"") | said: 19 October 2023 | people: Calvin | turns: D24:5, D24:17
+- [conv-50_s16_e1] end of tour | status: occurred | said: 31 August 2023 | people: Calvin | turns: D16:1
+- [conv-50_s18_e2] tour | status: planned (open) | said: 13 September 2023 | people: Calvin | turns: D18:7, D18:9
+- [conv-50_s14_e2] touring with a well-known artist | status: occurred | said: 14 August 2023 | people: Calvin | turns: D14:4
+- [conv-50_s15_e5] tour in Boston | status: planned (open) | said: 22 August 2023 | people: Calvin | turns: D15:10
+- [conv-50_s9_e3] tour with Frank Ocean | status: occurred | date: unresolved (""after my tour"") | said: 21 June 2023 | people: Calvin | turns: D9:15
+- [conv-50_s3_e3] Frank Ocean tour | status: planned (fulfilled) | said: 20 April 2023 | people: Calvin | turns: D3:9
+  OutcomeOf [conv-50_s3_e3]: [conv-50_s7_e1] touring with Frank Ocean | status: occurred | date: the week of 22 May 2023 (""last week"") | said: 31 May 2023 | people: Calvin | turns: D7:1 | outcome: touring with Frank Ocean
+  OutcomeOf [conv-50_s3_e3]: [conv-50_s9_e3] tour with Frank Ocean | status: occurred | date: unresolved (""after my tour"") | said: 21 June 2023 | people: Calvin | turns: D9:15 | outcome: tour with Frank Ocean
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of late August 2023, what was Calvin's next step after his tour? Short answer:"
+pq-038,conv-30,current_stage,"In July 2023, what was Jon doing to attract investors for his dance studio?",Improving his business plan and pitch and building an online platform to show off the studio.,sprucing up his biz plan and tweaking his pitch,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 12:48 am on 1 February, 2023
+CONVERSATION:
+Gina said, ""Thanks, Jon! I'll try my best. You're gonna do great with your dance studio, just keep going and stay positive! We'll get through this!""
+Gina said, ""Sure thing, Jon! Stay motivated and keep going. Hard work pays off eventually. We can do this!""
+
+DATE: 3:14 pm on 11 May, 2023
+CONVERSATION:
+Jon said, ""Hi! Since we last spoke I am still working on the dance studio and things are looking up!"" and shared a photo of a woman in a short skirt with her hands on her hips.
+Jon said, ""Yep! Dancing is like second nature to me. I'm living my dream by having my own dance studio and teaching others.""
+Jon said, ""I hope so, Gina. I want to create a place for people to dance and express themselves - it's been a dream of mine.""
+
+DATE: 8:29 pm on 13 June, 2023
+CONVERSATION:
+Jon said, "" I'm prepping for my dance studio more than ever!""
+Jon said, ""Thanks, Gina! It's been so inspiring to work with our young dancers, seeing their passion and commitment. Opening the dance studio's been a great experience - I want it to be a place of support and encouragement for all our dancers. Will you show me this presentation?""
+Jon said, ""Besides the dance classes and workshops, I'm offering one-on-one mentoring and training to help dancers reach their full potential.""
+
+DATE: 5:44 pm on 21 July, 2023
+CONVERSATION:
+Jon said, ""Hey Gina, congrats on the clothing store! The dance studio is on tenuous grounds right now, but I'm staying positive. I got a temp job to help cover expenses while I look for investors. It's tough, but I'm sure it'll be worth it.""
+Jon said, ""Taking your advice, I'm sprucing up my biz plan and tweaking my pitch to investors. I'm also working on an online platform to show off the dance studio's stuff.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-30_s18_e5] online platform for dance studio | status: planned (open) | said: 21 July 2023 | people: Jon | turns: D18:10
+- [conv-30_s18_e3] dance studio on tenuous grounds | status: occurred | said: 21 July 2023 | people: Jon | turns: D18:2
+- [conv-30_s3_e9] dance studio opening | status: planned (open) | said: 1 February 2023 | people: Jon | turns: D3:14
+- [conv-30_s13_e1] dance studio opening | status: planned (open) | said: 13 June 2023 | people: Jon | turns: D13:3, D13:5, D13:7
+- [conv-30_s11_e1] opening dance studio | status: occurred | said: 11 May 2023 | people: Jon | turns: D11:1, D11:9, D11:11
+- [conv-30_s3_e7] dance studio opening | status: planned (open) | said: 1 February 2023 | people: Jon | turns: D3:12
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: In July 2023, what was Jon doing to attract investors for his dance studio? Short answer:"
+pq-039,conv-41,current_stage,"As of May 2023, what had John decided about running for office?",He had decided to run for office again even though he had not won before.,John decided to run for office again.,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 7:06 pm on 9 January, 2023
+CONVERSATION:
+Maria said, ""Agreed, John! Uniting is essential for making a difference. if we stand together we can tackle any problems and build a great community.""
+John said, ""Yeah, Maria! I couldn't agree more. Thanks for being an awesome friend.""
+Maria said, ""No worries, John. It's really nice to help. We make a great team.""
+John said, ""Yup, we rock as a team! Glad to have you.""
+
+DATE: 2:33 pm on 5 February, 2023
+CONVERSATION:
+John said, ""I feel a strong urge to serve my country and community. Running for office was my chance to make an impact. But anyway, tell me more about your charity event. Did something special happen that made it meaningful for you?""
+
+DATE: 8:55 pm on 25 February, 2023
+CONVERSATION:
+John said, ""Hey Maria! Wanted to let you know that I'm running for office again. It's been a wild ride, but I'm more excited than ever! How have you been?"" and shared a photo of a crowd of people sitting on a sidewalk with umbrellas.
+Maria said, ""Congrats, John! What made you decide to run again? As for me, I've been volunteering at a homeless shelter and it's really rewarding.""
+John said, ""Thanks, Maria! After my last run, I saw the impact I could make in the community through politics. It's rewarding to work towards positive changes and a better future.""
+Maria said, ""Wow John, your enthusiasm for making a better future is inspiring. Making a positive impact is so rewarding! While volunteering yesterday, I met this amazing woman, Jean, who had been through a lot, yet stayed optimistic and resilient. She showed me the importance of gratitude and connection."" and shared a photo of a woman with a blue shirt and a ring on her neck.
+
+DATE: 5:04 pm on 6 May, 2023
+CONVERSATION:
+John said, ""Hey Maria, great to chat again! A lot has happened since we last spoke. Last week, I decided to run for office again - even though I haven't been successful before. I guess I can't let go of my dream to make a difference in my community. Can you believe it? Feels like a dream come true!"" and shared a photo of a poster on a bulletin board with a man smiling.
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-41_s7_e2] running for office again | status: occurred | said: 25 February 2023 | people: John | turns: D7:2, D7:4
+- [conv-41_s14_e1] run for office | status: planned (open) | date: the week of 24 April 2023 (""last week"") | said: 6 May 2023 | people: John | turns: D14:1
+- [conv-41_s7_e3] volunteering at a homeless shelter | status: occurred | said: 25 February 2023 | people: Maria | turns: D7:3, D7:5
+- [conv-41_s4_e3] Maria and John working together on community projects | status: planned (open) | said: 9 January 2023 | people: John, Maria | turns: D4:23, D4:24, D4:25, D4:26
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of May 2023, what had John decided about running for office? Short answer:"
+pq-040,conv-48,current_stage,"As of September 6, 2023, what had Jolene done about learning meditation?",She had signed up for a meditation course at a retreat near a lake.,Signed up for a meditation course at a retreat near a lake.,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 7:18 pm on 2 March, 2023
+CONVERSATION:
+Jolene said, ""I've been trying to squeeze in some me-time. Last Friday, I did yoga and meditation to relax. Did you find time for yourself too?"" and shared a photo of a room with a wooden floor and a window.
+Deborah said, "" I also did the same, it helped me reset my mind. How does it make you feel?""
+
+DATE: 3:56 pm on 6 June, 2023
+CONVERSATION:
+Jolene said, ""I've been doing them sporadically for about 3 years now and they've had a real positive effect on me.""
+
+DATE: 9:26 am on 1 August, 2023
+CONVERSATION:
+Jolene said, ""I'm trying to prioritize self-care, like yoga and meditation. It helps me stay balanced and grounded.""
+
+DATE: 8:50 pm on 12 August, 2023
+CONVERSATION:
+Jolene said, ""I have been stressed since I lost my work files. I was so overwhelmed...but meditation kept me chill and I got my clarity back, thank goodness. Really appreciate the practice!""
+
+DATE: 9:11 am on 21 August, 2023
+CONVERSATION:
+Jolene said, ""Been doing it for 3 years. It's a great way to escape studying and work stress.""
+
+DATE: 8:31 pm on 6 September, 2023
+CONVERSATION:
+Jolene said, ""Woohoo! I signed up for a meditation course at a retreat near a lake. Can't wait to share this experience with my partner and learn some new techniques. Sooo excited!"" and shared a photo of a building with a curved roof on a hill.
+
+DATE: 2:18 pm on 12 September, 2023
+CONVERSATION:
+Jolene said, ""Hey Deb! So sorry for the late reply, been super busy. Last weekend my partner and I traveled to a meditation retreat for a few weeks in Phuket. Amazing experience! Nature, reflection and a break from engineering studies were awesome - it helped me find inner peace."" and shared a photo of a woman doing a yoga pose on the beach.
+Jolene said, ""At the retreat, I had time to reflect on what makes me happy. It made me realize the importance of incorporating relaxation, self-care, and balance in life alongside my engineering studies. The beauty of nature there was so inspiring and refreshing!""
+Jolene said, ""The one session that really stood out was about releasing expectations and judgments and just savoring the present. It was a strong reminder to not just dwell on the finish line, but to appreciate the journey too. I usually get too consumed with hitting my goals that I forget to appreciate the ride.""
+
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-48_s25_e1] meditation course at a retreat near a lake | status: planned (open) | said: 6 September 2023 | people: Jolene | turns: D25:1
+- [conv-48_s20_e6] yoga and meditation | status: occurred | date: August 2020 (""3 years"") | said: 21 August 2023 | people: Jolene | turns: D20:21
+- [conv-48_s13_e4] yoga and meditation practice | status: occurred | date: 5 June 2020 (""about 3 years"") | said: 6 June 2023 | people: Jolene | turns: D13:17
+- [conv-48_s8_e2] yoga and meditation | status: occurred | date: 24 February 2023 (""last Friday"") | said: 2 March 2023 | people: Jolene | turns: D8:4, D8:5
+- [conv-48_s17_e3] meditation practice | status: occurred | said: 12 August 2023 | people: Jolene | turns: D17:2
+- [conv-48_s27_e1] meditation retreat in Phuket | status: occurred | date: the weekend of 9 September 2023 (""last weekend"") | said: 12 September 2023 | people: Jolene | turns: D27:1, D27:3, D27:5
+- [conv-48_s16_e4] yoga and meditation | status: occurred | said: 1 August 2023 | people: Jolene | turns: D16:10
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of September 6, 2023, what had Jolene done about learning meditation? Short answer:"

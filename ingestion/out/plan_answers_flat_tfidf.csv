@@ -1,0 +1,1437 @@
+question_id,conv,question_type,question,gold_answer,prediction,prompt
+pq-001,conv-26,happened,Did Melanie end up taking her kids camping after mentioning it in May 2023?,Yes - she took her family camping in the mountains in June 2023.,"Yes, she did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:56 pm on 8 May, 2023
+CONVERSATION:
+Melanie said, ""Yep, Caroline. Taking care of ourselves is vital. I'm off to go swimming with the kids. Talk to you soon!""
+
+DATE: 1:14 pm on 25 May, 2023
+CONVERSATION:
+Melanie said, ""Thanks, Caroline. It's still a work in progress, but I'm doing my best. My kids are so excited about summer break! We're thinking about going camping next month. Any fun plans for the summer?""
+Melanie said, ""Wow, Caroline! That's awesome! Taking in kids in need - you're so kind. Your future family is gonna be so lucky to have you!""
+
+DATE: 1:51 pm on 15 July, 2023
+CONVERSATION:
+Melanie said, ""Wow, looks awesome! Did you join in?""
+Melanie said, ""Wow, what an experience! How did it make you feel?""
+
+DATE: 2:31 pm on 17 July, 2023
+CONVERSATION:
+Melanie said, ""Hey Caroline, hope all's good! I had a quiet weekend after we went camping with my fam two weekends ago. It was great to unplug and hang with the kids. What've you been up to? Anything fun over the weekend?""
+
+DATE: 8:56 pm on 20 July, 2023
+CONVERSATION:
+Caroline said, ""Wow, Mel, that's awesome! What's your best camping memory?""
+
+DATE: 1:33 pm on 25 August, 2023
+CONVERSATION:
+Melanie said, ""Wow, that's gorgeous! Where did you find it?""
+
+DATE: 6:55 pm on 20 October, 2023
+CONVERSATION:
+Melanie said, ""Thanks, Caroline! Yup, we just did it yesterday! The kids loved it and it was a nice way to relax after the road trip.""
+Caroline said, ""Wow, that's awesome! What do you love most about camping with your fam?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Melanie end up taking her kids camping after mentioning it in May 2023? Short answer:"
+pq-002,conv-26,happened,Did Melanie actually take the pottery class she signed up for?,Yes - by late August 2023 she was making pieces in her pottery class.,"Yes, she did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:36 pm on 3 July, 2023
+CONVERSATION:
+Melanie said, ""Wow, Caroline! That's great! I just signed up for a pottery class yesterday. It's like therapy for me, letting me express myself and get creative. Have you found any activities that make you feel the same way?"" and shared a photo of a person holding a frisbee in their hand.
+Caroline said, ""Wow, Melanie! I'm getting creative too, just learning the piano. What made you try pottery?""
+Melanie said, ""Thanks, Caroline! Yeah, I made this bowl in my class. It took some work, but I'm pretty proud of it.""
+Melanie said, ""Thanks, Caroline! I'm excited to see where pottery takes me. Anything coming up you're looking forward to?""
+
+DATE: 1:51 pm on 15 July, 2023
+CONVERSATION:
+Melanie said, ""Wow, looks awesome! Did you join in?""
+
+DATE: 1:50 pm on 17 August, 2023
+CONVERSATION:
+Caroline said, ""Sure thing, Melanie! Can't wait to see your pottery project.  I'm happy you found something that makes you happy. Show me when you can!""
+
+DATE: 1:33 pm on 25 August, 2023
+CONVERSATION:
+Melanie said, ""Yeah, I made it in pottery class yesterday. I love it! Pottery's so relaxing and creative. Have you tried it yet?""
+Melanie said, ""Wow, that's gorgeous! Where did you find it?""
+
+DATE: 12:09 am on 13 September, 2023
+CONVERSATION:
+Melanie said, ""Seven years now, and I've finally found my real muses: painting and pottery. It's so calming and satisfying. Check out my pottery creation in the pic!"" and shared a photo of a group of bowls and a starfish on a white surface.
+
+DATE: 10:31 am on 13 October, 2023
+CONVERSATION:
+Caroline said, ""Oh man, sorry to hear that, Melanie. I hope you're okay. Pottery's a great way to relax, so it must have been tough taking a break. Need any help?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Melanie actually take the pottery class she signed up for? Short answer:"
+pq-003,conv-26,happened,Did Caroline go to the transgender conference she planned to attend in July 2023?,"Yes - she went to an LGBTQ conference around July 10, 2023.","Yes, she went.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:56 pm on 8 May, 2023
+CONVERSATION:
+Caroline said, ""The transgender stories were so inspiring! I was so happy and thankful for all the support."" and shared a photo of a dog walking past a wall with a painting of a woman.
+
+DATE: 7:55 pm on 9 June, 2023
+CONVERSATION:
+Caroline said, ""Hey Melanie! How's it going? I wanted to tell you about my school event last week. It was awesome! I talked about my transgender journey and encouraged students to get involved in the LGBTQ community. It was great to see their reactions. It made me reflect on how far I've come since I started transitioning three years ago.""
+
+DATE: 1:36 pm on 3 July, 2023
+CONVERSATION:
+Caroline said, ""Thanks Mel! I'm going to a transgender conference this month. I'm so excited to meet other people in the community and learn more about advocacy. It's gonna be great!""
+
+DATE: 2:31 pm on 17 July, 2023
+CONVERSATION:
+Caroline said, ""I mentor a transgender teen just like me. We've been working on building up confidence and finding positive strategies, and it's really been paying off! We had a great time at the LGBT pride event last month.""
+
+DATE: 8:56 pm on 20 July, 2023
+CONVERSATION:
+Caroline said, ""Cool! What did it look like?""
+
+DATE: 1:33 pm on 25 August, 2023
+CONVERSATION:
+Caroline said, ""Thanks, Melanie! That plate is awesome! Did you make it?""
+Melanie said, ""Thanks, Caroline! I really appreciate your help and motivation. What made you decide to transition and join the transgender community?"" and shared a photo of a bulletin board with a rainbow flag and a don't ever be afraid to.
+Caroline said, ""Thanks! It was made for a local church and shows time changing our lives. I made it to show my own journey as a transgender woman and how we should accept growth and change."" and shared a photo of a large stained glass window in a church.
+
+DATE: 3:19 pm on 28 August, 2023
+CONVERSATION:
+Caroline said, ""Wow! Did you see that band?""
+
+DATE: 10:31 am on 13 October, 2023
+CONVERSATION:
+Caroline said, ""It was a transgender poetry reading where transgender people shared their stories through poetry. It was extra special 'cause it was a safe place for self-expression and it was really empowering to hear others share and celebrate their identities."" and shared a photography of a sign that says trans lives matter.
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Caroline go to the transgender conference she planned to attend in July 2023? Short answer:"
+pq-004,conv-26,happened,"After calling the family camping trip the highlight of their summer, did Melanie's family go camping again?",Yes - in September 2023 she said they had gone camping in the forest a few weeks earlier.,"Yes, they went on another camping trip in the forest.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:14 pm on 25 May, 2023
+CONVERSATION:
+Melanie said, ""Thanks, Caroline. It's still a work in progress, but I'm doing my best. My kids are so excited about summer break! We're thinking about going camping next month. Any fun plans for the summer?""
+
+DATE: 10:37 am on 27 June, 2023
+CONVERSATION:
+Caroline said, ""That's awesome, Melanie! Family moments like that are so special. Glad y'all had such a great time.""
+
+DATE: 8:18 pm on 6 July, 2023
+CONVERSATION:
+Melanie said, ""Glad you have support, Caroline! Unconditional love is so important. Here's a pic of my family camping at the beach. We love it, it brings us closer!"" and shared a photo of a family sitting around a campfire on the beach.
+
+DATE: 1:51 pm on 15 July, 2023
+CONVERSATION:
+Caroline said, ""That's awesome, Melanie! How have your family been supportive during your move?""
+Melanie said, ""Yeah, Caroline, my family's been great - their love and support really helped me through tough times. It's awesome! We even went on another camping trip in the forest."" and shared a photo of a man and two children sitting around a campfire.
+
+DATE: 8:56 pm on 20 July, 2023
+CONVERSATION:
+Melanie said, ""We always look forward to our family camping trip. We roast marshmallows, tell stories around the campfire and just enjoy each other's company. It's the highlight of our summer!"" and shared a photo of a fire pit with a lot of fire and sparks.
+Caroline said, ""Wow, Mel, that's awesome! What's your best camping memory?""
+Melanie said, ""I'll always remember our camping trip last year when we saw the Perseid meteor shower. It was so amazing lying there and watching the sky light up with streaks of light. We all made wishes and felt so at one with the universe. That's a memory I'll never forget."" and shared a photo of a plane flying in the sky with a star filled sky.
+
+DATE: 1:50 pm on 17 August, 2023
+CONVERSATION:
+Melanie said, ""That was a blast! So much fun with the whole gang! Wanna do a family outing this summer?""
+
+DATE: 6:55 pm on 20 October, 2023
+CONVERSATION:
+Caroline said, ""Wow, that's awesome! What do you love most about camping with your fam?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: After calling the family camping trip the highlight of their summer, did Melanie's family go camping again? Short answer:"
+pq-005,conv-30,happened,Did Gina get her online clothing store open?,Yes - her online clothing store opened in March 2023.,"Yes, she did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 2:32 pm on 29 January, 2023
+CONVERSATION:
+Gina said, ""Hey Jon! Long time no see! Things have been hectic lately. I just launched an ad campaign for my clothing store in hopes of growing the business. Starting my own store and taking risks is both scary and rewarding. I'm excited to see where it takes me!"" and shared a photo of a clothing store with a variety of clothes on display.
+
+DATE: 12:48 am on 1 February, 2023
+CONVERSATION:
+Gina said, ""Hi Jon! So happy you're pushing forward with dancing! Inspiring 💪 I emailed some wholesalers and one replied and said yes today! I'm over the moon because now I can expand my clothing store and get closer to my customers. Check it out - here's a pic!"" and shared a photography of a shopping mall with a glass entrance and a sign.
+Gina said, ""Thanks! Glad you like it. Yeah, it's a great spot. Here's a peek at the space I designed. Cozy and inviting - perfect for customers to check out all the trendy pieces."" and shared a photography of a clothing store with a lot of clothes on display.
+
+DATE: 2:35 pm on 16 March, 2023
+CONVERSATION:
+Gina said, ""Yay! My online clothes store is open! I've been dreaming of this for a while now - can't wait to see what happens!"" and shared a photo of a computer screen showing a book and a pair of shoes.
+Jon said, ""Congrats! That's awesome! What gave you the idea to start the online store?""
+
+DATE: 7:28 pm on 23 March, 2023
+CONVERSATION:
+Gina said, ""Hey Jon, my online clothing store has been a roller coaster but rewarding. Starting a business takes courage - you hang in there too!""
+
+DATE: 11:24 am on 25 April, 2023
+CONVERSATION:
+Gina said, ""Hey Jon, congrats on the fair! It's awesome to see your hard work paying off. Keep on pushing, pal, you're headed for greatness. Oh, and BTW, I started my own online clothing store not so long ago - pretty cool, huh?"" and shared a photography of a laptop with a sale ad on the screen.
+
+DATE: 9:38 pm on 16 June, 2023
+CONVERSATION:
+Gina said, ""Ha, yeah, Jon. I've been one 'cause I lost my job. I opened an online clothing store and it's been great! Being my own boss and doing something I love is awesome.""
+
+DATE: 5:44 pm on 21 July, 2023
+CONVERSATION:
+Jon said, ""Hey Gina, congrats on the clothing store! The dance studio is on tenuous grounds right now, but I'm staying positive. I got a temp job to help cover expenses while I look for investors. It's tough, but I'm sure it'll be worth it.""
+Gina said, ""Nice one, Jon! Networking really pays off. Connecting with like-minded people is key. How was the event?"" and shared a photo of a clothing store with a wall of pictures and clothes.
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Gina get her online clothing store open? Short answer:"
+pq-006,conv-41,happened,Did John go to the beginner's yoga class his colleague invited him to?,Yes - by April 2023 he had started a weekend yoga class with his colleague.,"Yes, he did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 8:30 pm on 1 January, 2023
+CONVERSATION:
+John said, ""That's a chill pic! Where did you find it?""
+
+DATE: 8:55 pm on 25 February, 2023
+CONVERSATION:
+John said, ""Wow, Maria! How did she end up in such a situation, and how did she remain positive throughout?""
+John said, ""Let's do it, Maria! Together, we can make a real difference and bring a brighter future. And nothing too soon, but my colleague Rob invited me to a beginner's yoga class.""
+
+DATE: 12:24 am on 7 April, 2023
+CONVERSATION:
+John said, ""Hey Maria, I'm so excited to tell you I started a weekend yoga class with a colleague - it's awesome! I feel great, both mentally and physically after each session. I'd been wanting to try yoga for a while and finally took the plunge. Simple stretching and breathing is having such a positive effect on my wellbeing. And the instructor is great too.""
+John said, ""They're awesome - they make sure we do the poses properly and encourage us to listen to our bodies. They create a great, relaxed environment that makes everyone feel welcome. Here's a photo from our last class."" and shared a photography of a man doing yoga outside on a blue mat.
+Maria said, ""Wow, that looks great! What kind of yoga is it?""
+John said, ""It's a beginner yoga class, focusing on fundamentals like poses and breathing. I find it helps me relax and increase my flexibility.""
+Maria said, ""Awesome John! Glad it's chillin' and connecting you. Stretching and breathing are such powerful tools for wellbeing. So cool you found a beginner class to help you flex up. Keep it up! 🧘‍♀️""
+
+DATE: 2:47 pm on 12 June, 2023
+CONVERSATION:
+John said, ""Cool, Maria! Glad you found something that gives you some peace. Do you have a favorite yoga pose?""
+
+DATE: 6:21 pm on 22 July, 2023
+CONVERSATION:
+Maria said, ""Wow, John! That's great. Yoga is a great way to relax and concentrate, and joining a new class might be a good option.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did John go to the beginner's yoga class his colleague invited him to? Short answer:"
+pq-007,conv-42,happened,Did Joanna submit her screenplay after saying she would send it to film festivals?,Yes - in June 2022 she submitted her screenplay to a film contest.,"Yes, she submitted it to a film contest.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 2:01 pm on 23 January, 2022
+CONVERSATION:
+Joanna said, ""Woo! I finally finished my first full screenplay and printed it last Friday. I've been working on for a while, such a relief to have it all done!"" and shared a photography of a book with a page of text on it.
+Joanna said, ""Woohoo, Nate! I'm feeling a rollercoaster of emotions - relief, excitement, some anxiety - over finishing this project. Now I'm gonna submit it to some film festivals and (hopefully) get producers and directors to check it out. Here's hoping!""
+
+DATE: 9:27 am on 7 February, 2022
+CONVERSATION:
+Joanna said, ""Hey Nate, long time no see! The screenplay I sent in to the film festival has been on my mind all day everyday. I keep bouncing between crazy emotions like relief, excitement and worry! Fingers crossed a producer or director falls in love with it and it ends up on the big screen - that would be awesome!""
+
+DATE: 1:07 pm on 25 February, 2022
+CONVERSATION:
+Nate said, ""Sure, I know one recipe using coconut milk. Would you like me to send it to you?""
+Joanna said, ""Yeah Nate, your cooking is amazing! I can't stop thinking about the screenplay, so I just started writing another one while I wait to hear back about how the first one did.""
+Joanna said, ""Thanks, Nate! Appreciate your support. Hoping my screenplay gets noticed and makes it to the screen. Fingers crossed!""
+
+DATE: 3:00 pm on 25 May, 2022
+CONVERSATION:
+Joanna said, ""Thinking back to the tough times finishing my screenplay made me realize it's those moments that bring joy and make the journey worth it.""
+
+DATE: 5:44 pm on 3 June, 2022
+CONVERSATION:
+Joanna said, ""Nate, after finishing my screenplay I got a rejection letter from a major company. It really bummed me out.""
+
+DATE: 10:55 am on 24 June, 2022
+CONVERSATION:
+Joanna said, ""Hey Nate, long time no see! How have you been? I just got done submitting my recent screenplay to a film contest just to see how others might like it!""
+
+DATE: 2:01 pm on 21 October, 2022
+CONVERSATION:
+Nate said, ""Bummer, Joanna. Is this the one you sent to a film contest? Rejections suck, but don't forget they don't define you. Keep at it and you'll find the perfect opportunity.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Joanna submit her screenplay after saying she would send it to film festivals? Short answer:"
+pq-008,conv-43,happened,Did Tim ever visit a castle after dreaming about the UK castles he read about?,Yes - he visited a castle during his trip to the UK in November 2023.,"Yes, Tim visited a castle after dreaming about the UK castles he read about.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:21 pm on 16 July, 2023
+CONVERSATION:
+Tim said, ""Wow, Congrats on those deals with Nike and Gatorade! You're killing it! Any other brands you're dreaming of working with?""
+
+DATE: 4:17 pm on 2 August, 2023
+CONVERSATION:
+John said, ""I've been reading this inspiring book, it reminds me to keep dreaming.""
+
+DATE: 10:29 am on 9 August, 2023
+CONVERSATION:
+Tim said, ""No problem! Let me know what you think after you read it.""
+
+DATE: 6:59 pm on 26 August, 2023
+CONVERSATION:
+Tim said, ""Wow! That skyline looks amazing - I've been wanting to visit NYC. How was it?""
+
+DATE: 5:51 pm on 21 October, 2023
+CONVERSATION:
+Tim said, ""Hey John! Haven't talked to you in a bit but wanted to let you know I read this awesome book about castles in the UK. It was so interesting and blew me away! I dream of visiting them one day.""
+Tim said, ""That castle looks amazing! I hope I get to visit it someday. My writing is going well: I'm in the middle of fantasy novel and it's a bit nerve-wracking but so exciting! All my hard work is paying off. Writing brings such joy and it's incredible how it can create a whole new world. Thanks so much for believing in me!""
+Tim said, ""Thanks! Books, movies, and real-life experiences all fire up my creativity. For example, reading about castles in the UK gave me loads of ideas. Plus, certain authors are like goldmines of inspiration for me. Connecting with the things I love makes writing even more fun.""
+
+DATE: 11:41 am on 6 November, 2023
+CONVERSATION:
+Tim said, ""That's great! I hope you two have a great time. I would recommend visiting some castles, they are just so magical!""
+
+DATE: 3:59 pm on 16 November, 2023
+CONVERSATION:
+Tim said, ""Hey John! Hope you're doing good. Guess what? I went to a castle during my trip to the UK last Friday and it was unbelievable! The architecture and the history were amazing!"" and shared a photo of a castle with a river running through it.
+Tim said, ""I bet. It's like if I couldn't read due to an injury.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Tim ever visit a castle after dreaming about the UK castles he read about? Short answer:"
+pq-009,conv-47,happened,Did James finish the strategy game he said he wanted to create?,Yes - about a week later he said his Unity strategy game was finished.,"Yes, James finished his Unity strategy game.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 3:47 pm on 17 March, 2022
+CONVERSATION:
+John said, ""Wow, James! That's amazing. What made you decide to work on it and create your own game?""
+
+DATE: 2:36 pm on 29 April, 2022
+CONVERSATION:
+James said, ""This is a high-quality turn-based strategy game where you manage resources, lead armies, and conquer territories - challenging and cool!"" and shared a photo of a computer screen showing a game of war.
+John said, ""That sounds fun! What's the game like? Does it require a lot of strategy?""
+James said, ""Been playing it for a month now - it's really challenged my strategy skills.""
+
+DATE: 9:49 am on 22 July, 2022
+CONVERSATION:
+James said, ""Hey John! Yeah, I've played chess before. It's a game that really tests your strategy. It's great that you're enjoying it!""
+John said, ""I've always been drawn to strategy games and wanted to challenge myself. Plus, I believe chess can improve decision-making skills.""
+
+DATE: 9:18 pm on 26 August, 2022
+CONVERSATION:
+James said, ""Wow, sounds cool John! Learning coding with a text-based adventure game is impressive stuff. As for me, I've been trying out different genres of games and now I'm dying to create a strategy game like Civilization - love how complicated and in-depth they are. Fingers crossed, one day I'll make my own awesome strategy game!""
+
+DATE: 6:53 pm on 1 September, 2022
+CONVERSATION:
+James said, ""Hey John! Been a while, but hope you're doing well. My Unity strategy game is finally finished—it took loads of time and effort, but I'm really proud. Your support and encouragement made a real difference. Thanks for believing in me!"" and shared a photography of a screenshot of a stone building with a giant creature.
+John said, ""This game looks great! What inspired you to create it?""
+James said, ""I've always loved playing strategy games like Civilization and Total War, so I decided to challenge myself and create one of my own.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did James finish the strategy game he said he wanted to create? Short answer:"
+pq-010,conv-48,happened,Did Deborah go on the yoga retreat she was getting ready for?,Yes - in August 2023 she said she went to a yoga retreat near her mom's place.,"Yes, she did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:06 pm on 23 January, 2023
+CONVERSATION:
+Deborah said, ""Yoga helped me find peace during a rough time, and now I'm passionate about sharing that with others.""
+
+DATE: 9:03 pm on 9 February, 2023
+CONVERSATION:
+Deborah said, ""You deserve credit for stepping outside your comfort zone and believing in yourself. What cool stuff did you accomplish at the retreat?""
+
+DATE: 4:50 pm on 25 February, 2023
+CONVERSATION:
+Deborah said, ""Wow, cool that yoga has been helping you out! Do they also do yoga with you? Does your partner do yoga with you?""
+Deborah said, ""Have yoga or meditation helped with any stress?""
+
+DATE: 9:17 am on 26 June, 2023
+CONVERSATION:
+Deborah said, ""Hey Jolene! How's it going? We haven't talked in a while. I've been busy getting ready for a yoga retreat with some buddies. A chance to hang out with people who think like me and find peace and understanding. Sounds awesome!"" and shared a photo of a group of people doing yoga in a park.
+
+DATE: 8:50 pm on 12 August, 2023
+CONVERSATION:
+Deborah said, ""Since we last spoke, I made a meditation guide for my yoga retreat. How about you?""
+
+DATE: 9:34 am on 24 August, 2023
+CONVERSATION:
+Deborah said, ""Hey Jolene! Good to hear from you! A lot's happened since we talked - last week I got to go to this yoga retreat near my mom's place. It was so cool - I got to hang with nature and really get to know myself. Definitely life-changing! That's how beautiful it was there!"" and shared a photo of a trail in a forest with moss and trees.
+
+DATE: 11:46 am on 30 August, 2023
+CONVERSATION:
+Deborah said, ""That yoga pose looks great. Must've been a cool experience for the two of you. What did the trip teach you?""
+
+DATE: 2:18 pm on 12 September, 2023
+CONVERSATION:
+Deborah said, "" Was there anything from the retreat that stood out to you?""
+
+DATE: 10:17 am on 20 September, 2023
+CONVERSATION:
+Jolene said, ""Thanks! We had an awesome yoga retreat. The place was so peaceful and the view during yoga was amazing - the sunrise lit up the whole sky with bright colors. It was so beautiful, it made us feel so alive and grateful."" and shared a photo of a sunset over a valley with a horse.
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Deborah go on the yoga retreat she was getting ready for? Short answer:"
+pq-011,conv-48,happened,Did Jolene and her partner go on the meditation retreat they were planning?,Yes - they went to a meditation retreat in Phuket in September 2023.,"Yes, they went to a meditation retreat in Phuket.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 7:03 pm on 1 February, 2023
+CONVERSATION:
+Jolene said, ""Well... we planned to play the console with my partner.""
+
+DATE: 7:18 pm on 2 March, 2023
+CONVERSATION:
+Jolene said, ""I've been trying to squeeze in some me-time. Last Friday, I did yoga and meditation to relax. Did you find time for yourself too?"" and shared a photo of a room with a wooden floor and a window.
+
+DATE: 9:17 am on 26 June, 2023
+CONVERSATION:
+Jolene said, ""Stop talking about me, tell me more about your retreat.""
+
+DATE: 8:50 pm on 12 August, 2023
+CONVERSATION:
+Deborah said, ""Since we last spoke, I made a meditation guide for my yoga retreat. How about you?""
+
+DATE: 5:33 pm on 26 August, 2023
+CONVERSATION:
+Jolene said, ""I've been into yoga and meditation lately. It helps me recharge. Doing different poses relieves tension and calms my mind. I've already shared my newfound love for yoga with my partner, and we're planning to go on a meditation retreat together to enhance our practice together."" and shared a photo of a woman in a pink shirt doing a yoga pose.
+Jolene said, ""How did you get them?""
+
+DATE: 8:31 pm on 6 September, 2023
+CONVERSATION:
+Jolene said, ""Woohoo! I signed up for a meditation course at a retreat near a lake. Can't wait to share this experience with my partner and learn some new techniques. Sooo excited!"" and shared a photo of a building with a curved roof on a hill.
+
+DATE: 7:39 pm on 8 September, 2023
+CONVERSATION:
+Jolene said, ""My partner and I plan a camping trip to connect with nature and practice yoga.""
+
+DATE: 2:18 pm on 12 September, 2023
+CONVERSATION:
+Jolene said, ""Hey Deb! So sorry for the late reply, been super busy. Last weekend my partner and I traveled to a meditation retreat for a few weeks in Phuket. Amazing experience! Nature, reflection and a break from engineering studies were awesome - it helped me find inner peace."" and shared a photo of a woman doing a yoga pose on the beach.
+Deborah said, "" Was there anything from the retreat that stood out to you?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Jolene and her partner go on the meditation retreat they were planning? Short answer:"
+pq-012,conv-50,happened,Did Calvin's planned stay in Japan happen?,Yes - he later said his trip to Japan was incredible.,"Yes, Calvin's planned stay in Japan happened.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 11:53 am on 23 March, 2023
+CONVERSATION:
+Dave said, ""Wow, Calvin, learning about new cultures is awesome! Have you ever been to Japan?""
+Dave said, ""Wow, Japan sounds amazing. Can't wait to hear all about it! When are you leaving?""
+Dave said, ""Sounds great! Collaborating with local musicians would be an amazing experience. How long are you planning to stay in Japan?""
+Calvin said, ""I'm gonna be in Japan for a few months then off to Boston! I can't wait!""
+
+DATE: 3:15 pm on 21 June, 2023
+CONVERSATION:
+Calvin said, ""Thanks, Dave! It's from a small town in Japan. The view of the mountains is unbelievably stunning!""
+
+DATE: 7:56 pm on 7 July, 2023
+CONVERSATION:
+Calvin said, ""Thanks Dave! Japan is indeed amazing. Can't wait to try the food and check out the culture. Have you ever been there?""
+
+DATE: 12:35 am on 14 August, 2023
+CONVERSATION:
+Dave said, ""Wow, Calvin! I bet playing for an eager audience was an incredible experience. Exploring Japan must have been amazing! How did Tokyo react to your music? Did you have any special moments there?""
+
+DATE: 2:44 pm on 4 October, 2023
+CONVERSATION:
+Calvin said, ""Yeah, let's do it! Let's stay focused and work hard to make our dreams happen. We can make it happen together! Wishing you all the best until we meet again!
+
+
+
+
+ ""
+
+DATE: 10:11 am on 19 October, 2023
+CONVERSATION:
+Dave said, ""Wow, Calvin! I bet performing with him is like a dream come true! How did it happen?""
+
+DATE: 5:46 pm on 2 November, 2023
+CONVERSATION:
+Calvin said, ""Thanks! Where did you get this car?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Calvin's planned stay in Japan happen? Short answer:"
+pq-013,conv-50,happened,Did Calvin's car get repaired after he was waiting on insurance?,Yes - it took about a week to sort out and the car was repaired at an auto shop.,"Yes, it's all sorted now, and I'm getting it fixed up.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:45 pm on 26 March, 2023
+CONVERSATION:
+Dave said, ""Calvin, that car looks awesome! You must feel amazing every time you get inside! You deserved it - congrats buddy!""
+
+DATE: 4:15 pm on 20 April, 2023
+CONVERSATION:
+Calvin said, ""Wow, Dave, that car looks great! Take a look at my car, I put a lot of work into it. Can't wait to see more when I'm in Boston!"" and shared a photo of a red sports car on display at a show.
+
+DATE: 1:16 pm on 3 May, 2023
+CONVERSATION:
+Calvin said, ""That car looks awesome! You're putting in a lot of effort and it's great to see the end result. Keep up the good work. Got any plans for what's next?""
+
+DATE: 11:50 am on 16 May, 2023
+CONVERSATION:
+Calvin said, ""Thanks, Dave. Appreciate the support. Waiting on insurance to kick in so I can start repairs - fingers crossed it won't take too long. Take a look at my creative haven, where I pour my heart into the music."" and shared a photo of a music studio with a keyboard, synthesizer, and other musical equipment.
+
+DATE: 3:15 pm on 21 June, 2023
+CONVERSATION:
+Calvin said, ""Hi Dave! Nice to hear from you. Since last chat, some things have happened. I had a lil car accident last Friday, kinda upsetting but no one was hurt. I've been dealing with insurance and repairs - taking up a lot of time and energy. Look at this photo!"" and shared a photo of a red car with a black rim parked on a sidewalk.
+Dave said, ""Sorry to hear about the car accident, Calvin. I'm glad to hear that nobody was hurt. Dealing with insurance and repairs can definitely be time-consuming and draining. Have you encountered any issues in the insurance process so far?""
+Calvin said, ""Hey Dave, thanks for checking in! The insurance process was a hassle - it took forever and there was a ton of paperwork. But it's all sorted now, and I'm getting it fixed up. Can't wait to drive it again!"" and shared a photo of a tow truck parked in a parking lot.
+
+DATE: 7:56 pm on 7 July, 2023
+CONVERSATION:
+Dave said, ""Hey Calvin, how's the car doing after the crash? You were stoked to get back on the road, right?""
+
+DATE: 2:44 pm on 4 October, 2023
+CONVERSATION:
+Dave said, ""Wow, Calvin, that car looks great! Working on cars really helps me relax, it's therapeutic to see them come back to life. I've been working on that Ford Mustang I found in a junkyard - it was in bad shape, but I knew it had potential.""
+
+DATE: 5:46 pm on 2 November, 2023
+CONVERSATION:
+Calvin said, ""Thanks! Where did you get this car?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Calvin's car get repaired after he was waiting on insurance? Short answer:"
+pq-014,conv-50,happened,Did Calvin go on tour with Frank Ocean?,Yes - he described performing in Tokyo while touring with Frank Ocean.,"Yes, he did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:15 pm on 20 April, 2023
+CONVERSATION:
+Calvin said, ""Thanks, Dave! I'm dreaming of touring the world, performing for different people and connecting with them. I hope my music can reach a global audience and make an impact. I'm also looking forward to my upcoming trip to Boston after I finish the Frank Ocean tour. I've heard that the music scene there is awesome, so I can't wait to check it out!""
+
+DATE: 6:06 pm on 31 May, 2023
+CONVERSATION:
+Calvin said, ""Hey Dave! Been ages since we chatted. So much has gone down. Touring with Frank Ocean last week was wild. Tokyo was unreal -- the crowd was insane. I felt so alive when performing, can't find the words to express it.""
+Calvin said, ""Cool, can't wait for the tour with Frank! I'm buzzing to perform in Boston and see what it's like. Gonna be great playing for folks from home. What do you think of the music scene there?""
+
+DATE: 3:15 pm on 21 June, 2023
+CONVERSATION:
+Calvin said, ""Nope, not yet! I haven't been there before, but it's on my to-do list for after my tour with Frank Ocean ends. Can't wait to see them in person! Look at that snowy peak."" and shared a photo of a person on skis on a snowy mountain.
+
+DATE: 11:06 am on 22 August, 2023
+CONVERSATION:
+Calvin said, ""Thanks, Dave! I had the opportunity to meet Frank Ocean at a music festival in Tokyo and we clicked. We've been speaking and sharing ideas we arranged a meeting and recorded a song in the studio at my mansion - it's been great!""
+
+DATE: 9:39 am on 15 October, 2023
+CONVERSATION:
+Calvin said, ""Wow, I heard great things about The Fireworks! Performing with Frank Ocean recently has been really cool. Seeing them perform live must've been awesome - I bet the energy was electric! That's why I love my job so much - connecting with the crowd.""
+
+DATE: 10:11 am on 19 October, 2023
+CONVERSATION:
+Calvin said, ""Hey Dave! Been a few days since we talked, but lots happened. Started touring with Frank Ocean and it's been amazing - so much energy from the crowd, such a connection when I'm on stage - unreal! Take a look at how I performed on stage, that was awesome!"" and shared a photo of a band performing on stage with bright lights.
+Calvin said, ""Thanks, Dave! The tour has been great, the energy from the crowd is awesome and jamming with Frank Ocean is a dream come true. It's been amazing!""
+
+DATE: 2:17 pm on 23 October, 2023
+CONVERSATION:
+Dave said, ""Hey Calvin, how's the tour with Frank Ocean? I was pondering our chat the other day about fame and its impact on relationships. It must be awesome but it must have its own struggles too. How are you juggling your job plus your personal life?""
+Calvin said, ""The tour's been incredible! Performing and connecting with the crowd has been so energizing. Yeah, fame has its own challenges. It's been tough trying to balance everything.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Calvin go on tour with Frank Ocean? Short answer:"
+pq-015,conv-50,happened,Did Calvin make it to Boston after his time in Japan?,Yes - he later performed in Boston.,"Yes, Calvin made it to Boston after his time in Japan.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 11:53 am on 23 March, 2023
+CONVERSATION:
+Dave said, ""Wow, Calvin, learning about new cultures is awesome! Have you ever been to Japan?""
+Dave said, ""Wow, Japan sounds amazing. Can't wait to hear all about it! When are you leaving?""
+Calvin said, ""I'm gonna be in Japan for a few months then off to Boston! I can't wait!""
+
+DATE: 4:15 pm on 20 April, 2023
+CONVERSATION:
+Calvin said, ""Wow, Boston looks great! Thanks for the tips. And, awesome pic!""
+
+DATE: 6:06 pm on 31 May, 2023
+CONVERSATION:
+Dave said, ""Great, Calvin! Have a great time in Boston. Can't wait to hear all about it when you get back!""
+
+DATE: 3:15 pm on 21 June, 2023
+CONVERSATION:
+Calvin said, ""Thanks, Dave! It's from a small town in Japan. The view of the mountains is unbelievably stunning!""
+
+DATE: 7:56 pm on 7 July, 2023
+CONVERSATION:
+Calvin said, ""Thanks Dave! Japan is indeed amazing. Can't wait to try the food and check out the culture. Have you ever been there?""
+
+DATE: 12:35 am on 14 August, 2023
+CONVERSATION:
+Dave said, ""Wow, Calvin! I bet playing for an eager audience was an incredible experience. Exploring Japan must have been amazing! How did Tokyo react to your music? Did you have any special moments there?""
+
+DATE: 9:19 am on 2 September, 2023
+CONVERSATION:
+Calvin said, ""Yeah, for sure! I'll let you know when I'm in Boston. See you soon!""
+
+DATE: 10:54 am on 17 November, 2023
+CONVERSATION:
+Calvin said, ""Thanks, Dave! I'll catch you when I'm in Boston. Cheers!""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Calvin make it to Boston after his time in Japan? Short answer:"
+pq-016,conv-26,only_planned,Did Caroline's LGBTQ art show take place?,Not confirmed - she planned it for September 2023 but never said it happened.,"No, the exact date is not provided, but preparations and discussions about the show were mentioned.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:56 pm on 8 May, 2023
+CONVERSATION:
+Caroline said, ""I went to a LGBTQ support group yesterday and it was so powerful.""
+
+DATE: 2:31 pm on 17 July, 2023
+CONVERSATION:
+Caroline said, ""Yay! Next month I'm having an LGBTQ art show with my paintings - can't wait!""
+Caroline said, ""Thanks, Melanie! I painted this after I visited a LGBTQ center. I wanted to capture everyone's unity and strength.""
+
+DATE: 2:24 pm on 14 August, 2023
+CONVERSATION:
+Caroline said, ""That pic is cool! Representing inclusivity and diversity in my art is important to me. I also use it to speak up for the LGBTQ+ community and push for acceptance. Here's a recent painting!"" and shared a photo of a painting with a painting brush and paint on it.
+
+DATE: 3:31 pm on 23 August, 2023
+CONVERSATION:
+Caroline said, ""Thanks, Melanie. Art gives me a sense of freedom, but so does having supportive people around, promoting LGBTQ rights and being true to myself. I want to live authentically and help others to do the same.""
+
+DATE: 1:33 pm on 25 August, 2023
+CONVERSATION:
+Caroline said, ""I'm putting together an LGBTQ art show next month and I'm gonna show my paintings. Super stoked!""
+Melanie said, ""Wow, Caroline, that's awesome! Can't wait to see your show - the LGBTQ community needs more platforms like this!""
+
+DATE: 3:19 pm on 28 August, 2023
+CONVERSATION:
+Caroline said, ""Wow! Did you see that band?""
+
+DATE: 12:09 am on 13 September, 2023
+CONVERSATION:
+Caroline said, ""I'm inspired seeing my work make a difference for the LGBTQ+ community. Knowing I'm helping create a more loving world is amazing. I'm really thankful for my friends, family and mentors' support. It inspires me to keep making art, too."" and shared a photo of a painting of a heart on a table.
+Caroline said, ""Since I was 17 or so. I find it soempowering and cathartic. It's amazing how art can show things that are hard to put into words. How long have you been into art?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Caroline's LGBTQ art show take place? Short answer:"
+pq-017,conv-26,only_planned,Did the kids' talent show Caroline was organizing happen?,Not confirmed - she planned it for September 2023 and never mentioned it again.,"Yes, it happened.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:56 pm on 8 May, 2023
+CONVERSATION:
+Melanie said, ""Hey Caroline! Good to see you! I'm swamped with the kids & work. What's up with you? Anything new?""
+
+DATE: 1:51 pm on 15 July, 2023
+CONVERSATION:
+Caroline said, ""Wow, Mel! Sounds like you and the kids had a blast. How'd they like it?""
+
+DATE: 8:56 pm on 20 July, 2023
+CONVERSATION:
+Caroline said, ""Sounds fun! What was the best part? Do you do it often with the kids?""
+Caroline said, ""Cool! What did it look like?""
+
+DATE: 3:19 pm on 28 August, 2023
+CONVERSATION:
+Caroline said, ""We're putting together a talent show for the kids next month. I'm looking forward to seeing how much fun everyone has and how proud they'll feel of their talents!""
+Caroline said, ""Wow! Did you see that band?""
+
+DATE: 12:09 am on 13 September, 2023
+CONVERSATION:
+Caroline said, ""Whoa, Mel, that sign looks serious. Did anything happen?""
+
+DATE: 6:55 pm on 20 October, 2023
+CONVERSATION:
+Caroline said, ""The kids look so cute, Mel! I bet they bring lots of joy. How did they handle the accident?""
+Melanie said, ""Thanks, Caroline! Yup, we just did it yesterday! The kids loved it and it was a nice way to relax after the road trip.""
+
+DATE: 9:55 am on 22 October, 2023
+CONVERSATION:
+Melanie said, ""Wow, Caroline, that's awesome. Giving a home to needy kids is such a loving way to build a family. Those kids will be so supported and happy in their new home.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did the kids' talent show Caroline was organizing happen? Short answer:"
+pq-018,conv-41,only_planned,Did John's family adopt a rescue dog?,Not confirmed - in June 2023 they were only considering it.,"Yes, John's family is considering adopting a rescue dog.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 6:10 pm on 22 December, 2022
+CONVERSATION:
+Maria said, ""Wow, John, that's a great pic! Your family looks so cheerful and loving. It's wonderful to have such a supportive and loving family.""
+
+DATE: 8:30 pm on 1 January, 2023
+CONVERSATION:
+John said, ""That's a chill pic! Where did you find it?""
+
+DATE: 8:55 pm on 25 February, 2023
+CONVERSATION:
+John said, ""Wow, Maria! How did she end up in such a situation, and how did she remain positive throughout?""
+
+DATE: 6:03 pm on 6 March, 2023
+CONVERSATION:
+Maria said, ""Thanks for your support, John. How's your family doing? That baby in the pic is adorable! What's their name?""
+
+DATE: 3:18 pm on 4 May, 2023
+CONVERSATION:
+Maria said, ""Wow, John! You and your family are awesome for staying consistent and motivated to create healthy habits. Seeing that kind of dedication is inspiring! Keep it up!""
+
+DATE: 11:51 am on 3 June, 2023
+CONVERSATION:
+John said, ""We're considering adopting a rescue dog - for love and to teach our kids responsibility and compassion.""
+
+DATE: 2:47 pm on 12 June, 2023
+CONVERSATION:
+John said, ""It was an awesome day at the park with my family. The kids had a lot of fun on the playground, and we had some really nice family time.""
+
+DATE: 6:59 pm on 5 July, 2023
+CONVERSATION:
+John said, ""My family, exercise, and spending time with friends, for sure.""
+
+DATE: 1:59 pm on 31 July, 2023
+CONVERSATION:
+Maria said, ""Wow, John! What was it like being part of that rescue mission?""
+
+DATE: 3:14 pm on 13 August, 2023
+CONVERSATION:
+John said, ""Wow, Maria, how cute! What's her name? Do she and your other dog get along?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did John's family adopt a rescue dog? Short answer:"
+pq-019,conv-42,only_planned,Did Nate join a new gaming team?,Not confirmed - he was only thinking about it and had not decided.,"No, he hasn't decided yet.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 7:31 pm on 21 January, 2022
+CONVERSATION:
+Nate said, ""Thanks! it's a team shooter game.""
+
+DATE: 1:43 pm on 24 March, 2022
+CONVERSATION:
+Nate said, ""Congrats! How did it go? Are you excited?""
+
+DATE: 11:54 am on 2 May, 2022
+CONVERSATION:
+Nate said, ""Glad to hear you enjoyed it! It's probably the greatest trilogy of all time! As for me, life's been ok, just taking care of this."" and shared a photo of a gaming room with a computer and a gaming chair.
+Joanna said, ""Wow, Nate! I'm proud of what you did. Your gaming room looks great - have you been gaming a lot recently?""
+
+DATE: 3:35 pm on 12 May, 2022
+CONVERSATION:
+Joanna said, ""Haha, now that would be something! Sure, you should come down and join me on the trails sometime!""
+
+DATE: 2:34 pm on 10 July, 2022
+CONVERSATION:
+Nate said, ""Thanks, Joanna! Your support means a lot to me. That road trip sounds great! Where did you go? Did you discover any interesting places?""
+
+DATE: 6:03 pm on 5 September, 2022
+CONVERSATION:
+Nate said, ""Can't wait to try them. Can I join you sometime? I think baking and cooking really brings us together!"" and shared a photo of a pile of cookies with sprinkles on a wooden table.
+
+DATE: 5:54 pm on 9 November, 2022
+CONVERSATION:
+Nate said, ""Thanks Joanna! Staying positive is key. I'm thinking of joining a new gaming team after this next tourney - I've had a few offers, but I haven't decided yet. It's gonna be a big step, but I'm ready for a shake up.""
+Joanna said, ""Sounds great, Nate! Making a switch could open up new opportunities. Wishing you luck with picking the right team!""
+Joanna said, ""Way to go, Nate! Making videos and connecting with people about gaming - that's awesome! You'll do great!""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Nate join a new gaming team? Short answer:"
+pq-020,conv-43,only_planned,Did Tim go on his trip to Universal Studios?,Not confirmed - he planned it for the following month but never said he went.,"No, he is planning a trip there next month.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:17 pm on 2 August, 2023
+CONVERSATION:
+Tim said, ""Same here!""
+
+DATE: 2:52 pm on 31 August, 2023
+CONVERSATION:
+Tim said, ""Hey John, it's been a few days! I got a no for a summer job I wanted which wasn't great but I'm staying positive. On your NYC trip, did you have any troubles? How did you handle them?""
+Tim said, ""Wow, that looks great! How did you make it? Do you have a recipe you can share?""
+Tim said, ""Thanks! Excited to try this. Love experimenting with spices. By the way, have you been to Universal Studios? Planning a trip there next month.""
+John said, ""Cool! Haven't been there yet, but I've heard great things about Universal Studios. It's definitely on my bucket list. Have you been before?""
+Tim said, ""Thanks! I'll make sure to have a safe trip.""
+
+DATE: 9:52 am on 1 December, 2023
+CONVERSATION:
+Tim said, ""That picture looks super peaceful! It reminds me of a trip I took last summer.""
+Tim said, ""Looks great! Where did you go camping?""
+
+DATE: 8:28 pm on 11 December, 2023
+CONVERSATION:
+Tim said, ""Congrats! That's awesome. How did it feel being out there making those plays?""
+
+DATE: 5:24 pm on 7 January, 2024
+CONVERSATION:
+Tim said, ""Wow! How did the game go?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Tim go on his trip to Universal Studios? Short answer:"
+pq-021,conv-44,only_planned,Did Andrew try the sushi rolls he planned to order?,Not confirmed - he said he would let Audrey know how it went but never did.,"No, he planned to try a California or salmon roll and other items, but didn't specify if he had already ordered them.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 10:14 am on 24 October, 2023
+CONVERSATION:
+Andrew said, ""Ouch! Are you feeling better? Sending healing vibes to you and your pups. So I recently tried out this new spot in town that serves sushi and it was great. Do you have anything that you've been wanting to try lately?"" and shared a photo of a plate of sushi and vegetables on a table.
+Andrew said, ""Taking it one day at a time is the way to go. A while ago I've been curious about trying sushi. Never done it before, but always hear it's good. Now I understand what the hype is. Have you ever tried it?"" and shared a photo of a tray of sushi with a variety of toppings.
+Audrey said, ""Yess! Sushi is delicious! I love them! There are so many types and flavors to try. Definitely give it a go and try different things! Don't limit yourself in your comofort zone!"" and shared a photo of a plate of sushi and vegetables on a table.
+Andrew said, ""Thanks for the encouragement! I'm looking forward to trying more soon. Do you have any tips for someone who's new to sushi?""
+Audrey said, ""Definitely try a California or salmon roll first when trying sushi - they're easier. Mix it up with different sauces and dips too - it makes it more tasty. Enjoy and let me know how it goes!"" and shared a photo of a long plate of sushi with sauce on it.
+Andrew said, ""Thanks for the tips! Gonna go with a California or salmon roll and try out some sauces. I'll let you know how it goes."" and shared a photo of a person eating sushi on a wooden board.
+Audrey said, ""Glad to help! Can't wait to hear about your sushi adventure. Take your time and have fun!"" and shared a photo of a plate of sushi with avocado and shrimp.
+Andrew said, ""I'm really excited to try different sushi. It's going to be a great time!""
+Andrew said, ""Haha, I'll make sure to take some photos and show you my sushi adventure.""
+Audrey said, ""Enjoy! Now I'm gonna order some sushi for tonight. Thanks!""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Andrew try the sushi rolls he planned to order? Short answer:"
+pq-022,conv-47,only_planned,Did James visit Vancouver?,Not confirmed - he only said he planned to visit and might go somewhere else.,"Yes, he plans to visit Vancouver.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 9:32 pm on 20 April, 2022
+CONVERSATION:
+John said, ""Wow, James! This is amazing. I can really feel the atmosphere here. Did you get the inspiration for this from something?""
+
+DATE: 9:59 pm on 19 June, 2022
+CONVERSATION:
+James said, ""We can do this together!""
+
+DATE: 5:13 pm on 9 July, 2022
+CONVERSATION:
+John said, ""Cool, this is already the fourth country you will visit! Will you only be in Toronto, or will you be visiting somewhere else?""
+James said, ""I also plan to visit Vancouver. Maybe, I'll go somewhere else.""
+
+DATE: 9:23 pm on 4 September, 2022
+CONVERSATION:
+James said, ""Cool, which company did you choose? And what other devices did you buy?""
+
+DATE: 7:36 pm on 21 October, 2022
+CONVERSATION:
+James said, ""Wow, cool! How did it go? Did you learn anything cool?""
+James said, ""That's great, John! Sounds like the seminar went well. What did you learn from it?""
+
+DATE: 5:20 pm on 5 November, 2022
+CONVERSATION:
+James said, ""That's great news. What did you do?""
+James said, ""That's awesome! Congrats! How did it feel to come out on top?""
+
+DATE: 8:57 pm on 7 November, 2022
+CONVERSATION:
+James said, ""By the way, we did one good thing on the way to Mark and Josh.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did James visit Vancouver? Short answer:"
+pq-023,conv-47,only_planned,Was the demo of John's game released?,Not confirmed - in the last session he said it was about to be released.,"Not yet, they are about to release a demo soon.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 3:47 pm on 17 March, 2022
+CONVERSATION:
+John said, ""Cool, James! I'm a big video game fan too. They help me relax after a long day. What game are you currently enjoying the most?""
+
+DATE: 2:36 pm on 29 April, 2022
+CONVERSATION:
+John said, ""Yeah for sure! I've been playing one more game with friends these days. It's a game to figure out who the impostors are and it's super fun.""
+
+DATE: 12:45 am on 8 May, 2022
+CONVERSATION:
+John said, ""Nope, not a new game. We put together a tournament for our favorite game, CS:GO. Lots showed up and we made a bunch of money for charity!""
+
+DATE: 6:53 pm on 1 September, 2022
+CONVERSATION:
+John said, ""This game looks great! What inspired you to create it?""
+
+DATE: 6:02 pm on 18 September, 2022
+CONVERSATION:
+John said, ""This game is called ""Dungeons of the Dragon"", very exciting! I'm really glad you're writing down what you need to do in a notebook. This will definitely help you not to forget anything! How did you come up with this idea? In general, where do you get ideas?""
+
+DATE: 2:14 pm on 13 October, 2022
+CONVERSATION:
+James said, ""Hey John, congrats! Something cool happened to me recently. I made my first game and released it for the gaming community - it was so exciting!"" and shared a photography of a game of thrones with a dragon and a dragon.
+John said, ""Congrats on releasing your game, James! Was it fulfilling to see players engage with the game world you created?""
+
+DATE: 8:57 pm on 7 November, 2022
+CONVERSATION:
+John said, ""I collaborated with a game developer to create an online board game - it's a fun and unique experience!""
+James said, "" I can imagine how proud you must feel seeing your ideas come to life in a game. Has it been released for others to try yet?""
+John said, ""We're about to release a demo soon so others can try it out. Can't wait for their feedback and suggestions.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Was the demo of John's game released? Short answer:"
+pq-024,conv-47,only_planned,Did James and Samantha move in together?,Not confirmed - they had decided to but moving in is never described.,"Yes, they did.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 9:16 am on 10 August, 2022
+CONVERSATION:
+James said, "" She is Samantha. I'll definitely call her!""
+
+DATE: 9:23 pm on 4 September, 2022
+CONVERSATION:
+James said, ""Hey John, it's been a few days since we talked. So much has gone on, both good and bad. Yesterday, when we were at the theater, Samantha loves theater, I asked her to become my girlfriend, and she agreed. We have gone through a lot in this short period. There were good and bad, but I'm happy with her. All that ups and downs were a bit overwhelming, but it's part of life. What about you? Anything interesting lately?""
+James said, ""That's great, John! Looks like he's having a good time in the pic. Samantha and I were also at McGee's bar. It turned out that she loves a good lager beer. She and I have so much in common!""
+James said, ""Thanks, John. She and I are going to a baseball game next Sunday, want to join? I'll show you what Samantha looks like.""
+James said, ""Cool, which company did you choose? And what other devices did you buy?""
+John said, ""I really hope so too. Well, do you have anything new besides the great news about you and Samantha?""
+
+DATE: 7:36 pm on 21 October, 2022
+CONVERSATION:
+James said, ""Wow, cool! How did it go? Did you learn anything cool?""
+
+DATE: 12:37 am on 31 October, 2022
+CONVERSATION:
+James said, ""I actually have something new, Samantha and I have decided to move in together!""
+
+DATE: 5:20 pm on 5 November, 2022
+CONVERSATION:
+James said, ""That's great news. What did you do?""
+James said, ""That's awesome! Congrats! How did it feel to come out on top?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did James and Samantha move in together? Short answer:"
+pq-025,conv-48,only_planned,Did Jolene and her partner go on the camping trip they planned?,Not confirmed - it was never mentioned after September 2023.,No,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 7:03 pm on 1 February, 2023
+CONVERSATION:
+Jolene said, ""How did you two meet?""
+Jolene said, ""Well... we planned to play the console with my partner.""
+
+DATE: 4:12 pm on 22 February, 2023
+CONVERSATION:
+Jolene said, ""Wow, looks like a great trip! Where else have you traveled?""
+
+DATE: 4:50 pm on 25 February, 2023
+CONVERSATION:
+Jolene said, ""Why did you decide that?""
+
+DATE: 11:22 am on 13 March, 2023
+CONVERSATION:
+Jolene said, "" Congrats. How did you do this?""
+
+DATE: 3:56 pm on 6 June, 2023
+CONVERSATION:
+Deborah said, ""Now that you've reached this big milestone, what do you have planned next?""
+
+DATE: 5:33 pm on 26 August, 2023
+CONVERSATION:
+Jolene said, ""How did you get them?""
+
+DATE: 11:46 am on 30 August, 2023
+CONVERSATION:
+Jolene said, ""Hey Deborah, how's it going? Guess what? Yesterday my partner and I got back from an awesome trip to Rio de Janeiro- we checked out some cool yoga classes."" and shared a photo of a woman doing a yoga pose in a mirror.
+
+DATE: 7:39 pm on 8 September, 2023
+CONVERSATION:
+Jolene said, ""My partner and I plan a camping trip to connect with nature and practice yoga.""
+
+DATE: 10:17 am on 20 September, 2023
+CONVERSATION:
+Jolene said, ""Wow, festivals sound so fun! Here's me and my partner at one last year - had an awesome time! It's my way of expressing myself and getting away from all the stress of everyday life. Just got back from a trip with my partner - so cool!"" and shared a photo of a man and woman standing in a field at night.
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Jolene and her partner go on the camping trip they planned? Short answer:"
+pq-026,conv-49,only_planned,Did Evan go on his honeymoon to Canada?,Not confirmed - it was planned for February 2024 which is after the last conversation.,"Yes, Evan is going to Canada for his honeymoon.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:47 pm on 18 May, 2023
+CONVERSATION:
+Evan said, ""Aww, that's cute. How far did you two hike?""
+Evan said, ""Take it easy, Evan! Can't wait to see you. Have a good one!""
+
+DATE: 7:52 pm on 7 August, 2023
+CONVERSATION:
+Evan said, ""Hey Sam, how's it going? Last week I went on a trip to Canada and something unreal happened - I met this awesome Canadian woman and it was like something out of a movie. She's incredible and being with her makes me feel alive."" and shared a photography of a couple walking through the snow holding hands.
+
+DATE: 4:09 pm on 13 August, 2023
+CONVERSATION:
+Evan said, ""Hey Sam, long time no talk! Hope you're doing great. I just got back from a rad vacay with my new SO in Canada. Tried some awesome activities too - think hiking, biking... all that cool stuff. We loved exploring the outdoors together, it was so awesome!"" and shared a photo of a tent pitched up in a grassy field.
+Sam said, ""Hey Evan! Good to hear from you. Wow, Canada sounds amazing! That photo looks stunning. Wish I could do something like that. Things have been a bit challenging for me lately; some stuff has been hard on my health.""
+
+DATE: 2:56 pm on 25 October, 2023
+CONVERSATION:
+Sam said, ""Wow, Evan, you look great! How did you manage the change?""
+
+DATE: 4:25 pm on 26 December, 2023
+CONVERSATION:
+Sam said, ""Congratulations, Evan! Is that the woman from Canada?""
+
+DATE: 1:32 pm on 6 January, 2024
+CONVERSATION:
+Evan said, ""Looks yummy! Did you make that?""
+Evan said, ""Thanks Sam! We're off to Canada next month for our honeymoon. So excited to create some awesome memories. Looking forward to exploring the beautiful snowy landscapes there."" and shared a photo of a stream running through a snowy forest filled with snow.
+Sam said, ""Sounds amazing, Ev! Skiing, trying local dishes, and enjoying the breathtaking views - the perfect honeymoon. Have an incredible time creating unforgettable memories!"" and shared a photo of a container of french fries covered in caramel.
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Evan go on his honeymoon to Canada? Short answer:"
+pq-027,conv-49,only_planned,Did Evan's big family reunion take place?,Not confirmed - it was planned for summer 2024 which is after the conversations end.,"No, it's planned for next summer.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 6:17 pm on 19 August, 2023
+CONVERSATION:
+Sam said, ""Hey Evan, some big news: I'm on a diet and living healthier! Been tough, but I'm determined."" and shared a photo of a bowl of spinach, avocado, and strawberries.
+
+DATE: 8:57 pm on 6 October, 2023
+CONVERSATION:
+Evan said, ""It can be super therapeutic. It gives you a place to express yourself. Keep it up!""
+
+DATE: 9:13 pm on 9 November, 2023
+CONVERSATION:
+Evan said, ""Yeah, it's this peaceful place close to my home. I often go there to relax and unwind.""
+Evan said, ""I'm glad you like it! It's a really calming place. Let's make a point to visit it together soon.""
+
+DATE: 7:30 pm on 21 November, 2023
+CONVERSATION:
+Evan said, ""Yeah, it was. That place shaped me and will always hold a special place in my heart.""
+
+DATE: 8:16 pm on 5 December, 2023
+CONVERSATION:
+Evan said, ""Absolutely. It makes a big difference knowing you're not alone in these situations.""
+
+DATE: 1:45 pm on 9 December, 2023
+CONVERSATION:
+Evan said, ""Absolutely, Sam. My family means the world to me. They're my rock. I'm looking forward to expanding our family and creating even more beautiful memories.""
+Evan said, ""Thanks, Sam! Yeah, we're planning a big family reunion next summer. It's going to be a blast and a perfect opportunity to add to our collage.""
+
+DATE: 1:32 pm on 6 January, 2024
+CONVERSATION:
+Sam said, ""Hey, Evan. My family has been my rock through everything. Don't know what I'd do without them.""
+Evan said, ""Looks yummy! Did you make that?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Evan's big family reunion take place? Short answer:"
+pq-028,conv-49,only_planned,Did Sam and Evan go kayaking together?,No - Evan offered to plan a kayaking trip together but it never happened; his later kayaking story is from the summer before.,"No, they planned to go together but Sam went alone.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:47 pm on 18 May, 2023
+CONVERSATION:
+Sam said, ""Wow! Looks amazing. When did you get to go there?""
+
+DATE: 10:52 am on 27 July, 2023
+CONVERSATION:
+Sam said, ""Thanks, Evan. I really appreciate it.""
+
+DATE: 4:07 pm on 14 October, 2023
+CONVERSATION:
+Evan said, ""Sounds good! Have you ever tried kayaking? It's a fun and active way to paddle on a river or lake. What are your thoughts on that?""
+Sam said, ""Kayaking sounds awesome! Haven't tried it yet, but it looks like a fun way to get in some exercise and enjoy nature. I'm definitely considering giving it a try. Thanks!""
+Sam said, ""Thanks for the idea, my mate and I are just around the corner from kayaking on the lake, we're going to try that now!""
+Evan said, ""Of course, let me know if you like it, we can plan a kayaking trip together, I'll pick a cool spot!""
+Sam said, ""We're traveling through Lake Tahoe! I heard it's great for kayaking.""
+
+DATE: 1:50 pm on 17 October, 2023
+CONVERSATION:
+Sam said, ""Thanks, Evan. I appreciate your support.""
+
+DATE: 2:56 pm on 25 October, 2023
+CONVERSATION:
+Sam said, ""Wow, Evan, you look great! How did you manage the change?""
+
+DATE: 9:37 pm on 11 January, 2024
+CONVERSATION:
+Evan said, ""I had a great time kayaking and watching the sunset last summer - it was truly unforgettable. Being out on the water is so peaceful.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Sam and Evan go kayaking together? Short answer:"
+pq-029,conv-50,only_planned,Did Calvin try ramen in Tokyo?,Not confirmed - he only said he would give it a shot.,No.,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:15 pm on 20 April, 2023
+CONVERSATION:
+Calvin said, ""Hey Dave! Long time no see. I just went to an awesome music thingy in Tokyo - so cool!""
+Dave said, ""Hey Calvin! Great to hear from you. How was the music thingy in Tokyo? See any cool bands?""
+
+DATE: 11:50 am on 16 May, 2023
+CONVERSATION:
+Calvin said, ""I took that pic in Tokyo last night. The skyline was stunning!""
+
+DATE: 12:35 am on 14 August, 2023
+CONVERSATION:
+Dave said, ""Wow, Calvin! I bet playing for an eager audience was an incredible experience. Exploring Japan must have been amazing! How did Tokyo react to your music? Did you have any special moments there?""
+Calvin said, ""Thanks, Dave! That show in Tokyo was awesome! Everyone was so into it when I played one of my songs and sang along. It was a magical moment.""
+
+DATE: 11:06 am on 22 August, 2023
+CONVERSATION:
+Dave said, ""Wow, Tokyo sounds like an incredible experience!""
+
+DATE: 10:11 am on 19 October, 2023
+CONVERSATION:
+Dave said, ""Wow, Calvin! That's great to hear! Any specific spots in Tokyo that you're really excited to check out?""
+Dave said, ""Shibuya and Shinjuku are cool spots! The food in Tokyo is great, I'll have so much fun exploring all the different places. Have you tried ramen yet? Here's a photo of a ramen bowl that I tried in Boston, it was delicious, but i think in Tokyo it will be even better!"" and shared a photo of a bowl of soup with broccoli and noodles.
+Calvin said, ""Thanks, Dave! Never tried it, but it's supposed to be awesome. Gonna give it a shot while in Tokyo!""
+Dave said, ""Do it, Calvin! Once you try it, you'll never go back. Bon voyage and have fun!""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Did Calvin try ramen in Tokyo? Short answer:"
+pq-030,conv-26,only_planned,Has Caroline adopted a child?,No - she applied to adoption agencies and passed the interviews but no adoption is described.,"No, Caroline applied to adoption agencies but has not adopted a child yet.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:56 pm on 8 May, 2023
+CONVERSATION:
+Caroline said, ""Hey Mel! Good to see you! How have you been?""
+
+DATE: 4:33 pm on 12 July, 2023
+CONVERSATION:
+Caroline said, ""That's so nice! What pet do you have?""
+Caroline said, ""Wow! What got you into running?""
+
+DATE: 8:56 pm on 20 July, 2023
+CONVERSATION:
+Caroline said, ""Cool! What did it look like?""
+
+DATE: 3:31 pm on 23 August, 2023
+CONVERSATION:
+Caroline said, ""Hi Melanie! Hope you're doing good. Guess what I did this week? I took the first step towards becoming a mom - I applied to adoption agencies! It's a big decision, but I think I'm ready to give all my love to a child. I got lots of help from this adoption advice/assistance group I attended. It was great!"" and shared a photo of a sign with a picture of a guinea pig.
+Melanie said, ""Bye Caroline. I'm here for you. Take care of yourself.""
+
+DATE: 3:19 pm on 28 August, 2023
+CONVERSATION:
+Caroline said, ""Wow! Did you see that band?""
+
+DATE: 10:31 am on 13 October, 2023
+CONVERSATION:
+Melanie said, ""Yeah, a buddy of mine adopted last year. It was a long process, but now they're super happy with their new kid. Makes me feel like maybe I should do it too!""
+
+DATE: 6:55 pm on 20 October, 2023
+CONVERSATION:
+Melanie said, ""Yeah for sure. Having my fam around helps a lot. It makes hard times easier."" and shared a photography of a woman and a child walking on a trail.
+
+DATE: 9:55 am on 22 October, 2023
+CONVERSATION:
+Caroline said, ""Glad you agree, Caroline. Appreciate the support of those close to me. Their encouragement made me who I am.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: Has Caroline adopted a child? Short answer:"
+pq-031,conv-26,current_stage,"As of late August 2023, had Caroline held the art show she originally planned for August?",No - she was still putting it together and now planned it for September.,No,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 1:36 pm on 3 July, 2023
+CONVERSATION:
+Caroline said, ""Wow, Mel, I'm so stoked for you that art is helping you express yourself and bring you joy! Keep it up!""
+
+DATE: 2:31 pm on 17 July, 2023
+CONVERSATION:
+Caroline said, ""Yay! Next month I'm having an LGBTQ art show with my paintings - can't wait!""
+Melanie said, ""Wow, Caroline, that sounds awesome! Can't wait to see your art - got any previews?"" and shared a photo of a painting with a blue and yellow design.
+Caroline said, ""Check out my painting for the art show! Hope you like it."" and shared a photography of a painting of a tree with a bright sun in the background.
+
+DATE: 8:56 pm on 20 July, 2023
+CONVERSATION:
+Caroline said, ""Last weekend our city held a pride parade! So many people marched through the streets waving flags, holding signs and celebrating love and diversity. I missed it but it was a powerful reminder that we are not alone in this fight for equality and inclusivity. Change is possible!""
+
+DATE: 3:31 pm on 23 August, 2023
+CONVERSATION:
+Melanie said, ""Wow, Caroline, that's great! Art's awesome for showing us who we really are and getting in touch with ourselves. What else helps you out?""
+
+DATE: 1:33 pm on 25 August, 2023
+CONVERSATION:
+Melanie said, ""Wow, Caroline, that's so nice! The colors are so bright and the flowers are so pretty. Art is such a source of joy.""
+Caroline said, ""I'm putting together an LGBTQ art show next month and I'm gonna show my paintings. Super stoked!""
+
+DATE: 12:09 am on 13 September, 2023
+CONVERSATION:
+Melanie said, ""Wow, Caroline, that looks awesome! I love how it shows the togetherness and power you were talking about. How long have you been creating art?""
+Caroline said, ""Since I was 17 or so. I find it soempowering and cathartic. It's amazing how art can show things that are hard to put into words. How long have you been into art?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of late August 2023, had Caroline held the art show she originally planned for August? Short answer:"
+pq-032,conv-26,current_stage,"As of October 2023, how far along was Caroline's plan to adopt?",She had applied to adoption agencies and passed the agency interviews but had not adopted yet.,Caroline had started the adoption process and was proud of her progress.,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 7:55 pm on 9 June, 2023
+CONVERSATION:
+Caroline said, ""Hey Melanie! How's it going? I wanted to tell you about my school event last week. It was awesome! I talked about my transgender journey and encouraged students to get involved in the LGBTQ community. It was great to see their reactions. It made me reflect on how far I've come since I started transitioning three years ago.""
+
+DATE: 4:33 pm on 12 July, 2023
+CONVERSATION:
+Caroline said, ""Yeah, it's true! Having people who back you makes such a huge difference. It's great to see how far LGBTQ rights have come, but there's still plenty of progress to be made. I wanna help make a difference.""
+Melanie said, ""Wow, Caroline. We've come so far, but there's more to do. Your drive to help is awesome! What's your plan to pitch in?""
+
+DATE: 1:51 pm on 15 July, 2023
+CONVERSATION:
+Caroline said, ""That photo is stunning! So glad you bonded over our love of nature. Last Friday I went to a council meeting for adoption. It was inspiring and emotional - so many people wanted to create loving homes for children in need. It made me even more determined to adopt.""
+Caroline said, ""Thanks, Melanie! Been a long road, but I'm proud of how far I've come. How're you doing finding peace?""
+
+DATE: 8:56 pm on 20 July, 2023
+CONVERSATION:
+Caroline said, ""Thanks, Melanie! It's awesome to have our own platform to be ourselves and support others' rights. Our group, 'Connected LGBTQ Activists', is made of all kinds of people investing in positive changes. We have regular meetings, plan events and campaigns, to get together and support each other.""
+
+DATE: 1:50 pm on 17 August, 2023
+CONVERSATION:
+Caroline said, ""Right, it was so much fun! We could do a family outting, or wanna plan something special for this summer, just us two? It'd be a great chance to catch up and explore nature! What do you think?""
+Melanie said, ""Sounds great, Caroline! Let's plan something special!""
+
+DATE: 10:31 am on 13 October, 2023
+CONVERSATION:
+Caroline said, ""Thanks, Melanie! I'm stoked to start this new chapter. It's been a dream to adopt and provide a safe, loving home for kids who need it. Do you have any experience with adoption, or know anyone who's gone through the process?""
+
+DATE: 9:55 am on 22 October, 2023
+CONVERSATION:
+Caroline said, ""Glad you agree, Caroline. Appreciate the support of those close to me. Their encouragement made me who I am.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of October 2023, how far along was Caroline's plan to adopt? Short answer:"
+pq-033,conv-30,current_stage,"As of late July 2023, how was Jon's dance studio doing?",It was on tenuous grounds - he took a temp job and was looking for investors.,Still working on opening a dance studio.,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:04 pm on 20 January, 2023
+CONVERSATION:
+Jon said, ""Sorry to hear that! I'm starting a dance studio 'cause I'm passionate about dancing and it'd be great to share it with others.""
+Gina said, ""Wow Jon, same here! Dance is pretty much my go-to for stress relief. Got any fave styles?""
+
+DATE: 12:48 am on 1 February, 2023
+CONVERSATION:
+Jon said, ""Hey Gina, hope you're doing ok! Still following my passion for dance. It's been bumpy, but I'm determined to make it work. I'm still searching for a place to open my dance studio.""
+
+DATE: 10:43 am on 4 February, 2023
+CONVERSATION:
+Gina said, ""Searching for the perfect dance studio's a tough job, Jon. Hang in there and you'll find it soon!""
+
+DATE: 3:14 pm on 11 May, 2023
+CONVERSATION:
+Gina said, ""I get it, Jon. Dance is just me -- I can't picture life without it. It's like air.""
+Jon said, ""Thanks! Your help means a lot. Keep you posted on the dance studio progress.""
+
+DATE: 7:18 pm on 27 May, 2023
+CONVERSATION:
+Gina said, ""It sounds great! Could it spark any ideas for your dance studio?""
+
+DATE: 8:29 pm on 13 June, 2023
+CONVERSATION:
+Jon said, "" I'm prepping for my dance studio more than ever!""
+
+DATE: 10:04 am on 19 June, 2023
+CONVERSATION:
+Jon said, ""Thanks, Gina. Still working on opening a dance studio.""
+Gina said, ""Can't wait to make more memories at your dance studio!""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of late July 2023, how was Jon's dance studio doing? Short answer:"
+pq-034,conv-30,current_stage,"As of June 19, 2023, what stage was Jon's dance studio at?",The grand opening was the next day.,Still working on opening a dance studio.,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:04 pm on 20 January, 2023
+CONVERSATION:
+Jon said, ""Sorry to hear that! I'm starting a dance studio 'cause I'm passionate about dancing and it'd be great to share it with others.""
+Gina said, ""Wow Jon, same here! Dance is pretty much my go-to for stress relief. Got any fave styles?""
+
+DATE: 3:14 pm on 11 May, 2023
+CONVERSATION:
+Gina said, ""I get it, Jon. Dance is just me -- I can't picture life without it. It's like air.""
+Jon said, ""Thanks! Your help means a lot. Keep you posted on the dance studio progress.""
+
+DATE: 7:18 pm on 27 May, 2023
+CONVERSATION:
+Gina said, ""It sounds great! Could it spark any ideas for your dance studio?""
+
+DATE: 8:29 pm on 13 June, 2023
+CONVERSATION:
+Jon said, "" I'm prepping for my dance studio more than ever!""
+
+DATE: 10:04 am on 19 June, 2023
+CONVERSATION:
+Jon said, ""Thanks, Gina. Still working on opening a dance studio.""
+Gina said, ""I'll be right by your side, Jon. Let's live it up and make some great memories tomorrow. So excited!"" and shared a photo of a group of people in a dance studio.
+Gina said, ""Can't wait to make more memories at your dance studio!""
+Gina said, ""I love being around friends and having such a great time. Can't wait to have fun at your dance studio!""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of June 19, 2023, what stage was Jon's dance studio at? Short answer:"
+pq-035,conv-42,current_stage,What was the latest news about the screenplay Joanna submitted to a film contest?,It was rejected - in October 2022 she told Nate about another rejection and confirmed it was the one she sent to the contest.,"Joanna submitted a few more screenplays last week and is hoping to hear back soon, though she assumes a few will be rejected.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 2:01 pm on 23 January, 2022
+CONVERSATION:
+Joanna said, ""Woo! I finally finished my first full screenplay and printed it last Friday. I've been working on for a while, such a relief to have it all done!"" and shared a photography of a book with a page of text on it.
+
+DATE: 9:27 am on 7 February, 2022
+CONVERSATION:
+Joanna said, ""Hey Nate, long time no see! The screenplay I sent in to the film festival has been on my mind all day everyday. I keep bouncing between crazy emotions like relief, excitement and worry! Fingers crossed a producer or director falls in love with it and it ends up on the big screen - that would be awesome!""
+
+DATE: 1:07 pm on 25 February, 2022
+CONVERSATION:
+Joanna said, ""Yeah Nate, your cooking is amazing! I can't stop thinking about the screenplay, so I just started writing another one while I wait to hear back about how the first one did.""
+Joanna said, ""Thanks, Nate! Appreciate your support. Hoping my screenplay gets noticed and makes it to the screen. Fingers crossed!""
+Nate said, ""Crossing my fingers for you! Hope your screenplay finds a fan and is given its due. Good luck!""
+
+DATE: 3:00 pm on 25 May, 2022
+CONVERSATION:
+Joanna said, ""Thinking back to the tough times finishing my screenplay made me realize it's those moments that bring joy and make the journey worth it.""
+
+DATE: 5:44 pm on 3 June, 2022
+CONVERSATION:
+Joanna said, ""Nate, after finishing my screenplay I got a rejection letter from a major company. It really bummed me out.""
+
+DATE: 10:55 am on 24 June, 2022
+CONVERSATION:
+Joanna said, ""Hey Nate, long time no see! How have you been? I just got done submitting my recent screenplay to a film contest just to see how others might like it!""
+
+DATE: 2:01 pm on 21 October, 2022
+CONVERSATION:
+Nate said, ""Bummer, Joanna. Is this the one you sent to a film contest? Rejections suck, but don't forget they don't define you. Keep at it and you'll find the perfect opportunity.""
+
+DATE: 8:10 pm on 7 November, 2022
+CONVERSATION:
+Joanna said, ""Yep! I actually just submitted a few more last week! Hoping to hear back from them soon, though I assume a few will be rejected.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: What was the latest news about the screenplay Joanna submitted to a film contest? Short answer:"
+pq-036,conv-47,current_stage,"By October 2022, where was James with making his own game?",He had finished it and released it to the gaming community.,"By October 2022, James had released his game.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 3:47 pm on 17 March, 2022
+CONVERSATION:
+John said, ""Cool, James! I'm a big video game fan too. They help me relax after a long day. What game are you currently enjoying the most?""
+John said, ""Wow, James! That's amazing. What made you decide to work on it and create your own game?""
+
+DATE: 12:40 am on 27 March, 2022
+CONVERSATION:
+James said, ""Wow, that's awesome! What game was it for? Sounds like a dream!""
+
+DATE: 11:04 am on 23 April, 2022
+CONVERSATION:
+James said, ""Yeah, work can be tough. Is there something specific that's making it worse?""
+
+DATE: 2:36 pm on 29 April, 2022
+CONVERSATION:
+James said, ""I can't remember such a game. Maybe you have some other interesting games?""
+
+DATE: 12:45 am on 8 May, 2022
+CONVERSATION:
+James said, ""Wow, John, that looks awesome! Is it an icon of a new game?""
+
+DATE: 9:59 pm on 19 June, 2022
+CONVERSATION:
+James said, ""We can do this together!""
+
+DATE: 3:57 pm on 21 August, 2022
+CONVERSATION:
+James said, ""Wow, John! Family game nights are so much fun. Have a great time!""
+
+DATE: 2:14 pm on 13 October, 2022
+CONVERSATION:
+John said, ""Congrats on releasing your game, James! Was it fulfilling to see players engage with the game world you created?""
+
+DATE: 7:36 pm on 21 October, 2022
+CONVERSATION:
+James said, ""What do you think is the most difficult thing about this game?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: By October 2022, where was James with making his own game? Short answer:"
+pq-037,conv-50,current_stage,"As of late August 2023, what was Calvin's next step after his tour?",His tour was ending soon and he was heading to Boston.,explore and grow his brand,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 6:06 pm on 31 May, 2023
+CONVERSATION:
+Calvin said, ""Cool, can't wait for the tour with Frank! I'm buzzing to perform in Boston and see what it's like. Gonna be great playing for folks from home. What do you think of the music scene there?""
+
+DATE: 11:06 am on 22 August, 2023
+CONVERSATION:
+Calvin said, ""Yeah Dave, someone even noticed my performance and now we're working together, which is wild. My tour ends soon and I'm heading to Boston. Maybe we can meet up then!""
+
+DATE: 2:55 pm on 31 August, 2023
+CONVERSATION:
+Dave said, ""Hey Calvin! Long time no chat! How was the end of your tour? I bet it was amazing!"" and shared a photo of a crowd of people at a concert with their hands in the air.
+
+DATE: 10:56 am on 13 September, 2023
+CONVERSATION:
+Calvin said, ""Thanks Dave! Lots of cool stuff happening. Next up, a tour - so excited! After that, I'm off to explore and grow my brand. Can't wait to see what the future has in store!""
+Dave said, ""Wow, Calvin! Congrats on the upcoming tour! Can't wait to see you perform. Do you have any cities or venues in mind?""
+Dave said, ""That sounds awesome, Calvin! Live music is the best. I'm sure you're gonna have a blast on tour and make some awesome memories. If you ever want to check out my garage and see some cool cars, I'd love to show you around. Keep rockin'!""
+
+DATE: 10:11 am on 19 October, 2023
+CONVERSATION:
+Dave said, ""Congrats, Calvin! That's awesome. Being able to play your music to a crowd and feel that connection must be unreal. How's the tour going?""
+Calvin said, ""Thanks, Dave! The tour has been great, the energy from the crowd is awesome and jamming with Frank Ocean is a dream come true. It's been amazing!""
+Calvin said, ""It all started August last year when we met at a festival and he said he wanted to collaborate. We clicked right away and the chemistry on stage was incredible. I'm so lucky! Check the photo, of how we perfectly look together on stage!"" and shared a photo of a band performing on stage with a projection of a man on the wall.
+
+DATE: 2:17 pm on 23 October, 2023
+CONVERSATION:
+Calvin said, ""The tour's been incredible! Performing and connecting with the crowd has been so energizing. Yeah, fame has its own challenges. It's been tough trying to balance everything.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of late August 2023, what was Calvin's next step after his tour? Short answer:"
+pq-038,conv-30,current_stage,"In July 2023, what was Jon doing to attract investors for his dance studio?",Improving his business plan and pitch and building an online platform to show off the studio.,Tweaking his pitch and working on an online platform to show off the dance studio's stuff.,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:04 pm on 20 January, 2023
+CONVERSATION:
+Jon said, ""Sorry to hear that! I'm starting a dance studio 'cause I'm passionate about dancing and it'd be great to share it with others.""
+
+DATE: 12:48 am on 1 February, 2023
+CONVERSATION:
+Jon said, ""Hey Gina, hope you're doing ok! Still following my passion for dance. It's been bumpy, but I'm determined to make it work. I'm still searching for a place to open my dance studio.""
+
+DATE: 3:14 pm on 11 May, 2023
+CONVERSATION:
+Jon said, ""Thanks! Your help means a lot. Keep you posted on the dance studio progress.""
+
+DATE: 7:18 pm on 27 May, 2023
+CONVERSATION:
+Gina said, ""It sounds great! Could it spark any ideas for your dance studio?""
+
+DATE: 8:29 pm on 13 June, 2023
+CONVERSATION:
+Jon said, "" I'm prepping for my dance studio more than ever!""
+
+DATE: 9:38 pm on 16 June, 2023
+CONVERSATION:
+Jon said, ""Been doing some promotion for my business. Crazy ride so far, but I'm hanging in there. Got any tips for marketing?""
+
+DATE: 10:04 am on 19 June, 2023
+CONVERSATION:
+Jon said, ""Thanks, Gina. Still working on opening a dance studio.""
+Gina said, ""Can't wait to make more memories at your dance studio!""
+
+DATE: 5:44 pm on 21 July, 2023
+CONVERSATION:
+Jon said, ""Hey Gina, congrats on the clothing store! The dance studio is on tenuous grounds right now, but I'm staying positive. I got a temp job to help cover expenses while I look for investors. It's tough, but I'm sure it'll be worth it.""
+Jon said, ""Taking your advice, I'm sprucing up my biz plan and tweaking my pitch to investors. I'm also working on an online platform to show off the dance studio's stuff.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: In July 2023, what was Jon doing to attract investors for his dance studio? Short answer:"
+pq-039,conv-41,current_stage,"As of May 2023, what had John decided about running for office?",He had decided to run for office again even though he had not won before.,John decided to run for office again.,"Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 2:33 pm on 5 February, 2023
+CONVERSATION:
+John said, ""I feel a strong urge to serve my country and community. Running for office was my chance to make an impact. But anyway, tell me more about your charity event. Did something special happen that made it meaningful for you?""
+
+DATE: 8:55 pm on 25 February, 2023
+CONVERSATION:
+John said, ""Hey Maria! Wanted to let you know that I'm running for office again. It's been a wild ride, but I'm more excited than ever! How have you been?"" and shared a photo of a crowd of people sitting on a sidewalk with umbrellas.
+
+DATE: 12:24 am on 7 April, 2023
+CONVERSATION:
+John said, ""Wow, Maria! It sounds awesome. I bet you felt so pumped running with everyone for the same cause. Events like these really energize us and remind us we can make a difference. Any pictures from the event?""
+
+DATE: 3:18 pm on 4 May, 2023
+CONVERSATION:
+Maria said, ""Yeah, John! That's so important.""
+
+DATE: 5:04 pm on 6 May, 2023
+CONVERSATION:
+John said, ""Hey Maria, great to chat again! A lot has happened since we last spoke. Last week, I decided to run for office again - even though I haven't been successful before. I guess I can't let go of my dream to make a difference in my community. Can you believe it? Feels like a dream come true!"" and shared a photo of a poster on a bulletin board with a man smiling.
+
+DATE: 1:24 pm on 25 May, 2023
+CONVERSATION:
+Maria said, ""Thanks, John. I definitely will!""
+
+DATE: 12:21 am on 27 June, 2023
+CONVERSATION:
+John said, ""You definitely are. Keep going with it!""
+
+DATE: 8:43 pm on 3 July, 2023
+CONVERSATION:
+John said, ""Wow, that's awesome! What inspired it?""
+
+DATE: 3:14 pm on 13 August, 2023
+CONVERSATION:
+Maria said, ""Absolutely, John. They're always there for us.""
+
+DATE: 11:08 am on 16 August, 2023
+CONVERSATION:
+John said, ""Thanks for being a part of this with me, Maria. I appreciate your support.""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of May 2023, what had John decided about running for office? Short answer:"
+pq-040,conv-48,current_stage,"As of September 6, 2023, what had Jolene done about learning meditation?",She had signed up for a meditation course at a retreat near a lake.,"Just started learning, but haven't gone yet.","Below are parts of a conversation between two people. The date of each part is written above it.
+
+DATE: 4:50 pm on 25 February, 2023
+CONVERSATION:
+Deborah said, ""Have yoga or meditation helped with any stress?""
+
+DATE: 7:18 pm on 2 March, 2023
+CONVERSATION:
+Jolene said, ""I've been trying to squeeze in some me-time. Last Friday, I did yoga and meditation to relax. Did you find time for yourself too?"" and shared a photo of a room with a wooden floor and a window.
+
+DATE: 3:56 pm on 6 June, 2023
+CONVERSATION:
+Deborah said, ""Nice job, Jolene! How long have you been doing yoga and meditation? It looks like it's really helping you regroup and recharge.""
+Jolene said, ""See you!""
+
+DATE: 9:26 am on 1 August, 2023
+CONVERSATION:
+Jolene said, ""I'm trying to prioritize self-care, like yoga and meditation. It helps me stay balanced and grounded.""
+
+DATE: 8:50 pm on 12 August, 2023
+CONVERSATION:
+Deborah said, ""Since we last spoke, I made a meditation guide for my yoga retreat. How about you?""
+Jolene said, ""I have been stressed since I lost my work files. I was so overwhelmed...but meditation kept me chill and I got my clarity back, thank goodness. Really appreciate the practice!""
+
+DATE: 5:33 pm on 26 August, 2023
+CONVERSATION:
+Jolene said, ""I've been into yoga and meditation lately. It helps me recharge. Doing different poses relieves tension and calms my mind. I've already shared my newfound love for yoga with my partner, and we're planning to go on a meditation retreat together to enhance our practice together."" and shared a photo of a woman in a pink shirt doing a yoga pose.
+
+DATE: 7:39 pm on 8 September, 2023
+CONVERSATION:
+Jolene said, ""Having a routine helps me stay on top of everything I need to do. I have a schedule for classes, studying, and personal time. Self-care activities like yoga and meditation help me stay balanced and relax.""
+
+DATE: 1:24 pm on 17 September, 2023
+CONVERSATION:
+Jolene said, ""Just started learning, but haven't gone yet. Want to come with me sometime?""
+
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+
+Question: As of September 6, 2023, what had Jolene done about learning meditation? Short answer:"
