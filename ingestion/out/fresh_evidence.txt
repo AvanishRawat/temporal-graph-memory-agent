@@ -1,0 +1,203 @@
+﻿================================================================================
+PLAN: conv-30_s3_e8 - clothing store opening  (date: None)
+      D3:12 Gina: Thanks, Jon! I'll try my best. You're gonna do great with your dance studio, just keep going and stay positive! We'll get through this!
+OUTCOME: conv-30_s6_e3 - opening online clothes store  (date: None)
+      D6:6 Gina: Yay! My online clothes store is open! I've been dreaming of this for a while now - can't wait to see what happens!
+
+================================================================================
+PLAN: conv-42_s8_e8 - ice cream tasting  (date: None)
+      D8:20 Joanna: Wow, sounds delicious! I'm going to try making it tonight! Thank you for sharing the recipe!
+OUTCOME: conv-42_s16_e4 - vegan ice cream recipe sharing  (date: None)
+      D16:10 Nate: Sure thing! I can give it to you tomorrow, how does that sound?
+      D16:11 Joanna: Awesome! I'm going to make it for my family this weekend - can't wait!
+
+================================================================================
+PLAN: conv-47_s1_e5 - dog walking and pet care app  (date: None)
+      D1:14 James: Max and Daisy. Will be actually cool to build an app for dog walking and pet care. The goal is to connect pet owners with reliable dog walkers and provide helpful information on pet care.
+OUTCOME: conv-47_s15_e1 - introducing pets  (date: 2022-06-17)
+      D15:1 James: Hey John, since our last chat, something awesome happened. Last Friday, I started introducing Max, Daisy and the new pup Ned. It was hard at first, but they're slowly adapting. It's sweet to watch them bond and have fun together.
+
+================================================================================
+PLAN: conv-47_s1_e7 - own game project  (date: None)
+      D1:21 John: Wow, James! That's amazing. What made you decide to work on it and create your own game?
+OUTCOME: conv-47_s3_e7 - exploring RPGs and strategy games  (date: 2022-03-27)
+      D3:18 James: I'm getting into different types of games now, like RPGs and strategy games. It's really exciting!
+
+================================================================================
+PLAN: conv-48_s1_e7 - passionate about sharing peace and joy through yoga  (date: None)
+      D1:15 Deborah: Yoga helped me find peace during a rough time, and now I'm passionate about sharing that with others.
+OUTCOME: conv-48_s9_e1 - yoga class  (date: 2023-03-10)
+      D9:3 Deborah: So much has been going on lately. I started this yoga class in the neighborhood - it's such a good feeling! Now I get to share the exercise with my neighbors and watch it really transform them.
+      D9:5 Deborah: Thanks! My neighbors were interested in trying yoga, so I hosted a class for them on Friday. It was great to see everyone embrace and enjoy it. Here is our photo together.
+
+================================================================================
+PLAN: conv-30_s3_e6 - opening clothing store  (date: None)
+      D3:3 Jon: Wow, Gina! You found the perfect spot for your store. Way to go, hard work's paying off!
+OUTCOME: conv-30_s10_e2 - starting online clothing store  (date: None)
+      D10:2 Gina: Hey Jon, congrats on the fair! It's awesome to see your hard work paying off. Keep on pushing, pal, you're headed for greatness. Oh, and BTW, I started my own online clothing store not so long ago - pretty cool, huh?
+      D10:4 Gina: Thanks, Jon! After losing my job, I wanted to take control of my own destiny and this seemed like the perfect way to do it. It's been a tough journey, but very rewarding.
+
+================================================================================
+PLAN: conv-42_s2_e2 - submit screenplay to film festivals  (date: None)
+      D2:7 Joanna: Woohoo, Nate! I'm feeling a rollercoaster of emotions - relief, excitement, some anxiety - over finishing this project. Now I'm gonna submit it to some film festivals and (hopefully) get producers and directors to check it out. Here's hoping!
+OUTCOME: conv-42_s16_e1 - screenplay submission to film contest  (date: None)
+      D16:1 Joanna: Hey Nate, long time no see! How have you been? I just got done submitting my recent screenplay to a film contest just to see how others might like it!
+
+================================================================================
+PLAN: conv-48_s1_e6 - teaching yoga  (date: None)
+      D1:13 Deborah: One of my goals is to keep teaching yoga and supporting my community. I'm passionate about helping people find peace and joy through it.
+OUTCOME: conv-48_s14_e4 - Dancer Pose (Natarajasana) yoga pose  (date: None)
+      D14:3 Deborah: By the way, I tried a new pose - Dancer Pose (Natarajasana). Rate, did I succeed?
+
+================================================================================
+PLAN: conv-48_s1_e6 - teaching yoga  (date: None)
+      D1:13 Deborah: One of my goals is to keep teaching yoga and supporting my community. I'm passionate about helping people find peace and joy through it.
+OUTCOME: conv-48_s21_e1 - yoga retreat  (date: 2023-08-14/2023-08-20)
+      D21:1 Deborah: Hey Jolene! Good to hear from you! A lot's happened since we talked - last week I got to go to this yoga retreat near my mom's place. It was so cool - I got to hang with nature and really get to know myself. Definitely life-changing! That's how beautiful it was there!
+
+================================================================================
+PLAN: conv-47_s5_e3 - sending game link  (date: None)
+      D5:10 John: Cool, I'll send it to you. Let me know what you think after you check it out!
+OUTCOME: conv-47_s25_e5 - reading a book on game design  (date: None)
+      D25:11 John: Cheers, James! Appreciate your offer to help. I'll definitely let you know when the testing is ready. By the way, here is the book that helped me create the puzzles for this game.
+      D25:15 John: I read it, too. This magazine has been great for me too. Tutorials, interviews with developers, and tips - all really helpful.
+
+================================================================================
+PLAN: conv-44_s1_e3 - hiking on Fox Hollow trail  (date: None)
+      D1:21 Audrey: Cool, gonna give it a try. Thanks for the suggestion!
+OUTCOME: conv-44_s23_e7 - hiking with Audrey's dogs  (date: None)
+      D23:28 Audrey: Yup, I still remember everytime we all go on a hiking strip with my dog. Good times.
+
+================================================================================
+PLAN: conv-50_s3_e3 - Frank Ocean tour  (date: None)
+      D3:9 Calvin: Thanks, Dave! I'm dreaming of touring the world, performing for different people and connecting with them. I hope my music can reach a global audience and make an impact. I'm also looking forward to my upcoming trip to Boston after I finish the Frank Ocean tour. I've heard that the music scene there is awesome, so I can't wait to check it out!
+OUTCOME: conv-50_s15_e2 - collaboration with Frank Ocean  (date: None)
+      D15:4 Calvin: Thanks, Dave! I had the opportunity to meet Frank Ocean at a music festival in Tokyo and we clicked. We've been speaking and sharing ideas we arranged a meeting and recorded a song in the studio at my mansion - it's been great!
+      D15:12 Calvin: Of course, Dave can't wait to catch up! I almost forgot, yesterday my friends and I recorded a podcast where we discuss the rapidly evolving rap industry!
+
+================================================================================
+PLAN: conv-47_s22_e3 - sibling creating programs  (date: None)
+      D22:12 John: They're starting small, making basic games and stories. It's inspiring how fast they learn and the good time they're having.
+      D22:13 James: Wow! It's inspiring how fast they learn and the good time they're having. I bet they'll be creating their own complex projects soon!
+OUTCOME: conv-47_s25_e4 - creating a 2D adventure game with puzzles and exploration  (date: None)
+      D25:7 John: I just achieved a major career milestone - making my first mobile game! It's launching next month.
+      D25:9 John: Thanks James! I kept it a secret because I would have been very upset if I had told you about her in advance and then it wouldn't have worked out. I've been working on this for the past few months and I'm really proud of how it's turned out. It's a 2D adventure game with puzzles and exploration. Here's a screenshot.
+
+================================================================================
+PLAN: conv-47_s5_e3 - sending game link  (date: None)
+      D5:10 John: Cool, I'll send it to you. Let me know what you think after you check it out!
+OUTCOME: conv-47_s24_e1 - trying Dungeons of the Dragon board game  (date: 2022-09-05/2022-09-11)
+      D24:1 John: Hey James! Long time no see! A lot's changed since we talked. I started getting into board games. I tried one last week and it turned out to be a lot of fun. What's new with you?
+
+================================================================================
+PLAN: conv-49_s3_e2 - diet change - soda to flavored seltzer water  (date: None)
+      D3:6 Sam: Yeah, good idea! I'll give it a try.
+      D3:12 Sam: Thanks, Evan! I appreciate your support, it means a lot to me to have you in my corner.
+OUTCOME: conv-49_s9_e1 - new diet and exercise routine  (date: 2023-08-21)
+      D9:1 Sam: Hey Evan! Exciting news: I started a new diet and exercise routine last Monday and it's made a huge difference. I feel great! What about you, what changes have you made recently?
+
+================================================================================
+PLAN: conv-50_s3_e3 - Frank Ocean tour  (date: None)
+      D3:9 Calvin: Thanks, Dave! I'm dreaming of touring the world, performing for different people and connecting with them. I hope my music can reach a global audience and make an impact. I'm also looking forward to my upcoming trip to Boston after I finish the Frank Ocean tour. I've heard that the music scene there is awesome, so I can't wait to check it out!
+OUTCOME: conv-50_s9_e3 - tour with Frank Ocean  (date: None)
+      D9:15 Calvin: Nope, not yet! I haven't been there before, but it's on my to-do list for after my tour with Frank Ocean ends. Can't wait to see them in person! Look at that snowy peak.
+
+================================================================================
+PLAN: conv-50_s1_e5 - trip to Boston  (date: None)
+      D1:15 Calvin: I'm gonna be in Japan for a few months then off to Boston! I can't wait!
+OUTCOME: conv-50_s26_e1 - visit to Boston with a high school friend  (date: 2023-10-24)
+      D26:1 Calvin: Hey Dave! Long time no talk! I had a great time yesterday, and visited some sights in Boston with a high school friend. It was really fun and eye-opening.
+
+================================================================================
+PLAN: conv-47_s1_e5 - dog walking and pet care app  (date: None)
+      D1:14 James: Max and Daisy. Will be actually cool to build an app for dog walking and pet care. The goal is to connect pet owners with reliable dog walkers and provide helpful information on pet care.
+OUTCOME: conv-47_s7_e1 - hike with dogs  (date: 2022-04-21)
+      D7:2 James: Hey John! Good to hear from ya. Yeah, been crazy. Last Thursday I took my dogs out for a hike. Was quite the adventure! Explored some nice trails and enjoyed fresh air.
+      D7:6 James: I picked that spot because it had great views and lots of trails. It was perfect for them to explore nature and have fun. Plus, there's nothing like being surrounded by lush greenery and clean air.
+
+================================================================================
+PLAN: conv-49_s9_e4 - visit to a lake nearby the Rocky Mountains  (date: None)
+      D9:13 Sam: Sounds like fun! Which lake do you recommend? I'd love to explore some of the local trails.
+      D9:16 Evan: It's only a two-hour drive from here, but trust me, it's worth every minute for the incredible views and peaceful atmosphere.
+OUTCOME: conv-49_s25_e4 - pic of sunset on lake  (date: 2023-06/2023-08)
+      D25:10 Evan: I had a great time kayaking and watching the sunset last summer - it was truly unforgettable. Being out on the water is so peaceful.
+      D25:14 Evan: Got it. When health stuff cramps your style, it sucks. But small moments outdoors can make a big impact. This photo reminds me of last spring when I was feeling a bit down, but the vibrant colors brought a smile to my face, even if just for a moment. Remember to find joy in the little things.
+
+================================================================================
+PLAN: conv-50_s1_e5 - trip to Boston  (date: None)
+      D1:15 Calvin: I'm gonna be in Japan for a few months then off to Boston! I can't wait!
+OUTCOME: conv-50_s30_e1 - gala in Boston  (date: 2023-11-16)
+      D30:2 Calvin: Hey Dave, it's great to hear from you! Can't wait to see your pics. I went to a fancy gala in Boston yesterday and met some interesting people. Check out this pic of me and the crew!
+      D30:4 Calvin: Thanks, Dave! Had an awesome time. I had a really interesting chat with this cool artist and we clicked over music and art. We talked about our favorite artists, art, and how the power of music connects us all. It was such an inspiring conversation - I feel like I'm on a creative high. We have a photo together, take a look!
+
+================================================================================
+PLAN: conv-48_s1_e6 - teaching yoga  (date: None)
+      D1:13 Deborah: One of my goals is to keep teaching yoga and supporting my community. I'm passionate about helping people find peace and joy through it.
+OUTCOME: conv-48_s11_e2 - bought new props for yoga class  (date: None)
+      D11:2 Deborah: You've really proven your skills. Feels great, right? Keep it up! And I bought new props for the yoga class! Here it is in action.
+
+================================================================================
+PLAN: conv-44_s2_e3 - finding dog-friendly apartment  (date: None)
+      D2:8 Andrew: That's great to hear! I'm considering getting a dog too, but it can be challenging finding a dog-friendly place in the city. Do you have any tips on finding such a place?
+      D2:9 Audrey: We used websites that helped us find a place that allowed dogs. They had filters that made it super easy. Found a perfect spot thanks to them!
+      D2:12 Andrew: Thanks! Fingers crossed for the apartment and that furry friend.
+      D2:22 Andrew: Definitely! I miss those moments. I need to find a dog-friendly spot soon so I can get exploring again!
+OUTCOME: conv-44_s7_e3 - search for pet-friendly place  (date: None)
+      D7:8 Andrew: I'm still on the hunt, but it's tough finding a pet-friendly spot in the city. Been checking out some places, but no luck so far. A bit discouraged but I'm determined to find the right place and dog.
+      D7:12 Andrew: Thanks! Your assistance is greatly appreciated. So thankful for your help.
+
+================================================================================
+PLAN: conv-42_s2_e3 - hang out with people outside of circle at tournament  (date: None)
+      D2:16 Nate: Yeah actually! I start to hang out with some people outside of my circle at the tournament. They're pretty cool!
+      D2:18 Nate: Oh, kind of. Some people are more competitive then others, so I tend to just stick around the more chill people here.
+OUTCOME: conv-42_s24_e5 - practicing for the next video game tournament  (date: None)
+      D24:11 Nate: Yeah, I've just been practicing for my next video game tournemant. How about you?
+
+================================================================================
+PLAN: conv-30_s1_e1 - starting a dance studio  (date: None)
+      D1:2 Jon: Hey Gina! Good to see you too. Lost my job as a banker yesterday, so I'm gonna take a shot at starting my own business.
+OUTCOME: conv-30_s5_e1 - dance performance at festival  (date: None)
+      D5:2 Jon: Hey Gina! Congrats on the new fashion piece! Looks like your store is growing. Remenber the festival I told you about? Had that performance and it was awesome - so many people there complementing my dance moves. Dancing brings me joy and it was nice to be reminded why I'm passionate about it.
+
+================================================================================
+PLAN: conv-48_s1_e6 - teaching yoga  (date: None)
+      D1:13 Deborah: One of my goals is to keep teaching yoga and supporting my community. I'm passionate about helping people find peace and joy through it.
+OUTCOME: conv-48_s19_e1 - yoga event  (date: 2023-07)
+      D19:3 Deborah:  Well done! As for me, I've been focusing on teaching yoga and spending time with the community. Organizing a yoga event last month was really cool.
+      D19:5 Deborah:  I reached out to different nearby businesses and places to make it happen. We had yoga, food stalls, and even some live music - it was amazing! As for balancing hobbies and studies, I find it helpful to prioritize and manage my time effectively. Making a schedule and setting aside specific time for studying and pursuing hobbies can go a long way in maintaining balance.
+
+================================================================================
+PLAN: conv-30_s3_e5 - designing store space  (date: None)
+      D3:3 Jon: Wow, Gina! You found the perfect spot for your store. Way to go, hard work's paying off!
+      D3:6 Gina: Thanks! It took a bit of time but I wanted to make the place look like my own style and make my customers feel cozy. I chose furniture that looks great and is comfy too. The chandelier adds a nice glam feel while matching the style of the store.
+OUTCOME: conv-30_s6_e3 - opening online clothes store  (date: None)
+      D6:6 Gina: Yay! My online clothes store is open! I've been dreaming of this for a while now - can't wait to see what happens!
+
+================================================================================
+PLAN: conv-30_s3_e6 - opening clothing store  (date: None)
+      D3:3 Jon: Wow, Gina! You found the perfect spot for your store. Way to go, hard work's paying off!
+OUTCOME: conv-30_s14_e5 - opening an online clothing store  (date: None)
+      D14:8 Gina: Ha, yeah, Jon. I've been one 'cause I lost my job. I opened an online clothing store and it's been great! Being my own boss and doing something I love is awesome.
+
+================================================================================
+PLAN: conv-42_s8_e6 - making ice cream with recipe  (date: None)
+      D8:22 Joanna: Got it, Nate. I'll definitely let you know how it turns out. Thanks for sharing the recipe!
+OUTCOME: conv-42_s20_e2 - recipe revision  (date: None)
+      D20:4 Joanna: I'm doing OK, thanks. Just been tinkering with that recipe and a few others. It's helping me find some comfort and getting creative.
+
+================================================================================
+PLAN: conv-30_s3_e6 - opening clothing store  (date: None)
+      D3:3 Jon: Wow, Gina! You found the perfect spot for your store. Way to go, hard work's paying off!
+OUTCOME: conv-30_s6_e3 - opening online clothes store  (date: None)
+      D6:6 Gina: Yay! My online clothes store is open! I've been dreaming of this for a while now - can't wait to see what happens!
+
+================================================================================
+PLAN: conv-44_s2_e3 - finding dog-friendly apartment  (date: None)
+      D2:8 Andrew: That's great to hear! I'm considering getting a dog too, but it can be challenging finding a dog-friendly place in the city. Do you have any tips on finding such a place?
+      D2:9 Audrey: We used websites that helped us find a place that allowed dogs. They had filters that made it super easy. Found a perfect spot thanks to them!
+      D2:12 Andrew: Thanks! Fingers crossed for the apartment and that furry friend.
+      D2:22 Andrew: Definitely! I miss those moments. I need to find a dog-friendly spot soon so I can get exploring again!
+OUTCOME: conv-44_s24_e2 - adopting a new dog from a shelter  (date: None)
+      D24:2 Andrew: Hi Audrey! Pets really can make our lives better, huh? Speaking of which, I've got some awesome news -- I recently adopted another pup from a shelter. He's the best.
+      D24:4 Andrew: Thanks! He's doing great in his new home. Still getting used to Toby and the new environment. Toby needs some time to get along with him too. I never imagined having pets would bring so much happiness. Pets really bring lots of joy and companionship to our lives.
+
