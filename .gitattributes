@@ -1,0 +1,3 @@
+# Job scripts run on Linux (Wulver): keep LF line endings even when edited on Windows.
+*.sh     text eol=lf
+*.sbatch text eol=lf
