@@ -15,6 +15,8 @@ scores all three the same way.
 | `answer_scoring.py` | Answer scoring: `score_answer` (one answer) and `evaluate_answers` (a predictions file), F1 and BLEU-1 per category, matching LoCoMo's official code |
 | `test_answer_scoring.py` | Tests for the scorer |
 | `compare_answers.py` | Scores several systems' predictions files into one table (CSV + Markdown) and one F1 chart |
+| `temporal_table.py` | Table 4: temporal questions only, F1/BLEU-1, paired test vs the first system, dates right and session-date copies |
+| `run_full_eval.py` | One command for the full evaluation: every system on all 10 conversations, F1/BLEU-1 by category, date metrics, paired significance test vs flat (see `../hpc/` to run it on Wulver) |
 
 ## Setup
 
@@ -128,6 +130,9 @@ prediction = resolve_choice(llm(prompt), options)       # maps a bare "(a)"/"(b)
 
 - `context_text`: whatever the system retrieved, as plain text with dates
   (the flat system uses `DATE: ...` / `CONVERSATION:` blocks of turns).
+  `flat_tfidf_gd` is flat_tfidf with those dates written like LoCoMo gold answers
+  (`DATE: 8 May 2023` instead of `DATE: 1:56 pm on 8 May, 2023`), the style the ev2/ev3
+  graph systems use for event dates, so flat and graph can be compared with the same date format.
 - Model: the team's Ollama `qwen2.5-7b-16k` (qwen2.5:7b with a 16k context,
   see `../Modelfile`), `temperature=0`, `max_tokens=60`.
 - Temporal questions get LoCoMo's date hint; adversarial questions are a

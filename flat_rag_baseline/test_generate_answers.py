@@ -80,6 +80,41 @@ def test_existing_systems_still_registered():
     assert {"graph", "graph_hybrid", "graph_noplan", "graph_hybrid_ev", "graph_hybrid_ev_noplan"} <= set(SYSTEMS)
 
 
+# ------------------------------------------- flat_tfidf_gd (gold-style session dates)
+def test_gold_style_session_date():
+    from generate_answers import gold_style_session_date
+    assert gold_style_session_date("1:56 pm on 8 May, 2023") == "8 May 2023"
+    assert gold_style_session_date("10:37 am on 27 June, 2023") == "27 June 2023"
+
+
+def test_build_context_gold_dates_change_only_the_date_lines():
+    turns = pd.DataFrame([
+        {"conversation_id": "c", "dialogue_id": "D1:1", "session": 1, "turn_in_session": 1, "speaker": "Ann",
+         "text": "Hi", "session_timestamp_raw": "1:56 pm on 8 May, 2023", "image_caption": None},
+        {"conversation_id": "c", "dialogue_id": "D2:1", "session": 2, "turn_in_session": 1, "speaker": "Bob",
+         "text": "Look", "session_timestamp_raw": "1:14 pm on 25 May, 2023", "image_caption": "a dog"},
+    ])
+    raw = build_context(turns, "c", ["D2:1", "D1:1"])
+    gold = build_context(turns, "c", ["D2:1", "D1:1"], date_style="gold")
+    assert raw == build_context(turns, "c", ["D2:1", "D1:1"], date_style="raw")
+    assert gold == (raw.replace("1:56 pm on 8 May, 2023", "8 May 2023")
+                       .replace("1:14 pm on 25 May, 2023", "25 May 2023"))
+    with pytest.raises(ValueError):
+        build_context(turns, "c", ["D1:1"], date_style="iso")
+
+
+@needs_tfidf
+def test_flat_tfidf_gd_same_turns_gold_dates():
+    turns = pd.read_csv(TURNS)
+    flat, gd = SYSTEMS["flat_tfidf"](), SYSTEMS["flat_tfidf_gd"]()
+    q = SimpleNamespace(**load_questions(DATA, conversations=["conv-26"]).iloc[0].to_dict())
+    ids = flat(q.question, q.conversation_id, 10)
+    assert gd(q.question, q.conversation_id, 10) == ids
+    context = context_for(gd, turns, q, ids, 10)
+    assert context == build_context(turns, q.conversation_id, ids, date_style="gold")
+    assert "DATE: 8 May 2023" in context and " pm on " not in context
+
+
 # ------------------------------------------------------- graph systems
 @needs_tfidf
 @needs_events

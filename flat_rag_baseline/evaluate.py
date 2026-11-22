@@ -80,8 +80,17 @@ def flat_retriever(store_path):
     return retrieve
 
 
+def flat_gold_dates(store_path):
+    """flat retrieval, unchanged; generate_answers writes its session dates like LoCoMo gold answers
+    ("8 May 2023"), the date style the ev2 graph systems give their event dates."""
+    retrieve = flat_retriever(store_path)
+    retrieve.session_date_style = "gold"
+    return retrieve
+
+
 SYSTEMS = {
     "flat_tfidf": lambda: flat_retriever("results/flat_store_tfidf"),
+    "flat_tfidf_gd": lambda: flat_gold_dates("results/flat_store_tfidf"),
     "flat_openai": lambda: flat_retriever("results/flat_store_openai"),
     # "graph":  lambda: graph_retriever(...),   # System 2 - plain Graphiti
     # "full":   lambda: full_retriever(...),    # System 3 - full system
