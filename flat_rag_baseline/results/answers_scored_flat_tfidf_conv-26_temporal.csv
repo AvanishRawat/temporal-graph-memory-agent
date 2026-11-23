@@ -1,0 +1,38 @@
+conversation_id,qa_index,category,question,answer,evidence,prediction,f1,bleu1,date_match,session_date_copy
+conv-26,0,temporal,When did Caroline go to the LGBTQ support group?,7 May 2023,['D1:3'],"1:56 pm on 8 May, 2023",0.4444444444444444,0.3333333333333333,False,True
+conv-26,1,temporal,When did Melanie paint a sunrise?,2022,['D1:12'],"1:56 pm on 8 May, 2023",0.0,0.0,False,True
+conv-26,5,temporal,When did Melanie run a charity race?,The sunday before 25 May 2023,['D2:1'],"1:14 pm on 25 May, 2023",0.5454545454545454,0.5,False,True
+conv-26,6,temporal,When is Melanie planning on going camping?,June 2023,['D2:7'],"25 August, 2023",0.4,0.3333333333333333,False,False
+conv-26,8,temporal,When did Caroline give a speech at a school?,The week before 9 June 2023,['D3:1'],"7:55 pm on 9 June, 2023",0.5454545454545454,0.5,False,True
+conv-26,9,temporal,"When did Caroline meet up with her friends, family, and mentors?",The week before 9 June 2023,['D3:11'],"7:55 pm on 9 June, 2023",0.5454545454545454,0.5,False,True
+conv-26,10,temporal,How long has Caroline had her current group of friends for?,4 years,['D3:13'],"8 July, 2023",0.0,0.0,False,False
+conv-26,12,temporal,How long ago was Caroline's 18th birthday?,10 years ago,['D4:5'],"10 years ago, around 27 June, 2013.",0.6,0.42857142857142855,True,False
+conv-26,16,temporal,When did Melanie sign up for a pottery class?,2 July 2023,['D5:4'],"1:36 pm on 3 July, 2023",0.4444444444444444,0.3333333333333333,False,True
+conv-26,17,temporal,When is Caroline going to the transgender conference?,July 2023,['D5:13'],"3 July, 2023",0.8,0.6666666666666666,True,False
+conv-26,20,temporal,When did Melanie go to the museum?,5 July 2023,['D6:4'],"8:18 pm on 6 July, 2023",0.4444444444444444,0.3333333333333333,False,True
+conv-26,21,temporal,When did Caroline have a picnic?,The week before 6 July 2023,['D6:11'],"8:18 pm on 6 July, 2023",0.5454545454545454,0.5,False,True
+conv-26,25,temporal,When did Caroline go to the LGBTQ conference?,10 July 2023,['D7:1'],"12 July, 2023",0.6666666666666666,0.6666666666666666,False,True
+conv-26,26,temporal,"When did Melanie read the book ""nothing is impossible""?",2022,['D7:8'],"4:33 pm on 12 July, 2023",0.0,0.0,False,True
+conv-26,28,temporal,When did Caroline go to the adoption meeting?,The friday before 15 July 2023,['D8:9'],"15 July, 2023",0.7499999999999999,0.513417119032592,False,True
+conv-26,29,temporal,When did Melanie go to the pottery workshop?,The Friday before 15 July 2023,['D8:2'],"15 July, 2023",0.7499999999999999,0.513417119032592,False,True
+conv-26,31,temporal,When did Melanie go camping in June?,The week before 27 June 2023,['D4:8'],"15 July, 2023",0.25,0.17113903967753066,False,False
+conv-26,33,temporal,When did Caroline go to a pride parade during the summer?,The week before 3 July 2023,['D5:1'],"14 August, 2023",0.25,0.17113903967753066,False,False
+conv-26,35,temporal,When did Melanie go camping in July?,two weekends before 17 July 2023,['D9:1'],"15 July, 2023",0.4444444444444444,0.24525296078096154,False,False
+conv-26,36,temporal,When did Caroline join a mentorship program?,The weekend before 17 July 2023,['D9:2'],"17 July, 2023",0.7499999999999999,0.513417119032592,False,True
+conv-26,41,temporal,When did Caroline join a new activist group?,The Tuesday before 20 July 2023,['D10:3'],"15 July, 2023",0.5,0.3422780793550613,False,False
+conv-26,44,temporal,When is Melanie's daughter's birthday?,13 August,['D11:1'],"14 August, 2023",0.4,0.3333333333333333,False,True
+conv-26,45,temporal,When did Caroline attend a pride parade in August?,The Friday before 14 August 2023,['D11:4'],"14 August, 2023",0.7499999999999999,0.513417119032592,False,True
+conv-26,49,temporal,When did Caroline and Melanie go to a pride fesetival together?,2022,['D12:15'],"17 July, 2023",0.0,0.0,False,False
+conv-26,53,temporal,When did Caroline apply to adoption agencies?,The week of 23 August 2023,['D13:1'],"3:31 pm on 23 August, 2023",0.5454545454545454,0.5,True,False
+conv-26,54,temporal,When did Caroline draw a self-portrait?,The week before 23 August 2023,['D13:11'],"3:31 pm on 23 August, 2023",0.5454545454545454,0.5,False,True
+conv-26,57,temporal,When did Caroline encounter people on a hike and have a negative experience?,The week before 25 August 2023,['D14:1'],"17 August, 2023",0.5,0.3422780793550613,False,False
+conv-26,58,temporal,When did Melanie make a plate in pottery class?,24 August 2023,['D14:4'],"12:09 am on 25 August, 2023",0.4444444444444444,0.3333333333333333,False,True
+conv-26,62,temporal,When did Melanie go to the park?,27 August 2023,['D15:2'],"3:19 pm on 28 August, 2023",0.4444444444444444,0.3333333333333333,False,True
+conv-26,63,temporal,When is Caroline's youth center putting on a talent show?,September 2023,['D15:11'],"13 October, 2023",0.4,0.3333333333333333,False,False
+conv-26,67,temporal,When did Caroline go biking with friends?,The weekend before 13 September 2023,['D16:1'],"13 September, 2023",0.7499999999999999,0.513417119032592,False,True
+conv-26,68,temporal,How long has Melanie been practicing art?,Since 2016,['D16:8'],Not specified in the conversations.,0.0,0.0,False,False
+conv-26,72,temporal,When did Melanie's friend adopt a child?,2022,['D17:3'],"3:31 pm on 23 August, 2023",0.0,0.0,False,False
+conv-26,73,temporal,When did Melanie get hurt?,September 2023,['D17:8'],"13 October, 2023",0.4,0.3333333333333333,False,True
+conv-26,74,temporal,When did Melanie's family go on a roadtrip?,The weekend before 20 October 2023,['D18:1'],"6:55 pm on 20 October, 2023",0.5454545454545454,0.5,False,True
+conv-26,79,temporal,When did Caroline pass the adoption interview?,The Friday before 22 October 2023,['D19:1'],"9:55 am on 22 October, 2023",0.5454545454545454,0.5,False,True
+conv-26,80,temporal,When did Melanie buy the figurines?,21 October 2023,['D19:2'],"9:55 am on 22 October, 2023",0.4444444444444444,0.3333333333333333,False,True
