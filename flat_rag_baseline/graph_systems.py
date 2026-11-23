@@ -61,6 +61,10 @@ def turns_only(name: str):
         return GoldDateEventSystem(use_plan_status=EV2[name])
     if name in EV3:
         return EventDateOnlySystem(use_plan_status=EV3[name])
+    if name == "graph_hybrid_ev3_nd":     # ev3 without DATE lines on the turns
+        return EventDateOnlyNoTurnDates(use_plan_status=True)
+    if name == "graph_hybrid_ev3_ndr":    # ev3 without DATE lines on sessions fully covered by resolved events
+        return EventDateOnlyResolvedTurnDates(use_plan_status=True)
     if name == "graph_hybrid_ev2_emb":
         from graph_query.embed_match import EmbGraphRetriever
         return GoldDateEventSystem(use_plan_status=True, graph=EmbGraphRetriever(use_plan_status=True))
@@ -248,6 +252,31 @@ class EventDateOnlySystem(EventSystem):
         if ev.get("session_date"):
             line = line.replace(f"| said: {ev['session_date']}", f"| {self.SESSION_LABEL}{ev['session_date']}", 1)
         return line
+
+
+class EventDateOnlyNoTurnDates(EventDateOnlySystem):
+    """ev3_nd: ev3 with every DATE line left out of the turns block, so the only dates in the context are the
+    event lines' (the turn headers otherwise show the session date first, and the model copies it)."""
+
+    session_date_style = "none"
+
+
+class EventDateOnlyResolvedTurnDates(EventDateOnlySystem):
+    """ev3_ndr: ev3 with a session's DATE line left out only when every turn shown from that session is evidence
+    of a shown event (or outcome) with a resolved date. Sessions with any other turn (e.g. TF-IDF fill-ins the
+    graph did not date) keep their DATE line, so those turns still have a date."""
+
+    def undated_sessions(self, question: str, conversation_id: str, k: int, ids: list[str]) -> set[int]:
+        covered = set()
+        for ev, outcomes in self.retrieved_events(question, conversation_id, k):
+            for e in [ev, *outcomes]:
+                if is_resolved_date(e.get("date_resolved")):
+                    covered.update(e["evidence"])
+        by_session: dict[int, list[str]] = {}
+        for d in ids:
+            if m := re.match(r"D(\d+):\d+$", d):
+                by_session.setdefault(int(m[1]), []).append(d)
+        return {s for s, turns in by_session.items() if all(d in covered for d in turns)}
 
 
 def with_events(context: str, events: str) -> str:

@@ -112,7 +112,7 @@ def graph_system(name: str):
 for _name in ("graph", "graph_hybrid", "graph_noplan", "graph_hybrid_ev", "graph_hybrid_ev_noplan",
               "graph_hybrid_ev2", "graph_hybrid_ev2_noplan", "graph_hybrid_ev3", "graph_hybrid_ev3_noplan",
               "graph_hybrid_emb", "graph_hybrid_ev2_emb", "graph_hybrid_ev2_emb_noplan",
-              "graph_hybrid_ev2_emb_origlinks", "graph_hybrid_origlinks"):
+              "graph_hybrid_ev2_emb_origlinks", "graph_hybrid_origlinks", "graph_hybrid_ev3_nd", "graph_hybrid_ev3_ndr"):
     SYSTEMS[_name] = lambda _name=_name: graph_system(_name)
 
 

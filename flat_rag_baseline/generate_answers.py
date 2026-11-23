@@ -62,19 +62,23 @@ def gold_style_session_date(raw: str) -> str:
 
 
 def build_context(turns: pd.DataFrame, conversation_id: str, dialogue_ids: list[str],
-                  date_style: str = "raw") -> str:
+                  date_style: str = "raw", undated_sessions=()) -> str:
     """Retrieved turns, in chronological order, grouped under their session date.
     date_style "raw" writes the date as the dataset does ("1:56 pm on 8 May, 2023"); "gold" writes it like
-    LoCoMo gold answers ("8 May 2023"), used by flat_tfidf_gd."""
-    if date_style not in ("raw", "gold"):
-        raise ValueError(f"date_style must be 'raw' or 'gold', not {date_style!r}")
+    LoCoMo gold answers ("8 May 2023"), used by flat_tfidf_gd; "none" leaves out every DATE line.
+    undated_sessions: session numbers whose DATE line is left out (the CONVERSATION: line stays)."""
+    if date_style not in ("raw", "gold", "none"):
+        raise ValueError(f"date_style must be 'raw', 'gold' or 'none', not {date_style!r}")
     t = turns[(turns.conversation_id == conversation_id) & (turns.dialogue_id.isin(dialogue_ids))]
     t = t.sort_values(["session", "turn_in_session"])
     lines, last = [], None
     for r in t.itertuples():
         if r.session_timestamp_raw != last:
-            shown = r.session_timestamp_raw if date_style == "raw" else gold_style_session_date(r.session_timestamp_raw)
-            lines.append(f"\nDATE: {shown}\nCONVERSATION:")
+            if date_style == "none" or r.session in undated_sessions:
+                lines.append("\nCONVERSATION:")
+            else:
+                shown = r.session_timestamp_raw if date_style == "raw" else gold_style_session_date(r.session_timestamp_raw)
+                lines.append(f"\nDATE: {shown}\nCONVERSATION:")
             last = r.session_timestamp_raw
         line = f'{r.speaker} said, "{r.text}"'
         if isinstance(r.image_caption, str) and r.image_caption:
@@ -176,8 +180,11 @@ def filter_tag(category=None, question_ids=None) -> str:
 
 def context_for(retrieve, turns: pd.DataFrame, q, ids: list[str], k: int) -> str:
     """The turns block from build_context; systems with event_context also get their event lines after it.
-    A retriever with a session_date_style attribute ("gold") gets its session dates written that way."""
-    context = build_context(turns, q.conversation_id, ids, getattr(retrieve, "session_date_style", "raw"))
+    A retriever with a session_date_style attribute ("gold", "none") gets its session dates written that way;
+    one with an undated_sessions method has the DATE line left out for the sessions it returns."""
+    undated = (retrieve.undated_sessions(q.question, q.conversation_id, k, ids)
+               if hasattr(retrieve, "undated_sessions") else ())
+    context = build_context(turns, q.conversation_id, ids, getattr(retrieve, "session_date_style", "raw"), undated)
     if hasattr(retrieve, "event_context"):
         from graph_systems import with_events
         context = with_events(context, retrieve.event_context(q.question, q.conversation_id, k))

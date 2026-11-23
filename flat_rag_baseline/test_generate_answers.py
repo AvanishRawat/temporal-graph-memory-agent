@@ -101,6 +101,33 @@ def test_build_context_gold_dates_change_only_the_date_lines():
                        .replace("1:14 pm on 25 May, 2023", "25 May 2023"))
     with pytest.raises(ValueError):
         build_context(turns, "c", ["D1:1"], date_style="iso")
+    # "none" drops every DATE line, undated_sessions only the listed sessions; turns are untouched
+    assert build_context(turns, "c", ["D2:1", "D1:1"], date_style="none") == (
+        raw.replace("DATE: 1:56 pm on 8 May, 2023\n", "").replace("DATE: 1:14 pm on 25 May, 2023\n", ""))
+    assert build_context(turns, "c", ["D2:1", "D1:1"], undated_sessions={2}) == (
+        raw.replace("DATE: 1:14 pm on 25 May, 2023\n", ""))
+
+
+@needs_tfidf
+@needs_events
+def test_ev3_turn_date_variants():
+    """ev3_nd: no DATE lines; ev3_ndr: DATE lines only for sessions not fully covered by resolved events.
+    Retrieval and event lines are ev3's."""
+    turns = pd.read_csv(TURNS)
+    qs = load_questions(DATA, conversations=["conv-26"])
+    ev3, nd, ndr = (SYSTEMS[n]() for n in ("graph_hybrid_ev3", "graph_hybrid_ev3_nd", "graph_hybrid_ev3_ndr"))
+    q0 = SimpleNamespace(**qs.iloc[0].to_dict())   # LGBTQ support group: all turns from a "yesterday" event
+    q1 = SimpleNamespace(**qs.iloc[1].to_dict())   # sunrise painting: some turns from events with no resolved date
+    for q in (q0, q1):
+        ids = ev3(q.question, q.conversation_id, 10)
+        assert nd(q.question, q.conversation_id, 10) == ids == ndr(q.question, q.conversation_id, 10)
+        base = context_for(ev3, turns, q, ids, 10)
+        assert "DATE:" in base
+        assert "DATE:" not in context_for(nd, turns, q, ids, 10)
+        assert context_for(nd, turns, q, ids, 10).split("EVENTS")[1] == base.split("EVENTS")[1]
+    assert "DATE:" not in context_for(ndr, turns, q0, ev3(q0.question, "conv-26", 10), 10)
+    q1_ndr = context_for(ndr, turns, q1, ev3(q1.question, "conv-26", 10), 10)
+    assert "DATE: 1:56 pm on 8 May, 2023" not in q1_ndr and "DATE: 2:24 pm on 14 August, 2023" in q1_ndr
 
 
 @needs_tfidf
