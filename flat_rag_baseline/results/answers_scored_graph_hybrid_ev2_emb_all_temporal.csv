@@ -9,7 +9,7 @@ conv-26,6,temporal,When is Melanie planning on going camping?,June 2023,['D2:7']
 conv-26,7,multi-hop,What is Caroline's relationship status?,Single,"['D3:13', 'D2:14']",,0.0,0.0,,
 conv-26,8,temporal,When did Caroline give a speech at a school?,The week before 9 June 2023,['D3:1'],9 June 2023,0.7499999999999999,0.513417119032592,False,True
 conv-26,9,temporal,"When did Caroline meet up with her friends, family, and mentors?",The week before 9 June 2023,['D3:11'],6 July 2023,0.25,0.17113903967753066,False,False
-conv-26,10,temporal,How long has Caroline had her current group of friends for?,4 years,['D3:13'],"The picnic with friends and family occurred around 26 June 2023, based on Caroline's statement on 6 July 2023. Therefore, Caroline has had her current group of friends for approximately since 26 June 2023.",0.0,0.0,False,False
+conv-26,10,temporal,How long has Caroline had her current group of friends for?,4 years,['D3:13'],"The picnic with friends and family occurred around 26 June 2023, as mentioned in the conversation on 6 July 2023. Therefore, Caroline has had her current group of friends for approximately since 26 June 2023.",0.0,0.0,False,False
 conv-26,11,multi-hop,Where did Caroline move from 4 years ago?,Sweden,"['D3:13', 'D4:3']",,0.0,0.0,,
 conv-26,12,temporal,How long ago was Caroline's 18th birthday?,10 years ago,['D4:5'],"10 years ago, around 27 June 2013.",0.6,0.42857142857142855,True,False
 conv-26,13,multi-hop,What career path has Caroline decided to persue?,counseling or mental health for Transgender people,"['D4:13', 'D1:11']",,0.0,0.0,,
@@ -35,7 +35,7 @@ conv-26,32,multi-hop,What LGBTQ+ events has Caroline participated in?,"Pride par
 conv-26,33,temporal,When did Caroline go to a pride parade during the summer?,The week before 3 July 2023,['D5:1'],The weekend of 15 July 2023,0.4000000000000001,0.4,False,False
 conv-26,34,multi-hop,What events has Caroline participated in to help children?,"Mentoring program, school speech","['D9:2', 'D3:3']",,0.0,0.0,,
 conv-26,35,temporal,When did Melanie go camping in July?,two weekends before 17 July 2023,['D9:1'],19 June 2023,0.2222222222222222,0.12262648039048077,False,False
-conv-26,36,temporal,When did Caroline join a mentorship program?,The weekend before 17 July 2023,['D9:2'],17 July 2023,0.7499999999999999,0.513417119032592,False,True
+conv-26,36,temporal,When did Caroline join a mentorship program?,The weekend before 17 July 2023,['D9:2'],"17 July, 2023",0.7499999999999999,0.513417119032592,False,True
 conv-26,37,multi-hop,What did Melanie paint recently?,sunset,"['D8:6', 'D9:17']",,0.0,0.0,,
 conv-26,38,multi-hop,What activities has Melanie done with her family?,"Pottery, painting, camping, museum, swimming, hiking","['D8:4', 'D8:6', 'D9:1', 'D6:4', 'D1:18', 'D3:14']",,0.0,0.0,,
 conv-26,39,multi-hop,In what ways is Caroline participating in the LGBTQ community?,"Joining activist group, going to pride parades, participating in an art show, mentoring program","['D10:3', 'D5:1', 'D9:12', 'D9:2']",,0.0,0.0,,
@@ -44,7 +44,7 @@ conv-26,41,temporal,When did Caroline join a new activist group?,The Tuesday bef
 conv-26,42,open-domain,Would Melanie be more interested in going to a national park or a theme park?,National park; she likes the outdoors,"['D10:12', 'D10:14']",,0.0,0.0,,
 conv-26,43,multi-hop,What kind of art does Caroline make?,abstract art,"['D11:12', 'D11:8', 'D9:14']",,0.0,0.0,,
 conv-26,44,temporal,When is Melanie's daughter's birthday?,13 August,['D11:1'],14 August 2023,0.4,0.3333333333333333,False,True
-conv-26,45,temporal,When did Caroline attend a pride parade in August?,The Friday before 14 August 2023,['D11:4'],14 August 2023,0.7499999999999999,0.513417119032592,False,True
+conv-26,45,temporal,When did Caroline attend a pride parade in August?,The Friday before 14 August 2023,['D11:4'],17 August 2023,0.5,0.3422780793550613,False,False
 conv-26,46,open-domain,Would Melanie be considered an ally to the transgender community?,"Yes, she is supportive",[],,0.0,0.0,,
 conv-26,47,multi-hop,Who supports Caroline when she has a negative experience?,"Her mentors, family, and friends","['D12:1', 'D3:11']",,0.0,0.0,,
 conv-26,48,multi-hop,What types of pottery have Melanie and her kids made?,"bowls, cup","['D12:14', 'D8:4', 'D5:6']",,0.0,0.0,,
@@ -208,7 +208,7 @@ conv-30,6,temporal,When is Jon's group performing at a festival?,"February, 2023
 conv-30,7,temporal,When did Gina launch an ad campaign for her store?,"29 January, 2023",['D2:1'],"29 January, 2023",1.0,1.0,True,False
 conv-30,8,temporal,When was Jon in Paris?,28 January 2023,['D2:4'],28 January 2023,1.0,1.0,True,False
 conv-30,9,multi-hop,Which city have both Jean and John visited?,Rome,"['D2:5', 'D15:1']",,0.0,0.0,,
-conv-30,10,temporal,When did Gina team up with a local artist for some cool designs?,"February, 2023",['D5:5'],"8 February, 2023",0.8,0.6666666666666666,True,False
+conv-30,10,temporal,When did Gina team up with a local artist for some cool designs?,"February, 2023",['D5:5'],8 February 2023,0.8,0.6666666666666666,True,False
 conv-30,11,temporal,When did Gina get her tattoo?,A few years ago,['D5:15'],2019,0.0,0.0,,
 conv-30,12,temporal,When did Jon start to go to the gym?,"March, 2023",['D6:1'],The week of 6 March 2023,0.5714285714285715,0.4,True,False
 conv-30,13,temporal,When did Gina open her online clothing store?,"16 March, 2023",['D6:6'],16 March 2023,1.0,1.0,True,False
@@ -220,7 +220,7 @@ conv-30,18,multi-hop,Do Jon and Gina start businesses out of what they love?,Yes
 conv-30,19,temporal,When did Gina interview for a design internship?,"10 May, 2023",['D11:14'],11 May 2023,0.6666666666666666,0.6666666666666666,False,True
 conv-30,20,temporal,When did Gina get accepted for the design internship?,"27 May, 2023",['D12:1'],27 May 2023,1.0,1.0,True,False
 conv-30,21,temporal,"When did Jon start reading ""The Lean Startup""?","May, 2023",['D12:6'],27 May 2023,0.8,0.6666666666666666,True,False
-conv-30,22,temporal,When did Gina develop a video presentation to teach how to style her fashion pieces? ,"June, 2023",['D13:4'],"13 June, 2023",0.8,0.6666666666666666,True,False
+conv-30,22,temporal,When did Gina develop a video presentation to teach how to style her fashion pieces? ,"June, 2023",['D13:4'],13 June 2023,0.8,0.6666666666666666,True,False
 conv-30,23,multi-hop,How did Gina promote her clothes store?,"worked with an artist to make unique fashion pieces, made limited-edition sweatshirts, got some new offers and promotions for online store, developed a video presentation showing how to style her pieces","['D5:5', 'D16:3', 'D8:4', 'D13:4']",,0.0,0.0,,
 conv-30,24,multi-hop,Which events has Jon participated in to promote his business venture?,"fair, networking events, dance competition","['D10:1', 'D16:6', 'D8:4']",,0.0,0.0,,
 conv-30,25,multi-hop,What does Jon's dance studio offer?,"one-on-one metoring and training to dancers,  workshops and classes to local schools and centers","['D13:7', 'D8:13']",,0.0,0.0,,
@@ -235,7 +235,7 @@ conv-30,33,temporal,When did Jon visit networking events for his store?,"20 June
 conv-30,34,temporal,When did Gina start being recognized by fashion editors?,July 2023,['D17:1'],9 July 2023,0.8,0.6666666666666666,True,False
 conv-30,35,temporal,When did Jon start learning marketing and analytics tools?,"July, 2023",['D17:4'],9 July 2023,0.8,0.6666666666666666,True,False
 conv-30,36,temporal,When did Jon and Gina decide to collaborate to create dance content?,21 July 2023,['D18:18'],There is no mention of Jon and Gina collaborating to create dance content in the provided conversations.,0.0,0.0,False,False
-conv-30,37,temporal,When did Gina mention Shia Labeouf?," 23 July, 2023",['D19:4'],"The context does not mention Shia Labeouf, so there is no date to provide for this question.",0.0,0.0,False,False
+conv-30,37,temporal,When did Gina mention Shia Labeouf?," 23 July, 2023",['D19:4'],"The context does not mention Shia Labeouf, so there is no date to provide for when Gina mentioned him.",0.0,0.0,False,False
 conv-30,38,temporal,When did Gina go to a dance class with a group of friends?,21 July 2023,['D19:6'],9 April 2023,0.3333333333333333,0.3333333333333333,False,False
 conv-30,39,single-hop,What is Gina's favorite style of dance?,Contemporary,['D1:9'],,0.0,0.0,,
 conv-30,40,single-hop,What is Jon's favorite style of dance?,Contemporary,['D1:8'],,0.0,0.0,,
@@ -330,7 +330,7 @@ conv-41,23,multi-hop,What desserts has Maria made?,"Banana split sundae, Peach c
 conv-41,24,temporal,When did John start boot camp with his family?,April.2023,['D13:3'],April 2023,0.0,0.0,True,False
 conv-41,25,multi-hop,What European countries has Maria been to?,"Spain, England","['D13:24', 'D8:15']",,0.0,0.0,,
 conv-41,26,multi-hop,What has Maria done to feel closer to her faith?,"Join a local church, buy a cross necklace","['D14:10', 'D11:10']",,0.0,0.0,,
-conv-41,27,temporal,When did John have a party with veterans?,The Friday before 20 May 2023,['D15:11'],The weekend of 5 August 2023,0.20000000000000004,0.2,False,False
+conv-41,27,temporal,When did John have a party with veterans?,The Friday before 20 May 2023,['D15:11'],"The DATE of CONVERSATION for the event with veterans is not explicitly mentioned, but the 5K charity run, which included veterans, occurred on the weekend of 5 August 2023.",0.06666666666666667,0.04000000000000001,False,False
 conv-41,28,multi-hop,What causes does John feel passionate about supporting?,"Veterans, schools, infrastructure","['D15:3', 'D12:5', 'D9:8', 'D1:8']",,0.0,0.0,,
 conv-41,29,multi-hop,What events is Maria planning for the homeless shelter funraiser?,"Chili cook-off, ring-toss tournament","['D16:4', 'D15:18']",,0.0,0.0,,
 conv-41,30,multi-hop,What shelters does Maria volunteer at?,"The homeless shelter, the dog shelter","['D2:1', 'D11:10', 'D17:12']",,0.0,0.0,,
@@ -359,7 +359,7 @@ conv-41,52,multi-hop,Who have written notes of gratitude to Maria?,"Cindy, Laura
 conv-41,53,temporal,When did John help renovate his hometown community center?,2022,['D28:11'],5 August 2023,0.0,0.0,False,True
 conv-41,54,temporal,When did Maria take up community work with her church friends?,"August 4, 2023",['D28:8'],5 August 2023,0.6666666666666666,0.6666666666666666,False,True
 conv-41,55,temporal,When did Maria receive a medal from the homeless shelter?,The week before 9 August 2023,['D29:1'],8 August 2023,0.5,0.3422780793550613,True,False
-conv-41,56,temporal,When did John participate in a 5K charity run?,first weekend of August 2023,"['D29:2', 'D29:4']",5 February 2023,0.25,0.17113903967753066,False,False
+conv-41,56,temporal,When did John participate in a 5K charity run?,first weekend of August 2023,"['D29:2', 'D29:4']",5 April 2023,0.25,0.17113903967753066,False,False
 conv-41,57,multi-hop,What causes has John done events for?,"Toy drive, Community food drive, veterans, domestic violence","['D3:5', 'D6:12', 'D29:4', 'D29:10']",,0.0,0.0,,
 conv-41,58,temporal,When did Maria get Coco?,Two weeks before 11 August 2023,['D30:1'],The week of 24 July 2023,0.3636363636363636,0.1637461506155964,False,False
 conv-41,59,temporal,When did John go on a camping trip with Max?,The summer of 2022,['D30:6'],"2022 (""last summer"")",0.6666666666666666,0.6666666666666666,True,False
@@ -394,7 +394,7 @@ conv-41,87,single-hop,Where did John explore on a road trip last year?,Pacific N
 conv-41,88,single-hop,What topic has John been blogging about recently?,politics and the government,['D12:1'],,0.0,0.0,,
 conv-41,89,single-hop,Why did John start blogging about politics and policies?,raise awareness and start conversations to create positive change,['D12:3'],,0.0,0.0,,
 conv-41,90,single-hop,What was the focus of John's recent research and writing on his blog?,education reform and infrastructure development,['D12:5'],,0.0,0.0,,
-conv-41,91,temporal,What did John attend with his colleagues in March 2023?,a tech-for-good convention,['D12:9'],"March 2023 is not covered in the given conversations, so there is no information to answer the question based on the provided context.",0.0,0.0,,
+conv-41,91,temporal,What did John attend with his colleagues in March 2023?,a tech-for-good convention,['D12:9'],"March 2023 is not directly mentioned in the conversations provided, and there is no specific event related to John attending something with his colleagues in that month. The closest date given is 3 July 2023, where John mentioned his respect for the military and supporting veterans' rights",0.0,0.0,,
 conv-41,92,single-hop,How often does John work out with his family?,Three times a week,['D13:7'],,0.0,0.0,,
 conv-41,93,single-hop,How has John's fitness improved since starting boot camps with his family?,"More energy, gains in strength and endurance",['D13:5'],,0.0,0.0,,
 conv-41,94,single-hop,What kind of food did Maria have on her dinner spread iwth her mother?,"Salads, sandwiches, homemade desserts",['D13:18'],,0.0,0.0,,
@@ -502,7 +502,7 @@ conv-42,2,temporal,"When did Joanna first watch ""Eternal Sunshine of the Spotle
 conv-42,3,temporal,When did Nate win his first video game tournament?,"the week before 21Janury, 2022",['D1:3'],"7:31 pm on 21 January, 2022",0.2,0.16666666666666669,True,False
 conv-42,4,open-domain,What pets wouldn't cause any discomfort to Joanna?,"Hairless cats or pigs,since they don't have fur, which is one of the main causes of Joanna's allergy.",['D2:23'],,0.0,0.0,,
 conv-42,5,multi-hop,What are Joanna's hobbies?,"Writing, watchingmovies, exploringnature, hanging withfriends.","['D1:10', 'D2:25']",,0.0,0.0,,
-conv-42,6,temporal,How long has Nate had his first two turtles?,three years,['D2:12'],"From 18 March, 2022 to 22 August, 2022, which is about 5 months.",0.0,0.0,False,False
+conv-42,6,temporal,How long has Nate had his first two turtles?,three years,['D2:12'],18 March 2022,0.0,0.0,False,False
 conv-42,7,temporal,When did Joanna finish her first screenplay?,"The Friday before 23January, 2022",['D2:3'],23 January 2022,0.28571428571428575,0.23884377019126307,False,True
 conv-42,8,temporal,When did Nate get his first two turtles?,2019,['D2:12'],"6:59 pm on 18 March, 2022",0.0,0.0,False,False
 conv-42,9,temporal,What major achievement did Joanna accomplish in January 2022?,finished her screenplay and printed it,['D2:3'],"The context does not mention any major achievement Joanna accomplished in January 2022. The closest date provided is 15 April 2022, where Joanna mentioned working on her writing project.",0.0625,0.037037037037037035,,
@@ -512,8 +512,8 @@ conv-42,12,open-domain,What underlying condition might Joanna have based on her 
 conv-42,13,temporal,When did Joanna have an audition for a writing gig?,"23 March, 2022.",['D6:2'],"1:43 pm on 24 March, 2022",0.4444444444444444,0.3333333333333333,False,True
 conv-42,14,open-domain,What nickname does Nate use for Joanna?,Jo,['D7:1'],,0.0,0.0,,
 conv-42,15,temporal,When did Nate get purple hair?,"The week before 15April, 2022.",['D7:1'],"7:37 pm on 15 April, 2022",0.2,0.16666666666666669,False,True
-conv-42,16,temporal,What physical transformation did Nate undergo in April 2022?,dyed his hair purple,"['D7:1', 'D7:3']","There is no physical transformation mentioned for Nate in April 2022 in the given conversations. The closest date is 22 August 2022, where Nate mentioned a tank expansion for his pets.",0.0625,0.03571428571428572,,
-conv-42,17,temporal,"What movie did Joanna watch on 1 May, 2022?",Lord of the Rings,['D10:1'],"The context does not contain information about Joanna watching any movie on 1 May, 2022. The closest date mentioned in the conversations is 21 January, 2022, where Joanna talked about a movie she watched around 3 years ago, which could be approximately",0.0,0.0,,
+conv-42,16,temporal,What physical transformation did Nate undergo in April 2022?,dyed his hair purple,"['D7:1', 'D7:3']",There is no physical transformation mentioned for Nate in April 2022. The closest date provided is 22 August 2022.,0.0,0.0,,
+conv-42,17,temporal,"What movie did Joanna watch on 1 May, 2022?",Lord of the Rings,['D10:1'],"The context does not contain information about Joanna watching any movie on 1 May, 2022. The closest date mentioned in the conversations is 21 January, 2022, where Joanna talked about a movie she watched around 3 years ago, which could be close to",0.0,0.0,,
 conv-42,18,temporal,Which outdoor spot did Joanna visit in May?,Whispering Falls waterfall,['D11:7'],"Whispering Falls, 12 May 2022",0.5,0.4,,
 conv-42,19,multi-hop,How many times has Joanna found new hiking trails?,twice,"['D8:4', 'D11:3']",,0.0,0.0,,
 conv-42,20,temporal,When did Nate adopt Max?,May 2022,['D12:3'],20 May 2022,0.8,0.6666666666666666,True,False
@@ -535,12 +535,12 @@ conv-42,34,multi-hop,What book recommendations has Joanna given to Nate?,"""Litt
 conv-42,35,temporal,When did Nate take time off to chill with his pets?,"The weekend of 22August, 2022.",['D19:9'],22 August 2022,0.28571428571428575,0.23884377019126307,True,False
 conv-42,36,temporal,When did Joanna share her book with her writers group?,"The week before 22August, 2022.",['D19:6'],the week of 15 August 2022,0.4444444444444445,0.4,True,False
 conv-42,37,temporal,When did Nate win an international tournament?,"21 August, 2022",['D19:1'],22 August 2022,0.6666666666666666,0.6666666666666666,False,True
-conv-42,38,temporal,When did Joanna make a desert with almond milk?,"The Friday before 14September, 2022",['D21:9'],"Last Friday, 10 September 2022",0.4444444444444445,0.4,False,False
+conv-42,38,temporal,When did Joanna make a desert with almond milk?,"The Friday before 14September, 2022",['D21:9'],9 September 2022,0.28571428571428575,0.23884377019126307,True,False
 conv-42,39,temporal,When did Nate attend a cooking show?,"The Monday before 14September, 2022",['D21:4'],14 September 2022,0.28571428571428575,0.23884377019126307,False,True
 conv-42,40,temporal,When did Joanna's laptop crash?,"The week before 14September, 2022",['D21:1'],The week of 5 September 2022,0.4444444444444445,0.4,False,False
 conv-42,41,temporal,When did Joanna make a chocolate tart with raspberries?,"5 October, 2022",['D22:1'],14 September 2022,0.3333333333333333,0.3333333333333333,False,False
 conv-42,42,multi-hop,What movies have both Joanna and Nate seen?,"""Little Women"", ""Lord of the Rings""","['D3:17', 'D10:1', 'D22:8']",,0.0,0.0,,
-conv-42,43,temporal,How long did it take for Joanna to finish writing her book?,four months,"['D17:14', 'D22:9']",The week of 26 September 2022,0.0,0.0,,
+conv-42,43,temporal,How long did it take for Joanna to finish writing her book?,four months,"['D17:14', 'D22:9']",from 10 July 2022 to 6 October 2022,0.0,0.0,,
 conv-42,44,temporal,When did Nate win a lot of money in a video game tournament?,September 2022,['D22:2'],6 October 2022,0.4,0.3333333333333333,False,True
 conv-42,45,temporal,When did Joanna finish up the writing for her book?,"The week before 6October, 2022",['D22:9'],6 October 2022,0.28571428571428575,0.23884377019126307,False,True
 conv-42,46,multi-hop,What board games has Nate played?,"Chess, Catan.","['D16:2', 'D23:7']",,0.0,0.0,,
@@ -554,7 +554,7 @@ conv-42,53,multi-hop,How many times has Nate taken his turtles on a walk?,Twice.
 conv-42,54,temporal,When was Joanna's second movie script shown on the big screens?,"The Sunday before 25October, 2022.",['D25:1'],25 October 2022,0.28571428571428575,0.23884377019126307,False,True
 conv-42,55,multi-hop,What is Joanna inspired by?,"Personal experiences,her own journey ofself discovery, Nate,nature, validation,stories about findingcourage and takingrisks, people she knows, stuff she sees, imagination","['D4:6', 'D7:6', 'D11:11', 'D26:3', 'D26:7', 'D25:10']",,0.0,0.0,,
 conv-42,56,multi-hop,What animal do both Nate and Joanna like?,Turtles.,"['D5:6', 'D26:9']",,0.0,0.0,,
-conv-42,57,temporal,When did Joanna plan to go over to Nate's and share recipes?,"5 November, 2022.",['D26:19'],6 September 2022,0.3333333333333333,0.3333333333333333,False,False
+conv-42,57,temporal,When did Joanna plan to go over to Nate's and share recipes?,"5 November, 2022.",['D26:19'],"5 September, 2022",0.6666666666666666,0.6666666666666666,False,False
 conv-42,58,multi-hop,What things has Nate reccomended to Joanna?,"A pet,""The Lord of the Rings"" movies,a dragon book series,coconut flavoring,""Project Hail Mary"" book,Xenoblade Chronicles, dairy-free margarine, coconut oil","['D2:14', 'D9:12', 'D9:14', 'D10:11', 'D19:17', 'D27:23', 'D10:19']",,0.0,0.0,,
 conv-42,59,multi-hop,What does Joanna do to remember happy memories?,"Hangs them on a corkboard, writes themin a notebook.","['D15:9', 'D27:34']",,0.0,0.0,,
 conv-42,60,open-domain,What Console does Nate own?,"A Nintendo Switch; since the game ""Xenoblade 2"" is made for this console.",['D27:23'],,0.0,0.0,,
@@ -803,7 +803,7 @@ conv-43,42,multi-hop,What has John cooked?,"Soup, a slow cooker meal, and honey 
 conv-43,43,multi-hop,What does John like about Lebron James?,"His heart, determination, skills, and leadership.","['D12:20', 'D16:12']",,0.0,0.0,,
 conv-43,44,temporal,When did John and his wife go on a European vacation?,"November, 2023.",['D16:14'],6 November 2023,0.8,0.6666666666666666,True,False
 conv-43,45,temporal,Which country was Tim visiting in the second week of November?,UK,['D18:1'],UK,1.0,1.0,,
-conv-43,46,temporal,Where was Tim in the week before 16 November 2023?,UK,['D18:1'],"9:52 am on 1 December, 2023",0.0,0.0,,
+conv-43,46,temporal,Where was Tim in the week before 16 November 2023?,UK,['D18:1'],19 December 2023,0.0,0.0,,
 conv-43,47,temporal,When did John get married at a greenhouse?,last week of September 2023,['D12:2'],The week of 25 September 2023,0.8000000000000002,0.8,False,False
 conv-43,48,multi-hop,When did John get an ankle injury in 2023?,"around November 16, 2023",['D18:2'],,0.0,0.0,,
 conv-43,49,multi-hop,How many times has John injured his ankle?,two times,"['D18:2', 'D19:6']",,0.0,0.0,,
@@ -825,7 +825,7 @@ conv-43,64,temporal,Which month was John in Italy?,"December, 2023",['D27:2'],5 
 conv-43,65,multi-hop,What fantasy movies does Tim like?,"Lord of the Rings, Harry Potter, and Star Wars.","['D8:16', 'D8:18', 'D26:28', 'D26:32', 'D27:21']",,0.0,0.0,,
 conv-43,66,open-domain,What is a Star Wars book that Tim might enjoy?,Star Wars: Jedi Apprentice by Judy Blundell and David Farland. It is a highly rated and immersive series about his favorite movies.,"['D27:19', 'D27:21']",,0.0,0.0,,
 conv-43,67,open-domain,What would be a good hobby related to his travel dreams for Tim to pick up?,Writing a travel blog.,"['D4:1', 'D6:6', 'D15:3', 'D27:37']",,0.0,0.0,,
-conv-43,68,temporal,What day did Tim get into his study abroad program?,"Januarty 5, 2024",['D28:1'],"7 January, 2024",0.3333333333333333,0.3333333333333333,True,False
+conv-43,68,temporal,What day did Tim get into his study abroad program?,"Januarty 5, 2024",['D28:1'],7 January 2024,0.3333333333333333,0.3333333333333333,True,False
 conv-43,69,temporal,When will Tim leave for Ireland?,"February, 2024",['D28:1'],February 2024,1.0,1.0,True,False
 conv-43,70,open-domain,Which Star Wars-related locations would Tim enjoy during his visit to Ireland?,"Skellig Michael, Malin Head, Loop Head, Ceann Sibéal, and Brow Head because they are Star Wars filming locations.","['D1:18', 'D27:21', 'D28:1']",,0.0,0.0,,
 conv-43,71,single-hop,"Which team did John sign with on 21 May, 2023?",The Minnesota Wolves,['D1:5'],,0.0,0.0,,
@@ -1006,11 +1006,11 @@ conv-44,3,multi-hop,What kind of places have Andrew and his girlfriend checked o
 conv-44,4,temporal,When did Audrey make muffins for herself?,The week of April 3rd to 9th,['D3:18'],The context does not mention Audrey making muffins.,0.0,0.0,False,False
 conv-44,5,temporal,When did Audrey see a hummingbird?,first week of May 2023,['D4:1'],5 May 2023,0.5,0.3422780793550613,True,False
 conv-44,6,temporal,When did Audrey adopt Pixie?,"around April 2, 2023",['D2:1'],2 April 2023,0.8571428571428571,0.7165313105737893,True,False
-conv-44,7,temporal,How many years passed between Audrey adopting Pixie and her other three dogs?,three years,"['D2:1', 'D1:7']",3 years and 1 month,0.3333333333333333,0.25,True,False
+conv-44,7,temporal,How many years passed between Audrey adopting Pixie and her other three dogs?,three years,"['D2:1', 'D1:7']",3 years and 8 months,0.3333333333333333,0.25,True,False
 conv-44,8,temporal,Did Andrew have a pet dog during March 2023?,No,['D2:8'],"No, based on the conversations, Andrew did not have a pet dog during March 2023. The earliest mention of Andrew having a pet dog is on 19 October 2023.",0.07692307692307693,0.04000000000000001,,
 conv-44,9,multi-hop,What kind of classes or groups has Audrey joined to take better care of her dogs?,"positive reinforcement training workshop to bond with pets, dog training course, agility training course, grooming course, dog-owners group","['D6:2', 'D10:1', 'D14:2', 'D16:6', 'D27:2']",,0.0,0.0,,
 conv-44,10,temporal,When did Audrey's positive reinforcement training course for dogs take place?,"June, 2023",['D6:2'],"8:32 pm on 3 July, 2023",0.25,0.16666666666666669,False,False
-conv-44,11,temporal,When did Andrew go rock climbing?,"June 11, 2023",['D8:1'],11 June 2023,1.0,1.0,True,False
+conv-44,11,temporal,When did Andrew go rock climbing?,"June 11, 2023",['D8:1'],"13 June, 2023",0.6666666666666666,0.6666666666666666,False,True
 conv-44,12,multi-hop,What outdoor activities has Andrew done other than hiking in nature?,"rock climbing, fishing, camping","['D8:1', 'D17:1', 'D14:1']",,0.0,0.0,,
 conv-44,13,temporal,When did Audrey move to a new place?,June 2023,['D9:1'],26 June 2023,0.8,0.6666666666666666,True,False
 conv-44,14,multi-hop,What is something that Andrew really misses while working in the city?,being in nature,"['D3:7', 'D9:20']",,0.0,0.0,,
@@ -1021,7 +1021,7 @@ conv-44,18,multi-hop,Where did Audrey get Pixie from?,breeder,"['D11:4', 'D2:1']
 conv-44,19,open-domain,What is an indoor activity that Andrew would enjoy doing while make his dog happy?,cook dog treats,"['D10:12', 'D12:1']",,0.0,0.0,,
 conv-44,20,open-domain,Which meat does Audrey prefer eating more than others?,chicken,"['D10:13', 'D10:23']",,0.0,0.0,,
 conv-44,21,multi-hop,What are the classes that Audrey took for her dogs to?,"Positive reinforcement training class for bonding, dog training course, agility class","['D6:4', 'D10:1', 'D14:2']",,0.0,0.0,,
-conv-44,22,temporal,Where did Andrew go during the first weekend of August 2023?,camping with girlfriend,['D14:1'],Andrew went hiking with friends and his girlfriend on 19 August 2023.,0.28571428571428575,0.18181818181818182,,
+conv-44,22,temporal,Where did Andrew go during the first weekend of August 2023?,camping with girlfriend,['D14:1'],19 August 2023,0.0,0.0,,
 conv-44,23,multi-hop,What are some problems that Andrew faces before he adopted Toby?,Finding the right dog and pet-friendly apartments close to open spaces,"['D2:12', 'D5:3', 'D5:5', 'D5:7']",,0.0,0.0,,
 conv-44,24,multi-hop,Did Audrey and Andrew grow up with a pet dog?,Yes,"['D2:16', 'D13:10']",,0.0,0.0,,
 conv-44,25,temporal,When did Andrew and his girlfriend go fishing?,"weekend before August 24, 2023",['D17:1'],The weekend of 19 August 2023,0.6,0.6,True,False
@@ -1044,8 +1044,8 @@ conv-44,41,multi-hop,What are the breeds of Audrey's dogs?,Mongrel mixed with La
 conv-44,42,multi-hop,What technique is Audrey using to discipline her dogs?,Positive reinforcement,"['D6:4', 'D26:5']",,0.0,0.0,,
 conv-44,43,open-domain,Which US state do Audrey and Andrew potentially live in?,Minnesota,['D11:9'],,0.0,0.0,,
 conv-44,44,open-domain,Which national park could Audrey and Andrew be referring to in their conversations?,Voyageurs National Park,"['D5:8', 'D11:9']",,0.0,0.0,,
-conv-44,45,temporal,"How many pets will Andrew have, as of December 2023?",three,"['D12:1', 'D24:2', 'D28:6']","3-year-old dogs as of 26 June 2023, so likely still 3 as of December 2023.",0.0,0.0,,
-conv-44,46,temporal,"How many pets did Andrew have, as of September 2023?",one,"['D12:1', 'D24:2']","Based on the conversation on 22 November, 2023, Audrey mentioned taking ""my fur kids"" to the pet salon, indicating Andrew had at least two pets as of September 2023.",0.0,0.0,,
+conv-44,45,temporal,"How many pets will Andrew have, as of December 2023?",three,"['D12:1', 'D24:2', 'D28:6']","Based on the conversation, as of December 2023, Andrew will have one pet, as he is still looking for a pet-friendly spot and mentioned ""my furry friend"" without specifying the number. Short answer: 1 pet (approx. as of 22 November 20",0.0,0.0,,
+conv-44,46,temporal,"How many pets did Andrew have, as of September 2023?",one,"['D12:1', 'D24:2']","Based on the conversation on 11 May, 2023, Audrey mentioned taking care of four doggies. Therefore, the short answer is: four.",0.0,0.0,,
 conv-44,47,temporal,How many months passed between Andrew adopting Buddy and Scout,one month,"['D24:2', 'D28:6']","5 months, approximately from 6 May 2023 to 19 October 2023",0.15384615384615385,0.0,,
 conv-44,48,multi-hop,What does Andrew view his pets as?,Family,"['D15:14', 'D28:18']",,0.0,0.0,,
 conv-44,49,multi-hop,What does Audrey view her pets as?,Family,"['D15:15', 'D23:18']",,0.0,0.0,,
@@ -1167,7 +1167,7 @@ conv-47,6,open-domain,Does James live in Connecticut?,Likely yes,['D5:1'],,0.0,0
 conv-47,7,open-domain,In which state is the shelter from which James adopted the puppy?,Connecticut.,['D5:1'],,0.0,0.0,,
 conv-47,8,multi-hop,How many pets does James have?,Three dogs.,"['D1:12', 'D1:14', 'D5:1']",,0.0,0.0,,
 conv-47,9,multi-hop,What are the names of James's dogs?,"Ned, Daisy, Max","['D1:14', 'D5:1']",,0.0,0.0,,
-conv-47,10,temporal,When did James adopt Ned?,first week of April 2022,['D5:1'],"9:52 am on 12 April, 2022",0.3636363636363636,0.3333333333333333,True,False
+conv-47,10,temporal,When did James adopt Ned?,first week of April 2022,['D5:1'],the week of 4 April 2022,0.8000000000000002,0.8,True,False
 conv-47,11,temporal,"How was John feeling on April 10, 2022?",seeking solitude,['D6:7'],Not mentioned in the conversations provided.,0.0,0.0,,
 conv-47,12,open-domain,Did James have a girlfriend during April 2022?,Presumably not,['D6:6'],,0.0,0.0,,
 conv-47,13,temporal,When did James visit Italy?,In 2021,['D6:12'],20 April 2022,0.0,0.0,False,True
@@ -1194,7 +1194,7 @@ conv-47,33,open-domain,Did John and James study together?,Yes,['D17:13'],,0.0,0.
 conv-47,34,multi-hop,Which countries did James visit in July 2022?,"Canada, Greenland","['D16:9', 'D17:22']",,0.0,0.0,,
 conv-47,35,open-domain,What additional country did James visit during his trip to Canada?,Greenland,['D17:22'],,0.0,0.0,,
 conv-47,36,open-domain,Who is Jill?,Most likely John's partner.,['D17:24'],,0.0,0.0,,
-conv-47,37,temporal,When did John spend time with his sister and dogs?,"July 21, 2022",['D17:28'],Not mentioned in the context.,0.0,0.0,False,False
+conv-47,37,temporal,When did John spend time with his sister and dogs?,"July 21, 2022",['D17:28'],"The context does not mention John spending time with his sister and dogs. Therefore, there is no applicable date to provide.",0.0,0.0,False,False
 conv-47,38,multi-hop,What happened to John's job situation in 2022?,"quit his IT Job, secured his dream job, aspires to become an eSports competition organizer","['D4:36', 'D18:1', 'D18:7']",,0.0,0.0,,
 conv-47,39,temporal,When did John start his job in IT?,2019,['D18:1'],"Next month, 13 June 2022",0.0,0.0,False,False
 conv-47,40,multi-hop,What kind of tricks do James's pets know?,"swimming, catching frisbees, balancing on a skateboard, sit, stay, paw, and rollover","['D2:17', 'D14:17', 'D14:23', 'D17:16']",,0.0,0.0,,
@@ -1204,13 +1204,13 @@ conv-47,43,temporal,When did John plan his next meeting with his siblings?,"In S
 conv-47,44,open-domain,Why didn't John want to go to Starbucks?,Possibly because he likes to drink beer on his days off.,"['D21:12', 'D21:14']",,0.0,0.0,,
 conv-47,45,multi-hop,What kind of beer does McGee's bar serve?,"Stout, lager","['D21:15', 'D21:17', 'D23:3']",,0.0,0.0,,
 conv-47,46,temporal,When did John and James meet at McGee's bar?,"August 27, 2022",['D21:18'],"9:23 pm on 4 September, 2022",0.2222222222222222,0.16666666666666669,False,False
-conv-47,47,temporal,When did James ask Samantha to be his girlfriend?,"September 3, 2022",['D23:1'],4 September 2022,0.6666666666666666,0.6666666666666666,False,True
+conv-47,47,temporal,When did James ask Samantha to be his girlfriend?,"September 3, 2022",['D23:1'],3 September 2022,1.0,1.0,True,False
 conv-47,48,temporal,"When did James, Samantha and John go to the baseball game together?","September 11, 2022","['D23:5', 'D23:6']",11 September 2022,1.0,1.0,True,False
 conv-47,49,multi-hop,What gaming equipments did John buy or refurbish?,"Sennheiser headphones, Logitech mouse, gaming desk","['D23:8', 'D23:10', 'D20:9']",,0.0,0.0,,
 conv-47,50,temporal,When did James start taking cooking classes?,"September 2, 2022",['D23:13'],"4 September, 2022",0.6666666666666666,0.6666666666666666,False,True
 conv-47,51,multi-hop,Which new games did John start play during the course of the conversation with James?,"AC Valhalla, Witcher 3, FIFA 23, Dungeons of the Dragons, futuristic dystopian game","['D5:4', 'D19:7', 'D30:14', 'D24:1', 'D24:3', 'D8:20']",,0.0,0.0,,
 conv-47,52,temporal,When did John start working on his 2D Adventure mobile game?,approximately summer of 2022,['D25:9'],October 2022,0.3333333333333333,0.18393972058572117,True,False
-conv-47,53,temporal,How long did it take for James to complete his Witcher-inspired game?,six months,"['D6:1', 'D27:2']","From 20 April 2022 to 13 October 2022, which is about 6 months.",0.13333333333333336,0.07692307692307693,,
+conv-47,53,temporal,How long did it take for James to complete his Witcher-inspired game?,six months,"['D6:1', 'D27:2']","From 14 April 2022 to 13 October 2022, which is about 6 months. Short answer: 13 October 2022",0.09999999999999999,0.05555555555555554,,
 conv-47,54,multi-hop,What kind of programming-related events has John hosted?,"online programming competition, programming seminar","['D27:1', 'D28:6']",,0.0,0.0,,
 conv-47,55,temporal,When did John and his programming friends host an online programming competition?,Last week before 13 October 2022.,['D27:1'],13 October 2022,0.6666666666666666,0.36787944117144233,False,True
 conv-47,56,multi-hop,Which of James's family members have visited him in the last year?,"mother, sister","['D17:28', 'D28:19']",,0.0,0.0,,
@@ -1219,11 +1219,11 @@ conv-47,58,temporal,When did James try Cyberpunk 2077 game?,"October 20, 2022",[
 conv-47,59,temporal,When did John and his gaming friends organize the charity tournament?,"On the night of October 30 to 31, 2022",['D29:1'],8 May 2022,0.18181818181818182,0.06295853427918728,False,False
 conv-47,60,multi-hop,What games has John played with his friends at charity tournaments?,"CS:GO, Fortnite, Overwatch and Apex Legends","['D10:4', 'D29:1', 'D29:3']",,0.0,0.0,,
 conv-47,61,temporal,What was James' big moment with Samantha in October 2023?,They decided to live together and rented an apartment not far from McGee's bar.,"['D29:8', 'D29:10']",3 September 2022,0.0,0.0,,
-conv-47,62,temporal,How long did James and Samantha date for before deciding to move in together?,nearly three months,"['D19:14', 'D29:8', 'D29:10']","From 3 September 2022 to 31 October 2022, which is about 1 month.",0.125,0.0,,
+conv-47,62,temporal,How long did James and Samantha date for before deciding to move in together?,nearly three months,"['D19:14', 'D29:8', 'D29:10']","From 10 August 2022 to 31 October 2022, which is approximately 2 months.",0.125,0.07692307692307693,,
 conv-47,63,temporal,"When did James, his family and his dogs start on a road trip together?","November 4, 2022",['D30:1'],"5 November, 2022",0.6666666666666666,0.6666666666666666,False,True
 conv-47,64,temporal,How long did John practice chess for before winning the chess tournament?,nearly four months,"['D17:1', 'D30:2', 'D30:4']",22 July 2022 to 5 November 2022,0.0,0.0,,
 conv-47,65,temporal,When did James and his family visit Mark and Josh?,"November 7, 2022",['D31:1'],7 November 2022,1.0,1.0,True,False
-conv-47,66,temporal,When did John work with a game developer on a project?,"November 5-6, 2022",['D31:2'],7 November 2022,0.6666666666666666,0.6666666666666666,False,True
+conv-47,66,temporal,When did John work with a game developer on a project?,"November 5-6, 2022",['D31:2'],"8:57 pm on 7 November, 2022",0.4444444444444444,0.3333333333333333,False,True
 conv-47,67,single-hop,What programming languages has James worked with?,Python and C++,['D1:8'],,0.0,0.0,,
 conv-47,68,single-hop,What type of mobile application does James plan to build with John?,An app for dog walking and pet care,['D1:14'],,0.0,0.0,,
 conv-47,69,single-hop,How does James plan to make his dog-sitting app unique?,By allowing users to customize their pup's preferences/needs,['D1:16'],,0.0,0.0,,
@@ -1354,7 +1354,7 @@ conv-48,3,temporal,When did Jolene`s mother pass away?,in 2022,['D1:6'],Not ment
 conv-48,4,temporal,When did Jolene's mom gift her a pendant?,in 2010,['D1:8'],2010,0.6666666666666666,0.36787944117144233,True,False
 conv-48,5,open-domain,In what country did Jolene's mother buy her the pendant?,In France,['D1:8'],,0.0,0.0,,
 conv-48,6,multi-hop,What symbolic gifts do Deborah and Jolene have from their mothers?,pendants,"['D1:8', 'D1:9']",,0.0,0.0,,
-conv-48,7,temporal,Which country were Jolene and her mother visiting in 2010?,France,['D1:8'],"Paris, around 23 January, 2023",0.0,0.0,,
+conv-48,7,temporal,Which country were Jolene and her mother visiting in 2010?,France,['D1:8'],"Paris, in 2010. (23 January, 2023)",0.0,0.0,,
 conv-48,8,multi-hop,What helped Deborah find peace when grieving deaths of her loved ones?,"yoga, old photos, the roses and dahlias in a flower garden, nature","['D1:15', 'D2:3', 'D6:4', 'D15:29']",,0.0,0.0,,
 conv-48,9,temporal,When did Deborah's father pass away?,"January 25, 2023",['D2:1'],25 January 2023,1.0,1.0,True,False
 conv-48,10,temporal,When was Deborah's parents' wedding?,in 1993,['D2:3'],1993,0.6666666666666666,0.36787944117144233,True,False
@@ -1416,7 +1416,7 @@ conv-48,62,single-hop,Where did Deborah get her cats?,Luna is from the shelter a
 conv-48,63,single-hop,How old are Deborah's cats?,Max is 8 years old and Luna is 5 years old,"['D22:27', 'D22:29']",,0.0,0.0,,
 conv-48,64,single-hop,Does Deborah like cats?,Yes,"['D22:27', 'D15:25']",,0.0,0.0,,
 conv-48,65,temporal,Which country was Jolene located in during the last week of August 2023?,Brazil,['D23:1'],"This country, approximately on 30 August 2023, was awesome!",0.0,0.0,,
-conv-48,66,temporal,When did Jolene and her partner return home from Rio de Janeiro?,"29 August, 2023",['D23:1'],30 August 2023,0.6666666666666666,0.6666666666666666,False,True
+conv-48,66,temporal,When did Jolene and her partner return home from Rio de Janeiro?,"29 August, 2023",['D23:1'],29 August 2023,1.0,1.0,True,False
 conv-48,67,single-hop,What was Jolene doing with her partner in Rio de Janeiro?,"they went on excursions, checked out some cool yoga classes, visited a lot of delicious cafes, visited an old temple","['D23:15', 'D23:1', 'D23:3', 'D23:17']",,0.0,0.0,,
 conv-48,68,temporal,When did Deborah visit Brazil?,2020,['D23:18'],29 August 2023,0.0,0.0,False,False
 conv-48,69,single-hop,Have Deborah and Jolene been to Rio de Janeiro?,yes,"['D23:1', 'D23:3', 'D23:18']",,0.0,0.0,,
@@ -1634,7 +1634,7 @@ conv-49,41,temporal,Which classes did Evan join in mid-August 2023?,painting cla
 conv-49,42,multi-hop,How did Evan get into painting?,His friend got him into it by gifting him a painting and giving him some advice. The painting inspired Evan.,"['D1:14', 'D1:15', 'D1:16', 'D8:14']",,0.0,0.0,,
 conv-49,43,open-domain,How often does Sam get health checkups?,every three months,"['D2:6', 'D7:2', 'D12:1']",,0.0,0.0,,
 conv-49,44,multi-hop,What kind of subjects does Evan enjoy painting?,"nature landscapes, portraits, abstract minimalism","['D8:20', 'D20:13', 'D20:15', 'D21:10', 'D21:14']",,0.0,0.0,,
-conv-49,45,temporal,Which places in Canada was Evan visiting in July 2023?,"Banff, Rocky Mountains","['D8:27', 'D9:8', 'D9:10']","Canada, specifically areas with snow and lakes, around the week of 31 July 2023.",0.0,0.0,,
+conv-49,45,temporal,Which places in Canada was Evan visiting in July 2023?,"Banff, Rocky Mountains","['D8:27', 'D9:8', 'D9:10']","Canada (likely near the border, as the trip was last week on 7 August, 2023)",0.0,0.0,,
 conv-49,46,open-domain,How do Evan and Sam use creative outlets to cope with life's challenges?,"Evan and Sam use creative activities, like painting and writing, as therapeutic tools to express themselves and cope with stress.","['D21:18', 'D21:22', 'D11:15', 'D11:19']",,0.0,0.0,,
 conv-49,47,temporal,When did Evan go skiing in Banff?,July 2023,"['D8:26', 'D8:27', 'D8:28']",July 2023,1.0,1.0,True,False
 conv-49,48,multi-hop,What new diet and lifestyle change did Sam adopt over time?,"Healthy eating, exercise routine, running, hiking","['D8:1', 'D9:1', 'D21:9', 'D22:1']",,0.0,0.0,,
@@ -1657,7 +1657,7 @@ conv-49,64,multi-hop,Which ailment does Sam have to face due to his weight?,gast
 conv-49,65,open-domain,Does Evan live close to a beach or mountains?,beach,"['D16:16', 'D16:18', 'D16:20']",,0.0,0.0,,
 conv-49,66,temporal,When did Evan lose his job?,end of October 2023,['D16:10'],9 November 2023,0.28571428571428575,0.23884377019126307,False,True
 conv-49,67,temporal,When did Evan and Sam planned a trip to the beach together?,"December, 2023",['D16:24'],"9 November, 2023",0.4,0.3333333333333333,False,True
-conv-49,68,temporal,"What was Sam doing on December 4, 2023?",Attending a Weight Watchers meeting,['D18:6'],"Sam was sharing news and having a conversation on December 4, 2023, but the exact date in the conversation is December 9, 2023.",0.0,0.0,,
+conv-49,68,temporal,"What was Sam doing on December 4, 2023?",Attending a Weight Watchers meeting,['D18:6'],"Sam was sharing news and asking about Evan's activities on December 4, 2023.",0.0,0.0,,
 conv-49,69,multi-hop,Which two significant life events occur in Evan's life in December 2023 with his partner?,his partner gets pregnant and they get married,"['D19:1', 'D21:2']",,0.0,0.0,,
 conv-49,70,temporal,How long did Evan and his partner date before getting married?,four months,"['D5:1', 'D21:1']",The context does not provide enough information to determine the length of time Evan and his partner dated before getting married.,0.0,0.0,,
 conv-49,71,open-domain,Which major holiday season conincides with Evan's wedding?,Christmas,['D21:2'],,0.0,0.0,,
@@ -1665,7 +1665,7 @@ conv-49,72,multi-hop,Which activity did Sam resume in December 2023 after a long
 conv-49,73,temporal,When is Evan planning a big family reunion?,Summer 2024,['D19:11'],June 2024,0.5,0.5,True,False
 conv-49,74,temporal,When did Evan's son fall off his bike?,"Thursday before December 17, 2023.",['D20:3'],17 December 2023,0.7499999999999999,0.513417119032592,False,True
 conv-49,75,temporal,When did Evan announce his marriage to his extended family?,"January 5, 2024",['D23:1'],6 January 2024,0.6666666666666666,0.6666666666666666,False,True
-conv-49,76,temporal,When did Evan finish the painting that's hanging in the exhibit?,"few days before 17 December, 2023.","['D20:13', 'D20:15']",6 December 2023,0.4444444444444444,0.24525296078096154,False,False
+conv-49,76,temporal,When did Evan finish the painting that's hanging in the exhibit?,"few days before 17 December, 2023.","['D20:13', 'D20:15']","6:48 pm on 17 December, 2023",0.5,0.5,True,False
 conv-49,77,multi-hop,How does Evan spend his time with his bride after the wedding?,"family get-together, honeymoon in Canada to see snowy landscapes, ski, taste local cuisine and do some snowshoeing","['D23:15', 'D23:23', 'D23:25', 'D24:9']",,0.0,0.0,,
 conv-49,78,multi-hop,Who did Evan tell about his marriage?,"To Sam, to his friends from work, and to his and his wife's families.","['D21:2', 'D22:4', 'D22:5', 'D23:1', 'D23:5']",,0.0,0.0,,
 conv-49,79,temporal,When will Evan and his partner have their honeymoon in Canada?,February 2024,['D23:23'],February 2024,1.0,1.0,True,False
@@ -1820,7 +1820,7 @@ conv-50,31,temporal,Where was Dave in the last two weeks of August 2023?,San Fra
 conv-50,32,multi-hop,Where did Dave return from with new knowledge of different techniques of car restoration?,San Francisco,"['D17:1', 'D14:1']",,0.0,0.0,,
 conv-50,33,multi-hop,What was Dave doing in San Francisco?,attending a car modification workshop,"['D17:1', 'D14:1']",,0.0,0.0,,
 conv-50,34,temporal,When did Dave return from San Francisco?,"September 1, 2023",['D17:1'],14 August 2023,0.3333333333333333,0.3333333333333333,False,False
-conv-50,35,temporal,When did Calvin book flight tickets to Boston?,last week of August 2023,['D17:6'],"2 September, 2023",0.25,0.17113903967753066,False,True
+conv-50,35,temporal,When did Calvin book flight tickets to Boston?,last week of August 2023,['D17:6'],2 September 2023,0.25,0.17113903967753066,False,True
 conv-50,36,temporal,When was Calvin's album released?,"September 11, 2023",['D18:1'],11 September 2023,1.0,1.0,True,False
 conv-50,37,open-domain,Does Calvin love music tours?,yes,"['D18:7', 'D16:2', 'D7:1']",,0.0,0.0,,
 conv-50,38,temporal,When did Dave have a great jam session with his band?,"September 14, 2023",['D19:1'],"15 September, 2023",0.6666666666666666,0.6666666666666666,False,True
@@ -1828,7 +1828,7 @@ conv-50,39,open-domain,Would Dave prefer working on a Dodge Charger or a Subaru 
 conv-50,40,multi-hop,What was the artists Calvin used to listen to when he was a kid?,Tupac and Dr. Dre,"['D20:8', 'D20:6']",,0.0,0.0,,
 conv-50,41,multi-hop,Which of their family member do Calvin and Dave have nostalgic memories about?,Dad,"['D12:2', 'D20:6']",,0.0,0.0,,
 conv-50,42,open-domain,"Based on the conversation, did Calvin and Dave have a meeting in Boston between August and November 2023? Answer in yes or no.",No,[],,0.0,0.0,,
-conv-50,43,temporal,"Which city was Calvin at on October 3, 2023?",Boston,['D21:1'],"Tokyo, 19 October 2023",0.0,0.0,,
+conv-50,43,temporal,"Which city was Calvin at on October 3, 2023?",Boston,['D21:1'],Tokyo,0.0,0.0,,
 conv-50,44,temporal,When did Calvin met with local artists in Boston?,"October 3, 2023",['D21:1'],3 October 2023,1.0,1.0,True,False
 conv-50,45,multi-hop,What shared activities do Dave and Calvin have?,Working on cars,"['D21:3', 'D21:4']",,0.0,0.0,,
 conv-50,46,multi-hop,What is Dave's favorite activity?,Restoring cars,"['D21:4', 'D22:7', 'D19:7']",,0.0,0.0,,
@@ -1837,7 +1837,7 @@ conv-50,48,temporal,What was Dave doing in the first weekend of October 2023?,at
 conv-50,49,multi-hop,"When Dave was a child, what did he and his father do in the garage?","tinkering with car engines, restoration and refurbishing cars","['D12:2', 'D12:4', 'D22:5']",,0.0,0.0,,
 conv-50,50,temporal,When did Calvin buy his second Ferrari?,first week of October 2023,['D23:16'],15 October 2023,0.5,0.3422780793550613,True,False
 conv-50,51,temporal,When did Calvin and Frank Ocean start collaborating?,August 2022,"['D24:5', 'D15:2']",22 August 2023,0.4,0.3333333333333333,False,True
-conv-50,52,temporal,When did Calvin plan on travelling to Tokyo the second time?,November 2023,['D24:17'],"19 October, 2023",0.4,0.3333333333333333,False,True
+conv-50,52,temporal,When did Calvin plan on travelling to Tokyo the second time?,November 2023,['D24:17'],19 October 2023,0.4,0.3333333333333333,False,True
 conv-50,53,multi-hop,Who supports Calvin in tough times?,friends and team,"['D25:6', 'D29:7']",,0.0,0.0,,
 conv-50,54,multi-hop,What does help Calvin stay connected to the creative process?,Calvin stays connected to the creative process by always staying up-to-date on world events and watching documentaries about artists.,"['D25:8', 'D28:31']",,0.0,0.0,,
 conv-50,55,temporal,When did Calvin visit some of the sights in Boston with a former high school friend?,"October 24, 2023",['D26:1'],24 October 2023,1.0,1.0,True,False
@@ -1847,7 +1847,7 @@ conv-50,58,multi-hop,Which events in Dave's life inspired him to take up auto en
 conv-50,59,multi-hop,How many Ferraris does Calvin own?,two,"['D2:1', 'D23:16']",,0.0,0.0,,
 conv-50,60,multi-hop,What gifts has Calvin received from his artist friends?,"gold chain, custom-made guitar with an octopus on it","['D4:24', 'D4:26', 'D16:14']",,0.0,0.0,,
 conv-50,61,temporal,How long did Dave's work on the Ford Mustang take?,nearly two months,"['D14:11', 'D20:1', 'D21:4']",4 October 2023,0.0,0.0,,
-conv-50,62,temporal,How long was the car modification workshop in San Francisco?,two weeks,"['D14:1', 'D17:1']","The duration is not specified, but it occurred on 14 August 2023.",0.0,0.0,,
+conv-50,62,temporal,How long was the car modification workshop in San Francisco?,two weeks,"['D14:1', 'D17:1']",The conversation does not provide a specific duration for the car workshop in San Francisco. The approximate date given is 14 August 2023.,0.0,0.0,,
 conv-50,63,multi-hop,What style of guitars does Calvin own?,"custom-made yellow guitar with an octopus on it, shiny purple guitar","['D16:13', 'D16:4', 'D16:18', 'D16:19']",,0.0,0.0,,
 conv-50,64,multi-hop,What activities has Dave participated in with his friends?,"weekly visits to local parks, countryside roadtrip, celebration of the opening of his car maintenance shop, card-playing nights","['D10:3', 'D11:1', 'D6:8', 'D15:1']",,0.0,0.0,,
 conv-50,65,temporal,When did Dave take a photo of a Boston clock tower?,September 2023,['D27:6'],"29 October, 2023",0.4,0.3333333333333333,False,True

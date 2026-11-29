@@ -9,3 +9,8 @@ date,change,system,temporal_F1,temporal_BLEU1,dates_right_of_37,session_date_cop
 2026-11-19,event date only (no said date),graph_hybrid_ev3,47.44,39.60,13,14,,"session-date copies unchanged -> copying comes from turn date headers, not event lines"
 2026-11-19,ev3 without plan status,graph_hybrid_ev3_noplan,48.21,41.29,12,14,,
 2026-11-19,ev2 all 10 conversations,graph_hybrid_ev2,42.72,37.78,,,,"all-10 temporal (321 q): flat 33.46/27.39; dates 101/261 vs 55/261; session-date copies 74 vs 115"
+2026-11-19,ev2 + embedding match all 10,graph_hybrid_ev2_emb,43.66,38.07,,,,"all-10 temporal (321 q): dates 99/261 vs flat 55; copies 90 vs 115; original links"
+2026-11-20,plan questions answer level,graph_hybrid_ev2_emb,,,,,32/40,"Abraam: flat 29/40; ev2_emb_noplan 29/40; ev2_emb + cascade links 33/40"
+2026-11-29,ev2_emb rerun with cascade links (default),graph_hybrid_ev2_emb,43.67,38.20,,,,"all-10 temporal: dates 102/261, copies 88"
+2026-11-29,ablation: no plan status,graph_hybrid_ev2_emb_noplan,42.75,36.86,,,,"all-10 temporal: dates 94/261, copies 93"
+2026-11-29,ablation: original links,graph_hybrid_ev2_emb_origlinks,43.66,38.19,,,,"all-10 temporal: dates 101/261, copies 90; reproduces Nov 19 run"
