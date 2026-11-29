@@ -1,56 +1,308 @@
-# Temporal Graph Memory Agent
+# Time-Aware Event Memory for Conversational Agents
 
-DS492 Data Science Capstone I (Fall 2026) — Project #4: Temporal Graph Agent / Persistent Memory
-Instructor: Prof. Mengjia Xu
+Long-term conversational memory is usually a flat store of past turns with no sense of when things happened,
+what is no longer true, or whether something was only planned. This project adds a time-aware event layer on top
+of the raw dialogue: each extracted event carries a status (`planned` / `occurred` / `cancelled`), a date resolved
+by rules from the spoken time phrase and the session date, and `OutcomeOf` links from a plan to what later came of
+it. We evaluate it on the LoCoMo benchmark against a flat TF-IDF retrieval baseline, as part of the DS492 Data
+Science Capstone at NJIT (Fall 2026), Project 4: Temporal Graph Agent / Persistent Memory (Prof. Mengjia Xu).
 
-An agentic memory system built on **Neo4j + LangChain + Graphiti**, evaluated against the
-**LoCoMo** (snap-research/locomo) long-conversation memory benchmark. The agent ingests
-timestamped conversational data, builds a temporal knowledge graph, and answers queries by
-deciding whether it needs current-state, historical, or change-detection reasoning.
+## 1. How it works
 
-## Team
+```
+                 question
+                    |
+             question router  (agent/question_router.py)
+           /        |                  \
+  raw dialogue   when / did it happen /   how has X changed?
+  questions      current state / plan     (Layer 3: future work)
+       |            |
+       |     Layer 2: events + links         status, resolved date, date wording,
+       |     (ingestion/out/*.json, *.csv)   people, evidence turns, OutcomeOf plan -> outcome
+       |            |  evidence turns
+       v            v
+     Layer 1: raw turns (speaker, text, dialogue ID, session date)
+                    |
+   answer step: retrieved turns + one line per retrieved event (date, status, outcome) -> LLM -> answer
+```
 
-| Name | Role |
+- **Layer 1, raw turns.** Every LoCoMo turn with speaker, text, dialogue ID (e.g. `D2:7`) and session date
+  (`flat_rag_baseline/data/locomo_turns_all.csv`).
+- **Layer 2, events and links.** A focused LLM prompt extracts events per session: name, status, the time phrase as
+  spoken, people, evidence turns. Code (not the model) turns the time phrase into a date. A rule-based status check
+  fixes plans that already happened, a rule-based linker proposes plan -> outcome links, and an embedding + NLI
+  filter ("cascade") removes weak links. Each plan then gets a plan state (`fulfilled` / `open`).
+- **Layer 3, topic summaries.** Not built; future work.
+- **Question router.** Regex rules classify a question as `raw_dialogue`, `current_state`, `historical`,
+  `change_detection`, `plan_outcome` or `general_fact` and name a target layer.
+- **Retrieval and answer step.** Graph retrievers find events whose names match the question (keywords, optionally
+  plus sentence embeddings), rank events that overlap a date named in the question first, follow `OutcomeOf` links
+  for plan questions, and return the events' evidence turns, topped up with flat TF-IDF turns to k = 10. The event
+  systems also add one line per retrieved event (resolved date written like LoCoMo gold answers, status, outcomes)
+  after the turns in the answer prompt, which follows LoCoMo's official QA prompt.
+
+## 2. Repo layout
+
+```
+flat_rag_baseline/            baseline, evaluation harness, answer generation and scoring (run from this folder)
+  data/locomo10.json          LoCoMo dataset (unmodified)
+  build_turn_table.py         locomo10.json -> data/locomo_turns_all.csv (Layer 1 turn table)
+  flat_store.py               builds the flat TF-IDF store (results/flat_store_tfidf/)
+  evaluate.py                 retrieval harness (evidence hit@k / recall@k) and the SYSTEMS registry
+  graph_systems.py            event systems (ev, ev2, ev3, ev2_emb ...) for answer generation
+  generate_answers.py         retrieve -> prompt -> LLM; writes results/predictions_*.jsonl
+  answer_scoring.py           LoCoMo F1, BLEU-1, date match and session-date copies
+  compare_answers.py          one F1/BLEU-1 table and chart across prediction files
+  results/                    predictions, scored answers, summaries
+graph_query/                  Layer 2 retrieval (no model calls, no Neo4j)
+  layer2_query.py             Layer2Memory: reads events, links, plan states; event lookup and formatting
+  graph_retriever.py          GraphRetriever and the graph retrieval systems
+  embed_match.py              EmbGraphRetriever: keyword + all-MiniLM-L6-v2 event matching
+  run_eval.py                 scores graph systems with the harness -> graph_query/results/
+ingestion/                    Layer 2 construction (run from the repo root)
+  event_probe.py              LLM event extraction per session -> out/<conv>_events.json
+  date_resolver.py            rule-based dates (self-test; --rescore -> out/<conv>_events_resolved.json)
+  date_scorer.py              checks extracted dates against LoCoMo temporal questions
+  status_check.py             rule-based planned -> occurred fixes -> out/<conv>_events_corrected.json
+  apply_status_corrections.py hand status fixes for conv-26 (out/status_corrections.csv)
+  outcome_linker.py           rule-based OutcomeOf proposals -> out/<conv>_outcome_links.csv
+  write_filtered_links.py     embedding / NLI link filters -> out/<conv>_outcome_links_06.csv, _cascade.csv
+  plan_states.py              plan state per plan -> out/<conv>_plan_states.csv
+  load_layer2.py              loads Layers 1-2 into Neo4j Aura (plain Cypher)
+  run_plan_questions.py       retrieval on the 40 plan questions (out/plan_questions.csv)
+  answer_plan_questions.py    answers the 40 plan questions with the LLM
+  score_plan_answers.py       LLM-judge accuracy + F1/BLEU-1 for the plan answers
+  link_split.py, eval_links.py, embed_links.py, sample_*links.py, score_links.py   link labelling and tuning
+  second_pass.py              second extraction pass (in progress, not part of the results)
+  test_conv26.py, smoke_test.py   Graphiti pilot (negative result) and Neo4j connection test
+  out/                        all Layer 2 outputs, hand labels and plan-question results
+agent/                        question_router.py, memory_agent.py (CLI demo), generate_predictions.py (routed runner)
+graph_schema/entities.py      Graphiti entity/edge types from the pilot (not used by the current pipeline)
+docs/layer2_queries.md        guide to the read-only Layer 2 query functions (graph_query) for the agent
+results/improvement_log.csv   dated log of answer-level results
+Modelfile                     builds qwen2.5-7b-16k (qwen2.5:7b with num_ctx 16384)
+```
+
+## 3. Setup (Windows PowerShell)
+
+Python 3.11. Always run Python as `.venv\Scripts\python.exe` (paths below assume the repo root unless a step
+says otherwise).
+
+```powershell
+py -3.11 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe -m pip install -r flat_rag_baseline/requirements.txt   # numpy, scipy, scikit-learn, matplotlib, openai, pytest
+```
+
+**Ollama.** Port 11434 is blocked on the development machine, so Ollama runs on 11500. Set the host in every
+terminal that runs `ollama`:
+
+```powershell
+$env:OLLAMA_HOST="127.0.0.1:11500"
+ollama serve                                   # leave running in its own terminal
+```
+
+In a second terminal (set `$env:OLLAMA_HOST` again):
+
+```powershell
+ollama pull qwen2.5:7b
+ollama create qwen2.5-7b-16k -f Modelfile      # 16k context window
+ollama pull nomic-embed-text                   # only used by the Graphiti pilot
+```
+
+**.env.** Copy `.env.example` to `.env` and fill it in. The model settings (`LLM_PROVIDER=ollama`,
+`OLLAMA_BASE_URL=http://127.0.0.1:11500/v1`, `OLLAMA_MODEL=qwen2.5-7b-16k`) are read by `event_probe.py`,
+`generate_answers.py` and the agent. Leave `OPENAI_API_KEY` unset.
+
+**Neo4j Aura (optional).** Only needed for `ingestion/load_layer2.py` and the graph demo. Set `NEO4J_URI`,
+`NEO4J_USER`, `NEO4J_PASSWORD` and `NEO4J_DATABASE` (the Aura instance has no database called `neo4j`; use the
+name from Aura's credentials file). On a shared database, delete only your own group, e.g.
+`MATCH (n {group_id:'Avanish_conv26_layer2'}) DETACH DELETE n`; never use Graphiti's `clear_data`.
+
+**Flat store** (needed by every retrieval and answer step; the turn table is committed, the store is not):
+
+```powershell
+cd flat_rag_baseline
+..\.venv\Scripts\python.exe build_turn_table.py
+..\.venv\Scripts\python.exe flat_store.py --embedder tfidf
+cd ..
+```
+
+Tests (no model calls): `.venv\Scripts\python.exe -m pytest graph_query agent` from the repo root, and
+`..\.venv\Scripts\python.exe -m pytest` from `flat_rag_baseline/` (its tests use paths relative to that folder).
+
+## 4. Reproducing the pipeline
+
+All Layer 2 outputs for the 10 conversations are committed in `ingestion/out/`, so steps 1-6 are only needed to
+rebuild them. Conversation IDs: `conv-26 conv-30 conv-41 conv-42 conv-43 conv-44 conv-47 conv-48 conv-49 conv-50`.
+
+**Caution:** event IDs (`conv-26_s2_e3`) are positions in the extraction output. Re-running step 1 renumbers them,
+and the hand labels in `ingestion/out/` (status corrections, link labels, plan-state overrides) no longer line up.
+
+| Step | Command (repo root) | Model? | Time |
+|---|---|---|---|
+| 1. Event extraction | `.venv\Scripts\python.exe ingestion/event_probe.py --conv conv-30 --all` | Yes (Ollama) | 6-27 min per conversation (340-1644 s in `ingestion/out/conv-*_probe.log`) |
+| 2. Date resolver | `.venv\Scripts\python.exe ingestion/date_resolver.py` (27-case self-test), then `... date_resolver.py --rescore --conv conv-30` | No | seconds |
+| 2b. Date check (optional) | `.venv\Scripts\python.exe ingestion/date_scorer.py --conv conv-26 -v` | No | seconds |
+| 3. Status check | `.venv\Scripts\python.exe ingestion/status_check.py --conv conv-30` | No | seconds |
+| 4. Outcome linker | `.venv\Scripts\python.exe ingestion/outcome_linker.py --conv conv-30` | No | seconds |
+| 5. Cascade link filter | `.venv\Scripts\python.exe ingestion/write_filtered_links.py` (all conversations) | Small local encoders only | minutes on CPU |
+| 6. Plan states | `.venv\Scripts\python.exe ingestion/plan_states.py` (all conversations) | No | seconds |
+| 7. Neo4j load (optional) | `.venv\Scripts\python.exe ingestion/load_layer2.py --conv conv-26` (dry run), then `--write`, `--counts` | No | minutes |
+| 8. Retrieval evaluation | see below | No (emb systems load MiniLM) | minutes |
+| 9. Answers + scoring | see below | Yes, one call per question | not logged |
+| 10. Plan questions | see below | Yes (answers and judge) | not logged |
+
+Notes on steps 3 and 5: for `conv-26`, `status_check.py` writes `conv-26_events_corrected_test.json`; the
+`conv-26_events_corrected.json` used everywhere comes from `apply_status_corrections.py` (hand fixes in
+`status_corrections.csv`). `write_filtered_links.py` downloads `all-MiniLM-L6-v2` and
+`cross-encoder/nli-MiniLM2-L6-H768` on first use and always keeps links hand-labelled `y`.
+
+**Step 8, retrieval evaluation** (evidence hit@k / recall@k, no LLM):
+
+```powershell
+.venv\Scripts\python.exe graph_query/run_eval.py --systems flat_tfidf graph_hybrid graph_hybrid_emb graph_noplan graph_nodates graph_hybrid_origlinks --conversations conv-26 conv-30 conv-41 conv-42 conv-43 conv-44 conv-47 conv-48 conv-49 conv-50 --k 5 10
+cd flat_rag_baseline
+..\.venv\Scripts\python.exe evaluate.py --system flat_tfidf --k 5 10      # harness directly; all 10 conversations
+```
+
+**Step 9, answer generation and scoring** (from `flat_rag_baseline/`; omitting `--conversations` means all 10;
+interrupted runs resume; `--dry-run` writes prompts without calling the model):
+
+```powershell
+cd flat_rag_baseline
+..\.venv\Scripts\python.exe generate_answers.py --system graph_hybrid_ev2_emb --category temporal
+..\.venv\Scripts\python.exe answer_scoring.py results/predictions_graph_hybrid_ev2_emb_all_temporal.jsonl --category temporal
+```
+
+Repeat with `--system flat_tfidf`, `graph_hybrid_ev2_emb_noplan`, `graph_hybrid_ev2_emb_origlinks`. Scoring writes
+`results/answers_scored_*.csv`, `answer_summary_*.csv` and `date_summary_*.csv`.
+
+**Step 10, plan questions** (40 hand-written questions in `ingestion/out/plan_questions.csv`, repo root):
+
+```powershell
+.venv\Scripts\python.exe ingestion/run_plan_questions.py      # retrieval only -> plan_q_summary.csv
+.venv\Scripts\python.exe ingestion/answer_plan_questions.py   # LLM answers -> plan_answers_<system>.csv (skips existing files)
+.venv\Scripts\python.exe ingestion/score_plan_answers.py      # LLM judge + plan_answer_overrides.csv -> plan_answers_summary.csv
+```
+
+**Demo / routed runner:** `.venv\Scripts\python.exe agent/memory_agent.py "When did Melanie go camping?" --conv conv-26`
+answers one question through the router; `agent/generate_predictions.py [limit]` runs the routed system on conv-26
+(router -> `graph_hybrid_ev3` or `flat_tfidf`) and writes `agent/results/predictions_full_conv-26.jsonl`.
+
+## 5. Systems
+
+Registered in `flat_rag_baseline/evaluate.py` (`SYSTEMS`); graph systems are defined in
+`graph_query/graph_retriever.py` and `flat_rag_baseline/graph_systems.py`.
+
+| System | What it does |
 |---|---|
-| Avanish Rawat (Team Leader) | Graph & Data Modeling — entity schema, validity-window model |
-| Abraam Shehata | Graph & Data Modeling — confidence/decay, contradiction classification |
-| Sebastian Giraldo | Ingestion & Extraction, non-agentic baseline, evaluation harness |
-| Khushi Sharma | Agent & Query Layer, evaluation query design, report drafting |
+| `flat_tfidf` | Flat baseline: top-k turns by TF-IDF cosine similarity |
+| `flat_openai` | Same with OpenAI embeddings (needs a key; not used in our results) |
+| `graph` | Evidence turns of matching Layer 2 events only (may return fewer than k) |
+| `graph_hybrid` | `graph` first, then TF-IDF turns up to k |
+| `graph_nodates` | `graph_hybrid` without date ranking (retrieval ablation; `run_eval.py` only) |
+| `graph_noplan` | `graph_hybrid` without plan status / OutcomeOf logic |
+| `graph_hybrid_origlinks` | `graph_hybrid` with the original, unfiltered links |
+| `graph_emb` | `graph` with keyword + embedding event matching (`run_eval.py` only) |
+| `graph_hybrid_emb` | `graph_emb` first, then TF-IDF turns |
+| `graph_hybrid_ev` | `graph_hybrid` turns + event lines (ISO dates, status, OutcomeOf) in the prompt |
+| `graph_hybrid_ev_noplan` | `graph_noplan` turns + event lines without status / OutcomeOf |
+| `graph_hybrid_ev2` | `graph_hybrid_ev` with dates written like LoCoMo gold answers ("7 May 2023") |
+| `graph_hybrid_ev2_noplan` | `graph_hybrid_ev2` without status / OutcomeOf |
+| `graph_hybrid_ev3` | `graph_hybrid_ev2`, but the event's date is the only date in its line |
+| `graph_hybrid_ev3_noplan` | `graph_hybrid_ev3` without status / OutcomeOf |
+| `graph_hybrid_ev2_emb` | `graph_hybrid_ev2` with embedding event matching (main system) |
+| `graph_hybrid_ev2_emb_noplan` | `graph_hybrid_ev2_emb` without status / OutcomeOf (ablation) |
+| `graph_hybrid_ev2_emb_origlinks` | `graph_hybrid_ev2_emb` with the original, unfiltered links (ablation) |
 
-## Project Structure
+All graph systems use the cascade-filtered links by default.
 
-```
-temporal-graph-memory-agent/
-├── graph_schema/     # Pydantic entity & edge types, validity-window / confidence-decay logic (Avanish + Abraam)
-├── ingestion/        # LoCoMo parsing, episode conversion, non-agentic baseline (Sebastian)
-├── agent/            # LangChain/LangGraph agent, query routing, retrieval (Khushi)
-├── eval/             # Shared evaluation harness — scoring by category, failure breakdowns (Sebastian, used by all)
-├── docs/             # Weekly report decks, project plan, paper notes
-├── .env.example       # Template for required environment variables
-├── requirements.txt   # Python dependencies
-└── .gitignore
-```
+## 6. Results so far
 
-## Setup
+> **Final evaluation (fair gold-date baseline, all question types, significance tests) in progress; this section
+> will be updated.**
 
-> **Status:** Environment setup not yet finalized — Neo4j hosting and LLM provider are open
-> team decisions (see below). This section will be filled in once decided.
+All answers are from `qwen2.5-7b-16k` at temperature 0, k = 10 turns.
 
-1. Clone the repo and create a virtual environment:
+**Temporal questions, all 10 conversations (321 questions; 261 have a readable gold date).** "Dates right" = the
+answer's date matches the gold date; "session-date copies" = the answer gives the session date instead.
 
-```bash
-   git clone <repo-url>
-   cd temporal-graph-memory-agent
-   python -m venv venv
-   source venv/bin/activate  # Windows: venv\Scripts\activate
-   pip install -r requirements.txt
-```
+| System | F1 | BLEU-1 | Dates right (of 261) | Session-date copies |
+|---|---|---|---|---|
+| `flat_tfidf` | 33.46 | 27.39 | 55 | 115 |
+| `graph_hybrid_ev2` | 42.72 | 37.78 | 101 | 74 |
+| `graph_hybrid_ev2_emb` | **43.67** | **38.20** | **102** | 88 |
+| `graph_hybrid_ev2_emb_noplan` | 42.75 | 36.86 | 94 | 93 |
+| `graph_hybrid_ev2_emb_origlinks` | 43.66 | 38.19 | 101 | 90 |
 
-2. **Open decision — Neo4j hosting:** local via Docker vs. Neo4j AuraDB free tier. TBD.
+Source: `flat_rag_baseline/results/answer_summary_<system>_all_temporal.csv` and
+`date_summary_<system>_all_temporal.csv`; also `results/improvement_log.csv`.
 
-3. **Open decision — LLM provider for Graphiti extraction + agent reasoning:** local via
-   Ollama (free, lower reliability) vs. OpenAI/Anthropic API (costs money, more reliable
-   structured extraction). TBD — affects both graph_schema and agent work, so this needs a
-   team decision, not an individual one.
+**Plan questions (40: 15 "did it happen", 15 "only planned", 10 "current stage").** Accuracy from an LLM judge
+with hand corrections.
 
-4. Download the LoCoMo dataset (see `ingestion/README.md` once added).
+| System | Happened | Only planned | Current stage | Accuracy | F1 | BLEU-1 |
+|---|---|---|---|---|---|---|
+| `flat_tfidf` | 15/15 | 10/15 | 4/10 | 29/40 (72%) | 29.2 | 16.8 |
+| `ev2_emb_noplan` | 13/15 | 10/15 | 6/10 | 29/40 (72%) | 32.4 | 18.4 |
+| `ev2_emb` (original links) | 14/15 | 12/15 | 6/10 | 32/40 (80%) | 29.6 | 16.1 |
+| `ev2_emb_cascade` | 14/15 | 13/15 | 6/10 | 33/40 (82%) | 31.1 | 17.6 |
+
+Source: `ingestion/out/plan_answers_summary.csv` (per-type columns are judge-only; Accuracy includes the hand
+corrections in `plan_answer_overrides.csv`).
+
+**Link precision.** 150 hand-labelled linker links were split into tune / test halves. On the held-out test half,
+25 of 75 original links are correct (33%); the cascade filter (name similarity >= 0.4, then NLI >= 0.306) keeps
+18, of which 16 are correct (89%), at the cost of 9 of the 25 correct links.
+
+Source: `ingestion/out/labeled_links_150_scored.csv` (columns `split`, `name_score`, `nli_score`, `correct`;
+analysis in `ingestion/eval_links.py`).
+
+**Retrieval (evidence hit@10, all 10 conversations, 1,536 non-adversarial questions).**
+
+| System | Single-hop | Multi-hop | Temporal | Open-domain | All |
+|---|---|---|---|---|---|
+| `flat_tfidf` | 63.3 | 48.2 | 65.7 | 40.2 | 59.6 |
+| `graph_hybrid` | 49.6 | 48.6 | 70.4 | 32.6 | 52.7 |
+| `graph_hybrid_emb` | 55.4 | 63.8 | 73.8 | 45.7 | 60.2 |
+
+Source: `graph_query/results/summary_<system>_conv-26_conv-30_..._conv-50.csv`.
+
+Layer 2 size across the 10 conversations (`ingestion/out/conv-*_events_corrected.json`, `conv-*_plan_states.csv`):
+1,239 events (937 occurred, 295 planned, 7 cancelled); 295 plans, 34 fulfilled and 261 open.
+
+## 7. Team and contributions
+
+Team "Persistent Pathways" (Team 2):
+
+- **Avanish Rawat** (team manager): event extraction, date resolution, outcome linker, graph retrieval,
+  answer-level event systems.
+- **Abraam Shehata**: status checker, link filtering, plan states, plan-question evaluation.
+- **Sebastian Giraldo**: flat baseline, evaluation harness, answer scoring.
+- **Khushi Sharma**: question router, memory agent, demo.
+
+## 8. Limitations and future work
+
+- **Small local model.** Every extraction and answer uses a 7B model (qwen2.5-7b-16k) on a laptop; results with
+  larger models (or GPT-4o-mini, as GAM reports) may differ.
+- **Weak baseline.** The flat baseline uses TF-IDF, not dense embeddings, so it is weaker than the vector stores in
+  published systems. A fairer baseline is part of the final evaluation.
+- **Extraction gaps.** Events with no time phrase stay undated, some events are missed or duplicated, and status is
+  sometimes wrong when there is no date.
+- **Linker precision.** The rule-based linker is about 33% precise; the cascade filter raises this to 89% on
+  held-out links but drops some correct links.
+- **Not done yet.** Layer 3 topic summaries and the second extraction pass (`ingestion/second_pass.py`).
+- The router is regex-based, and only the temporal and plan questions have been run for all systems.
+
+## 9. Use of AI tools
+
+Claude and Claude Code were used to help write and review code and documentation. All design decisions, runs and
+results were checked by the team.
+
+## 10. Data and license
+
+This repo includes the LoCoMo dataset (Maharana et al., 2024, "Evaluating Very Long-Term Conversational Memory of
+LLM Agents", https://github.com/snap-research/locomo) at `flat_rag_baseline/data/locomo10.json`. LoCoMo is © the
+original authors and is used unmodified under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
+The repo's MIT license (`LICENSE`) covers our code, not the dataset.
