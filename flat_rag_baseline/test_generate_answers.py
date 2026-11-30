@@ -131,6 +131,32 @@ def test_ev3_turn_date_variants():
 
 
 @needs_tfidf
+@needs_events
+def test_ev3_nd_emb_is_ev2_emb_retrieval_with_ev3_nd_context():
+    """ev3_nd_emb: turns and events of ev2_emb (embedding match), event lines written as ev3's, no DATE lines."""
+    from graph_systems import EventDateOnlyNoTurnDates, EventDateOnlySystem, with_events
+
+    turns = pd.read_csv(TURNS)
+    qs = filter_questions(load_questions(DATA, conversations=["conv-26"]), "temporal").head(5)
+    emb, nd_emb = SYSTEMS["graph_hybrid_ev2_emb"](), SYSTEMS["graph_hybrid_ev3_nd_emb"]()
+    ev3_lines = EventDateOnlySystem(use_plan_status=True, graph=emb.graph)   # ev3 event lines on the emb graph
+    assert type(nd_emb) is EventDateOnlyNoTurnDates and type(nd_emb.graph) is type(emb.graph)
+    assert nd_emb.use_plan_status and nd_emb.session_date_style == "none"
+    for q in (SimpleNamespace(**r._asdict()) for r in qs.itertuples()):
+        ids = nd_emb(q.question, q.conversation_id, 10)
+        assert ids == emb(q.question, q.conversation_id, 10)
+        got = [(e["event_id"], [o["event_id"] for o in os]) for e, os in
+               nd_emb.retrieved_events(q.question, q.conversation_id, 10)]
+        assert got == [(e["event_id"], [o["event_id"] for o in os]) for e, os in
+                       emb.retrieved_events(q.question, q.conversation_id, 10)]
+        context = context_for(nd_emb, turns, q, ids, 10)
+        assert "DATE:" not in context and " said: " not in context
+        events = nd_emb.event_context(q.question, q.conversation_id, 10)
+        assert context == with_events(build_context(turns, q.conversation_id, ids, date_style="none"), events)
+        assert events == ev3_lines.event_context(q.question, q.conversation_id, 10)
+
+
+@needs_tfidf
 def test_flat_tfidf_gd_same_turns_gold_dates():
     turns = pd.read_csv(TURNS)
     flat, gd = SYSTEMS["flat_tfidf"](), SYSTEMS["flat_tfidf_gd"]()

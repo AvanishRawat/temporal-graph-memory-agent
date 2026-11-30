@@ -23,6 +23,8 @@ graph_hybrid_ev / graph_hybrid_ev_noplan keep ISO dates so old results stay repr
                              graph_hybrid_emb, event lines of the events EmbGraphRetriever found, ev2 dates.
     graph_hybrid_ev2_emb_noplan     graph_hybrid_ev2_emb with status and OutcomeOf hidden (use_plan_status=False)
     graph_hybrid_ev2_emb_origlinks  graph_hybrid_ev2_emb with the original (unfiltered) outcome links (link ablation)
+    graph_hybrid_ev3_nd_emb  graph_hybrid_ev3_nd with embedding match on events: turns of graph_hybrid_emb, event
+                             lines of the events EmbGraphRetriever found, ev3 dates, no DATE lines on the turns.
 
 "Retrieved events" are the events whose evidence filled the graph part of the top-k turns, walked in the same
 order and with the same plan logic as GraphRetriever.__call__. Each planned event is followed by its OutcomeOf
@@ -76,6 +78,9 @@ def turns_only(name: str):
         graph = EmbGraphRetriever(use_plan_status=True)
         graph.links = "original"
         return GoldDateEventSystem(use_plan_status=True, graph=graph)
+    if name == "graph_hybrid_ev3_nd_emb":   # ev3_nd with embedding match on events
+        from graph_query.embed_match import EmbGraphRetriever
+        return EventDateOnlyNoTurnDates(use_plan_status=True, graph=EmbGraphRetriever(use_plan_status=True))
     if name not in TURNS_ONLY:
         raise ValueError(f"unknown turns-only graph system {name!r}; expected one of {TURNS_ONLY}")
     return GRAPH_SYSTEMS[name]()
