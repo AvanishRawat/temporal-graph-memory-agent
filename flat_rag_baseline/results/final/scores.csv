@@ -1,0 +1,9 @@
+,flat_tfidf,flat_tfidf,flat_tfidf,flat_tfidf_gd,flat_tfidf_gd,flat_tfidf_gd,graph_hybrid_ev3_nd_emb,graph_hybrid_ev3_nd_emb,graph_hybrid_ev3_nd_emb,graph_hybrid_ev2_emb,graph_hybrid_ev2_emb,graph_hybrid_ev2_emb
+,questions,f1,bleu1,questions,f1,bleu1,questions,f1,bleu1,questions,f1,bleu1
+category,,,,,,,,,,,,
+single-hop,841,46.55,40.37,841,46.9,40.91,841,41.94,35.97,841,41.9,36.05
+multi-hop,282,21.33,14.92,282,21.52,14.65,282,26.94,19.58,282,26.94,19.18
+temporal,321,33.19,27.13,321,39.45,32.84,321,48.67,43.51,321,43.71,38.27
+open-domain,96,12.92,9.68,96,13.32,9.41,96,14.64,10.08,96,16.22,11.5
+adversarial,446,74.66,,446,74.22,,446,75.11,,446,76.23,
+ALL (excl. adversarial),1540,37.05,31.04,1540,38.61,32.46,1540,38.89,32.93,1540,37.94,31.89

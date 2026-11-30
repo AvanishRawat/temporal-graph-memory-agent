@@ -1,0 +1,5 @@
+system,questions,gold_dated,date_match,date_match_pct,session_date_copy,session_date_copy_pct
+flat_tfidf,321,261,53,20.31,118,45.21
+flat_tfidf_gd,321,261,50,19.16,124,47.51
+graph_hybrid_ev3_nd_emb,321,261,162,62.07,20,7.66
+graph_hybrid_ev2_emb,321,261,102,39.08,88,33.72

@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-30T16:03:28",
+  "systems": [
+    "flat_tfidf",
+    "flat_tfidf_gd",
+    "graph_hybrid_ev3_nd_emb",
+    "graph_hybrid_ev2_emb"
+  ],
+  "baseline": "flat_tfidf",
+  "conversations": "all",
+  "k": 10,
+  "limit": null,
+  "models": [
+    "qwen2.5-7b-16k"
+  ],
+  "ollama_model_env": "qwen2.5-7b-16k",
+  "questions_scored": {
+    "flat_tfidf": 1986,
+    "flat_tfidf_gd": 1986,
+    "graph_hybrid_ev3_nd_emb": 1986,
+    "graph_hybrid_ev2_emb": 1986
+  }
+}
