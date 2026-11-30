@@ -39,7 +39,10 @@ Science Capstone at NJIT (Fall 2026), Project 4: Temporal Graph Agent / Persiste
   plus sentence embeddings), rank events that overlap a date named in the question first, follow `OutcomeOf` links
   for plan questions, and return the events' evidence turns, topped up with flat TF-IDF turns to k = 10. The event
   systems also add one line per retrieved event (resolved date written like LoCoMo gold answers, status, outcomes)
-  after the turns in the answer prompt, which follows LoCoMo's official QA prompt.
+  after the turns in the answer prompt, which follows LoCoMo's official QA prompt. The main system,
+  `graph_hybrid_ev3_nd_emb`, matches events with keywords + embeddings, gives each event line only the event's own
+  resolved date, and leaves the chat's `DATE:` session headers out of the turns, so the event dates are the only
+  dates the model sees.
 
 ## 2. Repo layout
 
@@ -49,11 +52,14 @@ flat_rag_baseline/            baseline, evaluation harness, answer generation an
   build_turn_table.py         locomo10.json -> data/locomo_turns_all.csv (Layer 1 turn table)
   flat_store.py               builds the flat TF-IDF store (results/flat_store_tfidf/)
   evaluate.py                 retrieval harness (evidence hit@k / recall@k) and the SYSTEMS registry
-  graph_systems.py            event systems (ev, ev2, ev3, ev2_emb ...) for answer generation
+  graph_systems.py            event systems (ev, ev2, ev3, ev2_emb, ev3_nd_emb ...) for answer generation
   generate_answers.py         retrieve -> prompt -> LLM; writes results/predictions_*.jsonl
   answer_scoring.py           LoCoMo F1, BLEU-1, date match and session-date copies
   compare_answers.py          one F1/BLEU-1 table and chart across prediction files
+  run_full_eval.py            full evaluation in one command: answers, scores, paired significance tests
+  heldout_eval.py             rescores results/final/ without conv-26 (held-out significance; no model calls)
   results/                    predictions, scored answers, summaries
+  results/final/              final run: predictions, scores.md/.csv/.png, dates.csv, significance*.md/.csv
 graph_query/                  Layer 2 retrieval (no model calls, no Neo4j)
   layer2_query.py             Layer2Memory: reads events, links, plan states; event lookup and formatting
   graph_retriever.py          GraphRetriever and the graph retrieval systems
@@ -150,7 +156,7 @@ and the hand labels in `ingestion/out/` (status corrections, link labels, plan-s
 | 6. Plan states | `.venv\Scripts\python.exe ingestion/plan_states.py` (all conversations) | No | seconds |
 | 7. Neo4j load (optional) | `.venv\Scripts\python.exe ingestion/load_layer2.py --conv conv-26` (dry run), then `--write`, `--counts` | No | minutes |
 | 8. Retrieval evaluation | see below | No (emb systems load MiniLM) | minutes |
-| 9. Answers + scoring | see below | Yes, one call per question | not logged |
+| 9. Answers + scoring | see below | Yes, one call per question | several hours for all 4 final systems (laptop RTX 3060 6 GB) |
 | 10. Plan questions | see below | Yes (answers and judge) | not logged |
 
 Notes on steps 3 and 5: for `conv-26`, `status_check.py` writes `conv-26_events_corrected_test.json`; the
@@ -166,17 +172,42 @@ cd flat_rag_baseline
 ..\.venv\Scripts\python.exe evaluate.py --system flat_tfidf --k 5 10      # harness directly; all 10 conversations
 ```
 
-**Step 9, answer generation and scoring** (from `flat_rag_baseline/`; omitting `--conversations` means all 10;
-interrupted runs resume; `--dry-run` writes prompts without calling the model):
+**Step 9, final evaluation** (the results in section 6). Start Ollama in its own terminal
+(model `qwen2.5-7b-16k`; `generate_answers.py` calls it at temperature 0):
+
+```powershell
+$env:OLLAMA_HOST="127.0.0.1:11500"; ollama serve
+```
+
+Then, from `flat_rag_baseline/`:
 
 ```powershell
 cd flat_rag_baseline
-..\.venv\Scripts\python.exe generate_answers.py --system graph_hybrid_ev2_emb --category temporal
-..\.venv\Scripts\python.exe answer_scoring.py results/predictions_graph_hybrid_ev2_emb_all_temporal.jsonl --category temporal
+# 1. answers for all 4 systems (LLM) -> results/final/predictions_*_all.jsonl
+..\.venv\Scripts\python.exe run_full_eval.py --systems flat_tfidf flat_tfidf_gd graph_hybrid_ev3_nd_emb graph_hybrid_ev2_emb --run-name final
+# 2. main comparison: ev3_nd_emb vs flat_tfidf_gd (no model calls), then keep it as significance_vs_gd.md
+..\.venv\Scripts\python.exe run_full_eval.py --systems flat_tfidf_gd graph_hybrid_ev3_nd_emb --run-name final --score-only --baseline flat_tfidf_gd
+Copy-Item results\final\significance.md results\final\significance_vs_gd.md
+# 3. all 4 systems vs flat_tfidf (no model calls) -> scores.md/.csv/.png, dates.csv, significance.md/.csv
+..\.venv\Scripts\python.exe run_full_eval.py --systems flat_tfidf flat_tfidf_gd graph_hybrid_ev3_nd_emb graph_hybrid_ev2_emb --run-name final --score-only
+# 4. held-out significance without conv-26 -> significance_heldout.md/.csv (no model calls)
+..\.venv\Scripts\python.exe heldout_eval.py
 ```
 
-Repeat with `--system flat_tfidf`, `graph_hybrid_ev2_emb_noplan`, `graph_hybrid_ev2_emb_origlinks`. Scoring writes
-`results/answers_scored_*.csv`, `answer_summary_*.csv` and `date_summary_*.csv`.
+`run_full_eval.py` resumes from existing prediction files in `results/final/`, so an interrupted step 1 can simply
+be restarted. Answering all 1,986 questions for all 4 systems takes several hours on a laptop RTX 3060 (6 GB);
+steps 2-4 take seconds to minutes. Every `run_full_eval.py` run rewrites `scores.*`, `dates.csv`,
+`significance.md/.csv` and `run_info.json`, which is why step 3 comes after step 2.
+
+Single systems or categories (omitting `--conversations` means all 10; `--dry-run` writes prompts without calling
+the model):
+
+```powershell
+..\.venv\Scripts\python.exe generate_answers.py --system graph_hybrid_ev3_nd_emb --category temporal
+..\.venv\Scripts\python.exe answer_scoring.py results/predictions_graph_hybrid_ev3_nd_emb_all_temporal.jsonl --category temporal
+```
+
+Scoring writes `results/answers_scored_*.csv`, `answer_summary_*.csv` and `date_summary_*.csv`.
 
 **Step 10, plan questions** (40 hand-written questions in `ingestion/out/plan_questions.csv`, repo root):
 
@@ -195,10 +226,36 @@ answers one question through the router; `agent/generate_predictions.py [limit]`
 Registered in `flat_rag_baseline/evaluate.py` (`SYSTEMS`); graph systems are defined in
 `graph_query/graph_retriever.py` and `flat_rag_baseline/graph_systems.py`.
 
+**Systems in the final evaluation**
+
 | System | What it does |
 |---|---|
-| `flat_tfidf` | Flat baseline: top-k turns by TF-IDF cosine similarity |
-| `flat_openai` | Same with OpenAI embeddings (needs a key; not used in our results) |
+| `flat_tfidf` | Baseline: top-k turns by TF-IDF cosine similarity, session dates as LoCoMo writes them ("1:56 pm on 8 May, 2023") |
+| `flat_tfidf_gd` | Fair baseline: the same turns, with session dates written like LoCoMo gold answers ("8 May 2023"), the date style of the graph systems |
+| `graph_hybrid_ev2_emb` | Embedding event match; turns with their session `DATE:` headers + event lines (gold-style dates, status, OutcomeOf) |
+| `graph_hybrid_ev3_nd_emb` | **Main system.** Embedding event match; event lines carry only the event's resolved date, and the turns have no chat `DATE:` headers |
+
+All graph systems use the cascade-filtered `OutcomeOf` links by default.
+
+**How the main system was chosen.** Before the full run, the rule was fixed in advance: take the variant with the
+most temporal dates right on conv-26, the conversation used for tuning. `graph_hybrid_ev3_nd_emb` got 25 of 37
+(`results/improvement_log.csv`) and was then run once on all 10 conversations. Section 6 also reports results on
+the 9 conversations other than conv-26.
+
+**Ablations** (temporal questions only, all 10 conversations, 321 questions; from `results/improvement_log.csv`,
+run 2026-11-29 together with `graph_hybrid_ev2_emb`, which scored 43.67 F1 / 38.20 BLEU-1, 102 dates right,
+88 session-date copies in that run):
+
+| System | Change | Temporal F1 | BLEU-1 | Dates right (of 261) | Session-date copies |
+|---|---|---:|---:|---:|---:|
+| `graph_hybrid_ev2_emb_noplan` | no status / OutcomeOf | 42.75 | 36.86 | 94 | 93 |
+| `graph_hybrid_ev2_emb_origlinks` | original, unfiltered links | 43.66 | 38.19 | 101 | 90 |
+
+**Other registered systems** (development steps and retrieval ablations):
+
+| System | What it does |
+|---|---|
+| `flat_openai` | Same as `flat_tfidf` with OpenAI embeddings (needs a key; not used in our results) |
 | `graph` | Evidence turns of matching Layer 2 events only (may return fewer than k) |
 | `graph_hybrid` | `graph` first, then TF-IDF turns up to k |
 | `graph_nodates` | `graph_hybrid` without date ranking (retrieval ablation; `run_eval.py` only) |
@@ -212,32 +269,65 @@ Registered in `flat_rag_baseline/evaluate.py` (`SYSTEMS`); graph systems are def
 | `graph_hybrid_ev2_noplan` | `graph_hybrid_ev2` without status / OutcomeOf |
 | `graph_hybrid_ev3` | `graph_hybrid_ev2`, but the event's date is the only date in its line |
 | `graph_hybrid_ev3_noplan` | `graph_hybrid_ev3` without status / OutcomeOf |
-| `graph_hybrid_ev2_emb` | `graph_hybrid_ev2` with embedding event matching (main system) |
+| `graph_hybrid_ev3_nd` | `graph_hybrid_ev3` with no chat `DATE:` headers (keyword event match) |
+| `graph_hybrid_ev3_ndr` | `graph_hybrid_ev3`, `DATE:` headers dropped only for sessions fully covered by dated events |
 | `graph_hybrid_ev2_emb_noplan` | `graph_hybrid_ev2_emb` without status / OutcomeOf (ablation) |
 | `graph_hybrid_ev2_emb_origlinks` | `graph_hybrid_ev2_emb` with the original, unfiltered links (ablation) |
 
-All graph systems use the cascade-filtered links by default.
+## 6. Results
 
-## 6. Results so far
+All answers are from `qwen2.5-7b-16k` at temperature 0, k = 10 turns, all 1,986 LoCoMo questions (10
+conversations). Sources: `flat_rag_baseline/results/final/` (`scores.md`, `significance.md`,
+`significance_vs_gd.md`, `significance_heldout.md`, `dates.csv`, `run_info.json`).
 
-> **Final evaluation (fair gold-date baseline, all question types, significance tests) in progress; this section
-> will be updated.**
+**F1 / BLEU-1 by category, all 10 conversations** (0-100; adversarial F1 = share of questions where the system
+abstained, BLEU-1 not defined there):
 
-All answers are from `qwen2.5-7b-16k` at temperature 0, k = 10 turns.
+| Category | Questions | `flat_tfidf` F1 | BLEU-1 | `flat_tfidf_gd` F1 | BLEU-1 | `graph_hybrid_ev2_emb` F1 | BLEU-1 | `graph_hybrid_ev3_nd_emb` F1 | BLEU-1 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| single-hop | 841 | 46.55 | 40.37 | **46.90** | **40.91** | 41.90 | 36.05 | 41.94 | 35.97 |
+| multi-hop | 282 | 21.33 | 14.92 | 21.52 | 14.65 | **26.94** | 19.18 | **26.94** | **19.58** |
+| temporal | 321 | 33.19 | 27.13 | 39.45 | 32.84 | 43.71 | 38.27 | **48.67** | **43.51** |
+| open-domain | 96 | 12.92 | 9.68 | 13.32 | 9.41 | **16.22** | **11.50** | 14.64 | 10.08 |
+| adversarial | 446 | 74.66 | - | 74.22 | - | **76.23** | - | 75.11 | - |
+| ALL (excl. adversarial) | 1540 | 37.05 | 31.04 | 38.61 | 32.46 | 37.94 | 31.89 | **38.89** | **32.93** |
 
-**Temporal questions, all 10 conversations (321 questions; 261 have a readable gold date).** "Dates right" = the
-answer's date matches the gold date; "session-date copies" = the answer gives the session date instead.
+**Main comparison: `graph_hybrid_ev3_nd_emb` minus `flat_tfidf_gd`, F1**, paired by question. Paired bootstrap
+(10,000 resamples, seed 492), two-sided p; * = p < 0.05. Held-out = the 9 conversations other than conv-26.
 
-| System | F1 | BLEU-1 | Dates right (of 261) | Session-date copies |
-|---|---|---|---|---|
-| `flat_tfidf` | 33.46 | 27.39 | 55 | 115 |
-| `graph_hybrid_ev2` | 42.72 | 37.78 | 101 | 74 |
-| `graph_hybrid_ev2_emb` | **43.67** | **38.20** | **102** | 88 |
-| `graph_hybrid_ev2_emb_noplan` | 42.75 | 36.86 | 94 | 93 |
-| `graph_hybrid_ev2_emb_origlinks` | 43.66 | 38.19 | 101 | 90 |
+| Category | Questions (all 10) | Diff (all 10) | 95% CI | p | Questions (held-out) | Diff (held-out) | 95% CI | p |
+|---|---:|---:|---|---:|---:|---:|---|---:|
+| single-hop | 841 | -4.96 * | [-7.95, -1.90] | 0.0006 | 771 | -5.82 * | [-9.03, -2.55] | 0.0006 |
+| multi-hop | 282 | +5.42 * | [+1.93, +9.02] | 0.0022 | 250 | +4.78 * | [+1.03, +8.59] | 0.0104 |
+| temporal | 321 | +9.22 * | [+5.32, +13.02] | <0.0001 | 284 | +9.53 * | [+5.45, +13.63] | <0.0001 |
+| open-domain | 96 | +1.32 | [-2.85, +5.64] | 0.5584 | 83 | +0.27 | [-4.09, +4.86] | 0.9276 |
+| adversarial | 446 | +0.90 | [-3.59, +5.16] | 0.7360 | 399 | +1.25 | [-3.51, +6.02] | 0.6446 |
+| ALL (excl. adversarial) | 1540 | +0.29 | [-1.77, +2.28] | 0.7772 | 1388 | -0.41 | [-2.54, +1.75] | 0.7014 |
 
-Source: `flat_rag_baseline/results/answer_summary_<system>_all_temporal.csv` and
-`date_summary_<system>_all_temporal.csv`; also `results/improvement_log.csv`.
+Wilcoxon signed-rank tests agree on every row (`significance_vs_gd.md`, `significance_heldout.md`; BLEU-1 in
+`significance_heldout.md` and `significance.csv`). The held-out overall p after Holm correction across the two
+baselines is 0.7014. Against plain `flat_tfidf`, `graph_hybrid_ev3_nd_emb` is +15.48 F1 on temporal questions and
++1.84 overall (p = 0.0782, not significant); `flat_tfidf_gd` alone is +6.26 on temporal and +1.56 overall over
+`flat_tfidf` (both p < 0.0001), so date formatting by itself accounts for part of the temporal gain
+(`significance.md`).
+
+**Temporal dates.** "Dates right" = the answer's date matches the gold date; "session-date copies" = the answer
+gives the session date instead. Rates are of the temporal questions with a readable gold date (261 of 321 on all
+10; 224 of 284 held-out).
+
+| System | Dates right (all 10) | Session-date copies (all 10) | Dates right (held-out) | Session-date copies (held-out) |
+|---|---:|---:|---:|---:|
+| `flat_tfidf` | 53 (20.31%) | 118 (45.21%) | 50 (22.32%) | 96 (42.86%) |
+| `flat_tfidf_gd` | 50 (19.16%) | 124 (47.51%) | 47 (20.98%) | 101 (45.09%) |
+| `graph_hybrid_ev2_emb` | 102 (39.08%) | 88 (33.72%) | not computed | not computed |
+| `graph_hybrid_ev3_nd_emb` | **162 (62.07%)** | **20 (7.66%)** | **136 (60.71%)** | **18 (8.04%)** |
+
+**Summary.** The time-aware event layer gives significant gains on temporal questions (+9.2 F1 over the fair
+baseline on all 10 conversations, +9.5 on the 9 held-out conversations) and on multi-hop questions (+5.4), and it
+roughly triples the number of correct dates (162 vs 50 of 261) while cutting session-date copies from 124 to 20. It also costs about 5 F1
+on single-hop questions, which is significant, and there is no significant overall difference from the fair
+baseline (+0.29 on all 10, -0.41 held-out, both p > 0.7). The conclusions are the same with and without the tuning
+conversation.
 
 **Plan questions (40: 15 "did it happen", 15 "only planned", 10 "current stage").** Accuracy from an LLM judge
 with hand corrections.
@@ -284,16 +374,26 @@ Team "Persistent Pathways" (Team 2):
 
 ## 8. Limitations and future work
 
-- **Small local model.** Every extraction and answer uses a 7B model (qwen2.5-7b-16k) on a laptop; results with
-  larger models (or GPT-4o-mini, as GAM reports) may differ.
+- **Single-hop trade-off.** The main system loses about 5 F1 on single-hop questions (significant, also
+  held-out). The event lines appear to crowd out simple fact lookups that the flat turns answer directly; error
+  analysis is in progress.
+- **F1 and dates.** Token F1 gives partial credit to an answer that copies the session date (it shares the month and
+  year with the gold date) and 0 to a correct date written in another format. That is why we also report dates
+  right and session-date copies.
+- **One small local model.** Every extraction and answer uses one 7B model (qwen2.5-7b-16k) on a laptop; results
+  with larger models (or GPT-4o-mini, as GAM reports) may differ.
+- **One benchmark.** Results are on LoCoMo only.
+- **Tuning on conv-26.** Prompts, date rules, embedding-match settings and the choice of main system were tuned on
+  conv-26; the held-out results (the other 9 conversations) are reported for that reason.
 - **Weak baseline.** The flat baseline uses TF-IDF, not dense embeddings, so it is weaker than the vector stores in
-  published systems. A fairer baseline is part of the final evaluation.
+  published systems. `flat_tfidf_gd` removes the date-format advantage but not this one.
 - **Extraction gaps.** Events with no time phrase stay undated, some events are missed or duplicated, and status is
   sometimes wrong when there is no date.
 - **Linker precision.** The rule-based linker is about 33% precise; the cascade filter raises this to 89% on
   held-out links but drops some correct links.
 - **Not done yet.** Layer 3 topic summaries and the second extraction pass (`ingestion/second_pass.py`).
-- The router is regex-based, and only the temporal and plan questions have been run for all systems.
+- The router is regex-based. Only the 4 systems in section 6 were run on all question types; the other
+  answer-level systems were run on temporal and plan questions (`graph_hybrid_ev2` also on all conv-26 questions).
 
 ## 9. Use of AI tools
 

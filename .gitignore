@@ -9,3 +9,7 @@ logs/
 
 # Embedding cache (graph_query/embed_match.py)
 graph_query/cache/
+
+# Local backups of results and ingestion outputs
+flat_rag_baseline/results/final_backup_*/
+ingestion/out/backup_*/

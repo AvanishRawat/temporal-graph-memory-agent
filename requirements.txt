@@ -10,3 +10,13 @@ httpx==0.28.1
 # Answer scoring (F1 / BLEU-1) and embeddings
 nltk
 sentence-transformers
+
+# Also imported by the code (versions as installed in .venv)
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+openai==3.20.0
+neo4j==6.3.1
+requests==2.34.2
+pytest==9.1.1
