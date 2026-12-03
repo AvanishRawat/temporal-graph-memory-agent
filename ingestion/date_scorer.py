@@ -79,10 +79,12 @@ def gold_span(answer: str, said_on: date) -> Optional[tuple[date, date]]:
 
 
 def content_words(text: str) -> set[str]:
+    """Lowercase words longer than 2 letters that are not in STOPWORDS."""
     return {w for w in re.findall(r"[a-z]+", text.lower()) if w not in STOPWORDS and len(w) > 2}
 
 
 def score(events_path: Path, conv_id: str, loose: bool, verbose: bool) -> None:
+    """Score event dates against the conversation's temporal questions and print the tallies per date field."""
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     sample = next(c for c in data if c["sample_id"] == conv_id)
     sessions = json.loads(events_path.read_text(encoding="utf-8"))
@@ -144,6 +146,7 @@ def score(events_path: Path, conv_id: str, loose: bool, verbose: bool) -> None:
 
 
 def main() -> None:
+    """Command line: parse arguments and run score()."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--conv", default="conv-26")
     ap.add_argument("--events", default=None, help="default: out/<conv>_events_resolved.json")

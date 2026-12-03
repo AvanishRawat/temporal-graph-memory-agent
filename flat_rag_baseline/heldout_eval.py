@@ -33,6 +33,7 @@ OUT = FINAL / "significance_heldout.md"
 
 
 def score_all(questions: pd.DataFrame) -> dict[str, pd.DataFrame]:
+    """Score the final all-10 prediction files of SYSTEM and each baseline on the given questions."""
     scored = {}
     for s in [SYSTEM, *BASELINES]:
         path = FINAL / f"predictions_{s}_all.jsonl"
@@ -54,6 +55,7 @@ def compare(scored: dict[str, pd.DataFrame]) -> pd.DataFrame:
 
 
 def table(held: pd.DataFrame, full: pd.DataFrame, metric: str) -> list[str]:
+    """Markdown table rows of held-out significance results for one metric ('f1' or 'bleu1')."""
     name = {"f1": "F1", "bleu1": "BLEU-1"}[metric]
     ref = full[full.metric == metric].set_index(["baseline", "category"])["diff"]
     lines = [f"| Baseline | Category | Questions | {SYSTEM} {name} | Baseline {name} | Diff | 95% CI | p (bootstrap) "
@@ -73,6 +75,7 @@ def table(held: pd.DataFrame, full: pd.DataFrame, metric: str) -> list[str]:
 
 
 def dates_table(scored: dict[str, pd.DataFrame], full: dict[str, pd.DataFrame]) -> list[str]:
+    """Markdown table rows of temporal date metrics (dates right, session-date copies), held-out and all 10."""
     lines = ["| System | Temporal questions | Gold dated | Dates right | % | Session-date copies | % "
              "| Dates right %, all 10 | Copies %, all 10 |",
              "|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
@@ -103,8 +106,8 @@ if __name__ == "__main__":
           "Held-out questions per category: " + ", ".join(
               f"{c} {counts.get(c, 0)}" for c in CATEGORIES if c != OVERALL)
           + f"; {OVERALL} {int((held_q.category != 'adversarial').sum())}; total {len(held_q)}.", "",
-          f"## F1 (system minus baseline, 0-100, paired by question)", "", *table(held, full, "f1"), "",
-          f"## BLEU-1", "", *table(held, full, "bleu1"), "",
+          "## F1 (system minus baseline, 0-100, paired by question)", "", *table(held, full, "f1"), "",
+          "## BLEU-1", "", *table(held, full, "bleu1"), "",
           "## Temporal dates (held-out)", "", *dates_table(held_scored, full_scored), "",
           f"* p < 0.05 (bootstrap, uncorrected). Bootstrap: {N_BOOT:,} resamples, seed {SEED}; Wilcoxon signed-rank "
           "drops ties. Holm: across the two overall comparisons (vs flat_tfidf_gd, vs flat_tfidf), F1 and BLEU-1 "

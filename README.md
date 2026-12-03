@@ -66,6 +66,7 @@ graph_query/                  Layer 2 retrieval (no model calls, no Neo4j)
   embed_match.py              EmbGraphRetriever: keyword + all-MiniLM-L6-v2 event matching
   run_eval.py                 scores graph systems with the harness -> graph_query/results/
 ingestion/                    Layer 2 construction (run from the repo root)
+  README.md                   every ingestion script grouped by purpose (pipeline, link labelling, helpers, legacy)
   event_probe.py              LLM event extraction per session -> out/<conv>_events.json
   date_resolver.py            rule-based dates (self-test; --rescore -> out/<conv>_events_resolved.json)
   date_scorer.py              checks extracted dates against LoCoMo temporal questions
@@ -85,6 +86,7 @@ ingestion/                    Layer 2 construction (run from the repo root)
 agent/                        question_router.py, memory_agent.py (CLI demo), generate_predictions.py (routed runner)
 graph_schema/entities.py      Graphiti entity/edge types from the pilot (not used by the current pipeline)
 docs/layer2_queries.md        guide to the read-only Layer 2 query functions (graph_query) for the agent
+eval/                         empty placeholder from the initial layout; evaluation lives in flat_rag_baseline/ and graph_query/
 results/improvement_log.csv   dated log of answer-level results
 Modelfile                     builds qwen2.5-7b-16k (qwen2.5:7b with num_ctx 16384)
 ```

@@ -63,6 +63,7 @@ def default_group(conv_id: str) -> str:
 
 
 def load_conversation(conv_id: str) -> dict:
+    """The 'conversation' dict of one LoCoMo sample from DATA_PATH."""
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     return next(c for c in data if c["sample_id"] == conv_id)["conversation"]
 
@@ -83,6 +84,7 @@ def extraction_instructions(conv: dict, date_text: str) -> str:
 
 
 def build_episode(conv: dict, conv_id: str, n: int) -> dict:
+    """One session as a Graphiti episode dict (name, body text, description, reference time, turn count)."""
     date_text = conv[f"session_{n}_date_time"]
     lines = []
     for turn in conv[f"session_{n}"]:
@@ -152,6 +154,7 @@ def build_graphiti(driver):
 
 
 def show(result, n: int) -> None:
+    """Print the nodes and edges Graphiti extracted for one session."""
     print(f"\n=== session {n}: {len(result.nodes)} nodes, {len(result.edges)} edges ===")
     for node in result.nodes:
         kinds = [label for label in node.labels if label != "Entity"] or ["(untyped)"]
@@ -162,6 +165,7 @@ def show(result, n: int) -> None:
 
 
 async def run(sessions: list[int], group_id: str, conv: dict, conv_id: str, grep: str) -> None:
+    """Ingest the given sessions into Graphiti under group_id, in date order, printing what each produced."""
     from graphiti_core.driver.neo4j_driver import Neo4jDriver
     from graphiti_core.nodes import EpisodeType
 
@@ -251,6 +255,7 @@ async def run(sessions: list[int], group_id: str, conv: dict, conv_id: str, grep
 
 
 def main() -> None:
+    """Command line: dry run (show the episodes) or ingest the chosen sessions into Graphiti."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--conv", default=DEFAULT_CONV, help="LoCoMo sample id, e.g. conv-26")
     ap.add_argument("--sessions", default="1-4", help="e.g. 1-4 or 1,2,9")

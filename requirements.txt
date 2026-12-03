@@ -1,5 +1,4 @@
 # Core
-graphiti-core==0.30.2
 python-dotenv
 pydantic
 
@@ -9,7 +8,7 @@ pandas
 httpx==0.28.1
 # Answer scoring (F1 / BLEU-1) and embeddings
 nltk
-sentence-transformers
+sentence-transformers==6.3.0
 
 # Also imported by the code (versions as installed in .venv)
 numpy==2.4.6
@@ -20,3 +19,6 @@ openai==3.20.0
 neo4j==6.3.1
 requests==2.34.2
 pytest==9.1.1
+
+# Legacy Graphiti pilot only (ingestion/test_conv26.py, smoke_test.py); not needed for the final results
+graphiti-core==0.30.2

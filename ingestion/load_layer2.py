@@ -164,6 +164,7 @@ def usable_links(rows: list[dict]) -> list[dict]:
 
 
 def build_rows(conv_id: str, plan_states_path: Path) -> dict[str, list[dict]]:
+    """Build the row lists (sessions, turns, events, evidence, people, outcomes, plan states) for one conversation."""
     events_path, links_path = input_paths(conv_id)
     match = [c for c in json.loads(DATA_PATH.read_text(encoding="utf-8")) if c["sample_id"] == conv_id]
     if not match:
@@ -204,6 +205,7 @@ def build_rows(conv_id: str, plan_states_path: Path) -> dict[str, list[dict]]:
 
 
 def dry_run(rows: dict[str, list[dict]], g: str) -> None:
+    """Print the node, relationship and property counts that --write would create, without connecting."""
     turn_ids = {t["turn_id"] for t in rows["turns"]}
     missing = [r for r in rows["evidence"] if r["turn_id"] not in turn_ids]
     print(f"\nDry run (no connection), group_id={g}\n")
@@ -226,6 +228,7 @@ def dry_run(rows: dict[str, list[dict]], g: str) -> None:
 
 
 def connect():
+    """Open a Neo4j driver from .env and check connectivity; return (driver, database). Exits if unreachable."""
     from neo4j import GraphDatabase
 
     load_dotenv(ROOT / ".env")
@@ -242,6 +245,7 @@ def connect():
 
 
 def write(rows: dict[str, list[dict]], g: str) -> None:
+    """MERGE every row list into Neo4j with its query from QUERIES and print the write counters."""
     driver, database = connect()
     with driver, driver.session(database=database) as session:
         for step, query in QUERIES.items():
@@ -252,6 +256,7 @@ def write(rows: dict[str, list[dict]], g: str) -> None:
 
 
 def counts(g: str) -> None:
+    """Print read-only node and relationship counts for one group_id."""
     driver, database = connect()
     with driver, driver.session(database=database) as session:
         nodes = session.execute_read(lambda tx: [r.data() for r in tx.run(COUNT_NODES, g=g)])
@@ -266,6 +271,7 @@ def counts(g: str) -> None:
 
 
 def main() -> None:
+    """Command line: dry run (default), --write, or --counts for one conversation."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--conv", default="conv-26")
     ap.add_argument("--plan-states", help="plan-states CSV (default: out/<conv>_plan_states.csv; skipped if absent)")

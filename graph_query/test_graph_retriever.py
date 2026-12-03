@@ -29,6 +29,7 @@ needs_tfidf = pytest.mark.skipif(not (TFIDF_STORE / "info.json").exists(), reaso
 
 @pytest.fixture(scope="module")
 def graph():
+    """One GraphRetriever shared by the tests in this module."""
     return GraphRetriever()
 
 

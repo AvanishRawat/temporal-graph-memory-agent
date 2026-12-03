@@ -49,10 +49,12 @@ RETRY_NOTE = "\nKeep the answer short: at most 8 events, each listed once."
 
 
 def ollama_host() -> str:
+    """OLLAMA_BASE_URL without its trailing /v1 (for Ollama's native /api endpoints)."""
     return re.sub(r"/v1/?$", "", os.environ.get("OLLAMA_BASE_URL", "http://127.0.0.1:11500/v1"))
 
 
 def build_messages(conv: dict, n: int, existing: list[str], retry: bool) -> list[dict]:
+    """Chat messages for one session: the event_probe SYSTEM prompt, the turns, FOCUS and the already-extracted names."""
     date_text = conv[f"session_{n}_date_time"]
     lines = [f'[{t["dia_id"]}] {t["speaker"]}: {t["text"]}' for t in conv[f"session_{n}"]]
     listed = "\n".join(f"- {name}" for name in existing) or "- (none)"
@@ -62,6 +64,7 @@ def build_messages(conv: dict, n: int, existing: list[str], retry: bool) -> list
 
 
 def call_model(client, messages: list[dict]) -> tuple[str, str]:
+    """Call MODEL at temperature 0 with the ProbeResult JSON schema; return (reply text, finish_reason)."""
     schema = {"name": "events", "schema": ep.ProbeResult.model_json_schema(), "strict": True}
     resp = client.chat.completions.create(
         model=MODEL, messages=messages, temperature=0, max_tokens=MAX_TOKENS,
@@ -71,6 +74,7 @@ def call_model(client, messages: list[dict]) -> tuple[str, str]:
 
 
 def looks_looped(events: list) -> bool:
+    """True if there are 6+ events and at most half the names are distinct (the model repeated itself)."""
     names = [e.name.strip().lower() for e in events]
     return len(names) >= 6 and len(set(names)) <= len(names) / 2
 
@@ -113,6 +117,7 @@ class Embedder:
         self.cache: dict[str, list[float]] = {}
 
     def embed(self, texts: list[str]) -> list[list[float]]:
+        """Embeddings for texts, computing (and caching) only the ones not seen before."""
         todo = [t for t in dict.fromkeys(texts) if t not in self.cache]
         if todo:
             if self.st is not None:
@@ -123,12 +128,13 @@ class Embedder:
                                   json={"model": "nomic-embed-text", "input": [f"clustering: {t}" for t in todo]})
                 r.raise_for_status()
                 vecs = r.json()["embeddings"]
-            self.cache.update(zip(todo, vecs))
+            self.cache.update(zip(todo, vecs, strict=False))
         return [self.cache[t] for t in texts]
 
 
 def cosine(a: list[float], b: list[float]) -> float:
-    dot = sum(x * y for x, y in zip(a, b))
+    """Cosine similarity of two vectors (0 if either has zero length)."""
+    dot = sum(x * y for x, y in zip(a, b, strict=False))
     return dot / (math.sqrt(sum(x * x for x in a)) * math.sqrt(sum(y * y for y in b)) or 1.0)
 
 
@@ -159,6 +165,7 @@ def dedupe(candidates: dict, existing: dict, threshold: float, embedder: Embedde
 
 
 def write_outputs(conv_id: str, conv: dict, candidates: dict, attempts: dict, meta: dict) -> None:
+    """Write out/<conv>_events_secondpass.json (kept events) and _secondpass_candidates.json, and print each candidate."""
     kept = {}
     for n in sorted(candidates, key=int):
         evs = [{k: c[k] for k in ("name", "status", "date_wording", "date_resolved", "people", "evidence")}
@@ -182,6 +189,7 @@ def write_outputs(conv_id: str, conv: dict, candidates: dict, attempts: dict, me
 
 
 def run(conv_id: str, threshold: float) -> None:
+    """Run the second pass on every session of a conversation (model calls), dedupe the candidates and write the outputs."""
     from openai import OpenAI
 
     client = OpenAI(api_key="ollama", base_url=os.environ.get("OLLAMA_BASE_URL", "http://127.0.0.1:11500/v1"),
@@ -211,6 +219,7 @@ def run(conv_id: str, threshold: float) -> None:
 
 
 def rededupe(conv_id: str, threshold: float) -> None:
+    """Redo the dedupe from the saved candidates file with a new threshold; no model calls."""
     saved = json.loads((OUT_DIR / f"{conv_id}_secondpass_candidates.json").read_text(encoding="utf-8"))
     data = json.loads(ep.DATA_PATH.read_text(encoding="utf-8"))
     conv = next(c for c in data if c["sample_id"] == conv_id)["conversation"]
@@ -223,6 +232,7 @@ def rededupe(conv_id: str, threshold: float) -> None:
 
 
 def merge(conv_id: str) -> None:
+    """Back up the events files, then append the kept second-pass events to the end of each session in out/<conv>_events.json."""
     main_path = OUT_DIR / f"{conv_id}_events.json"
     new = json.loads((OUT_DIR / f"{conv_id}_events_secondpass.json").read_text(encoding="utf-8"))
     BACKUP_DIR.mkdir(exist_ok=True)
@@ -248,6 +258,7 @@ def merge(conv_id: str) -> None:
 
 
 def verify(conv_id: str) -> None:
+    """Check that every old event in _resolved/_corrected matches its backup; exit 0 if so, 1 otherwise."""
     ok = True
     for suffix in ("_resolved", "_corrected"):
         new_p, old_p = OUT_DIR / f"{conv_id}_events{suffix}.json", BACKUP_DIR / f"{conv_id}_events{suffix}.json"
@@ -270,6 +281,7 @@ def verify(conv_id: str) -> None:
 
 
 def main() -> None:
+    """Command line: run (default), --rededupe, --merge or --verify for one conversation."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--conv", default="conv-26")
     ap.add_argument("--threshold", type=float, default=0.85)

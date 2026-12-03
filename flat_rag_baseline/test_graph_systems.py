@@ -164,7 +164,7 @@ def test_ev3_same_turns_and_events_only_event_dates():
             a = ev2.event_context(q.question, q.conversation_id, 10).splitlines()
             b = ev3.event_context(q.question, q.conversation_id, 10).splitlines()
             assert len(a) == len(b)
-            for la, lb in zip(a[1:], b[1:]):
+            for la, lb in zip(a[1:], b[1:], strict=False):
                 assert "said:" not in lb and not ISO.search(lb), lb
                 assert ("date: " in lb and "unresolved" not in lb) != ("mentioned in the session of" in lb), lb
                 assert _fields_without_dates(la) == _fields_without_dates(lb)

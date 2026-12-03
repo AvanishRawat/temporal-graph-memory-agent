@@ -25,6 +25,7 @@ FIXABLE = [12, 36, 57, 68, 73]
 
 class NoModel(Embedder):
     def similarities(self, mem, question):
+        """Fail the test if embedding similarities are requested."""
         raise AssertionError("embedding used with weight=0, top_n=0, cutoff=None")
 
 

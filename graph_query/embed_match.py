@@ -76,12 +76,14 @@ class Embedder:
         self._queries: dict[str, np.ndarray] = {}
 
     def model(self):
+        """The SentenceTransformer for model_name, loaded once and shared across instances."""
         if Embedder._model is None or Embedder._model[0] != self.model_name:
             from sentence_transformers import SentenceTransformer
             Embedder._model = (self.model_name, SentenceTransformer(self.model_name))
         return Embedder._model[1]
 
     def encode(self, texts: list[str]) -> np.ndarray:
+        """Encode texts into L2-normalized float32 embeddings (one row per text)."""
         return np.asarray(self.model().encode(texts, normalize_embeddings=True, show_progress_bar=False),
                           dtype=np.float32)
 
@@ -110,7 +112,7 @@ class Embedder:
         ids, vecs = self.event_vectors(mem)
         if question not in self._queries:
             self._queries[question] = self.encode([question])[0]
-        return dict(zip(ids, (vecs @ self._queries[question]).tolist()))
+        return dict(zip(ids, (vecs @ self._queries[question]).tolist(), strict=False))
 
 
 class EmbGraphRetriever(GraphRetriever):

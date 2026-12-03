@@ -71,6 +71,7 @@ Answer with JSON only, in the form {"events": [...]}."""
 
 
 def build_messages(conv: dict, n: int) -> list[dict]:
+    """Chat messages for one session: the SYSTEM prompt plus the dated session turns."""
     date_text = conv[f"session_{n}_date_time"]
     lines = [f'[{t["dia_id"]}] {t["speaker"]}: {t["text"]}' for t in conv[f"session_{n}"]]
     user = f"Conversation date: {date_text}\n\n" + "\n".join(lines) + "\n\nList every event in this conversation."
@@ -78,6 +79,7 @@ def build_messages(conv: dict, n: int) -> list[dict]:
 
 
 def parse_result(text: str) -> ProbeResult:
+    """Strip Markdown code fences from the model reply and validate it as a ProbeResult."""
     text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.MULTILINE).strip()
     return ProbeResult.model_validate_json(text)
 
@@ -86,6 +88,7 @@ MAX_TOKENS = 3000  # normal replies are ~350 tokens; caps a model that loops
 
 
 def call_model(client, model: str, messages: list[dict]) -> str:
+    """Call the chat model at temperature 0 with the ProbeResult JSON schema (plain JSON mode as fallback); return the reply text."""
     from openai import APITimeoutError
 
     schema = {"name": "events", "schema": ProbeResult.model_json_schema(), "strict": True}
@@ -169,6 +172,7 @@ def temporal_coverage(conv_qa: list[dict], events_by_session: dict[int, list[Pro
 
 
 def main() -> None:
+    """Command line: extract events for the chosen sessions; with --all, save out/<conv>_events.json and print coverage."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--conv", default="conv-26")
     ap.add_argument("--sessions", default="2-4", help="e.g. 2-4 or 2,4")

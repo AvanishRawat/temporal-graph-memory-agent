@@ -19,10 +19,12 @@ CONV = "conv-26"
 
 @pytest.fixture(scope="module")
 def mem():
+    """Layer2Memory for CONV, shared by the tests in this module."""
     return Layer2Memory(CONV)
 
 
 def ids(events):
+    """The event_id of each event, in order."""
     return [e["event_id"] for e in events]
 
 

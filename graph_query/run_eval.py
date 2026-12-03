@@ -34,6 +34,7 @@ def load_harness():
 
 
 def main():
+    """Score the chosen systems with the retrieval harness and write per-question and summary CSVs to RESULTS."""
     systems = {"flat_tfidf": None, **GRAPH_SYSTEMS}
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--systems", nargs="+", default=list(systems), choices=list(systems))

@@ -1,3 +1,4 @@
+# See the repo-root requirements.txt for the full, pinned list.
 numpy
 pandas
 scipy

@@ -20,7 +20,6 @@ re-running extraction (event_probe.py --all) changes them.
     python ingestion/date_resolver.py --rescore  # conv-26_events.json -> conv-26_events_resolved.json
 """
 import argparse
-import calendar
 import json
 import re
 from datetime import date, datetime, timedelta
@@ -178,6 +177,7 @@ SELF_TEST = [
 
 
 def self_test() -> bool:
+    """Run resolve() on every SELF_TEST case, print each result, and return True if all pass."""
     failures = 0
     for wording, when, expected in SELF_TEST:
         got = resolve(wording, when)
@@ -222,6 +222,7 @@ def rescore(conv_id: str) -> None:
 
 
 def main() -> None:
+    """Command line: run the self-test (default) or --rescore one conversation's saved events."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--rescore", action="store_true", help="re-date saved events instead of running the self-test")
     ap.add_argument("--conv", default="conv-26")

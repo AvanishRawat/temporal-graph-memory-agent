@@ -69,10 +69,12 @@ def content_words(name: str) -> set[str]:
 
 
 def people(ev: dict) -> set[str]:
+    """The event's people, stripped and lowercased."""
     return {p.strip().lower() for p in ev["people"]}
 
 
 def outcome_note(outcome_name: str, shared: set[str]) -> str:
+    """The outcome name minus the words it shares with the plan, or the full name if fewer than two content words remain (rule 6)."""
     kept = []
     for tok in outcome_name.split():
         if content_words(tok) and content_words(tok) <= shared:
@@ -89,6 +91,7 @@ def outcome_note(outcome_name: str, shared: set[str]) -> str:
 
 
 def default_events(conv_id: str) -> Path:
+    """Path of <conv>_events_corrected.json if it exists, else <conv>_events_resolved.json."""
     corrected = OUT_DIR / f"{conv_id}_events_corrected.json"
     return corrected if corrected.exists() else OUT_DIR / f"{conv_id}_events_resolved.json"
 
@@ -110,6 +113,7 @@ def name_words(conv_id: str, payload: dict) -> set[str]:
 
 
 def load_events(path: Path, conv_id: str) -> list[dict]:
+    """Read an events JSON into a flat list, adding session number, session day and name content words (person names removed)."""
     payload = json.loads(path.read_text(encoding="utf-8"))
     names = name_words(conv_id, payload)
     events = []
@@ -128,6 +132,7 @@ def matches(a: dict, b: dict) -> tuple[set[str], set[str]]:
 
 
 def link(events: list[dict]) -> tuple[list[dict], dict]:
+    """Apply the linking rules to all events; return the CSV rows and a stats dict."""
     plans = [e for e in events if e["status"] == "planned"]
     occurred = [e for e in events if e["status"] == "occurred"]
     rows, stats = [], {"plans": len(plans), "linked": [], "no_outcome": [], "flagged": []}
@@ -221,6 +226,7 @@ def diff_against(baseline: Path, rows: list[dict]) -> None:
 
 
 def main() -> None:
+    """Command line: link one conversation, carry hand labels, and write out/<conv>_outcome_links.csv."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--conv", default="conv-26")
     ap.add_argument("--events", help="events JSON (default: out/<conv>_events_corrected.json, else _resolved.json)")
