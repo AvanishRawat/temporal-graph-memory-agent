@@ -1,0 +1,399 @@
+==========================================================================================
+#1  conv-41 q136   gold in flat: False   gold in graph: False
+QUESTION: What does John believe is important for children regarding veterans?
+GOLD:     Teaching them to respect and appreciate those who served
+FLAT  (F1 0.12): teach kids about veterans and what they did for us
+GRAPH (F1 0.00): The context does not provide a specific answer about what John believes is important for children regarding veterans.
+EVIDENCE TURNS:
+   D27:13  John: Yeah, totally! Showing them how to respect and appreciate those who served our country is important. It was a moving experience for all of us.
+FLAT RETRIEVED:  D14:4, D2:9, D15:15, D15:17, D27:14, D21:24, D4:11, D14:17, D15:9, D13:34
+GRAPH RETRIEVED: D21:24, D24:1, D24:3, D29:4, D29:6, D15:1, D15:3, D15:9, D15:11, D15:15
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-41_s21_e4] marching event for veterans' rights | status: occurred | mentioned in the session of 3 July 2023 | people: John | turns: D21:24
+- [conv-41_s24_e1] visit to veteran's hospital | status: occurred | date: the week of 10-16 July 2023 ("last week") | people: John | turns: D24:1, D24:3
+- [conv-41_s29_e2] 5K charity run for veterans | status: occurred | date: the weekend of 5 August 2023 ("last weekend") | people: John | turns: D29:4, D29:6
+- [conv-41_s15_e1] project to support military veterans | status: planned (open) | mentioned in the session of 20 May 2023 | people: John | turns: D15:1, D15:3, D15:9, D15:11, D15:15, D15:17
+
+==========================================================================================
+#2  conv-47 q85   gold in flat: True   gold in graph: False
+QUESTION: What breed is Daisy, one of James' dogs?
+GOLD:     Labrador
+FLAT  (F1 0.50): Daisy is a Labrador.
+GRAPH (F1 0.00): The context does not specify Daisy's breed.
+EVIDENCE TURNS:
+   D9:12  James: One of them, Daisy, is a Labrador. She loves to play with her toys, but most of all she loves to eat.
+FLAT RETRIEVED:  D31:17, *D9:12, D31:20, D8:17, D31:13, D15:1, D1:12, D2:17, D1:14, D17:28
+GRAPH RETRIEVED: D2:17, D8:17, D1:14, D14:13, D14:25, D6:6, D19:12, D7:2, D7:6, D23:3
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-47_s2_e5] training dogs to do tricks | status: occurred | mentioned in the session of 20 March 2022 | people: James | turns: D2:17
+- [conv-47_s8_e7] playing a game with Daisy | status: occurred | mentioned in the session of 29 April 2022 | people: James | turns: D8:17
+- [conv-47_s1_e5] dog walking and pet care app | status: planned (open) | mentioned in the session of 17 March 2022 | people: James | turns: D1:14
+- [conv-47_s14_e3] dog Max | status: occurred | mentioned in the session of 16 June 2022 | people: James | turns: D14:13, D14:25
+- [conv-47_s6_e4] walking with dogs in neighborhood | status: occurred | date: the week of 4-10 April 2022 ("two weeks ago") | people: James | turns: D6:6
+- [conv-47_s19_e2] taking dogs to beach outing | status: occurred | date: 9 August 2022 ("yesterday") | people: James | turns: D19:12
+- [conv-47_s7_e1] hike with dogs | status: occurred | date: 21 April 2022 ("Last Thursday") | people: James | turns: D7:2, D7:6
+- [conv-47_s23_e4] Samantha and James at McGee's bar | status: occurred | date: 3 September 2022 ("yesterday") | people: James, Samantha | turns: D23:3
+
+==========================================================================================
+#3  conv-47 q76   gold in flat: True   gold in graph: False
+QUESTION: How does James communicate with his gaming team?
+GOLD:     voice chat
+FLAT  (F1 0.33): James usually uses voice chat to communicate with his team.
+GRAPH (F1 0.00): James connects with his gaming team through online gaming tournaments and possibly other virtual gatherings.
+EVIDENCE TURNS:
+   D4:14  James: I usually use voice chat to communicate with my team. It's fast and helps us work together effectively.
+FLAT RETRIEVED:  D4:12, D4:13, *D4:14, D27:13, D5:3, D5:13, D20:10, D4:8, D1:36, D14:16
+GRAPH RETRIEVED: D2:3, D2:4, D4:8, D6:2, D3:8, D20:12, D16:1, D4:2, D4:4, D4:6
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-47_s2_e3] sharing tips, strategies, and stories about gaming | status: occurred | mentioned in the session of 20 March 2022 | people: James, other gamers | turns: D2:3, D2:4
+- [conv-47_s4_e2] gaming tips from a famous player | status: occurred | mentioned in the session of 4 April 2022 | people: James, famous player | turns: D4:8
+- [conv-47_s6_e2] working with gaming pal on programming project | status: occurred | date: 14 April 2022 ("last Thursday") | people: James | turns: D6:2
+- [conv-47_s3_e6] gaming system purchase | status: occurred | date: 23-29 March 2022 ("a few days ago") | people: James | turns: D3:8
+- [conv-47_s20_e4] gaming marathon with friends | status: occurred | mentioned in the session of 21 August 2022 | people: James | turns: D20:12
+- [conv-47_s16_e1] gaming tournament win | status: occurred | date: the week of 27 June-3 July 2022 ("last week") | people: James | turns: D16:1
+- [conv-47_s4_e1] online gaming tournament | status: occurred | date: 3 April 2022 ("yesterday") | people: James | turns: D4:2, D4:4, D4:6
+
+==========================================================================================
+#4  conv-47 q99   gold in flat: True   gold in graph: False
+QUESTION: What is the main focus of the organization that James volunteered with?
+GOLD:     providing necessary items to those who are less fortunate
+FLAT  (F1 1.00): Provides necessary items to those who are less fortunate.
+GRAPH (F1 0.20): It was a nonprofit that James volunteered with last month, and the focus seems to be on providing little gifts to those in need.
+EVIDENCE TURNS:
+   D15:11  James: It was great to see how much a simple act of kindness can mean to someone in need. I volunteered with an organization that provides necessary items to those who are less fortunate. It felt so rewarding to help, even if it was in a small way.
+FLAT RETRIEVED:  D15:10, *D15:11, D9:14, D11:13, D10:10, D15:9, D18:3, D1:20, D11:1, D15:17
+GRAPH RETRIEVED: D15:9, D11:1, D11:3, D11:5, D11:7, D11:9, D11:11, D15:12, D15:13, D15:14
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-47_s15_e4] James's volunteering experience | status: occurred | date: May 2022 ("last month") | people: James | turns: D15:9
+- [conv-47_s11_e1] volunteering to create software for charitable foundation | status: occurred | mentioned in the session of 11 May 2022 | people: John | turns: D11:1, D11:3, D11:5, D11:7, D11:9, D11:11
+- [conv-47_s15_e3] volunteering with nonprofit | status: planned (open) | mentioned in the session of 19 June 2022 | people: John | turns: D15:12, D15:13, D15:14, D15:15, D15:16, D15:17, D15:18, D15:19
+
+==========================================================================================
+#5  conv-44 q79   gold in flat: True   gold in graph: False
+QUESTION: What is Audrey's favorite recipe that she shares with Andrew on 3 July, 2023?
+GOLD:     Chicken Pot Pie
+FLAT  (F1 1.00): Chicken Pot Pie
+GRAPH (F1 0.40): Roasted Chicken
+EVIDENCE TURNS:
+   D10:13  Audrey: I love cooking! My favorite recipe is Chicken Pot Pie. It's so cozy and delicious, especially on a cold day. If you want, I can share the recipe with you.
+FLAT RETRIEVED:  *D10:13, D10:22, D10:14, D21:1, D10:25, D8:3, D1:13, D10:15, D19:1, D1:1
+GRAPH RETRIEVED: D3:28, D3:29, D3:30, D10:26, D10:15, D10:23, D10:12, D10:14, D11:14, D11:15
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-44_s3_e3] Audrey's tattoo of her dogs | status: occurred | date: 2023 ("a while ago") | people: Audrey | turns: D3:28, D3:29, D3:30
+- [conv-44_s10_e5] sharing Roasted Chicken recipe | status: occurred | mentioned in the session of 3 July 2023 | people: Audrey | turns: D10:26
+- [conv-44_s10_e4] sharing Chicken Pot Pie recipe | status: occurred | mentioned in the session of 3 July 2023 | people: Audrey | turns: D10:15, D10:23
+- [conv-44_s10_e3] cooking more and trying out new recipes | status: occurred | mentioned in the session of 3 July 2023 | people: Andrew | turns: D10:12
+- [conv-44_s10_e7] cooking Chicken Pot Pie | status: occurred | mentioned in the session of 3 July 2023 | people: Andrew | turns: D10:14
+- [conv-44_s11_e4] Audrey's dogs outdoor adventure | status: occurred | date: 8 July 2023 ("today") | people: Audrey | turns: D11:14, D11:15
+
+==========================================================================================
+#6  conv-47 q127   gold in flat: False   gold in graph: False
+QUESTION: Where does James get his ideas from?
+GOLD:     books, movies, dreams
+FLAT  (F1 0.20): James gets his ideas from creative dreams.
+GRAPH (F1 0.00): The context does not provide specific information on where James gets his ideas from.
+EVIDENCE TURNS:
+   D24:4  James: Thanks, John! I get them from various sources like books, movies, and even dreams.
+FLAT RETRIEVED:  D14:16, D7:16, D15:7, D28:11, D31:5, D24:6, D27:8, D9:8, D5:3, D28:15
+GRAPH RETRIEVED: D27:2, D27:4, D15:9, D23:3, D1:21, D6:16, D6:18, D6:19, D31:4, D31:6
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-47_s27_e2] James released his first game | status: occurred | mentioned in the session of 13 October 2022 | people: James | turns: D27:2, D27:4
+- [conv-47_s15_e4] James's volunteering experience | status: occurred | date: May 2022 ("last month") | people: James | turns: D15:9
+- [conv-47_s23_e4] Samantha and James at McGee's bar | status: occurred | date: 3 September 2022 ("yesterday") | people: James, Samantha | turns: D23:3
+- [conv-47_s1_e7] own game project | status: planned (fulfilled) | mentioned in the session of 17 March 2022 | people: James | turns: D1:21
+- [conv-47_s6_e10] traveling with James | status: planned (open) | date: null ("null") | mentioned in the session of 20 April 2022 | people: John, James | turns: D6:16, D6:18, D6:19
+- [conv-47_s31_e2] worked on a game project | status: occurred | mentioned in the session of 7 November 2022 | people: John | turns: D31:4, D31:6
+
+==========================================================================================
+#7  conv-49 q155   gold in flat: True   gold in graph: True
+QUESTION: How does Evan describe being out on the water while kayaking and watching the sunset?
+GOLD:     peaceful
+FLAT  (F1 0.67): so peaceful
+GRAPH (F1 0.17): it was truly unforgettable. Being out on the water is so peaceful.
+EVIDENCE TURNS:
+   D25:10  Evan: I had a great time kayaking and watching the sunset last summer - it was truly unforgettable. Being out on the water is so peaceful.
+FLAT RETRIEVED:  *D25:10, D17:24, D10:1, D13:11, D13:14, D13:7, D13:10, D21:8, D16:20, D17:22
+GRAPH RETRIEVED: *D25:10, D25:14, D13:6, D13:8, D13:10, D13:11, D16:20, D16:24, D13:14, D13:3
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-49_s25_e4] pic of sunset on lake | status: occurred | date: June-August 2023 ("last summer") | people: Evan | turns: D25:10, D25:14
+- [conv-49_s13_e3] trying kayaking | status: planned (open) | mentioned in the session of 14 October 2023 | people: Sam | turns: D13:6, D13:8, D13:10
+- [conv-49_s13_e5] kayaking trip with Evan | status: planned (open) | mentioned in the session of 14 October 2023 | people: Evan, Sam | turns: D13:11
+- [conv-49_s16_e4] watching sunsets by the beach | status: planned (open) | date: December 2023 ("next month") | people: Evan, Sam | turns: D16:20, D16:24
+- [conv-49_s13_e4] traveling through Lake Tahoe | status: occurred | mentioned in the session of 14 October 2023 | people: Sam | turns: D13:14
+- [conv-49_s13_e2] painting a sunset | status: occurred | mentioned in the session of 14 October 2023 | people: Evan | turns: D13:3
+
+==========================================================================================
+#8  conv-44 q121   gold in flat: True   gold in graph: True
+QUESTION: What is Andrew planning to do with Scout, Toby, and Buddy?
+GOLD:     Take them to a nearby park
+FLAT  (F1 1.00): Take them to a nearby park.
+GRAPH (F1 0.55): taking Scout, Toby, and Buddy to the park
+EVIDENCE TURNS:
+   D28:10  Andrew: Thanks! We're gonna take Scout, Toby, and Buddy to a nearby park. It's not big, but we can all have fun and get some fresh air!
+FLAT RETRIEVED:  *D28:10, D28:13, D24:6, D27:6, D18:16, D17:19, D28:14, D28:8, D18:17, D17:21
+GRAPH RETRIEVED: D28:13, *D28:10, D24:4, D24:8, D14:21, D14:27, D20:1, D28:12, D18:16, D18:17
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-44_s28_e5] introducing Scout to Toby and Buddy | status: planned (open) | mentioned in the session of 22 November 2023 | people: Andrew | turns: D28:13
+- [conv-44_s28_e3] taking Scout, Toby, and Buddy to the park | status: planned (open) | mentioned in the session of 22 November 2023 | people: Andrew | turns: D28:10
+- [conv-44_s24_e3] Buddy and Toby getting along | status: planned (open) | mentioned in the session of 19 October 2023 | people: Andrew | turns: D24:4
+- [conv-44_s24_e4] walking Buddy and Toby | status: occurred | mentioned in the session of 19 October 2023 | people: Andrew | turns: D24:8
+- [conv-44_s14_e4] hiking with German Shepherd Toby | status: occurred | mentioned in the session of 4 August 2023 | people: Andrew | turns: D14:21, D14:27
+- [conv-44_s20_e1] beach trip with gf and Toby | status: planned (open) | date: November 2023 ("next month") | people: Andrew | turns: D20:1
+- [conv-44_s28_e4] creating a safe and fun space for Scout | status: planned (open) | mentioned in the session of 22 November 2023 | people: Andrew | turns: D28:12
+- [conv-44_s18_e5] hiking with Toby | status: occurred | mentioned in the session of 6 September 2023 | people: Andrew | turns: D18:16, D18:17
+
+==========================================================================================
+#9  conv-30 q54   gold in flat: True   gold in graph: False
+QUESTION: How is Gina's store doing?
+GOLD:     The store is doing great.
+FLAT  (F1 0.57): It's doing great!
+GRAPH (F1 0.50): Gina's online clothes store is open and doing well.
+EVIDENCE TURNS:
+   D4:2  Gina: Hey Jon! The store's doing great! It's a wild ride. How's the biz?
+FLAT RETRIEVED:  *D4:2, D4:1, D10:3, D14:8, D7:3, D17:21, D16:2, D3:11, D2:1, D8:21
+GRAPH RETRIEVED: D6:6, D3:3, D3:6, D5:1, D3:14, D2:1, D14:8, D10:2, D10:4, D3:12
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-30_s6_e3] opening online clothes store | status: occurred | mentioned in the session of 16 March 2023 | people: Gina | turns: D6:6
+- [conv-30_s3_e6] opening clothing store | status: planned (fulfilled) | mentioned in the session of 1 February 2023 | people: Gina | turns: D3:3
+  OutcomeOf [conv-30_s3_e6]: [conv-30_s6_e3] opening online clothes store | status: occurred | mentioned in the session of 16 March 2023 | people: Gina | turns: D6:6 | outcome: online clothes
+  OutcomeOf [conv-30_s3_e6]: [conv-30_s10_e2] starting online clothing store | status: occurred | date: unresolved ("not so long ago") | mentioned in the session of 25 April 2023 | people: Gina | turns: D10:2, D10:4 | outcome: starting online
+  OutcomeOf [conv-30_s3_e6]: [conv-30_s14_e2] working on an online store | status: occurred | mentioned in the session of 16 June 2023 | people: Gina | turns: D14:8 | outcome: working on an online
+  OutcomeOf [conv-30_s3_e6]: [conv-30_s14_e5] opening an online clothing store | status: occurred | mentioned in the session of 16 June 2023 | people: Gina | turns: D14:8 | outcome: opening an online clothing store
+- [conv-30_s3_e5] designing store space | status: planned (open) | mentioned in the session of 1 February 2023 | people: Gina | turns: D3:3, D3:6
+- [conv-30_s5_e2] opening of new fashion piece in store | status: occurred | mentioned in the session of 8 February 2023 | people: Gina | turns: D5:1
+- [conv-30_s3_e10] clothing store opening | status: planned (fulfilled) | mentioned in the session of 1 February 2023 | people: Gina | turns: D3:14
+  OutcomeOf [conv-30_s3_e10]: [conv-30_s6_e3] opening online clothes store | status: occurred | mentioned in the session of 16 March 2023 | people: Gina | turns: D6:6 | outcome: online clothes
+  OutcomeOf [conv-30_s3_e10]: [conv-30_s10_e2] starting online clothing store | status: occurred | date: unresolved ("not so long ago") | mentioned in the session of 25 April 2023 | people: Gina | turns: D10:2, D10:4 | outcome: starting online
+  OutcomeOf [conv-30_s3_e10]: [conv-30_s14_e2] working on an online store | status: occurred | mentioned in the session of 16 June 2023 | people: Gina | turns: D14:8 | outcome: working on an online
+  OutcomeOf [conv-30_s3_e10]: [conv-30_s14_e5] opening an online clothing store | status: occurred | mentioned in the session of 16 June 2023 | people: Gina | turns: D14:8 | outcome: opening an online clothing store
+- [conv-30_s2_e1] ad campaign for clothing store | status: occurred | mentioned in the session of 29 January 2023 | people: Gina | turns: D2:1
+- [conv-30_s3_e8] clothing store opening | status: planned (fulfilled) | mentioned in the session of 1 February 2023 | people: Gina | turns: D3:12
+  OutcomeOf [conv-30_s3_e8]: [conv-30_s6_e3] opening online clothes store | status: occurred | mentioned in the session of 16 March 2023 | people: Gina | turns: D6:6 | outcome: online clothes
+  OutcomeOf [conv-30_s3_e8]: [conv-30_s10_e2] starting online clothing store | status: occurred | date: unresolved ("not so long ago") | mentioned in the session of 25 April 2023 | people: Gina | turns: D10:2, D10:4 | outcome: starting online
+  OutcomeOf [conv-30_s3_e8]: [conv-30_s14_e2] working on an online store | status: occurred | mentioned in the session of 16 June 2023 | people: Gina | turns: D14:8 | outcome: working on an online
+  OutcomeOf [conv-30_s3_e8]: [conv-30_s14_e5] opening an online clothing store | status: occurred | mentioned in the session of 16 June 2023 | people: Gina | turns: D14:8 | outcome: opening an online clothing store
+
+==========================================================================================
+#10  conv-49 q152   gold in flat: True   gold in graph: False
+QUESTION: What activity helped Evan with stress and flexibility?
+GOLD:     Yoga
+FLAT  (F1 1.00): Yoga
+GRAPH (F1 0.50): Evan's yoga practice.
+EVIDENCE TURNS:
+   D24:19  Evan: Yoga's definitely a great start, Sam. It's helped me with stress and staying flexible, which is perfect alongside the diet. And yes, The Godfather is a legendary thing to watch, can be re-watched many times!
+FLAT RETRIEVED:  D18:7, D4:16, D18:8, D10:14, D13:5, *D24:19, D16:23, D2:14, D20:17, D4:15
+GRAPH RETRIEVED: D4:4, D4:6, D4:14, D3:15, D11:8, D11:10, D11:2, D11:4, D18:7, D18:9
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-49_s4_e2] Evan's health journey | status: occurred | mentioned in the session of 27 July 2023 | people: Evan | turns: D4:4, D4:6, D4:14
+- [conv-49_s3_e4] exercise session with Evan | status: planned (open) | mentioned in the session of 6 June 2023 | people: Evan, Sam | turns: D3:15
+- [conv-49_s11_e2] Evan's watercolor painting | status: occurred | date: the week of 25 September-1 October 2023 ("last week") | people: Evan | turns: D11:8, D11:10
+- [conv-49_s11_e1] Evan's knee injury | status: occurred | date: the week of 25 September-1 October 2023 ("last week") | people: Evan | turns: D11:2, D11:4
+- [conv-49_s18_e3] yoga | status: planned (open) | mentioned in the session of 5 December 2023 | people: Evan | turns: D18:7, D18:9
+
+==========================================================================================
+#11  conv-42 q144   gold in flat: True   gold in graph: False
+QUESTION: What kind of impact does Joanna hope to have with her writing?
+GOLD:     share her stories and hopefully have an impact
+FLAT  (F1 0.80): Joanna hopes to have an impact by sharing her stories.
+GRAPH (F1 0.17): Joanna hopes to explore loss, redemption, and forgiveness, and she is excited about the deep and emotional story she is telling.
+EVIDENCE TURNS:
+   D18:7  Joanna: Thanks, Nate! Really appreciate your kind words. It's knowing that my writing can make a difference that keeps me going, even on tough days. So glad to have this outlet to share my stories and hopefully have an impact. How about you? Anything new since we last talked?
+FLAT RETRIEVED:  D29:14, D16:12, D16:2, D27:1, *D18:7, D22:21, D2:29, D14:3, D11:15, D17:12
+GRAPH RETRIEVED: D17:14, D17:16, D17:18, D6:9, D6:10, D6:11, D26:5, D26:7, D22:9, D12:12
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-42_s17_e4] Joanna's book writing | status: occurred | mentioned in the session of 10 July 2022 | people: Joanna | turns: D17:14, D17:16, D17:18
+- [conv-42_s6_e3] writing advice | status: planned (open) | mentioned in the session of 24 March 2022 | people: Joanna, Nate | turns: D6:9, D6:10, D6:11
+- [conv-42_s26_e2] writing early stories | status: occurred | date: the week of 24-30 October 2022 ("last week") | people: Joanna | turns: D26:5, D26:7
+- [conv-42_s22_e3] writing book | status: occurred | date: the week of 26 September-2 October 2022 ("last week") | people: Joanna | turns: D22:9
+- [conv-42_s12_e1] writing about loss, identity, and connection | status: occurred | mentioned in the session of 20 May 2022 | people: Joanna | turns: D12:12, D12:14, D12:16
+
+==========================================================================================
+#12  conv-30 q4   gold in flat: True   gold in graph: True
+QUESTION: Why did Jon decide to start his dance studio?
+GOLD:     He lost his job and decided to start his own business to share his passion.
+FLAT  (F1 0.32): Because he's passionate about dancing and wants to share it with others.
+GRAPH (F1 0.32): Lost his job as a banker.
+EVIDENCE TURNS:
+   D1:2  Jon: Hey Gina! Good to see you too. Lost my job as a banker yesterday, so I'm gonna take a shot at starting my own business.
+   D1:4  Jon: Sorry to hear that! I'm starting a dance studio 'cause I'm passionate about dancing and it'd be great to share it with others.
+FLAT RETRIEVED:  D1:6, D13:3, D15:3, D11:13, D15:14, D12:7, D11:3, *D1:4, D4:10, D15:16
+GRAPH RETRIEVED: *D1:2, D13:3, D13:5, D13:7, D3:14, D11:1, D11:9, D11:11, D2:8, D2:9
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-30_s1_e1] starting a dance studio | status: planned (fulfilled) | mentioned in the session of 20 January 2023 | people: Jon | turns: D1:2
+  OutcomeOf [conv-30_s1_e1]: [conv-30_s2_e2] dance studio hunt | status: occurred | mentioned in the session of 29 January 2023 | people: Jon | turns: D2:2, D2:3, D2:4, D2:6, D2:7, D2:8, D2:9, D2:10, D2:11, D2:12, D2:14, D2:15, D2:16 | outcome: dance studio hunt
+  OutcomeOf [conv-30_s1_e1]: [conv-30_s8_e1] dance competition | status: occurred | date: May 2023 ("next month") | people: Jon | turns: D8:15, D8:17, D8:18 | outcome: dance competition
+  OutcomeOf [conv-30_s1_e1]: [conv-30_s11_e1] opening dance studio | status: occurred | mentioned in the session of 11 May 2023 | people: Jon | turns: D11:1, D11:9, D11:11 | outcome: opening dance studio
+  OutcomeOf [conv-30_s1_e1]: [conv-30_s17_e1] dance studio | status: occurred | mentioned in the session of 9 July 2023 | people: Jon | turns: D17:4 | outcome: dance studio
+  OutcomeOf [conv-30_s1_e1]: [conv-30_s18_e3] dance studio on tenuous grounds | status: occurred | mentioned in the session of 21 July 2023 | people: Jon | turns: D18:2 | outcome: tenuous grounds
+- [conv-30_s13_e1] dance studio opening | status: planned (open) | mentioned in the session of 13 June 2023 | people: Jon | turns: D13:3, D13:5, D13:7
+- [conv-30_s3_e9] dance studio opening | status: planned (open) | mentioned in the session of 1 February 2023 | people: Jon | turns: D3:14
+- [conv-30_s2_e4] dance studio flooring decision | status: planned (open) | mentioned in the session of 29 January 2023 | people: Jon | turns: D2:8, D2:9, D2:10, D2:11, D2:12, D2:14, D2:15, D2:16
+
+==========================================================================================
+#13  conv-44 q68   gold in flat: True   gold in graph: True
+QUESTION: Why did Audrey sign up for a workshop about bonding with pets?
+GOLD:     Strengthen the bond with her pets
+FLAT  (F1 0.83): To strengthen her bond with her pets.
+GRAPH (F1 0.19): She saw a workshop flyer at her local pet store and wanted to give positive reinforcement training a shot.
+EVIDENCE TURNS:
+   D6:2  Audrey: Hey Andrew! That hike sounds great. Nature is good for the soul, right? My week's been good - taking care of my four doggies and making sure they're happy and healthy took up most of my free time. Also, exciting news! I signed up for a workshop about bonding with my pet next month. Can't wait to learn new stuff and strengthen my bond with my pets. What's up with you?
+FLAT RETRIEVED:  *D6:2, D6:3, D6:9, D1:11, D19:10, D12:10, D6:12, D9:11, D3:14, D14:4
+GRAPH RETRIEVED: *D6:2, D6:4, D28:1, D13:15, D7:11, D7:12, D13:1, D26:1, D15:15, D8:12
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-44_s6_e2] workshop about bonding with pets | status: planned (open) | date: June 2023 ("next month") | people: Audrey | turns: D6:2, D6:4
+- [conv-44_s28_e1] taking fur kids to pet salon | status: occurred | date: 17 November 2023 ("Last Friday") | people: Audrey | turns: D28:1
+- [conv-44_s13_e5] volunteering at pet shelter | status: occurred | mentioned in the session of 27 July 2023 | people: Andrew, Andrew's GF | turns: D13:15
+- [conv-44_s7_e4] email exchange for pet-friendly spot | status: planned (open) | mentioned in the session of 2 June 2023 | people: Audrey, Andrew | turns: D7:11, D7:12
+- [conv-44_s13_e1] volunteering at pet shelter | status: occurred | date: 24 July 2023 ("Monday") | people: Andrew, Andrew's GF | turns: D13:1
+- [conv-44_s26_e1] appointment with animal behaviorist | status: occurred | date: 25 October 2023 ("last Wed") | people: Audrey | turns: D26:1
+- [conv-44_s15_e5] Audrey lying on the grass with dogs | status: occurred | mentioned in the session of 16 August 2023 | people: Audrey | turns: D15:15
+- [conv-44_s8_e3] walk in the park with Audrey's dogs | status: occurred | mentioned in the session of 13 June 2023 | people: Audrey, Audrey's dogs | turns: D8:12, D8:18, D8:22
+
+==========================================================================================
+#14  conv-50 q133   gold in flat: False   gold in graph: False
+QUESTION: Why did Dave start working on cars?
+GOLD:     Fascinated with how machines work
+FLAT  (F1 0.31): Growing up working on cars with his dad.
+GRAPH (F1 0.11): To fulfill his dream of opening a car maintenance shop and working on classic cars.
+EVIDENCE TURNS:
+   D25:15  Dave: Ever since I was ten, I've been fascinated with how machines work. I found an old car in a neighbor's garage and asked if I could fix it. That's when my love for car engineering began! I enjoyed transforming it from broken-down to high-running, and that sense of accomplishment made me hooked—so I've been working on cars ever since.
+FLAT RETRIEVED:  D25:14, D4:20, D7:4, D12:3, D4:21, D12:2, D21:4, D12:4, D7:3, D22:6
+GRAPH RETRIEVED: D12:4, D17:1, D5:5, D4:1, D4:3, D4:5, D4:7, D4:9, D4:11, D4:17
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-50_s12_e2] working on cars with dad | status: occurred | date: July 2023 ("one summer") | people: Dave | turns: D12:4
+- [conv-50_s17_e1] car modification insights | status: occurred | date: 1 September 2023 ("yesterday") | people: Dave | turns: D17:1
+- [conv-50_s5_e3] building a custom car | status: planned (fulfilled) | mentioned in the session of 3 May 2023 | people: Dave | turns: D5:5
+  OutcomeOf [conv-50_s5_e3]: [conv-50_s22_e2] restored and modified car | status: occurred | mentioned in the session of 8 October 2023 | people: Dave | turns: D22:3, D22:5 | outcome: restored and modified
+- [conv-50_s4_e1] opening of car maintenance shop | status: occurred | mentioned in the session of 1 May 2023 | people: Dave | turns: D4:1, D4:3, D4:5, D4:7, D4:9, D4:11, D4:17, D4:19, D4:21, D4:23
+
+==========================================================================================
+#15  conv-47 q69   gold in flat: False   gold in graph: False
+QUESTION: How does James plan to make his dog-sitting app unique?
+GOLD:     By allowing users to customize their pup's preferences/needs
+FLAT  (F1 0.09): To connect pet owners with reliable dog walkers and provide helpful information on pet care.
+GRAPH (F1 0.08): James plans to connect pet owners with reliable dog walkers and provide helpful information on pet care.
+EVIDENCE TURNS:
+   D1:16  James: Thanks, John! The personal touch really sets it apart. Users can add their pup's preferences/needs - just like they were customizing it for them. Making it unique for each owner and pup.
+FLAT RETRIEVED:  D16:11, D16:13, D31:20, D14:12, D1:13, D1:14, D1:15, D14:16, D5:1, D18:8
+GRAPH RETRIEVED: D1:14, D2:17, D19:12, D14:13, D14:25, D6:6, D7:2, D7:6, D15:9, D27:8
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-47_s1_e5] dog walking and pet care app | status: planned (open) | mentioned in the session of 17 March 2022 | people: James | turns: D1:14
+- [conv-47_s2_e5] training dogs to do tricks | status: occurred | mentioned in the session of 20 March 2022 | people: James | turns: D2:17
+- [conv-47_s19_e2] taking dogs to beach outing | status: occurred | date: 9 August 2022 ("yesterday") | people: James | turns: D19:12
+- [conv-47_s14_e3] dog Max | status: occurred | mentioned in the session of 16 June 2022 | people: James | turns: D14:13, D14:25
+- [conv-47_s6_e4] walking with dogs in neighborhood | status: occurred | date: the week of 4-10 April 2022 ("two weeks ago") | people: James | turns: D6:6
+- [conv-47_s7_e1] hike with dogs | status: occurred | date: 21 April 2022 ("Last Thursday") | people: James | turns: D7:2, D7:6
+- [conv-47_s15_e4] James's volunteering experience | status: occurred | date: May 2022 ("last month") | people: James | turns: D15:9
+- [conv-47_s27_e3] future game development plans | status: planned (open) | mentioned in the session of 13 October 2022 | people: James | turns: D27:8
+
+==========================================================================================
+#16  conv-47 q131   gold in flat: True   gold in graph: False
+QUESTION: What did John use to play when he was younger to let off steam?
+GOLD:     drums
+FLAT  (F1 0.67): Playing drums
+GRAPH (F1 0.00): CS:GO tournament
+EVIDENCE TURNS:
+   D24:15  John: Playing drums when I was younger was a fun way to let off steam. Here's a photo of an old drum set I used to play on.
+FLAT RETRIEVED:  *D24:15, D24:13, D24:14, D30:7, D8:33, D30:16, D21:2, D17:17, D26:9, D28:7
+GRAPH RETRIEVED: D5:6, D8:17, D8:20, D4:16, D19:7, D17:1, D17:5, D17:9, D8:30, D3:11
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-47_s5_e2] playing new RPG | status: occurred | date: 11 April 2022 ("yesterday") | people: John | turns: D5:6
+- [conv-47_s8_e7] playing a game with Daisy | status: occurred | mentioned in the session of 29 April 2022 | people: James | turns: D8:17
+- [conv-47_s8_e3] playing AC Valhalla | status: planned (open) | mentioned in the session of 29 April 2022 | people: John | turns: D8:20
+- [conv-47_s4_e4] playing Apex Legends | status: occurred | mentioned in the session of 4 April 2022 | people: James | turns: D4:16
+- [conv-47_s19_e1] playing 'The Witcher 3' | status: occurred | mentioned in the session of 10 August 2022 | people: John | turns: D19:7
+- [conv-47_s17_e1] playing chess | status: occurred | mentioned in the session of 22 July 2022 | people: John | turns: D17:1, D17:5, D17:9
+- [conv-47_s8_e5] playing a strategy board game with friends | status: occurred | date: 27 April 2022 ("two days ago") | people: John | turns: D8:30
+- [conv-47_s3_e5] CS:GO tournament | status: occurred | date: 20-26 March 2022 ("in an intense tournament") | people: John | turns: D3:11
+
+==========================================================================================
+#17  conv-41 q69   gold in flat: True   gold in graph: True
+QUESTION: What did Maria donate to a homeless shelter in December 2023?
+GOLD:     old car
+FLAT  (F1 1.00): an old car
+GRAPH (F1 0.31): Maria donated her old car to a homeless shelter in December 2022.
+EVIDENCE TURNS:
+   D2:1  Maria: Hey John, been a few days since we chatted. In the meantime, I donated my old car to a homeless shelter I volunteer at yesterday. How's the campaign going? I'm keen to hearabout it.
+FLAT RETRIEVED:  D12:18, D7:3, D8:22, D27:2, D8:21, D1:3, D26:1, *D2:1, D15:18, D26:2
+GRAPH RETRIEVED: *D2:1, D29:1, D7:3, D7:5, D11:10, D11:12, D11:13, D12:18, D12:20, D8:21
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-41_s2_e1] donating old car to homeless shelter | status: occurred | date: 21 December 2022 ("yesterday") | people: Maria | turns: D2:1
+- [conv-41_s29_e1] volunteering at the homeless shelter | status: occurred | date: the week of 31 July-6 August 2023 ("last week") | people: Maria | turns: D29:1
+- [conv-41_s7_e3] volunteering at a homeless shelter | status: occurred | mentioned in the session of 25 February 2023 | people: Maria | turns: D7:3, D7:5
+- [conv-41_s11_e2] talks at the homeless shelter | status: occurred | date: April 2023 ("recently") | people: Maria | turns: D11:10, D11:12, D11:13
+- [conv-41_s12_e3] volunteering at the homeless shelter | status: occurred | mentioned in the session of 18 April 2023 | people: Maria | turns: D12:18, D12:20
+- [conv-41_s8_e5] volunteering at the homeless shelter | status: occurred | date: null ("null") | mentioned in the session of 6 March 2023 | people: Maria | turns: D8:21, D8:22, D8:23, D8:24, D8:25, D8:26
+
+==========================================================================================
+#18  conv-48 q64   gold in flat: True   gold in graph: True
+QUESTION: Does Deborah like cats?
+GOLD:     Yes
+FLAT  (F1 0.40): Yes, she likes cats.
+GRAPH (F1 0.00): No, Deborah doesn't like dogs, that's why she has cats.
+EVIDENCE TURNS:
+   D22:27  Deborah: Yes, I really love cats, and they also need a home, love, and care! Moreover, Max is already old, he is 8 years old.
+   D15:25  Deborah: I haven't introduced you to my pets yet! I don't like dogs, that's why I have cats.
+FLAT RETRIEVED:  D20:16, D15:7, D15:21, *D15:25, D29:11, D22:19, D30:7, D15:31, D7:22, D28:23
+GRAPH RETRIEVED: D22:23, D22:25, D20:6, D16:15, D12:15, D2:26, D20:16, D15:7, D15:21, *D15:25
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-48_s22_e4] cats' adoption | status: occurred | mentioned in the session of 26 August 2023 | people: Deborah | turns: D22:23, D22:25
+- [conv-48_s20_e4] mom's love for flowers | status: occurred | date: null ("null") | mentioned in the session of 21 August 2023 | people: Deborah, Deborah's mom | turns: D20:6
+- [conv-48_s16_e5] Deborah's favorite yoga routine | status: occurred | mentioned in the session of 1 August 2023 | people: Deborah | turns: D16:15
+- [conv-48_s12_e5] support from Deborah | status: occurred | mentioned in the session of 9 April 2023 | people: Deborah | turns: D12:15
+- [conv-48_s2_e8] playing video games with partner | status: occurred | date: the week of 16-22 January 2023 ("last week") | people: Jolene | turns: D2:26
+
+==========================================================================================
+#19  conv-50 q155   gold in flat: True   gold in graph: True
+QUESTION: What did Calvin discuss with the cool artist he met at the gala?
+GOLD:     Music and art
+FLAT  (F1 1.00): music and art
+GRAPH (F1 0.27): They discussed their favorite artists, art, and how the power of music connects them all.
+EVIDENCE TURNS:
+   D30:4  Calvin: Thanks, Dave! Had an awesome time. I had a really interesting chat with this cool artist and we clicked over music and art. We talked about our favorite artists, art, and how the power of music connects us all. It was such an inspiring conversation - I feel like I'm on a creative high. We have a photo together, take a look!
+FLAT RETRIEVED:  *D30:4, D30:2, D15:12, D25:28, D4:26, D30:21, D28:19, D25:29, D8:1, D29:18
+GRAPH RETRIEVED: D30:2, *D30:4, D27:1, D12:11, D21:1, D14:4, D29:13, D24:5, D24:17, D10:12
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-50_s30_e1] gala in Boston | status: occurred | date: 16 November 2023 ("yesterday") | people: Calvin | turns: D30:2, D30:4
+- [conv-50_s27_e1] networking event with artists | status: occurred | mentioned in the session of 29 October 2023 | people: Calvin | turns: D27:1
+- [conv-50_s12_e5] Calvin's performance with artists | status: occurred | date: 2 August 2023 ("last night") | people: Calvin | turns: D12:11
+- [conv-50_s21_e1] meeting with artists in Boston | status: occurred | date: 3 October 2023 ("yesterday") | people: Calvin | turns: D21:1
+- [conv-50_s14_e2] touring with a well-known artist | status: occurred | mentioned in the session of 14 August 2023 | people: Calvin | turns: D14:4
+- [conv-50_s29_e4] making a beat for a young artist | status: occurred | mentioned in the session of 13 November 2023 | people: Calvin | turns: D29:13
+- [conv-50_s24_e1] touring with Frank Ocean | status: occurred | date: 2022 ("August last year") | people: Calvin | turns: D24:5, D24:17
+- [conv-50_s10_e5] music collaborations with Japanese artists | status: occurred | mentioned in the session of 7 July 2023 | people: Calvin | turns: D10:12
+
+==========================================================================================
+#20  conv-41 q121   gold in flat: True   gold in graph: False
+QUESTION: How did the flood impact the homes in John's old area?
+GOLD:     Lots of homes were ruined.
+FLAT  (F1 1.00): Lots of homes were ruined.
+GRAPH (F1 0.10): The context does not provide specific information about the flood impact on homes in John's old area.
+EVIDENCE TURNS:
+   D23:1  John: Maria, since we talked, it's been tough. My old area was hit by a nasty flood last week. The infrastructure wasn't great so lots of homes were ruined. It's reminding me we need to fix things up in our community.
+FLAT RETRIEVED:  *D23:1, D14:21, D23:2, D21:15, D8:4, D2:4, D8:22, D27:5, D8:18, D32:17
+GRAPH RETRIEVED: D23:3, D23:4, D23:5, D14:17, D4:2, D22:1, D22:2, D22:3, D22:4, D22:5
+GRAPH EVENT LINES:
+EVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):
+- [conv-41_s23_e1] community meeting to discuss flood solutions | status: occurred | mentioned in the session of 7 July 2023 | people: John, Maria | turns: D23:3, D23:4, D23:5
+- [conv-41_s14_e6] community project regarding infrastructure | status: planned (open) | date: 2023 ("recently") | people: John | turns: D14:17
+- [conv-41_s4_e1] unexpected incident on the way home | status: occurred | date: the week of 2-8 January 2023 ("last week") | people: John | turns: D4:2
+- [conv-41_s22_e3] chat with Maria | status: occurred | date: 5 July 2023 ("6:59 pm on 5 July, 2023") | people: John, Maria | turns: D22:1, D22:2, D22:3, D22:4, D22:5, D22:6, D22:7, D22:8, D22:9, D22:10, D22:11, D22:12, D22:13, D22:14, D22:15, D22:16, D22:17, D22:18, D22:19, D22:20, D22:21
