@@ -147,7 +147,8 @@ def test_all_wrong_labels_drop_everything_and_unknown_label_fails(tmp_path):
 
 
 def test_partly_labeled_conversation_keeps_unchecked_links():
-    """conv-41 has only 'n' labels (2) and 12 unchecked links: the old rule kept 0 links, the per-row rule keeps 12."""
+    """conv-41 has only 'n' labels (2) and 12 unchecked links: the old rule kept 0 links, the per-row rule keeps 12.
+    Uses links="original" because cascade is now the default and this test checks the original link file."""
     import csv
     from graph_query.layer2_query import OUT_DIR
     path = OUT_DIR / "conv-41_outcome_links.csv"
@@ -155,6 +156,6 @@ def test_partly_labeled_conversation_keeps_unchecked_links():
         pytest.skip("no conv-41 links")
     rows = [r for r in csv.DictReader(path.open(encoding="utf-8")) if r["outcome_id"]]
     expected = sum(1 for r in rows if r["correct"].strip().lower() != "n")
-    mem = Layer2Memory("conv-41")
+    mem = Layer2Memory("conv-41", links="original")
     assert expected > 0
     assert sum(len(v) for v in mem._outcomes.values()) == expected
