@@ -1,4 +1,17 @@
-"""Score each of the 150 labeled links three ways and save to labeled_links_150_scored.csv."""
+"""Score each of the 150 hand-labeled links three ways and save to labeled_links_150_scored.csv.
+
+The three scores (all between 0 and 1, rounded to 3 decimals):
+   name_score  cosine similarity of the plan name vs. the outcome name (all-MiniLM-L6-v2)
+   sent_score  cosine similarity of the plan's evidence turns vs. the outcome's evidence turns
+   nli_score   NLI entailment probability that the outcome's evidence turns support the plan name
+               (cross-encoder/nli-MiniLM2-L6-H768)
+
+Pipeline: link_split.py (150 labels + tune/test split) -> score_links.py -> eval_links.py
+(picks cutoffs on the tune half, reports precision on the test half).
+
+Run from the repo root:
+    .venv\\Scripts\\python.exe ingestion/score_links.py
+"""
 import csv
 import json
 import sys
@@ -31,7 +44,7 @@ def load(conv_id):
 
 def sentences(event_id):
     """All evidence turns of an event joined into one string."""
-    conv_id = event_id.rsplit("_", 2)[0]
+    conv_id = event_id.rsplit("_", 2)[0]   # "conv-30_s5_e2" -> "conv-30"
     events, turns = load(conv_id)
     return " ".join(turns.get(t, "") for t in events[event_id]["evidence"])
 
@@ -47,6 +60,7 @@ outcome_sents = [sentences(r["outcome_id"]) for r in rows]
 emb = SentenceTransformer("all-MiniLM-L6-v2")
 
 def pair_scores(a, b):
+    """Cosine similarity between a[i] and b[i] for each pair of texts."""
     ea, eb = emb.encode(a), emb.encode(b)
     return [util.cos_sim(x, y).item() for x, y in zip(ea, eb)]
 
