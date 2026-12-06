@@ -1,3 +1,21 @@
+"""Apply the hand status fixes for conv-26 and write conv-26_events_corrected.json.
+
+All 26 events labeled "planned" in conv-26 were checked by hand against the conversation, and
+the ones that had already happened (9 of them) were recorded in status_corrections.csv. This
+script copies those fixes into the events:
+   ingestion/out/conv-26_events_resolved.json  +  status_corrections.csv
+       ->  ingestion/out/conv-26_events_corrected.json
+Every event also gets a "status_original" field with its label before any fix, so the change
+can always be traced. The input file is not changed.
+
+This is the conv-26 file used everywhere downstream. The other nine conversations get their
+_events_corrected.json from the rule-based status_check.py instead; for conv-26 that script
+only writes a test copy and scores itself against these same hand fixes (9 of 9 caught).
+
+Run from the repo root:
+    .venv\\Scripts\\python.exe ingestion/apply_status_corrections.py
+Note: re-running overwrites conv-26_events_corrected.json.
+"""
 import json
 import csv
 
@@ -17,8 +35,8 @@ with open("ingestion/out/status_corrections.csv", "r", encoding="utf-8") as f:
 
 print("Number of corrections:", len(corrections))
 
-changed = 0
-found_ids = set()
+changed = 0          # events whose status actually changed
+found_ids = set()    # correction IDs that were found in the events file
 
 for session_num, session in sessions.items():
     for event in session["events"]:
@@ -42,6 +60,6 @@ print("Corrections not found in JSON:", missing if missing else "none")
 # Save the corrected events as a NEW file (the original is not touched)
 output_path = "ingestion/out/conv-26_events_corrected.json"
 with open(output_path, "w", encoding="utf-8") as f:
-    json.dump(sessions, f, indent=2, ensure_ascii=False)
+    json.dump(sessions, f, indent=2, ensure_ascii=False)   # ensure_ascii=False keeps special characters readable
 
 print("Saved corrected file to:", output_path)
