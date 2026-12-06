@@ -1,8 +1,24 @@
 """Hand labels for the 20 sampled single-hop losses (see single_hop_review.txt). Writes them into
-single_hop_sample.csv and prints the label counts."""
+single_hop_sample.csv and prints the label counts.
+
+Each of the 20 questions (sampled by single_hop_sample.py from the 279 single-hop questions where
+flat_tfidf_gd beat graph_hybrid_ev3_nd_emb) was read in single_hop_review.txt: the question, gold
+answer, both answers, both retrieved turn lists and the graph's event lines. It was then given one
+of four labels:
+   crowded_out     the gold turn is not in the graph's 10 turns; event evidence turns took the slots
+   wrong_event     a similar but wrong event was retrieved and the answer followed it
+   answer_ignored  the gold turn was retrieved but the model answered from something else
+   scoring_quirk   the F1 gap is not a real error: a correct answer worded differently from the
+                   gold answer (6), or both systems about equally right or wrong (2)
+Result: 8 scoring_quirk, 5 crowded_out, 5 wrong_event, 2 answer_ignored.
+
+Safe to re-run: it writes the same labels into the same rows every time.
+Run from the repo root:
+    .venv\\Scripts\\python.exe ingestion/fill_single_hop_labels.py
+"""
 import pandas as pd
 
-FILE = "ingestion/out/single_hop_sample.csv"
+FILE = "ingestion/out/single_hop_sample.csv"   # the 20 sampled losses (from single_hop_sample.py)
 
 # (conversation_id, qa_index, label, note)
 LABELS = [
@@ -28,11 +44,13 @@ LABELS = [
     ("conv-41", 121, "crowded_out", "21-turn 'chat with Maria' event takes 5 slots; gold D23:1 in no event"),
 ]
 
+# Look-up table: (conversation, question number) -> (label, note)
 labels = {(c, q): (lab, note) for c, q, lab, note in LABELS}
-df = pd.read_csv(FILE, keep_default_na=False)
+df = pd.read_csv(FILE, keep_default_na=False)   # keep_default_na=False: empty cells stay "" instead of NaN
+# Fill the label and note columns; rows without a label get ""
 df["label"] = [labels.get((c, int(q)), ("", ""))[0] for c, q in zip(df.conversation_id, df.qa_index)]
 df["note"] = [labels.get((c, int(q)), ("", ""))[1] for c, q in zip(df.conversation_id, df.qa_index)]
-df.to_csv(FILE, index=False)
+df.to_csv(FILE, index=False)   # overwrite the sample file with the labels added
 
-print(f"labeled {(df.label != '').sum()} of {len(df)}")
+print(f"labeled {(df.label != '').sum()} of {len(df)}")   # should be 20 of 20
 print(df.label.value_counts().to_string())
