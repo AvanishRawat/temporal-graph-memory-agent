@@ -1,8 +1,21 @@
+"""Write the hand labels for the first fresh sample into fresh_link_sample.csv.
+
+Each label says whether a plan -> outcome link from the linker is correct (y) or wrong (n), with
+a short reason for the wrong ones. Labels were decided after reading each link's evidence turns
+(printed by show_link_evidence.py). Rows are matched by (plan_id, outcome_id); the file is
+updated in place, and rows not listed here keep whatever label they had.
+
+Safe to re-run: it writes the same labels into the same rows every time.
+fill_fresh_labels_2.py and fill_fresh_labels_3.py do the same for the other two fresh samples.
+
+Run from the repo root:
+    .venv\\Scripts\\python.exe ingestion/fill_fresh_labels.py
+"""
 import csv
 
-FILE = "ingestion/out/fresh_link_sample.csv"
+FILE = "ingestion/out/fresh_link_sample.csv"   # sample drawn by sample_fresh_links.py (seed 2026)
 
-# (plan_id, outcome_id, correct, reason)
+# (plan_id, outcome_id, correct, reason)   y = correct link, n = wrong link
 LABELS = [
     ("conv-30_s3_e8", "conv-30_s6_e3",  "y", ""),
     ("conv-42_s8_e8", "conv-42_s16_e4", "n", "new recipe plan, not the session 8 one happening"),
@@ -36,6 +49,7 @@ LABELS = [
     ("conv-44_s2_e3", "conv-44_s24_e2", "n", "adopting a dog, not finding the apartment"),
 ]
 
+# Look-up table: (plan_id, outcome_id) -> (correct, reason)
 labels = {(p, o): (c, why) for p, o, c, why in LABELS}
 
 with open(FILE, encoding="utf-8") as f:
@@ -43,6 +57,7 @@ with open(FILE, encoding="utf-8") as f:
     fields = reader.fieldnames
     rows = list(reader)
 
+# Fill in correct/reason for every row that has a label
 matched = 0
 for r in rows:
     key = (r["plan_id"], r["outcome_id"])
@@ -50,9 +65,10 @@ for r in rows:
         r["correct"], r["reason"] = labels[key]
         matched += 1
 
+# Overwrite the sample file with the labels filled in (same columns)
 with open(FILE, "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=fields)
     w.writeheader()
     w.writerows(rows)
 
-print(f"Labeled {matched} of {len(rows)} rows")
+print(f"Labeled {matched} of {len(rows)} rows")   # should be 30 of 30
