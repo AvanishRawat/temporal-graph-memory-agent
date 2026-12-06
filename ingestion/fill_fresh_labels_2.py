@@ -1,8 +1,21 @@
+"""Write the hand labels for the second fresh sample into fresh_link_sample_2.csv.
+
+Each label says whether a plan -> outcome link from the linker is correct (y) or wrong (n), with
+a short reason for the wrong ones. Labels were decided after reading each link's evidence turns
+(printed by show_link_evidence.py). Rows are matched by (plan_id, outcome_id); the file is
+updated in place, and rows not listed here keep whatever label they had.
+
+Safe to re-run: it writes the same labels into the same rows every time.
+fill_fresh_labels.py and fill_fresh_labels_3.py do the same for the other two fresh samples.
+
+Run from the repo root:
+    .venv\\Scripts\\python.exe ingestion/fill_fresh_labels_2.py
+"""
 import csv
 
-FILE = "ingestion/out/fresh_link_sample_2.csv"
+FILE = "ingestion/out/fresh_link_sample_2.csv"   # sample drawn by sample_fresh_links.py (seed 2027)
 
-# (plan_id, outcome_id, correct, reason)
+# (plan_id, outcome_id, correct, reason)   y = correct link, n = wrong link
 LABELS = [
     ("conv-30_s3_e10", "conv-30_s5_e2",  "n", "new fashion piece, not the store opening"),
     ("conv-47_s1_e7",  "conv-47_s24_e6", "n", "streaming games, not building his own game"),
@@ -36,6 +49,7 @@ LABELS = [
     ("conv-43_s3_e7",  "conv-43_s6_e3",  "n", "general comment on stadium games, not the Seattle game"),
 ]
 
+# Look-up table: (plan_id, outcome_id) -> (correct, reason)
 labels = {(p, o): (c, why) for p, o, c, why in LABELS}
 
 with open(FILE, encoding="utf-8") as f:
@@ -43,6 +57,7 @@ with open(FILE, encoding="utf-8") as f:
     fields = reader.fieldnames
     rows = list(reader)
 
+# Fill in correct/reason for every row that has a label
 matched = 0
 for r in rows:
     key = (r["plan_id"], r["outcome_id"])
@@ -50,9 +65,10 @@ for r in rows:
         r["correct"], r["reason"] = labels[key]
         matched += 1
 
+# Overwrite the sample file with the labels filled in (same columns)
 with open(FILE, "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=fields)
     w.writeheader()
     w.writerows(rows)
 
-print(f"Labeled {matched} of {len(rows)} rows")
+print(f"Labeled {matched} of {len(rows)} rows")   # should be 30 of 30
