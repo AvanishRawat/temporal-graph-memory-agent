@@ -1,0 +1,1078 @@
+{
+ "systems": {
+  "flat": "flat_tfidf_gd",
+  "graph": "graph_hybrid_ev3_nd_emb"
+ },
+ "k": 10,
+ "questions": [
+  {
+   "conversation_id": "conv-42",
+   "qa_index": 86,
+   "question": "When did Nate take his turtles to the beach?",
+   "category": "temporal",
+   "gold": "10 November, 2022",
+   "chosen": "graph_hybrid_ev3_nd_emb",
+   "route": {
+    "query_type": "historical",
+    "reason": "Question asks for a time or refers to a specific time or event.",
+    "strategy": "retrieve_fact_valid_at_time",
+    "time_reference": "When",
+    "stages": [
+     {
+      "id": "raw_dialogue",
+      "label": "Exact wording or a dated turn",
+      "match": null
+     },
+     {
+      "id": "plan_outcome",
+      "label": "Plan, intention or did-it-happen",
+      "match": null
+     },
+     {
+      "id": "change_detection",
+      "label": "Change over time",
+      "match": null
+     },
+     {
+      "id": "current_state",
+      "label": "Current or latest state",
+      "match": null
+     },
+     {
+      "id": "historical",
+      "label": "Asks a time, or refers to one",
+      "match": "When did"
+     },
+     {
+      "id": "general_fact",
+      "label": "Anything else",
+      "match": null
+     }
+    ]
+   },
+   "systems": {
+    "flat_tfidf_gd": {
+     "answer": "25 October 2022",
+     "f1": 0.333,
+     "turns": [
+      {
+       "id": "D29:6",
+       "speaker": "Nate",
+       "text": "Wow Joanna, that must have been so exciting! It's incredible when you get those moments of joy. Anyway, I took my turtles to the beach in Tampa yesterday! They always bring me peace in the craziness of life.",
+       "session_date": "12:06 am on 11 November, 2022"
+      },
+      {
+       "id": "D28:25",
+       "speaker": "Nate",
+       "text": "Turtles really bring me joy and peace. They have such an effect on us - best buddies ever! I saw another at a pet store and just hade to get him. The tank is big enough now for three, so I figured why not!",
+       "session_date": "5:54 pm on 9 November, 2022"
+      },
+      {
+       "id": "D26:10",
+       "speaker": "Nate",
+       "text": "What can I say, I love turtles. So, what's been happening with you?",
+       "session_date": "3:56 pm on 4 November, 2022"
+      },
+      {
+       "id": "D25:26",
+       "speaker": "Joanna",
+       "text": "That's super cool! I never knew turtles could be so interesting until I met your turtles. Wow!",
+       "session_date": "8:16 pm on 25 October, 2022"
+      },
+      {
+       "id": "D25:15",
+       "speaker": "Nate",
+       "text": "I was bored today, so I just took my turtles out for a walk.",
+       "session_date": "8:16 pm on 25 October, 2022"
+      },
+      {
+       "id": "D25:27",
+       "speaker": "Nate",
+       "text": "I've always liked turtles since I was a boy, so I know all about them!",
+       "session_date": "8:16 pm on 25 October, 2022"
+      },
+      {
+       "id": "D8:14",
+       "speaker": "Joanna",
+       "text": "So cute! I love your turtles so much!",
+       "session_date": "6:44 pm on 17 April, 2022"
+      },
+      {
+       "id": "D28:31",
+       "speaker": "Nate",
+       "text": "Sounds good. Well I'll make sure I give the turtles a bath before you get here so they're ready to play.",
+       "session_date": "5:54 pm on 9 November, 2022"
+      },
+      {
+       "id": "D5:6",
+       "speaker": "Nate",
+       "text": "I'm drawn to turtles. They're unique and their slow pace is a nice change from the rush of life. They're also low-maintenance and calming. Check out this moment I snapped!",
+       "session_date": "6:59 pm on 18 March, 2022"
+      },
+      {
+       "id": "D27:8",
+       "speaker": "Joanna",
+       "text": "Thanks Nate! Writing has always been a passion of mine. I got the idea for this script from a dream. How have your turtles been? I haven't seen pictures of them in a while!",
+       "session_date": "8:10 pm on 7 November, 2022"
+      }
+     ],
+     "events": [],
+     "context": "DATE: 18 March 2022\nCONVERSATION:\nNate said, \"I'm drawn to turtles. They're unique and their slow pace is a nice change from the rush of life. They're also low-maintenance and calming. Check out this moment I snapped!\" and shared a photography of three turtles sitting on rocks in a pond.\n\nDATE: 17 April 2022\nCONVERSATION:\nJoanna said, \"So cute! I love your turtles so much!\"\n\nDATE: 25 October 2022\nCONVERSATION:\nNate said, \"I was bored today, so I just took my turtles out for a walk.\" and shared a photography of two turtles sitting on a log in a pond.\nJoanna said, \"That's super cool! I never knew turtles could be so interesting until I met your turtles. Wow!\"\nNate said, \"I've always liked turtles since I was a boy, so I know all about them!\"\n\nDATE: 4 November 2022\nCONVERSATION:\nNate said, \"What can I say, I love turtles. So, what's been happening with you?\"\n\nDATE: 7 November 2022\nCONVERSATION:\nJoanna said, \"Thanks Nate! Writing has always been a passion of mine. I got the idea for this script from a dream. How have your turtles been? I haven't seen pictures of them in a while!\"\n\nDATE: 9 November 2022\nCONVERSATION:\nNate said, \"Turtles really bring me joy and peace. They have such an effect on us - best buddies ever! I saw another at a pet store and just hade to get him. The tank is big enough now for three, so I figured why not!\" and shared a photo of a turtle swimming in a tank with a metal bar.\nNate said, \"Sounds good. Well I'll make sure I give the turtles a bath before you get here so they're ready to play.\"\n\nDATE: 11 November 2022\nCONVERSATION:\nNate said, \"Wow Joanna, that must have been so exciting! It's incredible when you get those moments of joy. Anyway, I took my turtles to the beach in Tampa yesterday! They always bring me peace in the craziness of life.\" and shared a photo of a turtle in a sink with a reflection of its head."
+    },
+    "graph_hybrid_ev3_nd_emb": {
+     "answer": "10 November 2022",
+     "f1": 1.0,
+     "turns": [
+      {
+       "id": "D29:6",
+       "speaker": "Nate",
+       "text": "Wow Joanna, that must have been so exciting! It's incredible when you get those moments of joy. Anyway, I took my turtles to the beach in Tampa yesterday! They always bring me peace in the craziness of life.",
+       "session_date": "12:06 am on 11 November, 2022"
+      },
+      {
+       "id": "D5:6",
+       "speaker": "Nate",
+       "text": "I'm drawn to turtles. They're unique and their slow pace is a nice change from the rush of life. They're also low-maintenance and calming. Check out this moment I snapped!",
+       "session_date": "6:59 pm on 18 March, 2022"
+      },
+      {
+       "id": "D5:12",
+       "speaker": "Nate",
+       "text": "Sorry! Maybe there are other animals you could consider! In the meantime though, I'll be sure to send you pics of my turtles so you can still watch them grow without getting too close.",
+       "session_date": "6:59 pm on 18 March, 2022"
+      },
+      {
+       "id": "D24:3",
+       "speaker": "Nate",
+       "text": "Hey Joanna! That's cool. I've been getting so stressed lately because of my tournament progress - tough competitors - but my turtles always cheer me up.",
+       "session_date": "2:01 pm on 21 October, 2022"
+      },
+      {
+       "id": "D28:25",
+       "speaker": "Nate",
+       "text": "Turtles really bring me joy and peace. They have such an effect on us - best buddies ever! I saw another at a pet store and just hade to get him. The tank is big enough now for three, so I figured why not!",
+       "session_date": "5:54 pm on 9 November, 2022"
+      },
+      {
+       "id": "D8:15",
+       "speaker": "Nate",
+       "text": "Me too! I love watching them play to simply enjoy the peaceful moments of life. Sometimes I even bring them in the kitchen so they can watch me make food like this!",
+       "session_date": "6:44 pm on 17 April, 2022"
+      },
+      {
+       "id": "D29:10",
+       "speaker": "Nate",
+       "text": "Yeah, turtles are like zen masters! They always remind me to slow down and appreciate the small things in life. I'm loving experimenting with flavors right now. Here are some colorful bowls of coconut milk ice cream that I made.",
+       "session_date": "12:06 am on 11 November, 2022"
+      },
+      {
+       "id": "D27:33",
+       "speaker": "Nate",
+       "text": "Totally! I had a special day when I took my pets to the park. They were amazed and seeing their happy faces made it a memorable day. Mixing the new with the old is priceless - I treasure every memory!",
+       "session_date": "8:10 pm on 7 November, 2022"
+      },
+      {
+       "id": "D27:34",
+       "speaker": "Joanna",
+       "text": "That sounds so sweet, Nate! I started writing some of my favorite memories down.",
+       "session_date": "8:10 pm on 7 November, 2022"
+      },
+      {
+       "id": "D27:35",
+       "speaker": "Nate",
+       "text": "Dang, your full of great ideas Joanna! I really should start doing that as well, or at least write down the things my animals like a lot!",
+       "session_date": "8:10 pm on 7 November, 2022"
+      }
+     ],
+     "events": [
+      "- [conv-42_s29_e3] Nate taking turtles to the beach in Tampa | status: occurred | date: 10 November 2022 (\"yesterday\") | people: Nate | turns: D29:6",
+      "- [conv-42_s5_e2] turtle pet ownership | status: occurred | mentioned in the session of 18 March 2022 | people: Nate | turns: D5:6, D5:12",
+      "- [conv-42_s24_e2] turtles cheering Nate up | status: occurred | mentioned in the session of 21 October 2022 | people: Nate | turns: D24:3",
+      "- [conv-42_s28_e6] getting a third turtle | status: occurred | mentioned in the session of 9 November 2022 | people: Nate | turns: D28:25",
+      "- [conv-42_s8_e4] hiking with turtles | status: planned (open) | mentioned in the session of 17 April 2022 | people: Nate, turtles | turns: D8:15",
+      "- [conv-42_s29_e4] Nate making coconut milk ice cream | status: occurred | mentioned in the session of 11 November 2022 | people: Nate | turns: D29:10",
+      "- [conv-42_s27_e6] Nate's pet day at the park | status: occurred | mentioned in the session of 7 November 2022 | people: Nate | turns: D27:33, D27:34, D27:35, D27:36, D27:37, D27:38"
+     ],
+     "context": "CONVERSATION:\nNate said, \"I'm drawn to turtles. They're unique and their slow pace is a nice change from the rush of life. They're also low-maintenance and calming. Check out this moment I snapped!\" and shared a photography of three turtles sitting on rocks in a pond.\nNate said, \"Sorry! Maybe there are other animals you could consider! In the meantime though, I'll be sure to send you pics of my turtles so you can still watch them grow without getting too close.\"\n\nCONVERSATION:\nNate said, \"Me too! I love watching them play to simply enjoy the peaceful moments of life. Sometimes I even bring them in the kitchen so they can watch me make food like this!\" and shared a photo of a bowl of ice cream and a bowl of sprinkles.\n\nCONVERSATION:\nNate said, \"Hey Joanna! That's cool. I've been getting so stressed lately because of my tournament progress - tough competitors - but my turtles always cheer me up.\"\n\nCONVERSATION:\nNate said, \"Totally! I had a special day when I took my pets to the park. They were amazed and seeing their happy faces made it a memorable day. Mixing the new with the old is priceless - I treasure every memory!\"\nJoanna said, \"That sounds so sweet, Nate! I started writing some of my favorite memories down.\" and shared a photo of a person holding a notebook with a list of things on it.\nNate said, \"Dang, your full of great ideas Joanna! I really should start doing that as well, or at least write down the things my animals like a lot!\"\n\nCONVERSATION:\nNate said, \"Turtles really bring me joy and peace. They have such an effect on us - best buddies ever! I saw another at a pet store and just hade to get him. The tank is big enough now for three, so I figured why not!\" and shared a photo of a turtle swimming in a tank with a metal bar.\n\nCONVERSATION:\nNate said, \"Wow Joanna, that must have been so exciting! It's incredible when you get those moments of joy. Anyway, I took my turtles to the beach in Tampa yesterday! They always bring me peace in the craziness of life.\" and shared a photo of a turtle in a sink with a reflection of its head.\nNate said, \"Yeah, turtles are like zen masters! They always remind me to slow down and appreciate the small things in life. I'm loving experimenting with flavors right now. Here are some colorful bowls of coconut milk ice cream that I made.\" and shared a photography of a bowl of ice cream with a spoon in it.\n\nEVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):\n- [conv-42_s29_e3] Nate taking turtles to the beach in Tampa | status: occurred | date: 10 November 2022 (\"yesterday\") | people: Nate | turns: D29:6\n- [conv-42_s5_e2] turtle pet ownership | status: occurred | mentioned in the session of 18 March 2022 | people: Nate | turns: D5:6, D5:12\n- [conv-42_s24_e2] turtles cheering Nate up | status: occurred | mentioned in the session of 21 October 2022 | people: Nate | turns: D24:3\n- [conv-42_s28_e6] getting a third turtle | status: occurred | mentioned in the session of 9 November 2022 | people: Nate | turns: D28:25\n- [conv-42_s8_e4] hiking with turtles | status: planned (open) | mentioned in the session of 17 April 2022 | people: Nate, turtles | turns: D8:15\n- [conv-42_s29_e4] Nate making coconut milk ice cream | status: occurred | mentioned in the session of 11 November 2022 | people: Nate | turns: D29:10\n- [conv-42_s27_e6] Nate's pet day at the park | status: occurred | mentioned in the session of 7 November 2022 | people: Nate | turns: D27:33, D27:34, D27:35, D27:36, D27:37, D27:38"
+    }
+   },
+   "prompt": "Below are parts of a conversation between two people. The date of each part is written above it.\n\nCONVERSATION:\nNate said, \"I'm drawn to turtles. They're unique and their slow pace is a nice change from the rush of life. They're also low-maintenance and calming. Check out this moment I snapped!\" and shared a photography of three turtles sitting on rocks in a pond.\nNate said, \"Sorry! Maybe there are other animals you could consider! In the meantime though, I'll be sure to send you pics of my turtles so you can still watch them grow without getting too close.\"\n\nCONVERSATION:\nNate said, \"Me too! I love watching them play to simply enjoy the peaceful moments of life. Sometimes I even bring them in the kitchen so they can watch me make food like this!\" and shared a photo of a bowl of ice cream and a bowl of sprinkles.\n\nCONVERSATION:\nNate said, \"Hey Joanna! That's cool. I've been getting so stressed lately because of my tournament progress - tough competitors - but my turtles always cheer me up.\"\n\nCONVERSATION:\nNate said, \"Totally! I had a special day when I took my pets to the park. They were amazed and seeing their happy faces made it a memorable day. Mixing the new with the old is priceless - I treasure every memory!\"\nJoanna said, \"That sounds so sweet, Nate! I started writing some of my favorite memories down.\" and shared a photo of a person holding a notebook with a list of things on it.\nNate said, \"Dang, your full of great ideas Joanna! I really should start doing that as well, or at least write down the things my animals like a lot!\"\n\nCONVERSATION:\nNate said, \"Turtles really bring me joy and peace. They have such an effect on us - best buddies ever! I saw another at a pet store and just hade to get him. The tank is big enough now for three, so I figured why not!\" and shared a photo of a turtle swimming in a tank with a metal bar.\n\nCONVERSATION:\nNate said, \"Wow Joanna, that must have been so exciting! It's incredible when you get those moments of joy. Anyway, I took my turtles to the beach in Tampa yesterday! They always bring me peace in the craziness of life.\" and shared a photo of a turtle in a sink with a reflection of its head.\nNate said, \"Yeah, turtles are like zen masters! They always remind me to slow down and appreciate the small things in life. I'm loving experimenting with flavors right now. Here are some colorful bowls of coconut milk ice cream that I made.\" and shared a photography of a bowl of ice cream with a spoon in it.\n\nEVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):\n- [conv-42_s29_e3] Nate taking turtles to the beach in Tampa | status: occurred | date: 10 November 2022 (\"yesterday\") | people: Nate | turns: D29:6\n- [conv-42_s5_e2] turtle pet ownership | status: occurred | mentioned in the session of 18 March 2022 | people: Nate | turns: D5:6, D5:12\n- [conv-42_s24_e2] turtles cheering Nate up | status: occurred | mentioned in the session of 21 October 2022 | people: Nate | turns: D24:3\n- [conv-42_s28_e6] getting a third turtle | status: occurred | mentioned in the session of 9 November 2022 | people: Nate | turns: D28:25\n- [conv-42_s8_e4] hiking with turtles | status: planned (open) | mentioned in the session of 17 April 2022 | people: Nate, turtles | turns: D8:15\n- [conv-42_s29_e4] Nate making coconut milk ice cream | status: occurred | mentioned in the session of 11 November 2022 | people: Nate | turns: D29:10\n- [conv-42_s27_e6] Nate's pet day at the park | status: occurred | mentioned in the session of 7 November 2022 | people: Nate | turns: D27:33, D27:34, D27:35, D27:36, D27:37, D27:38\n\nBased on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.\n\nQuestion: When did Nate take his turtles to the beach? Use DATE of CONVERSATION to answer with an approximate date. Short answer:",
+   "build": {
+    "turn_id": "D29:6",
+    "speaker": "Nate",
+    "text": "Wow Joanna, that must have been so exciting! It's incredible when you get those moments of joy. Anyway, I took my turtles to the beach in Tampa yesterday! They always bring me peace in the craziness of life.",
+    "session_date": "12:06 am on 11 November, 2022",
+    "event": {
+     "event_id": "conv-42_s29_e3",
+     "name": "Nate taking turtles to the beach in Tampa",
+     "status": "occurred",
+     "date_wording": "yesterday",
+     "date_resolved": "2022-11-10",
+     "people": [
+      "Nate"
+     ],
+     "evidence": [
+      "D29:6"
+     ],
+     "date_model": "2022-11-10",
+     "date_source": "rule",
+     "status_original": "occurred"
+    }
+   }
+  },
+  {
+   "conversation_id": "conv-48",
+   "qa_index": 22,
+   "question": "When did Deborah meet Anna?",
+   "category": "temporal",
+   "gold": "31 January, 2023",
+   "chosen": "graph_hybrid_ev3_nd_emb",
+   "route": {
+    "query_type": "historical",
+    "reason": "Question asks for a time or refers to a specific time or event.",
+    "strategy": "retrieve_fact_valid_at_time",
+    "time_reference": "When",
+    "stages": [
+     {
+      "id": "raw_dialogue",
+      "label": "Exact wording or a dated turn",
+      "match": null
+     },
+     {
+      "id": "plan_outcome",
+      "label": "Plan, intention or did-it-happen",
+      "match": null
+     },
+     {
+      "id": "change_detection",
+      "label": "Change over time",
+      "match": null
+     },
+     {
+      "id": "current_state",
+      "label": "Current or latest state",
+      "match": null
+     },
+     {
+      "id": "historical",
+      "label": "Asks a time, or refers to one",
+      "match": "When did"
+     },
+     {
+      "id": "general_fact",
+      "label": "Anything else",
+      "match": null
+     }
+    ]
+   },
+   "systems": {
+    "flat_tfidf_gd": {
+     "answer": "1 February 2023",
+     "f1": 0.333,
+     "turns": [
+      {
+       "id": "D3:5",
+       "speaker": "Jolene",
+       "text": "How did you two meet?",
+       "session_date": "7:03 pm on 1 February, 2023"
+      },
+      {
+       "id": "D4:16",
+       "speaker": "Deborah",
+       "text": "Yes, but this brought us closer to Anna! We supported each other, that means a lot.",
+       "session_date": "9:48 am on 4 February, 2023"
+      },
+      {
+       "id": "D4:40",
+       "speaker": "Deborah",
+       "text": "Anna also has a pendant that she wears in memory of her mother! This also brought us closer.",
+       "session_date": "9:48 am on 4 February, 2023"
+      },
+      {
+       "id": "D7:8",
+       "speaker": "Deborah",
+       "text": "Sounds nice, Jolene. Enjoying the journey is the main thing. So, how did you two meet?",
+       "session_date": "4:50 pm on 25 February, 2023"
+      },
+      {
+       "id": "D15:1",
+       "speaker": "Deborah",
+       "text": "Hey Jolene! I started a running group with Anna - it's awesome connecting with people who care about fitness!",
+       "session_date": "7:37 pm on 9 July, 2023"
+      },
+      {
+       "id": "D1:1",
+       "speaker": "Deborah",
+       "text": "Hey Jolene, nice to meet you! How's your week going? Anything fun happened?",
+       "session_date": "4:06 pm on 23 January, 2023"
+      },
+      {
+       "id": "D24:7",
+       "speaker": "Deborah",
+       "text": "Cool that they shared that with you. Did you learn on your own or did they teach you?",
+       "session_date": "2:14 pm on 3 September, 2023"
+      },
+      {
+       "id": "D25:14",
+       "speaker": "Deborah",
+       "text": "Did my photo remind you of something?",
+       "session_date": "8:31 pm on 6 September, 2023"
+      },
+      {
+       "id": "D3:4",
+       "speaker": "Deborah",
+       "text": "That's awesome, Jolene! You're enjoying the process. It must be really satisfying to see it come together. Keep up the good work! Oh, by the way, I met my new neighbor Anna yesterday!",
+       "session_date": "7:03 pm on 1 February, 2023"
+      },
+      {
+       "id": "D19:1",
+       "speaker": "Deborah",
+       "text": "Hey Jolene! Hope you're having a good one. Last Friday I told Anna the story of my life and they were super kind about it. It was so nice to have a meaningful connection. How's the mindfulness workshops and reading going? Need any help?",
+       "session_date": "12:52 am on 19 August, 2023"
+      }
+     ],
+     "events": [],
+     "context": "DATE: 23 January 2023\nCONVERSATION:\nDeborah said, \"Hey Jolene, nice to meet you! How's your week going? Anything fun happened?\"\n\nDATE: 1 February 2023\nCONVERSATION:\nDeborah said, \"That's awesome, Jolene! You're enjoying the process. It must be really satisfying to see it come together. Keep up the good work! Oh, by the way, I met my new neighbor Anna yesterday!\" and shared a photo of a yellow sign with a picture of a family.\nJolene said, \"How did you two meet?\"\n\nDATE: 4 February 2023\nCONVERSATION:\nDeborah said, \"Yes, but this brought us closer to Anna! We supported each other, that means a lot.\"\nDeborah said, \"Anna also has a pendant that she wears in memory of her mother! This also brought us closer.\"\n\nDATE: 25 February 2023\nCONVERSATION:\nDeborah said, \"Sounds nice, Jolene. Enjoying the journey is the main thing. So, how did you two meet?\"\n\nDATE: 9 July 2023\nCONVERSATION:\nDeborah said, \"Hey Jolene! I started a running group with Anna - it's awesome connecting with people who care about fitness!\" and shared a photo of three men standing next to each other on a road.\n\nDATE: 19 August 2023\nCONVERSATION:\nDeborah said, \"Hey Jolene! Hope you're having a good one. Last Friday I told Anna the story of my life and they were super kind about it. It was so nice to have a meaningful connection. How's the mindfulness workshops and reading going? Need any help?\"\n\nDATE: 3 September 2023\nCONVERSATION:\nDeborah said, \"Cool that they shared that with you. Did you learn on your own or did they teach you?\"\n\nDATE: 6 September 2023\nCONVERSATION:\nDeborah said, \"Did my photo remind you of something?\""
+    },
+    "graph_hybrid_ev3_nd_emb": {
+     "answer": "31 January 2023",
+     "f1": 1.0,
+     "turns": [
+      {
+       "id": "D3:6",
+       "speaker": "Deborah",
+       "text": "It happened at yoga in the park.",
+       "session_date": "7:03 pm on 1 February, 2023"
+      },
+      {
+       "id": "D3:8",
+       "speaker": "Deborah",
+       "text": "Yeah, we talked about how it has improved our lives and the sense of community it gives.",
+       "session_date": "7:03 pm on 1 February, 2023"
+      },
+      {
+       "id": "D15:1",
+       "speaker": "Deborah",
+       "text": "Hey Jolene! I started a running group with Anna - it's awesome connecting with people who care about fitness!",
+       "session_date": "7:37 pm on 9 July, 2023"
+      },
+      {
+       "id": "D15:3",
+       "speaker": "Deborah",
+       "text": "Oh, I'm having a blast with it! We help and push each other during our runs, which makes it so much easier to stay motivated.  I have a lot of my photos from this activity.",
+       "session_date": "7:37 pm on 9 July, 2023"
+      },
+      {
+       "id": "D7:9",
+       "speaker": "Jolene",
+       "text": "We actually met in an engineering class in college and quickly became friends. It eventually blossomed into something more and it's been great!",
+       "session_date": "4:50 pm on 25 February, 2023"
+      },
+      {
+       "id": "D4:40",
+       "speaker": "Deborah",
+       "text": "Anna also has a pendant that she wears in memory of her mother! This also brought us closer.",
+       "session_date": "9:48 am on 4 February, 2023"
+      },
+      {
+       "id": "D16:15",
+       "speaker": "Deborah",
+       "text": "One of my favorite yoga routines is a gentle flow that's all about breathing and grounding. It helps me find my chill. I'll send you a tutorial video with the poses. This is me in the process :)",
+       "session_date": "9:26 am on 1 August, 2023"
+      },
+      {
+       "id": "D12:15",
+       "speaker": "Deborah",
+       "text": "Enjoy your day and make time for the things that bring you joy. See ya!",
+       "session_date": "4:30 pm on 9 April, 2023"
+      },
+      {
+       "id": "D3:5",
+       "speaker": "Jolene",
+       "text": "How did you two meet?",
+       "session_date": "7:03 pm on 1 February, 2023"
+      },
+      {
+       "id": "D4:16",
+       "speaker": "Deborah",
+       "text": "Yes, but this brought us closer to Anna! We supported each other, that means a lot.",
+       "session_date": "9:48 am on 4 February, 2023"
+      }
+     ],
+     "events": [
+      "- [conv-48_s3_e2] meeting new neighbor Anna | status: occurred | date: 31 January 2023 (\"yesterday\") | people: Deborah, Anna | turns: D3:6, D3:8",
+      "- [conv-48_s15_e1] running group with Anna | status: occurred | mentioned in the session of 9 July 2023 | people: Deborah, Anna | turns: D15:1, D15:3",
+      "- [conv-48_s7_e2] meeting in engineering class in college | status: occurred | mentioned in the session of 25 February 2023 | people: Jolene, Deborah | turns: D7:9",
+      "- [conv-48_s4_e6] pendant from mother | status: occurred | mentioned in the session of 4 February 2023 | people: Anna | turns: D4:40",
+      "- [conv-48_s16_e5] Deborah's favorite yoga routine | status: occurred | mentioned in the session of 1 August 2023 | people: Deborah | turns: D16:15",
+      "- [conv-48_s12_e5] support from Deborah | status: occurred | mentioned in the session of 9 April 2023 | people: Deborah | turns: D12:15"
+     ],
+     "context": "CONVERSATION:\nJolene said, \"How did you two meet?\"\nDeborah said, \"It happened at yoga in the park.\"\nDeborah said, \"Yeah, we talked about how it has improved our lives and the sense of community it gives.\"\n\nCONVERSATION:\nDeborah said, \"Yes, but this brought us closer to Anna! We supported each other, that means a lot.\"\nDeborah said, \"Anna also has a pendant that she wears in memory of her mother! This also brought us closer.\"\n\nCONVERSATION:\nJolene said, \"We actually met in an engineering class in college and quickly became friends. It eventually blossomed into something more and it's been great!\" and shared a photo of a book and a calculator on a table.\n\nCONVERSATION:\nDeborah said, \"Enjoy your day and make time for the things that bring you joy. See ya!\"\n\nCONVERSATION:\nDeborah said, \"Hey Jolene! I started a running group with Anna - it's awesome connecting with people who care about fitness!\" and shared a photo of three men standing next to each other on a road.\nDeborah said, \"Oh, I'm having a blast with it! We help and push each other during our runs, which makes it so much easier to stay motivated.  I have a lot of my photos from this activity.\" and shared a photo of a woman standing on a sidewalk with a skateboard.\n\nCONVERSATION:\nDeborah said, \"One of my favorite yoga routines is a gentle flow that's all about breathing and grounding. It helps me find my chill. I'll send you a tutorial video with the poses. This is me in the process :)\" and shared a photo of a woman in a pink shirt doing a yoga pose.\n\nEVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):\n- [conv-48_s3_e2] meeting new neighbor Anna | status: occurred | date: 31 January 2023 (\"yesterday\") | people: Deborah, Anna | turns: D3:6, D3:8\n- [conv-48_s15_e1] running group with Anna | status: occurred | mentioned in the session of 9 July 2023 | people: Deborah, Anna | turns: D15:1, D15:3\n- [conv-48_s7_e2] meeting in engineering class in college | status: occurred | mentioned in the session of 25 February 2023 | people: Jolene, Deborah | turns: D7:9\n- [conv-48_s4_e6] pendant from mother | status: occurred | mentioned in the session of 4 February 2023 | people: Anna | turns: D4:40\n- [conv-48_s16_e5] Deborah's favorite yoga routine | status: occurred | mentioned in the session of 1 August 2023 | people: Deborah | turns: D16:15\n- [conv-48_s12_e5] support from Deborah | status: occurred | mentioned in the session of 9 April 2023 | people: Deborah | turns: D12:15"
+    }
+   },
+   "prompt": "Below are parts of a conversation between two people. The date of each part is written above it.\n\nCONVERSATION:\nJolene said, \"How did you two meet?\"\nDeborah said, \"It happened at yoga in the park.\"\nDeborah said, \"Yeah, we talked about how it has improved our lives and the sense of community it gives.\"\n\nCONVERSATION:\nDeborah said, \"Yes, but this brought us closer to Anna! We supported each other, that means a lot.\"\nDeborah said, \"Anna also has a pendant that she wears in memory of her mother! This also brought us closer.\"\n\nCONVERSATION:\nJolene said, \"We actually met in an engineering class in college and quickly became friends. It eventually blossomed into something more and it's been great!\" and shared a photo of a book and a calculator on a table.\n\nCONVERSATION:\nDeborah said, \"Enjoy your day and make time for the things that bring you joy. See ya!\"\n\nCONVERSATION:\nDeborah said, \"Hey Jolene! I started a running group with Anna - it's awesome connecting with people who care about fitness!\" and shared a photo of three men standing next to each other on a road.\nDeborah said, \"Oh, I'm having a blast with it! We help and push each other during our runs, which makes it so much easier to stay motivated.  I have a lot of my photos from this activity.\" and shared a photo of a woman standing on a sidewalk with a skateboard.\n\nCONVERSATION:\nDeborah said, \"One of my favorite yoga routines is a gentle flow that's all about breathing and grounding. It helps me find my chill. I'll send you a tutorial video with the poses. This is me in the process :)\" and shared a photo of a woman in a pink shirt doing a yoga pose.\n\nEVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):\n- [conv-48_s3_e2] meeting new neighbor Anna | status: occurred | date: 31 January 2023 (\"yesterday\") | people: Deborah, Anna | turns: D3:6, D3:8\n- [conv-48_s15_e1] running group with Anna | status: occurred | mentioned in the session of 9 July 2023 | people: Deborah, Anna | turns: D15:1, D15:3\n- [conv-48_s7_e2] meeting in engineering class in college | status: occurred | mentioned in the session of 25 February 2023 | people: Jolene, Deborah | turns: D7:9\n- [conv-48_s4_e6] pendant from mother | status: occurred | mentioned in the session of 4 February 2023 | people: Anna | turns: D4:40\n- [conv-48_s16_e5] Deborah's favorite yoga routine | status: occurred | mentioned in the session of 1 August 2023 | people: Deborah | turns: D16:15\n- [conv-48_s12_e5] support from Deborah | status: occurred | mentioned in the session of 9 April 2023 | people: Deborah | turns: D12:15\n\nBased on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.\n\nQuestion: When did Deborah meet Anna? Use DATE of CONVERSATION to answer with an approximate date. Short answer:",
+   "build": {
+    "turn_id": "D3:4",
+    "speaker": "Deborah",
+    "text": "That's awesome, Jolene! You're enjoying the process. It must be really satisfying to see it come together. Keep up the good work! Oh, by the way, I met my new neighbor Anna yesterday!",
+    "session_date": "7:03 pm on 1 February, 2023",
+    "event": {
+     "event_id": "conv-48_s3_e2",
+     "name": "meeting new neighbor Anna",
+     "status": "occurred",
+     "date_wording": "yesterday",
+     "date_resolved": "2023-01-31",
+     "people": [
+      "Deborah",
+      "Anna"
+     ],
+     "evidence": [
+      "D3:6",
+      "D3:8"
+     ],
+     "date_model": "2023-02-01",
+     "date_source": "rule",
+     "status_original": "occurred"
+    }
+   }
+  },
+  {
+   "conversation_id": "conv-48",
+   "qa_index": 80,
+   "question": "Has Jolene tried surfing?",
+   "category": "multi-hop",
+   "gold": "no",
+   "chosen": "graph_hybrid_ev3_nd_emb",
+   "route": {
+    "query_type": "plan_outcome",
+    "reason": "Question asks about a plan, intention, event status, or outcome.",
+    "strategy": "retrieve_event_and_outcome",
+    "time_reference": null,
+    "stages": [
+     {
+      "id": "raw_dialogue",
+      "label": "Exact wording or a dated turn",
+      "match": null
+     },
+     {
+      "id": "plan_outcome",
+      "label": "Plan, intention or did-it-happen",
+      "match": "Has"
+     },
+     {
+      "id": "change_detection",
+      "label": "Change over time",
+      "match": null
+     },
+     {
+      "id": "current_state",
+      "label": "Current or latest state",
+      "match": null
+     },
+     {
+      "id": "historical",
+      "label": "Asks a time, or refers to one",
+      "match": null
+     },
+     {
+      "id": "general_fact",
+      "label": "Anything else",
+      "match": null
+     }
+    ]
+   },
+   "systems": {
+    "flat_tfidf_gd": {
+     "answer": "Yes, Jolene has tried surfing.",
+     "f1": 0.0,
+     "turns": [
+      {
+       "id": "D29:24",
+       "speaker": "Jolene",
+       "text": "Sounds nice, Deb! A cozy nook is a must! The beach is a great place for finding peace and relaxation. Have you ever tried surfing?",
+       "session_date": "1:24 pm on 17 September, 2023"
+      },
+      {
+       "id": "D10:6",
+       "speaker": "Jolene",
+       "text": "I tried making one but it's kinda overwhelming when it's a big stack of tasks. Here's an example from last Friday.",
+       "session_date": "5:35 pm on 22 March, 2023"
+      },
+      {
+       "id": "D29:4",
+       "speaker": "Jolene",
+       "text": "We tried a scuba diving lesson last Friday and had an awesome time! We found a cool dive spot we can explore together. Trying new things opens up a world of adventure - maybe one day I'll be a certified diver. Anything fun going on with you?",
+       "session_date": "1:24 pm on 17 September, 2023"
+      },
+      {
+       "id": "D10:22",
+       "speaker": "Jolene",
+       "text": "Thanks for the support! Those got me pumped to try surfing. Gonna keep pushing myself to make it happen.",
+       "session_date": "5:35 pm on 22 March, 2023"
+      },
+      {
+       "id": "D28:10",
+       "speaker": "Jolene",
+       "text": "Wow, what a gorgeous pic! Do you have any special memories of that beach or just love surfing in general?",
+       "session_date": "3:09 pm on 15 September, 2023"
+      },
+      {
+       "id": "D10:19",
+       "speaker": "Deborah",
+       "text": "Surfing, huh Jolene? Chase your dreams, don't be daunted. Have you thought about the steps you can take?",
+       "session_date": "5:35 pm on 22 March, 2023"
+      },
+      {
+       "id": "D10:20",
+       "speaker": "Jolene",
+       "text": "Definitely! I've been gathering information, watching videos, and I even got a beginners' guide to surfing. Just need to find the right time and place to get a lesson.",
+       "session_date": "5:35 pm on 22 March, 2023"
+      },
+      {
+       "id": "D28:11",
+       "speaker": "Deborah",
+       "text": "That beach is super special to me. It's where I got married and discovered my love for surfing. It's always filled with joy and peace.",
+       "session_date": "3:09 pm on 15 September, 2023"
+      },
+      {
+       "id": "D10:7",
+       "speaker": "Deborah",
+       "text": "Have you tried breaking it down or prioritizing the tasks?",
+       "session_date": "5:35 pm on 22 March, 2023"
+      },
+      {
+       "id": "D13:27",
+       "speaker": "Jolene",
+       "text": "See you!",
+       "session_date": "3:56 pm on 6 June, 2023"
+      }
+     ],
+     "events": [],
+     "context": "DATE: 22 March 2023\nCONVERSATION:\nJolene said, \"I tried making one but it's kinda overwhelming when it's a big stack of tasks. Here's an example from last Friday.\" and shared a photo of a notepad with notes on it on a counter.\nDeborah said, \"Have you tried breaking it down or prioritizing the tasks?\"\nDeborah said, \"Surfing, huh Jolene? Chase your dreams, don't be daunted. Have you thought about the steps you can take?\"\nJolene said, \"Definitely! I've been gathering information, watching videos, and I even got a beginners' guide to surfing. Just need to find the right time and place to get a lesson.\"\nJolene said, \"Thanks for the support! Those got me pumped to try surfing. Gonna keep pushing myself to make it happen.\"\n\nDATE: 6 June 2023\nCONVERSATION:\nJolene said, \"See you!\"\n\nDATE: 15 September 2023\nCONVERSATION:\nJolene said, \"Wow, what a gorgeous pic! Do you have any special memories of that beach or just love surfing in general?\"\nDeborah said, \"That beach is super special to me. It's where I got married and discovered my love for surfing. It's always filled with joy and peace.\"\n\nDATE: 17 September 2023\nCONVERSATION:\nJolene said, \"We tried a scuba diving lesson last Friday and had an awesome time! We found a cool dive spot we can explore together. Trying new things opens up a world of adventure - maybe one day I'll be a certified diver. Anything fun going on with you?\"\nJolene said, \"Sounds nice, Deb! A cozy nook is a must! The beach is a great place for finding peace and relaxation. Have you ever tried surfing?\""
+    },
+    "graph_hybrid_ev3_nd_emb": {
+     "answer": "No, but she has planned to try it.",
+     "f1": 1.0,
+     "turns": [
+      {
+       "id": "D29:34",
+       "speaker": "Jolene",
+       "text": "Let's plan for next month - I'll check my schedule and let you know. Can't wait!",
+       "session_date": "1:24 pm on 17 September, 2023"
+      },
+      {
+       "id": "D10:20",
+       "speaker": "Jolene",
+       "text": "Definitely! I've been gathering information, watching videos, and I even got a beginners' guide to surfing. Just need to find the right time and place to get a lesson.",
+       "session_date": "5:35 pm on 22 March, 2023"
+      },
+      {
+       "id": "D10:22",
+       "speaker": "Jolene",
+       "text": "Thanks for the support! Those got me pumped to try surfing. Gonna keep pushing myself to make it happen.",
+       "session_date": "5:35 pm on 22 March, 2023"
+      },
+      {
+       "id": "D10:24",
+       "speaker": "Jolene",
+       "text": "Thanks for the boost!",
+       "session_date": "5:35 pm on 22 March, 2023"
+      },
+      {
+       "id": "D24:2",
+       "speaker": "Jolene",
+       "text": "Hey Deb, great to hear from you! I've been focusing on studying and my relationship with my partner. We're taking little trips to the beach, it's a great way to relax. How about you, anything new going on?",
+       "session_date": "2:14 pm on 3 September, 2023"
+      },
+      {
+       "id": "D29:24",
+       "speaker": "Jolene",
+       "text": "Sounds nice, Deb! A cozy nook is a must! The beach is a great place for finding peace and relaxation. Have you ever tried surfing?",
+       "session_date": "1:24 pm on 17 September, 2023"
+      },
+      {
+       "id": "D10:6",
+       "speaker": "Jolene",
+       "text": "I tried making one but it's kinda overwhelming when it's a big stack of tasks. Here's an example from last Friday.",
+       "session_date": "5:35 pm on 22 March, 2023"
+      },
+      {
+       "id": "D29:4",
+       "speaker": "Jolene",
+       "text": "We tried a scuba diving lesson last Friday and had an awesome time! We found a cool dive spot we can explore together. Trying new things opens up a world of adventure - maybe one day I'll be a certified diver. Anything fun going on with you?",
+       "session_date": "1:24 pm on 17 September, 2023"
+      },
+      {
+       "id": "D28:10",
+       "speaker": "Jolene",
+       "text": "Wow, what a gorgeous pic! Do you have any special memories of that beach or just love surfing in general?",
+       "session_date": "3:09 pm on 15 September, 2023"
+      },
+      {
+       "id": "D10:19",
+       "speaker": "Deborah",
+       "text": "Surfing, huh Jolene? Chase your dreams, don't be daunted. Have you thought about the steps you can take?",
+       "session_date": "5:35 pm on 22 March, 2023"
+      }
+     ],
+     "events": [
+      "- [conv-48_s29_e7] surfing | status: planned (open) | date: October 2023 (\"next month\") | people: Deborah, Jolene | turns: D29:34",
+      "- [conv-48_s10_e1] surfing lesson | status: occurred | mentioned in the session of 22 March 2023 | people: Jolene | turns: D10:20, D10:22, D10:24",
+      "- [conv-48_s24_e2] beach trips | status: occurred | mentioned in the session of 3 September 2023 | people: Jolene | turns: D24:2"
+     ],
+     "context": "CONVERSATION:\nJolene said, \"I tried making one but it's kinda overwhelming when it's a big stack of tasks. Here's an example from last Friday.\" and shared a photo of a notepad with notes on it on a counter.\nDeborah said, \"Surfing, huh Jolene? Chase your dreams, don't be daunted. Have you thought about the steps you can take?\"\nJolene said, \"Definitely! I've been gathering information, watching videos, and I even got a beginners' guide to surfing. Just need to find the right time and place to get a lesson.\"\nJolene said, \"Thanks for the support! Those got me pumped to try surfing. Gonna keep pushing myself to make it happen.\"\nJolene said, \"Thanks for the boost!\"\n\nCONVERSATION:\nJolene said, \"Hey Deb, great to hear from you! I've been focusing on studying and my relationship with my partner. We're taking little trips to the beach, it's a great way to relax. How about you, anything new going on?\"\n\nCONVERSATION:\nJolene said, \"Wow, what a gorgeous pic! Do you have any special memories of that beach or just love surfing in general?\"\n\nCONVERSATION:\nJolene said, \"We tried a scuba diving lesson last Friday and had an awesome time! We found a cool dive spot we can explore together. Trying new things opens up a world of adventure - maybe one day I'll be a certified diver. Anything fun going on with you?\"\nJolene said, \"Sounds nice, Deb! A cozy nook is a must! The beach is a great place for finding peace and relaxation. Have you ever tried surfing?\"\nJolene said, \"Let's plan for next month - I'll check my schedule and let you know. Can't wait!\"\n\nEVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):\n- [conv-48_s29_e7] surfing | status: planned (open) | date: October 2023 (\"next month\") | people: Deborah, Jolene | turns: D29:34\n- [conv-48_s10_e1] surfing lesson | status: occurred | mentioned in the session of 22 March 2023 | people: Jolene | turns: D10:20, D10:22, D10:24\n- [conv-48_s24_e2] beach trips | status: occurred | mentioned in the session of 3 September 2023 | people: Jolene | turns: D24:2"
+    }
+   },
+   "prompt": "Below are parts of a conversation between two people. The date of each part is written above it.\n\nCONVERSATION:\nJolene said, \"I tried making one but it's kinda overwhelming when it's a big stack of tasks. Here's an example from last Friday.\" and shared a photo of a notepad with notes on it on a counter.\nDeborah said, \"Surfing, huh Jolene? Chase your dreams, don't be daunted. Have you thought about the steps you can take?\"\nJolene said, \"Definitely! I've been gathering information, watching videos, and I even got a beginners' guide to surfing. Just need to find the right time and place to get a lesson.\"\nJolene said, \"Thanks for the support! Those got me pumped to try surfing. Gonna keep pushing myself to make it happen.\"\nJolene said, \"Thanks for the boost!\"\n\nCONVERSATION:\nJolene said, \"Hey Deb, great to hear from you! I've been focusing on studying and my relationship with my partner. We're taking little trips to the beach, it's a great way to relax. How about you, anything new going on?\"\n\nCONVERSATION:\nJolene said, \"Wow, what a gorgeous pic! Do you have any special memories of that beach or just love surfing in general?\"\n\nCONVERSATION:\nJolene said, \"We tried a scuba diving lesson last Friday and had an awesome time! We found a cool dive spot we can explore together. Trying new things opens up a world of adventure - maybe one day I'll be a certified diver. Anything fun going on with you?\"\nJolene said, \"Sounds nice, Deb! A cozy nook is a must! The beach is a great place for finding peace and relaxation. Have you ever tried surfing?\"\nJolene said, \"Let's plan for next month - I'll check my schedule and let you know. Can't wait!\"\n\nEVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):\n- [conv-48_s29_e7] surfing | status: planned (open) | date: October 2023 (\"next month\") | people: Deborah, Jolene | turns: D29:34\n- [conv-48_s10_e1] surfing lesson | status: occurred | mentioned in the session of 22 March 2023 | people: Jolene | turns: D10:20, D10:22, D10:24\n- [conv-48_s24_e2] beach trips | status: occurred | mentioned in the session of 3 September 2023 | people: Jolene | turns: D24:2\n\nBased on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.\n\nQuestion: Has Jolene tried surfing? Short answer:",
+   "build": {
+    "turn_id": "D29:34",
+    "speaker": "Jolene",
+    "text": "Let's plan for next month - I'll check my schedule and let you know. Can't wait!",
+    "session_date": "1:24 pm on 17 September, 2023",
+    "event": {
+     "event_id": "conv-48_s29_e7",
+     "name": "surfing",
+     "status": "planned",
+     "date_wording": "next month",
+     "date_resolved": "2023-10",
+     "people": [
+      "Deborah",
+      "Jolene"
+     ],
+     "evidence": [
+      "D29:34"
+     ],
+     "date_model": "2023-10",
+     "date_source": "rule",
+     "status_original": "planned"
+    }
+   }
+  },
+  {
+   "conversation_id": "conv-41",
+   "qa_index": 78,
+   "question": "What is the name of John's one-year-old child?",
+   "category": "single-hop",
+   "gold": "Kyle",
+   "chosen": "flat_tfidf_gd",
+   "route": {
+    "query_type": "general_fact",
+    "reason": "No special temporal pattern was detected, so structured facts are used.",
+    "strategy": "retrieve_relevant_fact",
+    "time_reference": null,
+    "stages": [
+     {
+      "id": "raw_dialogue",
+      "label": "Exact wording or a dated turn",
+      "match": null
+     },
+     {
+      "id": "plan_outcome",
+      "label": "Plan, intention or did-it-happen",
+      "match": null
+     },
+     {
+      "id": "change_detection",
+      "label": "Change over time",
+      "match": null
+     },
+     {
+      "id": "current_state",
+      "label": "Current or latest state",
+      "match": null
+     },
+     {
+      "id": "historical",
+      "label": "Asks a time, or refers to one",
+      "match": null
+     },
+     {
+      "id": "general_fact",
+      "label": "Anything else",
+      "match": null
+     }
+    ]
+   },
+   "systems": {
+    "flat_tfidf_gd": {
+     "answer": "Kyle",
+     "f1": 1.0,
+     "turns": [
+      {
+       "id": "D8:4",
+       "speaker": "John",
+       "text": "Thanks, Maria! They're doing great. Our one-year-old is so cute, his name is Kyle!",
+       "session_date": "6:03 pm on 6 March, 2023"
+      },
+      {
+       "id": "D7:14",
+       "speaker": "John",
+       "text": "I totally agree, Maria! Let's keep helping each other and make the world a better place.\r\n\r\n",
+       "session_date": "8:55 pm on 25 February, 2023"
+      },
+      {
+       "id": "D9:18",
+       "speaker": "John",
+       "text": "Yeah, I remember that! It was cool to see how our actions can make a big impact. Let's keep helping out and making things better! Our actions really do matter. ",
+       "session_date": "9:36 am on 2 April, 2023"
+      },
+      {
+       "id": "D31:9",
+       "speaker": "John",
+       "text": "They're doing great - there's been a real improvement in their confidence and skills. It was so amazing to see one of them last week, so excited to show me their essay. It was a proud moment! How's your new pup doing, Maria?",
+       "session_date": "3:14 pm on 13 August, 2023"
+      },
+      {
+       "id": "D22:7",
+       "speaker": "John",
+       "text": "Thanks, Maria! That picture was from a trip we took last year for my daughter Sara's birthday - so much fun and good memories! My family motivates me to keep striving for change.",
+       "session_date": "6:59 pm on 5 July, 2023"
+      },
+      {
+       "id": "D14:21",
+       "speaker": "John",
+       "text": "Sure, Maria! Let's work together to make a real difference. Our neighborhood deserves it! I want to work on improving my old area, West County, too. ",
+       "session_date": "5:04 pm on 6 May, 2023"
+      },
+      {
+       "id": "D2:1",
+       "speaker": "Maria",
+       "text": "Hey John, been a few days since we chatted. In the meantime, I donated my old car to a homeless shelter I volunteer at yesterday. How's the campaign going? I'm keen to hearabout it.",
+       "session_date": "6:10 pm on 22 December, 2022"
+      },
+      {
+       "id": "D13:22",
+       "speaker": "Maria",
+       "text": "Yeah John, it's super important. Taking care of yourself helps us be strong for life's tough times - I learned that the hard way last year.",
+       "session_date": "3:18 pm on 4 May, 2023"
+      },
+      {
+       "id": "D9:17",
+       "speaker": "Maria",
+       "text": "Yes, John, let's keep supporting each other and finding ways to improve the lives of others. Remember when we volunteered together last year? It was such a fulfilling experience.",
+       "session_date": "9:36 am on 2 April, 2023"
+      },
+      {
+       "id": "D28:11",
+       "speaker": "John",
+       "text": "I haven't been able to volunteer much lately, but I definitely care about it. Last year, I helped renovate a rundown community center back home. It took a lot of work, but seeing the impact on the community was so worth it.",
+       "session_date": "5:19 pm on 5 August, 2023"
+      }
+     ],
+     "events": [],
+     "context": "DATE: 22 December 2022\nCONVERSATION:\nMaria said, \"Hey John, been a few days since we chatted. In the meantime, I donated my old car to a homeless shelter I volunteer at yesterday. How's the campaign going? I'm keen to hearabout it.\"\n\nDATE: 25 February 2023\nCONVERSATION:\nJohn said, \"I totally agree, Maria! Let's keep helping each other and make the world a better place.\r\n\r\n\" and shared a photo of a man holding a child on his shoulders.\n\nDATE: 6 March 2023\nCONVERSATION:\nJohn said, \"Thanks, Maria! They're doing great. Our one-year-old is so cute, his name is Kyle!\"\n\nDATE: 2 April 2023\nCONVERSATION:\nMaria said, \"Yes, John, let's keep supporting each other and finding ways to improve the lives of others. Remember when we volunteered together last year? It was such a fulfilling experience.\" and shared a photo of a man and woman shaking hands in front of a food tray.\nJohn said, \"Yeah, I remember that! It was cool to see how our actions can make a big impact. Let's keep helping out and making things better! Our actions really do matter. \" and shared a photo of a woman and a child walking in a park.\n\nDATE: 4 May 2023\nCONVERSATION:\nMaria said, \"Yeah John, it's super important. Taking care of yourself helps us be strong for life's tough times - I learned that the hard way last year.\" and shared a photo of a beach with footprints in the sand and a blue sky.\n\nDATE: 6 May 2023\nCONVERSATION:\nJohn said, \"Sure, Maria! Let's work together to make a real difference. Our neighborhood deserves it! I want to work on improving my old area, West County, too. \"\n\nDATE: 5 July 2023\nCONVERSATION:\nJohn said, \"Thanks, Maria! That picture was from a trip we took last year for my daughter Sara's birthday - so much fun and good memories! My family motivates me to keep striving for change.\"\n\nDATE: 5 August 2023\nCONVERSATION:\nJohn said, \"I haven't been able to volunteer much lately, but I definitely care about it. Last year, I helped renovate a rundown community center back home. It took a lot of work, but seeing the impact on the community was so worth it.\"\n\nDATE: 13 August 2023\nCONVERSATION:\nJohn said, \"They're doing great - there's been a real improvement in their confidence and skills. It was so amazing to see one of them last week, so excited to show me their essay. It was a proud moment! How's your new pup doing, Maria?\" and shared a photo of a poster with a picture of a person and a child."
+    },
+    "graph_hybrid_ev3_nd_emb": {
+     "answer": "The context does not mention the name of John's one-year-old child.",
+     "f1": 0.0,
+     "turns": [
+      {
+       "id": "D17:11",
+       "speaker": "John",
+       "text": "We're considering adopting a rescue dog - for love and to teach our kids responsibility and compassion.",
+       "session_date": "11:51 am on 3 June, 2023"
+      },
+      {
+       "id": "D30:1",
+       "speaker": "Maria",
+       "text": "Hey John! Long time no talk! Guess what - I got a puppy two weeks ago! Her name's Coco and she's adorable.",
+       "session_date": "12:10 am on 11 August, 2023"
+      },
+      {
+       "id": "D31:10",
+       "speaker": "Maria",
+       "text": "Awesome, John! Sounds like it's really making a difference. The little one is doing great - learning commands and house training.\r\n",
+       "session_date": "3:14 pm on 13 August, 2023"
+      },
+      {
+       "id": "D31:11",
+       "speaker": "John",
+       "text": "Wow, cool Maria! Your little one is so smart and keen to learn, must be awesome!",
+       "session_date": "3:14 pm on 13 August, 2023"
+      },
+      {
+       "id": "D31:12",
+       "speaker": "Maria",
+       "text": "She's an amazing learner - so much fun to work with and watch her grow. She's brought me so much joy!",
+       "session_date": "3:14 pm on 13 August, 2023"
+      },
+      {
+       "id": "D4:23",
+       "speaker": "Maria",
+       "text": "Agreed, John! Uniting is essential for making a difference. if we stand together we can tackle any problems and build a great community.",
+       "session_date": "7:06 pm on 9 January, 2023"
+      },
+      {
+       "id": "D4:24",
+       "speaker": "John",
+       "text": "Yeah, Maria! I couldn't agree more. Thanks for being an awesome friend.",
+       "session_date": "7:06 pm on 9 January, 2023"
+      },
+      {
+       "id": "D4:25",
+       "speaker": "Maria",
+       "text": "No worries, John. It's really nice to help. We make a great team.",
+       "session_date": "7:06 pm on 9 January, 2023"
+      },
+      {
+       "id": "D4:26",
+       "speaker": "John",
+       "text": "Yup, we rock as a team! Glad to have you.",
+       "session_date": "7:06 pm on 9 January, 2023"
+      },
+      {
+       "id": "D2:1",
+       "speaker": "Maria",
+       "text": "Hey John, been a few days since we chatted. In the meantime, I donated my old car to a homeless shelter I volunteer at yesterday. How's the campaign going? I'm keen to hearabout it.",
+       "session_date": "6:10 pm on 22 December, 2022"
+      }
+     ],
+     "events": [
+      "- [conv-41_s17_e2] adopting a rescue dog | status: planned (open) | mentioned in the session of 3 June 2023 | people: John | turns: D17:11",
+      "- [conv-41_s30_e1] getting a puppy | status: occurred | date: the week of 24-30 July 2023 (\"two weeks ago\") | people: Maria | turns: D30:1",
+      "- [conv-41_s31_e3] pup's progress in house training | status: occurred | mentioned in the session of 13 August 2023 | people: Maria | turns: D31:10, D31:11, D31:12",
+      "- [conv-41_s4_e3] Maria and John working together on community projects | status: planned (open) | mentioned in the session of 9 January 2023 | people: John, Maria | turns: D4:23, D4:24, D4:25, D4:26",
+      "- [conv-41_s2_e1] donating old car to homeless shelter | status: occurred | date: 21 December 2022 (\"yesterday\") | people: Maria | turns: D2:1"
+     ],
+     "context": "CONVERSATION:\nMaria said, \"Hey John, been a few days since we chatted. In the meantime, I donated my old car to a homeless shelter I volunteer at yesterday. How's the campaign going? I'm keen to hearabout it.\"\n\nCONVERSATION:\nMaria said, \"Agreed, John! Uniting is essential for making a difference. if we stand together we can tackle any problems and build a great community.\"\nJohn said, \"Yeah, Maria! I couldn't agree more. Thanks for being an awesome friend.\"\nMaria said, \"No worries, John. It's really nice to help. We make a great team.\"\nJohn said, \"Yup, we rock as a team! Glad to have you.\"\n\nCONVERSATION:\nJohn said, \"We're considering adopting a rescue dog - for love and to teach our kids responsibility and compassion.\"\n\nCONVERSATION:\nMaria said, \"Hey John! Long time no talk! Guess what - I got a puppy two weeks ago! Her name's Coco and she's adorable.\" and shared a photo of a white dog laying in the grass with a baseball.\n\nCONVERSATION:\nMaria said, \"Awesome, John! Sounds like it's really making a difference. The little one is doing great - learning commands and house training.\r\n\" and shared a photo of a man standing next to a dog pointing at something.\nJohn said, \"Wow, cool Maria! Your little one is so smart and keen to learn, must be awesome!\"\nMaria said, \"She's an amazing learner - so much fun to work with and watch her grow. She's brought me so much joy!\"\n\nEVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):\n- [conv-41_s17_e2] adopting a rescue dog | status: planned (open) | mentioned in the session of 3 June 2023 | people: John | turns: D17:11\n- [conv-41_s30_e1] getting a puppy | status: occurred | date: the week of 24-30 July 2023 (\"two weeks ago\") | people: Maria | turns: D30:1\n- [conv-41_s31_e3] pup's progress in house training | status: occurred | mentioned in the session of 13 August 2023 | people: Maria | turns: D31:10, D31:11, D31:12\n- [conv-41_s4_e3] Maria and John working together on community projects | status: planned (open) | mentioned in the session of 9 January 2023 | people: John, Maria | turns: D4:23, D4:24, D4:25, D4:26\n- [conv-41_s2_e1] donating old car to homeless shelter | status: occurred | date: 21 December 2022 (\"yesterday\") | people: Maria | turns: D2:1"
+    }
+   },
+   "prompt": "Below are parts of a conversation between two people. The date of each part is written above it.\n\nDATE: 22 December 2022\nCONVERSATION:\nMaria said, \"Hey John, been a few days since we chatted. In the meantime, I donated my old car to a homeless shelter I volunteer at yesterday. How's the campaign going? I'm keen to hearabout it.\"\n\nDATE: 25 February 2023\nCONVERSATION:\nJohn said, \"I totally agree, Maria! Let's keep helping each other and make the world a better place.\r\n\r\n\" and shared a photo of a man holding a child on his shoulders.\n\nDATE: 6 March 2023\nCONVERSATION:\nJohn said, \"Thanks, Maria! They're doing great. Our one-year-old is so cute, his name is Kyle!\"\n\nDATE: 2 April 2023\nCONVERSATION:\nMaria said, \"Yes, John, let's keep supporting each other and finding ways to improve the lives of others. Remember when we volunteered together last year? It was such a fulfilling experience.\" and shared a photo of a man and woman shaking hands in front of a food tray.\nJohn said, \"Yeah, I remember that! It was cool to see how our actions can make a big impact. Let's keep helping out and making things better! Our actions really do matter. \" and shared a photo of a woman and a child walking in a park.\n\nDATE: 4 May 2023\nCONVERSATION:\nMaria said, \"Yeah John, it's super important. Taking care of yourself helps us be strong for life's tough times - I learned that the hard way last year.\" and shared a photo of a beach with footprints in the sand and a blue sky.\n\nDATE: 6 May 2023\nCONVERSATION:\nJohn said, \"Sure, Maria! Let's work together to make a real difference. Our neighborhood deserves it! I want to work on improving my old area, West County, too. \"\n\nDATE: 5 July 2023\nCONVERSATION:\nJohn said, \"Thanks, Maria! That picture was from a trip we took last year for my daughter Sara's birthday - so much fun and good memories! My family motivates me to keep striving for change.\"\n\nDATE: 5 August 2023\nCONVERSATION:\nJohn said, \"I haven't been able to volunteer much lately, but I definitely care about it. Last year, I helped renovate a rundown community center back home. It took a lot of work, but seeing the impact on the community was so worth it.\"\n\nDATE: 13 August 2023\nCONVERSATION:\nJohn said, \"They're doing great - there's been a real improvement in their confidence and skills. It was so amazing to see one of them last week, so excited to show me their essay. It was a proud moment! How's your new pup doing, Maria?\" and shared a photo of a poster with a picture of a person and a child.\n\nBased on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.\n\nQuestion: What is the name of John's one-year-old child? Short answer:",
+   "build": {
+    "turn_id": "D17:11",
+    "speaker": "John",
+    "text": "We're considering adopting a rescue dog - for love and to teach our kids responsibility and compassion.",
+    "session_date": "11:51 am on 3 June, 2023",
+    "event": {
+     "event_id": "conv-41_s17_e2",
+     "name": "adopting a rescue dog",
+     "status": "planned",
+     "date_wording": null,
+     "date_resolved": null,
+     "people": [
+      "John"
+     ],
+     "evidence": [
+      "D17:11"
+     ],
+     "date_model": null,
+     "date_source": "none",
+     "status_original": "planned"
+    }
+   }
+  },
+  {
+   "conversation_id": "conv-30",
+   "qa_index": 11,
+   "question": "When did Gina get her tattoo?",
+   "category": "temporal",
+   "gold": "A few years ago",
+   "chosen": "graph_hybrid_ev3_nd_emb",
+   "route": {
+    "query_type": "historical",
+    "reason": "Question asks for a time or refers to a specific time or event.",
+    "strategy": "retrieve_fact_valid_at_time",
+    "time_reference": "When",
+    "stages": [
+     {
+      "id": "raw_dialogue",
+      "label": "Exact wording or a dated turn",
+      "match": null
+     },
+     {
+      "id": "plan_outcome",
+      "label": "Plan, intention or did-it-happen",
+      "match": null
+     },
+     {
+      "id": "change_detection",
+      "label": "Change over time",
+      "match": null
+     },
+     {
+      "id": "current_state",
+      "label": "Current or latest state",
+      "match": null
+     },
+     {
+      "id": "historical",
+      "label": "Asks a time, or refers to one",
+      "match": "When did"
+     },
+     {
+      "id": "general_fact",
+      "label": "Anything else",
+      "match": null
+     }
+    ]
+   },
+   "systems": {
+    "flat_tfidf_gd": {
+     "answer": "A few years ago",
+     "f1": 1.0,
+     "turns": [
+      {
+       "id": "D5:14",
+       "speaker": "Jon",
+       "text": "Love the tattoo, did you just get it?",
+       "session_date": "9:32 am on 8 February, 2023"
+      },
+      {
+       "id": "D1:15",
+       "speaker": "Gina",
+       "text": "Wow! What did you get?",
+       "session_date": "4:04 pm on 20 January, 2023"
+      },
+      {
+       "id": "D5:15",
+       "speaker": "Gina",
+       "text": "Thanks! Got the tattoo a few years ago, it stands for freedom - dancing without worrying what people think. A reminder to follow my passions and express myself.",
+       "session_date": "9:32 am on 8 February, 2023"
+      },
+      {
+       "id": "D5:13",
+       "speaker": "Gina",
+       "text": "This quote kept me positive through tough times. We all need a push sometimes, right? Even made a tattoo to remind myself about it.",
+       "session_date": "9:32 am on 8 February, 2023"
+      },
+      {
+       "id": "D17:21",
+       "speaker": "Gina",
+       "text": ";)",
+       "session_date": "1:25 pm on 9 July, 2023"
+      },
+      {
+       "id": "D12:17",
+       "speaker": "Gina",
+       "text": "Keep it up!",
+       "session_date": "7:18 pm on 27 May, 2023"
+      },
+      {
+       "id": "D11:16",
+       "speaker": "Gina",
+       "text": "It was great!",
+       "session_date": "3:14 pm on 11 May, 2023"
+      },
+      {
+       "id": "D15:20",
+       "speaker": "Gina",
+       "text": "Can't wait too!",
+       "session_date": "10:04 am on 19 June, 2023"
+      },
+      {
+       "id": "D14:9",
+       "speaker": "Jon",
+       "text": "Wow, Gina! You did great taking that leap. Congrats! Got any advice for someone just starting out?",
+       "session_date": "9:38 pm on 16 June, 2023"
+      },
+      {
+       "id": "D14:18",
+       "speaker": "Gina",
+       "text": "Go, Jon! I'm here for you. Keep going!",
+       "session_date": "9:38 pm on 16 June, 2023"
+      }
+     ],
+     "events": [],
+     "context": "DATE: 20 January 2023\nCONVERSATION:\nGina said, \"Wow! What did you get?\"\n\nDATE: 8 February 2023\nCONVERSATION:\nGina said, \"This quote kept me positive through tough times. We all need a push sometimes, right? Even made a tattoo to remind myself about it.\" and shared a photo of a woman standing on a balcony with a blue dress.\nJon said, \"Love the tattoo, did you just get it?\"\nGina said, \"Thanks! Got the tattoo a few years ago, it stands for freedom - dancing without worrying what people think. A reminder to follow my passions and express myself.\"\n\nDATE: 11 May 2023\nCONVERSATION:\nGina said, \"It was great!\"\n\nDATE: 27 May 2023\nCONVERSATION:\nGina said, \"Keep it up!\"\n\nDATE: 16 June 2023\nCONVERSATION:\nJon said, \"Wow, Gina! You did great taking that leap. Congrats! Got any advice for someone just starting out?\"\nGina said, \"Go, Jon! I'm here for you. Keep going!\"\n\nDATE: 19 June 2023\nCONVERSATION:\nGina said, \"Can't wait too!\"\n\nDATE: 9 July 2023\nCONVERSATION:\nGina said, \";)\""
+    },
+    "graph_hybrid_ev3_nd_emb": {
+     "answer": "2019",
+     "f1": 0.0,
+     "turns": [
+      {
+       "id": "D5:15",
+       "speaker": "Gina",
+       "text": "Thanks! Got the tattoo a few years ago, it stands for freedom - dancing without worrying what people think. A reminder to follow my passions and express myself.",
+       "session_date": "9:32 am on 8 February, 2023"
+      },
+      {
+       "id": "D16:3",
+       "speaker": "Gina",
+       "text": "Thanks! This hoodie isn't for sale, it's from my own collection. I made a limited edition line last week to show off my style and creativity - it was tough but worth it!",
+       "session_date": "2:15 pm on 21 June, 2023"
+      },
+      {
+       "id": "D16:5",
+       "speaker": "Gina",
+       "text": "This design reminds me of the grit it takes to stand out and face challenges.",
+       "session_date": "2:15 pm on 21 June, 2023"
+      },
+      {
+       "id": "D9:8",
+       "speaker": "Gina",
+       "text": "Yeah, I do remember those dance classes! I used to love spending time in the studio. That photo looks awesome, brings back lots of memories. It's nice to know, dance is still your happy place.",
+       "session_date": "10:33 am on 9 April, 2023"
+      },
+      {
+       "id": "D9:9",
+       "speaker": "Jon",
+       "text": "Nice, Gina! I'm happy that dance has such a special meaning to both of us. It's a really cool way to express ourselves. I loved taking lessons with my friends when I was younger. Those memories are so precious. So glad I can still enjoy it with my own studio. Thanks for always being there for me.",
+       "session_date": "10:33 am on 9 April, 2023"
+      },
+      {
+       "id": "D18:14",
+       "speaker": "Jon",
+       "text": "Sounds great. I'd really appreciate your help with making content and managing my social media. Let's get together and make the dance studio look awesome!",
+       "session_date": "5:44 pm on 21 July, 2023"
+      },
+      {
+       "id": "D18:15",
+       "speaker": "Gina",
+       "text": "Let's create some cool content and manage your social media accounts.",
+       "session_date": "5:44 pm on 21 July, 2023"
+      },
+      {
+       "id": "D13:1",
+       "speaker": "Jon",
+       "text": "Hey Gina, thanks for being there for me and believing in me. It means a lot.",
+       "session_date": "8:29 pm on 13 June, 2023"
+      },
+      {
+       "id": "D13:20",
+       "speaker": "Gina",
+       "text": "Remember that staying positive is very important.  Rock on!",
+       "session_date": "8:29 pm on 13 June, 2023"
+      },
+      {
+       "id": "D13:22",
+       "speaker": "Gina",
+       "text": "Thanks! Keep going for your dreams and don't quit!",
+       "session_date": "8:29 pm on 13 June, 2023"
+      }
+     ],
+     "events": [
+      "- [conv-30_s5_e5] getting tattoo | status: occurred | date: 2019 (\"a few years ago\") | people: Gina | turns: D5:15",
+      "- [conv-30_s16_e1] Gina's limited edition hoodie line | status: occurred | date: the week of 12-18 June 2023 (\"last week\") | people: Gina | turns: D16:3, D16:5",
+      "- [conv-30_s9_e2] dance classes with Gina | status: occurred | mentioned in the session of 9 April 2023 | people: Jon, Gina | turns: D9:8, D9:9",
+      "- [conv-30_s18_e6] collaboration with Gina on marketing | status: planned (open) | mentioned in the session of 21 July 2023 | people: Jon, Gina | turns: D18:14, D18:15",
+      "- [conv-30_s13_e6] support from Gina | status: occurred | mentioned in the session of 13 June 2023 | people: Gina, Jon | turns: D13:1, D13:20, D13:22, D13:23"
+     ],
+     "context": "CONVERSATION:\nGina said, \"Thanks! Got the tattoo a few years ago, it stands for freedom - dancing without worrying what people think. A reminder to follow my passions and express myself.\"\n\nCONVERSATION:\nGina said, \"Yeah, I do remember those dance classes! I used to love spending time in the studio. That photo looks awesome, brings back lots of memories. It's nice to know, dance is still your happy place.\" and shared a photo of a group of young women in ballet attire.\nJon said, \"Nice, Gina! I'm happy that dance has such a special meaning to both of us. It's a really cool way to express ourselves. I loved taking lessons with my friends when I was younger. Those memories are so precious. So glad I can still enjoy it with my own studio. Thanks for always being there for me.\"\n\nCONVERSATION:\nJon said, \"Hey Gina, thanks for being there for me and believing in me. It means a lot.\"\nGina said, \"Remember that staying positive is very important.  Rock on!\" and shared a photo of a quote on a white sheet with a rainbow of light.\nGina said, \"Thanks! Keep going for your dreams and don't quit!\"\n\nCONVERSATION:\nGina said, \"Thanks! This hoodie isn't for sale, it's from my own collection. I made a limited edition line last week to show off my style and creativity - it was tough but worth it!\" and shared a photo of a hoodie with a camouflage print on it.\nGina said, \"This design reminds me of the grit it takes to stand out and face challenges.\"\n\nCONVERSATION:\nJon said, \"Sounds great. I'd really appreciate your help with making content and managing my social media. Let's get together and make the dance studio look awesome!\" and shared a photo of a room with a mirror and a desk.\nGina said, \"Let's create some cool content and manage your social media accounts.\"\n\nEVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):\n- [conv-30_s5_e5] getting tattoo | status: occurred | date: 2019 (\"a few years ago\") | people: Gina | turns: D5:15\n- [conv-30_s16_e1] Gina's limited edition hoodie line | status: occurred | date: the week of 12-18 June 2023 (\"last week\") | people: Gina | turns: D16:3, D16:5\n- [conv-30_s9_e2] dance classes with Gina | status: occurred | mentioned in the session of 9 April 2023 | people: Jon, Gina | turns: D9:8, D9:9\n- [conv-30_s18_e6] collaboration with Gina on marketing | status: planned (open) | mentioned in the session of 21 July 2023 | people: Jon, Gina | turns: D18:14, D18:15\n- [conv-30_s13_e6] support from Gina | status: occurred | mentioned in the session of 13 June 2023 | people: Gina, Jon | turns: D13:1, D13:20, D13:22, D13:23"
+    }
+   },
+   "prompt": "Below are parts of a conversation between two people. The date of each part is written above it.\n\nCONVERSATION:\nGina said, \"Thanks! Got the tattoo a few years ago, it stands for freedom - dancing without worrying what people think. A reminder to follow my passions and express myself.\"\n\nCONVERSATION:\nGina said, \"Yeah, I do remember those dance classes! I used to love spending time in the studio. That photo looks awesome, brings back lots of memories. It's nice to know, dance is still your happy place.\" and shared a photo of a group of young women in ballet attire.\nJon said, \"Nice, Gina! I'm happy that dance has such a special meaning to both of us. It's a really cool way to express ourselves. I loved taking lessons with my friends when I was younger. Those memories are so precious. So glad I can still enjoy it with my own studio. Thanks for always being there for me.\"\n\nCONVERSATION:\nJon said, \"Hey Gina, thanks for being there for me and believing in me. It means a lot.\"\nGina said, \"Remember that staying positive is very important.  Rock on!\" and shared a photo of a quote on a white sheet with a rainbow of light.\nGina said, \"Thanks! Keep going for your dreams and don't quit!\"\n\nCONVERSATION:\nGina said, \"Thanks! This hoodie isn't for sale, it's from my own collection. I made a limited edition line last week to show off my style and creativity - it was tough but worth it!\" and shared a photo of a hoodie with a camouflage print on it.\nGina said, \"This design reminds me of the grit it takes to stand out and face challenges.\"\n\nCONVERSATION:\nJon said, \"Sounds great. I'd really appreciate your help with making content and managing my social media. Let's get together and make the dance studio look awesome!\" and shared a photo of a room with a mirror and a desk.\nGina said, \"Let's create some cool content and manage your social media accounts.\"\n\nEVENTS (from memory; each line: event, status, resolved date, date it was said, people, turns):\n- [conv-30_s5_e5] getting tattoo | status: occurred | date: 2019 (\"a few years ago\") | people: Gina | turns: D5:15\n- [conv-30_s16_e1] Gina's limited edition hoodie line | status: occurred | date: the week of 12-18 June 2023 (\"last week\") | people: Gina | turns: D16:3, D16:5\n- [conv-30_s9_e2] dance classes with Gina | status: occurred | mentioned in the session of 9 April 2023 | people: Jon, Gina | turns: D9:8, D9:9\n- [conv-30_s18_e6] collaboration with Gina on marketing | status: planned (open) | mentioned in the session of 21 July 2023 | people: Jon, Gina | turns: D18:14, D18:15\n- [conv-30_s13_e6] support from Gina | status: occurred | mentioned in the session of 13 June 2023 | people: Gina, Jon | turns: D13:1, D13:20, D13:22, D13:23\n\nBased on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.\n\nQuestion: When did Gina get her tattoo? Use DATE of CONVERSATION to answer with an approximate date. Short answer:",
+   "build": {
+    "turn_id": "D5:15",
+    "speaker": "Gina",
+    "text": "Thanks! Got the tattoo a few years ago, it stands for freedom - dancing without worrying what people think. A reminder to follow my passions and express myself.",
+    "session_date": "9:32 am on 8 February, 2023",
+    "event": {
+     "event_id": "conv-30_s5_e5",
+     "name": "getting tattoo",
+     "status": "occurred",
+     "date_wording": "a few years ago",
+     "date_resolved": "2019",
+     "people": [
+      "Gina"
+     ],
+     "evidence": [
+      "D5:15"
+     ],
+     "date_model": "2019",
+     "date_source": "model",
+     "status_original": "occurred"
+    }
+   }
+  }
+ ]
+}

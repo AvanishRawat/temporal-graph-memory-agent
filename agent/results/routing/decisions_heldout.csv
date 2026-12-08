@@ -1,0 +1,1788 @@
+conversation_id,qa_index,category,question,route_graph
+conv-30,0,temporal,When Jon has lost his job as a banker?,False
+conv-30,1,temporal,When Gina has lost her job at Door Dash?,False
+conv-30,2,single-hop,How do Jon and Gina both like to destress?,False
+conv-30,3,multi-hop,What do Jon and Gina both have in common?,False
+conv-30,4,single-hop,Why did Jon decide to start his dance studio?,False
+conv-30,5,multi-hop,What Jon thinks the ideal dance studio should look like?,False
+conv-30,6,temporal,When is Jon's group performing at a festival?,True
+conv-30,7,temporal,When did Gina launch an ad campaign for her store?,True
+conv-30,8,temporal,When was Jon in Paris?,True
+conv-30,9,multi-hop,Which city have both Jean and John visited?,False
+conv-30,10,temporal,When did Gina team up with a local artist for some cool designs?,True
+conv-30,11,temporal,When did Gina get her tattoo?,True
+conv-30,12,temporal,When did Jon start to go to the gym?,True
+conv-30,13,temporal,When did Gina open her online clothing store?,True
+conv-30,14,temporal,When did Jon start expanding his studio's social media presence?,True
+conv-30,15,temporal,When did Jon host a dance competition?,True
+conv-30,16,temporal,When did Jon go to a fair to get more exposure for his dance studio?,True
+conv-30,17,multi-hop,Why did Gina decide to start her own clothing store?,False
+conv-30,18,multi-hop,Do Jon and Gina start businesses out of what they love?,False
+conv-30,19,temporal,When did Gina interview for a design internship?,True
+conv-30,20,temporal,When did Gina get accepted for the design internship?,True
+conv-30,21,temporal,"When did Jon start reading ""The Lean Startup""?",True
+conv-30,22,temporal,When did Gina develop a video presentation to teach how to style her fashion pieces? ,True
+conv-30,23,multi-hop,How did Gina promote her clothes store?,False
+conv-30,24,multi-hop,Which events has Jon participated in to promote his business venture?,False
+conv-30,25,multi-hop,What does Jon's dance studio offer?,False
+conv-30,26,temporal,When did Jon receive mentorship to promote his venture?,True
+conv-30,27,multi-hop,Did Jon and Gina both participate in dance competitions?,True
+conv-30,28,temporal,When was Jon in Rome?,True
+conv-30,29,multi-hop,Which cities has Jon visited?,False
+conv-30,30,temporal,When Jon is planning to open his dance studio?,True
+conv-30,31,multi-hop,How long did it take for Jon to open his studio?,True
+conv-30,32,temporal,When did Gina design a limited collection of hoodies?,True
+conv-30,33,temporal,When did Jon visit networking events for his store?,True
+conv-30,34,temporal,When did Gina start being recognized by fashion editors?,True
+conv-30,35,temporal,When did Jon start learning marketing and analytics tools?,True
+conv-30,36,temporal,When did Jon and Gina decide to collaborate to create dance content?,True
+conv-30,37,temporal,When did Gina mention Shia Labeouf?,True
+conv-30,38,temporal,When did Gina go to a dance class with a group of friends?,True
+conv-30,39,single-hop,What is Gina's favorite style of dance?,False
+conv-30,40,single-hop,What is Jon's favorite style of dance?,False
+conv-30,41,single-hop,What was Gina's favorite dancing memory?,False
+conv-30,42,single-hop,What kind of dance piece did Gina's team perform to win first place?,False
+conv-30,43,single-hop,What do the dancers in the photo represent?,False
+conv-30,44,single-hop,What does Gina say about the dancers in the photo?,False
+conv-30,45,single-hop,What is Jon's attitude towards being part of the dance festival?,False
+conv-30,46,single-hop,What kind of flooring is Jon looking for in his dance studio?,False
+conv-30,47,single-hop,"What did Gina find for her clothing store on 1 February, 2023?",True
+conv-30,48,single-hop,What did Gina design for her store?,False
+conv-30,49,single-hop,What did Gina want her customers to feel in her store?,False
+conv-30,50,single-hop,What did Jon say about Gina's progress with her store?,False
+conv-30,51,single-hop,What made Gina choose the furniture and decor for her store?,False
+conv-30,52,single-hop,What did Jon say about creating a special experience for customers?,False
+conv-30,53,single-hop,What did Gina say about creating an experience for her customers?,False
+conv-30,54,single-hop,How is Gina's store doing?,False
+conv-30,55,single-hop,What does Gina's tattoo symbolize?,False
+conv-30,56,single-hop,What did Jon and Gina compare their entrepreneurial journeys to?,False
+conv-30,57,single-hop,What advice does Gina give to Jon about running a successful business?,False
+conv-30,58,single-hop,Why did Jon shut down his bank account?,False
+conv-30,59,single-hop,Why did Gina combine her clothing business with dance?,False
+conv-30,60,single-hop,What does Jon's dance make him?,False
+conv-30,61,single-hop,What did Gina receive from a dance contest?,False
+conv-30,62,single-hop,How does Gina stay confident in her business?,False
+conv-30,63,single-hop,"What kind of professional experience did Gina get accepted for on May 23, 2023?",False
+conv-30,64,single-hop,Where is Gina's fashion internship?,False
+conv-30,65,single-hop,What book is Jon currently reading?,True
+conv-30,66,single-hop,What is Jon offering to the dancers at his dance studio?,False
+conv-30,67,single-hop,How does Jon use the clipboard with a notepad attached to it?,False
+conv-30,68,single-hop,What does Jon tell Gina he won't do?,False
+conv-30,69,single-hop,What did Jon take a trip to Rome for?,False
+conv-30,70,single-hop,What is Jon working on opening?,False
+conv-30,71,single-hop,How does Gina describe the studio that Jon has opened?,False
+conv-30,72,single-hop,How does Jon feel about the opening night of his dance studio?,False
+conv-30,73,single-hop,How does Gina describe the feeling that dance brings?,False
+conv-30,74,single-hop,What does Jon plan to do at the grand opening of his dance studio?,True
+conv-30,75,single-hop,What does Gina say to Jon about the grand opening?,False
+conv-30,76,single-hop,What is the general sentiment about the upcoming grand opening?,False
+conv-30,77,single-hop,What did Gina make a limited edition line of?,False
+conv-30,78,single-hop,"According to Gina, what makes Jon a perfect mentor and guide?",False
+conv-30,79,adversarial,What temporary job did Jon take to cover expenses?,False
+conv-30,80,single-hop,What plans does Jon have after receiving advice at the networking event?,False
+conv-30,81,single-hop,What offer does Gina make to Jon regarding social media?,False
+conv-30,82,adversarial,What is Jon's favorite style of painting?,False
+conv-30,83,adversarial,What was Jon's favorite dancing memory?,False
+conv-30,84,adversarial,What kind of dance piece did Jon's team perform to win first place?,False
+conv-30,85,adversarial,What is Gina's attitude towards participating in the dance festival?,False
+conv-30,86,adversarial,What kind of flooring is Gina looking for in her dance studio?,False
+conv-30,87,adversarial,"What did Jon find for his clothing store on 1 February, 2023?",True
+conv-30,88,adversarial,What did Jon design for his store?,False
+conv-30,89,adversarial,What did Jon want his customers to feel in her store?,False
+conv-30,90,adversarial,What made Jon choose the furniture and decor for his store?,False
+conv-30,91,adversarial,How is Jon's store doing?,False
+conv-30,92,adversarial,What does Jon's tattoo symbolize?,False
+conv-30,93,adversarial,Why did Gina shut down her bank account?,False
+conv-30,94,adversarial,Why did Jon combine his clothing business with dance?,False
+conv-30,95,adversarial,What did Gina receive from a dance contest?,False
+conv-30,96,adversarial,"What kind of professional experience did Jon get accepted for on May 23, 2023?",False
+conv-30,97,adversarial,Where is Gina's HR internship?,False
+conv-30,98,adversarial,Where is Jon's fashion internship?,False
+conv-30,99,adversarial,What book is Gina currently reading?,True
+conv-30,100,adversarial,How does Gina use the clipboard with a notepad attached to it?,False
+conv-30,101,adversarial,What did Jon take a trip to Barcelona for?,False
+conv-30,102,adversarial,What did Jon make a limited edition line of?,False
+conv-30,103,adversarial,What temporary job did Gina take to cover expenses?,False
+conv-30,104,adversarial,What plans does Gina have after receiving advice at the networking event?,False
+conv-41,0,temporal,"Who did Maria have dinner with on May 3, 2023?",False
+conv-41,1,temporal,When did Maria donate her car?,True
+conv-41,2,multi-hop,What martial arts has John done?,False
+conv-41,3,multi-hop,What type of volunteering have John and Maria both done?,False
+conv-41,4,temporal,When did John join the online support group?,True
+conv-41,5,temporal,When did Maria go to the beach?,True
+conv-41,6,multi-hop,Where has Maria made friends?,False
+conv-41,7,multi-hop,What items des John mention having as a child?,False
+conv-41,8,open-domain,What might John's financial status be?,False
+conv-41,9,multi-hop,Who gave Maria's family money when she was younger and her family was going through tough times?,False
+conv-41,10,temporal,When did Maria meet Jean?,True
+conv-41,11,multi-hop,What people has Maria met and helped while volunteering?,False
+conv-41,12,multi-hop,What test has John taken multiple times?,False
+conv-41,13,temporal,When did Maria's grandmother pass away?,True
+conv-41,14,open-domain,Would John be considered a patriotic person?,False
+conv-41,15,multi-hop,What writing classes has Maria taken?,False
+conv-41,16,temporal,When did John get his degree?,True
+conv-41,17,open-domain,What might John's degree be in?,False
+conv-41,18,multi-hop,Who did John go to yoga with?,False
+conv-41,19,multi-hop,What damages have happened to John's car?,False
+conv-41,20,temporal,When did John take a road trip to the Pacific Northwest?,True
+conv-41,21,multi-hop,What areas of the U.S. has John been to or is planning to go to?,True
+conv-41,22,temporal,When did John go to a convention with colleagues?,True
+conv-41,23,multi-hop,What desserts has Maria made?,False
+conv-41,24,temporal,When did John start boot camp with his family?,True
+conv-41,25,multi-hop,What European countries has Maria been to?,False
+conv-41,26,multi-hop,What has Maria done to feel closer to her faith?,False
+conv-41,27,temporal,When did John have a party with veterans?,True
+conv-41,28,multi-hop,What causes does John feel passionate about supporting?,False
+conv-41,29,multi-hop,What events is Maria planning for the homeless shelter funraiser?,True
+conv-41,30,multi-hop,What shelters does Maria volunteer at?,False
+conv-41,31,temporal,When did John get his dog Max?,True
+conv-41,32,multi-hop,What outdoor activities has John done with his colleagues?,False
+conv-41,33,multi-hop,What types of yoga has Maria practiced?,False
+conv-41,34,temporal,When did Maria join a gym?,True
+conv-41,35,multi-hop,What states has Maria vacationed at?,False
+conv-41,36,multi-hop,What music events has John attended?,False
+conv-41,37,multi-hop,What events for veterans has John participated in?,False
+conv-41,38,temporal,When did Maria get in a car accident?,True
+conv-41,39,open-domain,Around which US holiday did Maria get into a car accident?,False
+conv-41,40,multi-hop,What are the names of John's children?,False
+conv-41,41,open-domain,Does John live close to a beach or the mountains?,False
+conv-41,42,multi-hop,What area was hit by a flood?,False
+conv-41,43,temporal,When was John's old area hit with a flood?,True
+conv-41,44,multi-hop,What activities has Maria done with her church friends?,False
+conv-41,45,open-domain,Would John be open to moving to another country?,False
+conv-41,46,temporal,When did Maria go hiking with her church friends?,True
+conv-41,47,multi-hop,What exercises has John done?,False
+conv-41,48,temporal,When did John have his first firefighter call-out?,True
+conv-41,49,multi-hop,What food item did Maria drop off at the homeless shelter?,False
+conv-41,50,open-domain,What attributes describe John?,False
+conv-41,51,temporal,When did Maria start volunteering at the homeless shelter?,True
+conv-41,52,multi-hop,Who have written notes of gratitude to Maria?,False
+conv-41,53,temporal,When did John help renovate his hometown community center?,True
+conv-41,54,temporal,When did Maria take up community work with her church friends?,True
+conv-41,55,temporal,When did Maria receive a medal from the homeless shelter?,True
+conv-41,56,temporal,When did John participate in a 5K charity run?,True
+conv-41,57,multi-hop,What causes has John done events for?,False
+conv-41,58,temporal,When did Maria get Coco?,True
+conv-41,59,temporal,When did John go on a camping trip with Max?,True
+conv-41,60,multi-hop,What are Maria's dogs' names?,False
+conv-41,61,temporal,When did Maria adopt Shadow?,True
+conv-41,62,multi-hop,How many dogs has Maria adopted from the dog shelter she volunteers at?,False
+conv-41,63,temporal,How many weeks passed between Maria adopting Coco and Shadow?,False
+conv-41,64,open-domain,What job might Maria pursue in the future?,False
+conv-41,65,single-hop,What is John's main focus in local politics?,False
+conv-41,66,single-hop,What sparked John's interest in improving education and infrastructure in the community?,False
+conv-41,67,single-hop,How did the extra funding help the school shown in the photo shared by John?,False
+conv-41,68,single-hop,What type of workout class did Maria start doing in December 2023?,True
+conv-41,69,single-hop,What did Maria donate to a homeless shelter in December 2023?,True
+conv-41,70,single-hop,What kind of meal did John and his family make together in the photo shared by John?,False
+conv-41,71,single-hop,What kind of online group did John join?,False
+conv-41,72,single-hop,What kind of activities did John and his mates from the online group do as part of their service efforts?,False
+conv-41,73,single-hop,Who inspired Maria to start volunteering?,False
+conv-41,74,single-hop,Why did Maria sit with the little girl at the shelter event in February 2023?,True
+conv-41,75,single-hop,What did Jean go through before meeting Maria?,False
+conv-41,76,single-hop,Why did John decide to run for office again?,False
+conv-41,77,single-hop,"What activity did John's colleague, Rob, invite him to?",False
+conv-41,78,single-hop,What is the name of John's one-year-old child?,False
+conv-41,79,single-hop,How often does John take his kids to the park?,False
+conv-41,80,single-hop,What did Maria make for her home to remind her of a trip to England?,False
+conv-41,81,single-hop,Where did Maria get the idea for the castle shadow box in her home?,False
+conv-41,82,single-hop,What did John receive a certificate for?,False
+conv-41,83,single-hop,What areas is John particularly interested in for policymaking?,False
+conv-41,84,single-hop,"What did Maria participate in last weekend before April 10, 2023?",True
+conv-41,85,single-hop,What event did John volunteer at last weekend?,False
+conv-41,86,single-hop,What did John do that put a strain on his wallet?,False
+conv-41,87,single-hop,Where did John explore on a road trip last year?,False
+conv-41,88,single-hop,What topic has John been blogging about recently?,False
+conv-41,89,single-hop,Why did John start blogging about politics and policies?,False
+conv-41,90,single-hop,What was the focus of John's recent research and writing on his blog?,False
+conv-41,91,temporal,What did John attend with his colleagues in March 2023?,True
+conv-41,92,single-hop,How often does John work out with his family?,False
+conv-41,93,single-hop,How has John's fitness improved since starting boot camps with his family?,False
+conv-41,94,single-hop,What kind of food did Maria have on her dinner spread iwth her mother?,False
+conv-41,95,single-hop,What activity did Maria and her mom do together in May 2023?,True
+conv-41,96,single-hop,What did Maria do to feel closer to a community and her faith?,False
+conv-41,97,single-hop,Why did Maria join a nearby church recently?,False
+conv-41,98,single-hop,What did John host for the veterans in May 2023 as part of the project?,True
+conv-41,99,single-hop,What did John and the veterans do during the small party?,False
+conv-41,100,single-hop,What emotions did John feel during the small party with the veterans?,False
+conv-41,101,single-hop,"What event is Maria getting ready for at the shelter on May 25, 2023?",False
+conv-41,102,single-hop,What does Maria need to spread the word about for the fundraiser for the volunteer shelter?,False
+conv-41,103,single-hop,"What was the name of the pet that John had to say goodbye to on 3 June, 2023?",True
+conv-41,104,single-hop,How long was Max a part of John's family?,True
+conv-41,105,single-hop,How does John plan to honor the memories of his beloved pet?,True
+conv-41,106,single-hop,What important values does John want to teach his kids through adopting a rescue dog?,False
+conv-41,107,single-hop,"What new activity did Maria start recently, as mentioned on 3 June, 2023?",True
+conv-41,108,single-hop,What did Maria say it was like being at the waterfall in Oregon?,False
+conv-41,109,single-hop,What does Maria say she feels when doing upside-down yoga poses?,False
+conv-41,110,single-hop,"What exciting news did Maria share on 16 June, 2023?",True
+conv-41,111,single-hop,What yoga activity has Maria been trying to improve her strength and endurance?,False
+conv-41,112,single-hop,What did John recently get promoted to?,False
+conv-41,113,single-hop,What was one of the biggest challenges John faced in his journey to becoming assistant manager?,False
+conv-41,114,single-hop,How does John describe the support he received during his journey to becoming assistant manager?,False
+conv-41,115,single-hop,What kind of event did John and his family attend in June 2023?,True
+conv-41,116,single-hop,Why did Maria need to help her cousin find a new place to live?,False
+conv-41,117,single-hop,What event did John participate in to show support for veterans' rights?,False
+conv-41,118,single-hop,What inspired John to join the marching event for veterans' rights?,False
+conv-41,119,single-hop,How often does John get to see sunsets like the one he shared with Maria?,False
+conv-41,120,single-hop,"What natural disaster affected John's old area on 7 July, 2023?",True
+conv-41,121,single-hop,How did the flood impact the homes in John's old area?,False
+conv-41,122,single-hop,"What motivated Maria and John to discuss potential solutions for their community on 7 July, 2023?",True
+conv-41,123,single-hop,"What did Maria plan to do later on the evening of 7 July, 2023?",True
+conv-41,124,single-hop,What kind of activities did Maria do at the picnic with her church friends?,False
+conv-41,125,single-hop,What does John appreciate about the veteran's hospital visit?,False
+conv-41,126,single-hop,What did John take away from visiting the veteran's hospital?,False
+conv-41,127,single-hop,Why did John feel inspired to join the military after the visit to the hospital?,True
+conv-41,128,single-hop,In what activity did Maria and her church friends participate in July 2023?,True
+conv-41,129,single-hop,What does John think about trying new classes at the yoga studio?,False
+conv-41,130,single-hop,Which activity has John done apart from yoga at the studio?,False
+conv-41,131,single-hop,"What community service did Maria mention that she was involved in on 31 July, 2023?",True
+conv-41,132,single-hop,How did Maria start volunteering at the homeless shelter?,False
+conv-41,133,single-hop,"What did John do the week before August 3, 2023 involving his kids?",True
+conv-41,134,single-hop,How did John describe his kids' reaction at the military memorial?,False
+conv-41,135,single-hop,Why does Maria think it's important for younger generations to visit military memorials?,False
+conv-41,136,single-hop,What does John believe is important for children regarding veterans?,False
+conv-41,137,single-hop,What happened to John's job in August 2023?,True
+conv-41,138,single-hop,What activity did Maria take up with her friends from church in August 2023?,True
+conv-41,139,single-hop,What did John do to help his community last year in his hometown?,False
+conv-41,140,single-hop,What cause did the 5K charity run organized by John support?,False
+conv-41,141,single-hop,Who did John work with to raise awareness and funds for victims of domestic abuse?,False
+conv-41,142,single-hop,What recognition did Maria receive at the homeless shelter in August 2023?,True
+conv-41,143,single-hop,"What is the name of Maria's puppy she got two weeks before August 11, 2023?",True
+conv-41,144,single-hop,What activity did John and Max enjoy together last summer?,False
+conv-41,145,single-hop,How does John describe the camping trip with Max?,False
+conv-41,146,single-hop,Why does John say he feels stuck and questioning his decisions and goals?,False
+conv-41,147,single-hop,What is the name of Maria's second puppy?,False
+conv-41,148,single-hop,How is Maria's new puppy adjusting to its new home?,False
+conv-41,149,single-hop,What is John currently doing as a volunteer in August 2023?,True
+conv-41,150,single-hop,What activities does John's family enjoy doing together?,False
+conv-41,151,single-hop,"What did the donations help John's community acquire on 16 August, 2023?",True
+conv-41,152,adversarial,What is John's main focus in international politics?,False
+conv-41,153,adversarial,What did Maria donate to a luxury store in December 2023?,True
+conv-41,154,adversarial,Who inspired John to start volunteering?,False
+conv-41,155,adversarial,Why did Maria decide to run for office again?,False
+conv-41,156,adversarial,"What activity did Maria's colleague, Rob, invite her to?",False
+conv-41,157,adversarial,What is the name of Maria's one-year-old child?,False
+conv-41,158,adversarial,How often does John take his kids to the library?,False
+conv-41,159,adversarial,What did Maria make for her home to remind her of a trip to France?,False
+conv-41,160,adversarial,Where did John get the idea for the castle shadow box in his home?,False
+conv-41,161,adversarial,What did Maria receive a certificate for?,False
+conv-41,162,adversarial,What areas is John particularly interested in for art appreciation?,False
+conv-41,163,adversarial,Why did Maria start blogging about politics and policies?,False
+conv-41,164,adversarial,What was the focus of John's recent travel and photography blog?,False
+conv-41,165,adversarial,How often does Maria work out with her family?,False
+conv-41,166,adversarial,How has John's artistic skills improved since starting boot camps with his family?,False
+conv-41,167,adversarial,What kind of food did Maria have on her dinner spread with her father?,False
+conv-41,168,adversarial,What did John do to feel closer to a community and his faith?,False
+conv-41,169,adversarial,Why did John join a nearby church recently?,False
+conv-41,170,adversarial,How long was Max a part of Maria's family?,True
+conv-41,171,adversarial,How does Maria plan to honor the memories of her beloved pet?,True
+conv-41,172,adversarial,What important values does Maria want to teach her kids through adopting a rescue dog?,False
+conv-41,173,adversarial,What did Maria say it was like being at the desert in Oregon?,False
+conv-41,174,adversarial,What does John say she feels when doing upside-down yoga poses?,False
+conv-41,175,adversarial,What did Maria recently get promoted to?,False
+conv-41,176,adversarial,What was one of the biggest challenges Maria faced in her journey to becoming assistant manager?,False
+conv-41,177,adversarial,Why did John need to help his cousin find a new place to live?,False
+conv-41,178,adversarial,What event did Maria participate in to show support for veterans' rights?,False
+conv-41,179,adversarial,How did the drought impact the homes in John's old area?,False
+conv-41,180,adversarial,What does John criticize about the veteran's hospital visit?,False
+conv-41,181,adversarial,What did John take away from visiting the orphanage?,False
+conv-41,182,adversarial,Why did Maria feel inspired to join the military after the visit to the hospital?,True
+conv-41,183,adversarial,How did Maria describe her kids' reaction at the military memorial?,False
+conv-41,184,adversarial,Why does Maria think it's important for younger generations to visit art galleries?,False
+conv-41,185,adversarial,What happened to Maria's job in August 2023?,True
+conv-41,186,adversarial,What cause did the 5K charity run organized by Maria support?,False
+conv-41,187,adversarial,Who did John work with to raise awareness and funds for animal welfare?,False
+conv-41,188,adversarial,What recognition did John receive at the homeless shelter in August 2023?,True
+conv-41,189,adversarial,"What is the name of John's puppy he got two weeks before August 11, 2023?",True
+conv-41,190,adversarial,How does Maria describe the camping trip with Max?,False
+conv-41,191,adversarial,What is the name of Maria's second kitten?,False
+conv-41,192,adversarial,How is John's new puppy adjusting to its new home?,False
+conv-42,0,open-domain,Is it likely that Nate has friends besides Joanna?,False
+conv-42,1,multi-hop,What kind of interests do Joanna and Nate share?,False
+conv-42,2,temporal,"When did Joanna first watch ""Eternal Sunshine of the Spotless Mind?",True
+conv-42,3,temporal,When did Nate win his first video game tournament?,True
+conv-42,4,open-domain,What pets wouldn't cause any discomfort to Joanna?,False
+conv-42,5,multi-hop,What are Joanna's hobbies?,False
+conv-42,6,temporal,How long has Nate had his first two turtles?,True
+conv-42,7,temporal,When did Joanna finish her first screenplay?,True
+conv-42,8,temporal,When did Nate get his first two turtles?,True
+conv-42,9,temporal,What major achievement did Joanna accomplish in January 2022?,True
+conv-42,10,multi-hop,What emotions is Joanna feeling about  the screenplay she submitted?,False
+conv-42,11,multi-hop,What is Joanna allergic to?,False
+conv-42,12,open-domain,What underlying condition might Joanna have based on her allergies?,False
+conv-42,13,temporal,When did Joanna have an audition for a writing gig?,True
+conv-42,14,open-domain,What nickname does Nate use for Joanna?,False
+conv-42,15,temporal,When did Nate get purple hair?,True
+conv-42,16,temporal,What physical transformation did Nate undergo in April 2022?,True
+conv-42,17,temporal,"What movie did Joanna watch on 1 May, 2022?",True
+conv-42,18,temporal,Which outdoor spot did Joanna visit in May?,True
+conv-42,19,multi-hop,How many times has Joanna found new hiking trails?,False
+conv-42,20,temporal,When did Nate adopt Max?,True
+conv-42,21,temporal,Who was the new addition to Nate's family in May 2022?,True
+conv-42,22,temporal,When did Joanna start writing her third screenplay?,True
+conv-42,23,multi-hop,Which of Joanna's screenplay were rejected from production companies?,False
+conv-42,24,temporal,When is Nate hosting a gaming party?,True
+conv-42,25,temporal,When did Joanna hike with her buddies?,True
+conv-42,26,temporal,When did Nate win his third tourney?,True
+conv-42,27,multi-hop,What places has Joanna submitted her work to?,False
+conv-42,28,temporal,When did Nate make vegan icecream and share it with a vegan diet group?,True
+conv-42,29,temporal,When is Joanna going to make Nate's ice cream for her family?,True
+conv-42,30,multi-hop,What kind of writings does Joanna do?,False
+conv-42,31,temporal,When did Nate win his fourth video game tournament?,True
+conv-42,32,temporal,Where did Joanna travel to in July 2022?,True
+conv-42,33,temporal,When did someone write Joanna a touching letter?,True
+conv-42,34,multi-hop,What book recommendations has Joanna given to Nate?,False
+conv-42,35,temporal,When did Nate take time off to chill with his pets?,True
+conv-42,36,temporal,When did Joanna share her book with her writers group?,True
+conv-42,37,temporal,When did Nate win an international tournament?,True
+conv-42,38,temporal,When did Joanna make a desert with almond milk?,True
+conv-42,39,temporal,When did Nate attend a cooking show?,True
+conv-42,40,temporal,When did Joanna's laptop crash?,True
+conv-42,41,temporal,When did Joanna make a chocolate tart with raspberries?,True
+conv-42,42,multi-hop,What movies have both Joanna and Nate seen?,False
+conv-42,43,temporal,How long did it take for Joanna to finish writing her book?,True
+conv-42,44,temporal,When did Nate win a lot of money in a video game tournament?,True
+conv-42,45,temporal,When did Joanna finish up the writing for her book?,True
+conv-42,46,multi-hop,What board games has Nate played?,False
+conv-42,47,multi-hop,What places has Nate met new people?,False
+conv-42,48,temporal,When did Nate go to a convention and meet new people?,True
+conv-42,49,multi-hop,How many times has Joanna's scripts been rejected?,False
+conv-42,50,multi-hop,What is something Nate gave to Joanna that brings her a lot of joy?,False
+conv-42,51,multi-hop,When did Nate get Tilly for Joanna?,True
+conv-42,52,multi-hop,How many of Joanna's writing have made it to the big screen?,False
+conv-42,53,multi-hop,How many times has Nate taken his turtles on a walk?,False
+conv-42,54,temporal,When was Joanna's second movie script shown on the big screens?,True
+conv-42,55,multi-hop,What is Joanna inspired by?,False
+conv-42,56,multi-hop,What animal do both Nate and Joanna like?,False
+conv-42,57,temporal,When did Joanna plan to go over to Nate's and share recipes?,True
+conv-42,58,multi-hop,What things has Nate reccomended to Joanna?,False
+conv-42,59,multi-hop,What does Joanna do to remember happy memories?,False
+conv-42,60,open-domain,What Console does Nate own?,False
+conv-42,61,multi-hop,What mediums does Nate use to play games?,False
+conv-42,62,multi-hop,How many letters has Joanna recieved?,False
+conv-42,63,multi-hop,What video games does Nate play?,False
+conv-42,64,temporal,When did Nate win a big Valorant tourney?,True
+conv-42,65,temporal,Which torunament did Nate win in the beginning of November 2022?,True
+conv-42,66,open-domain,What alternative career might Nate consider after gaming?,False
+conv-42,67,multi-hop,What pets does Nate have?,False
+conv-42,68,open-domain,How many hikes has Joanna been on?,False
+conv-42,69,multi-hop,How many turtles does Nate have?,False
+conv-42,70,multi-hop,What activities does Nate do with his turtles?,False
+conv-42,71,multi-hop,What do both Joanna and Nate appreciate the beauty of?,False
+conv-42,72,temporal,When did Joanna plan on going to Nate's to watch him play with his turtles?,True
+conv-42,73,open-domain,What state did Joanna visit in summer 2021?,True
+conv-42,74,multi-hop,What recommendations has Nate received from Joanna?,False
+conv-42,75,multi-hop,What are Nate's favorite desserts?,False
+conv-42,76,multi-hop,How has Nate tried to disburse his vegan ice-cream recipes?,False
+conv-42,77,temporal,When did Nate win his second tournament?,True
+conv-42,78,multi-hop,How many video game tournaments has Nate participated in?,False
+conv-42,79,multi-hop,How many screenplays has Joanna written?,False
+conv-42,80,multi-hop,How many tournaments has Nate won?,False
+conv-42,81,multi-hop,What recipes has Joanna made?,False
+conv-42,82,multi-hop,What recipes has Nate made?,False
+conv-42,83,multi-hop,What are the skills that Nate has helped others learn?,False
+conv-42,84,open-domain,Was the first half of September 2022 a good month career-wise for Nate and Joanna? Answer yes or no.,True
+conv-42,85,open-domain,What kind of job is Joanna beginning to preform the duties of because of her movie scripts?,False
+conv-42,86,temporal,When did Nate take his turtles to the beach?,True
+conv-42,87,open-domain,What state did Nate visit?,False
+conv-42,88,single-hop,What is one of Joanna's favorite movies?,False
+conv-42,89,single-hop,What color did Nate choose for his hair?,False
+conv-42,90,single-hop,What is Nate's favorite movie trilogy?,False
+conv-42,91,single-hop,What is Nate's favorite book series about?,False
+conv-42,92,single-hop,What kind of lighting does Nate's gaming room have?,False
+conv-42,93,single-hop,What game was the second tournament that Nate won based on?,False
+conv-42,94,single-hop,What is Joanna's third screenplay about?,False
+conv-42,95,single-hop,What is Nate's favorite video game?,False
+conv-42,96,single-hop,What type of movies does Nate enjoy watching the most?,False
+conv-42,97,single-hop,"What did Joanna just finish last Friday on 23 January, 2022?",True
+conv-42,98,single-hop,What genre is Joanna's first screenplay?,False
+conv-42,99,single-hop,What are Joanna's plans for her finished screenplay in January 2022?,True
+conv-42,100,single-hop,For how long has Nate had his turtles?,False
+conv-42,101,single-hop,What did Nate think of the coconut milk ice cream he made?,False
+conv-42,102,single-hop,Which dairy-free dessert flavors does Nate enjoy?,False
+conv-42,103,single-hop,"What did Joanna recently watch and recommend to Nate on February 7, 2022?",False
+conv-42,104,single-hop,"What is ""Little Women"" about according to Joanna?",False
+conv-42,105,single-hop,"What flavor of ice cream did Nate make for his friend on 25 February, 2022?",True
+conv-42,106,single-hop,"What inspired Joanna's new screenplay on 25 February, 2022?",True
+conv-42,107,single-hop,Why does Nate like turtles as pets?,False
+conv-42,108,single-hop,How does Nate describe the process of taking care of turtles?,False
+conv-42,109,single-hop,What was Joanna's audition for?,False
+conv-42,110,single-hop,Why did Nate choose the hair color he did?,False
+conv-42,111,single-hop,What are the main ingredients of the ice cream recipe shared by Nate?,False
+conv-42,112,single-hop,What is Joanna's project called in the writers group?,False
+conv-42,113,single-hop,What is Nate's favorite genre of movies?,False
+conv-42,114,single-hop,What kind of books does Nate enjoy?,False
+conv-42,115,single-hop,What kind of films does Joanna enjoy?,False
+conv-42,116,single-hop,Which activity helps Nate escape and stimulates his imagination?,False
+conv-42,117,single-hop,What filling did Joanna use in the cake she made recently in May 2022?,True
+conv-42,118,single-hop,What kind of frosting did Joanna use on the cake she made recently in May 2022?,True
+conv-42,119,single-hop,What does Nate feel he could do when out in cool places like Whispering Falls?,False
+conv-42,120,single-hop,What creative activity does Nate joke about pursuing after being inspired by their hikes with Jo?,False
+conv-42,121,single-hop,Who invited Nate to join her on the trails sometime?,False
+conv-42,122,single-hop,"What did Nate do for Joanna on 25 May, 2022?",True
+conv-42,123,single-hop,How does Nate describe the stuffed animal he got for Joanna?,False
+conv-42,124,single-hop,What event is Nate organizing in June 2022?,True
+conv-42,125,single-hop,Who did Nate plan to invite to his gaming party in June 2022?,True
+conv-42,126,single-hop,What special items did Nate get for everyone at his gaming party?,False
+conv-42,127,single-hop,What did Joanna write yesterday that appeared on the big screen?,False
+conv-42,128,single-hop,What superhero is Joanna a fan of?,False
+conv-42,129,single-hop,Which superhero toy figure does Nate share a photo of?,False
+conv-42,130,single-hop,What is displayed on Joanna's cork board for motivation and creativity?,False
+conv-42,131,single-hop,What does the photo on Joanna's cork board remind her of?,False
+conv-42,132,single-hop,What did Nate make and share with his vegan diet group?,False
+conv-42,133,single-hop,How many people attended the gaming party hosted by Nate in June 2022?,True
+conv-42,134,single-hop,What recipe Nate offer to share with Joanna?,False
+conv-42,135,single-hop,What did Joanna plan to do with the recipe Nate promised to share?,True
+conv-42,136,single-hop,"How many video game tournaments has Nate won by July 10, 2022?",True
+conv-42,137,single-hop,Where did Joanna go for a road trip for research?,False
+conv-42,138,single-hop,What did Joanna discover at the library in Woodhaven?,False
+conv-42,139,single-hop,What specific themes are explored in Joanna's new book?,False
+conv-42,140,single-hop,What inspired Joanna's new script in July 2022?,True
+conv-42,141,single-hop,What did Nate do while Joanna was on her road trip?,False
+conv-42,142,single-hop,What does Nate do that he loves and can make money from?,False
+conv-42,143,single-hop,How did Joanna feel when someone wrote her a letter after reading her blog post?,False
+conv-42,144,single-hop,What kind of impact does Joanna hope to have with her writing?,True
+conv-42,145,single-hop,What kind of content did Joanna share that someone wrote her a letter about?,False
+conv-42,146,single-hop,What motivates Joanna to keep writing even on tough days?,False
+conv-42,147,single-hop,What type of ice cream does Joanna mention that Nate makes and is delicious?,False
+conv-42,148,single-hop,How did Nate feel about sharing his love for dairy-free desserts with Joanna?,False
+conv-42,149,single-hop,What did Joanna share with her writers group in August 2022?,True
+conv-42,150,single-hop,How did Joanna celebrate after sharing her book with her writers group?,False
+conv-42,151,single-hop,How did Nate celebrate winning the international tournament?,False
+conv-42,152,single-hop,Why is Joanna experimenting with dairy-free options in her dessert recipes?,False
+conv-42,153,single-hop,What substitution does Nate suggest for butter in dairy-free baking?,False
+conv-42,154,single-hop,What type of show did Nate host where he taught vegan ice cream recipes?,False
+conv-42,155,single-hop,What is Nate's favorite dish from the cooking show he hosted?,False
+conv-42,156,single-hop,What is one of Nate's favorite dairy-free treats besides coconut milk ice cream?,False
+conv-42,157,single-hop,"What dessert did Joanna share a photo of that has an almond flour crust, chocolate ganache, and fresh raspberries?",False
+conv-42,158,single-hop,What kind of cake did Joanna share a photo of that she likes making for birthdays and special days?,False
+conv-42,159,single-hop,"What two main ingredients are part of the dessert Joanna shared a photo of with blueberries, coconut milk, and a gluten-free crust?",False
+conv-42,160,single-hop,"What movie did Nate recently watch and enjoy on October 6, 2022?",False
+conv-42,161,single-hop,What did Joanna make for one of the ladies at her writing club?,False
+conv-42,162,single-hop,"What game did Nate play at the game convention he attended on 9 October, 2022?",True
+conv-42,163,single-hop,What movie has Nate recently seen that blew his mind?,False
+conv-42,164,single-hop,"What game has Nate been playing nonstop with a futuristic setting and gameplay on October 9, 2022?",False
+conv-42,165,single-hop,What did Nate share a photo of when mentioning unwinding at home?,False
+conv-42,166,single-hop,How did Joanna describe the classic movie he watched?,False
+conv-42,167,single-hop,What does Joanna recommend to make a living room comfy like hers?,False
+conv-42,168,single-hop,What helps Joanna stay focused and brings her joy?,False
+conv-42,169,single-hop,What does Joanna do while she writes?,False
+conv-42,170,single-hop,Why did Joanna name the stuffed animal dog Tilly?,False
+conv-42,171,single-hop,What does Joanna do after receiving a rejection from a production company?,False
+conv-42,172,single-hop,How does Nate feel about Joanna's ability to bounce back from setbacks?,False
+conv-42,173,single-hop,What encouragement does Nate give to Joanna after her setback?,True
+conv-42,174,single-hop,What does Nate rely on for cheer and joy?,False
+conv-42,175,single-hop,What does Joanna use to remember her dog from Michigan?,False
+conv-42,176,single-hop,"What did Joanna contribute to that was shown on the big screen on the Sunday before October 25, 2022?",False
+conv-42,177,single-hop,What inspires Joanna to create drawings of her characters?,False
+conv-42,178,single-hop,Where does Joanna get her ideas for the characters from?,False
+conv-42,179,single-hop,"How did Joanna feel on October 25, 2022 about seeing her characters come alive on the big screen?",False
+conv-42,180,single-hop,What type of diet do Nate's turtles have?,False
+conv-42,181,single-hop,What ingredient did Nate use to make the ice cream lactose-free?,False
+conv-42,182,single-hop,What did Joanna find in old notebooks last week that prompted her to reflect on her progress as a writer?,False
+conv-42,183,single-hop,"What game is Nate currently playing and recommends to others on November 7, 2022?",False
+conv-42,184,single-hop,What did Joanna receive from her brother that brought back childhood memories?,False
+conv-42,185,single-hop,"What is the type of game ""Xenoblade Chronicles"" that Nate is playing?",False
+conv-42,186,single-hop,"What dish did Nate make on 9 November, 2022?",True
+conv-42,187,single-hop,"What project is Joanna working on in her notebook on November 9, 2022?",False
+conv-42,188,single-hop,"What is Nate creating for YouTube on 9 November, 2022?",True
+conv-42,189,single-hop,What inspired Nate to start making gaming videos?,False
+conv-42,190,single-hop,What new content is Nate creating for YouTube?,False
+conv-42,191,single-hop,What advice does Joanna give to Nate about making YouTube videos?,False
+conv-42,192,single-hop,What did Joanna take a picture of near Fort Wayne last summer?,False
+conv-42,193,single-hop,What inspired Joanna to take a picture of the sunset in the field near Fort Wayne?,False
+conv-42,194,single-hop,Why did Nate get a third turtle?,False
+conv-42,195,single-hop,What does Nate want to do when he goes over to Joanna's place?,False
+conv-42,196,single-hop,What did Nate take to the beach in Tampa?,False
+conv-42,197,single-hop,What does Nate love most about having turtles?,False
+conv-42,198,single-hop,What did Nate share a photo of as a part of his experimentation in November 2022?,True
+conv-42,199,adversarial,What color did Joanna choose for her hair?,False
+conv-42,200,adversarial,What is Joanna's favorite movie trilogy?,False
+conv-42,201,adversarial,What is Joanna's favorite book series about?,False
+conv-42,202,adversarial,What kind of lighting does Joanna's gaming room have?,False
+conv-42,203,adversarial,What game was the second tournament that Joanna won based on?,False
+conv-42,204,adversarial,What is Nate's third screenplay about?,False
+conv-42,205,adversarial,What type of movies does Nate hate watching the most?,False
+conv-42,206,adversarial,What genre is Joanna's first novella?,False
+conv-42,207,adversarial,What are Nate's plans for his finished screenplay in January 2022?,True
+conv-42,208,adversarial,For how long has Nate had his snakes?,False
+conv-42,209,adversarial,What did Nate think of the caramel ice cream he made?,False
+conv-42,210,adversarial,"What flavor of cake did Nate make for his friend on 25 February, 2022?",True
+conv-42,211,adversarial,What was Nate's audition for?,False
+conv-42,212,adversarial,Why did Joanna choose the hair color she did?,False
+conv-42,213,adversarial,What are the main ingredients of the ice cream recipe shared by Joanna?,False
+conv-42,214,adversarial,What is Nate's project called in the writers group?,False
+conv-42,215,adversarial,Which activity helps Nate escape and numbs his mind?,False
+conv-42,216,adversarial,What filling did Nate use in the cake he made recently in May 2022?,True
+conv-42,217,adversarial,Who did Joanna plan to invite to her gaming party in June 2022?,True
+conv-42,218,adversarial,What special items did Joanna get for everyone at her gaming party?,False
+conv-42,219,adversarial,What supervillain is Joanna a fan of?,False
+conv-42,220,adversarial,Which superhero toy figure does Joanna share a photo of?,False
+conv-42,221,adversarial,What did Joanna make and share with her vegan diet group?,False
+conv-42,222,adversarial,How many people attended the gaming party hosted by Joanna in June 2022?,True
+conv-42,223,adversarial,Where did Nate go for a road trip for research?,False
+conv-42,224,adversarial,What did Joanna discover at the museum in Woodhaven?,False
+conv-42,225,adversarial,What specific themes are explored in Nate's new book?,False
+conv-42,226,adversarial,How did Nate feel when someone wrote him a letter after reading his blog post?,False
+conv-42,227,adversarial,What kind of impact does Joanna hope to have with her painting?,True
+conv-42,228,adversarial,What did Nate share with his writers group in August 2022?,True
+conv-42,229,adversarial,How did Nate celebrate after sharing his book with a writers group?,False
+conv-42,230,adversarial,How did Joanna celebrate winning the international tournament?,False
+conv-42,231,adversarial,What substitution does Nate suggest for sugar in dairy-free baking?,False
+conv-42,232,adversarial,What type of show did Joanna host where she taught vegan ice cream recipes?,False
+conv-42,233,adversarial,What is Joanna's favorite dish from the cooking show she hosted?,False
+conv-42,234,adversarial,"What dessert did Nate share a photo of that has an almond flour crust, chocolate ganache, and fresh raspberries?",False
+conv-42,235,adversarial,"What two main ingredients are part of the dessert Nate shared a photo of with blueberries, coconut milk, and a gluten-free crust?",False
+conv-42,236,adversarial,"What movie did Joanna recently watch and enjoy on October 6, 2022?",False
+conv-42,237,adversarial,What did Nate make for one of the ladies at his writing club?,False
+conv-42,238,adversarial,"What game has Joanna been playing nonstop with a futuristic setting and gameplay on October 9, 2022?",False
+conv-42,239,adversarial,How did Nate describe the classic movie he watched?,False
+conv-42,240,adversarial,What does Nate recommend to make a living room comfy like his?,False
+conv-42,241,adversarial,What helps Joanna stay distracted and brings her sadness?,False
+conv-42,242,adversarial,What does Nate do while he writes?,False
+conv-42,243,adversarial,What does Nate do after receiving a rejection from a production company?,False
+conv-42,244,adversarial,What does Joanna rely on for cheer and joy?,False
+conv-42,245,adversarial,What does Nate use to remember his dog from Michigan?,False
+conv-42,246,adversarial,What inspires Joanna to create music for her characters?,False
+conv-42,247,adversarial,What type of diet do Joanna's turtles have?,False
+conv-42,248,adversarial,What did Nate find in old notebooks last week that prompted him to reflect on her progress as a writer?,False
+conv-42,249,adversarial,"What game is Joanna currently playing and recommends to others on November 7, 2022?",False
+conv-42,250,adversarial,What did Nate receive from his brother that brought back childhood memories?,False
+conv-42,251,adversarial,"What is the type of game ""Xenoblade Chronicles"" that Joanna is playing?",False
+conv-42,252,adversarial,"What project is Nate working on in his notebook on November 9, 2022?",False
+conv-42,253,adversarial,"What is Joanna creating for YouTube on 9 November, 2022?",True
+conv-42,254,adversarial,What inspired Joanna to start making gaming videos?,False
+conv-42,255,adversarial,What new content is Nate creating for television?,False
+conv-42,256,adversarial,What did Nate take a picture of near Fort Wayne last summer?,False
+conv-42,257,adversarial,Why did Joanna get a third turtle?,False
+conv-42,258,adversarial,What did Joanna take to the beach in Tampa?,False
+conv-42,259,adversarial,What does Joanna love most about having turtles?,False
+conv-43,0,multi-hop,what are John's goals with regards to his basketball career?,False
+conv-43,1,multi-hop,What are John's goals for his career that are not related to his basketball skills?,False
+conv-43,2,multi-hop,What items does John collect?,False
+conv-43,3,open-domain,Would Tim enjoy reading books by C. S. Lewis or John Greene?,False
+conv-43,4,multi-hop,What books has Tim read?,False
+conv-43,5,open-domain,"Based on Tim's collections, what is a shop that he would enjoy visiting in New York city?",False
+conv-43,6,temporal,In which month's game did John achieve a career-high score in points?,False
+conv-43,7,multi-hop,Which geographical locations has Tim been to?,False
+conv-43,8,open-domain,Which outdoor gear company likely signed up John for an endorsement deal?,False
+conv-43,9,multi-hop,Which endorsement deals has John been offered?,False
+conv-43,10,temporal,When was John in Seattle for a game?,True
+conv-43,11,multi-hop,What sports does John like besides basketball?,False
+conv-43,12,temporal,What year did John start surfing?,False
+conv-43,13,multi-hop,What does Tim do to escape reality?,False
+conv-43,14,multi-hop,What kind of writing does Tim do?,False
+conv-43,15,open-domain,Who is Anthony?,False
+conv-43,16,temporal,After how many weeks did Tim reconnect with the fellow Harry Potter fan from California?,False
+conv-43,17,multi-hop,How many games has John mentioned winning?,False
+conv-43,18,multi-hop,What authors has Tim read books from?,False
+conv-43,19,open-domain,What is a prominent charity organization that John might want to work with and why?,False
+conv-43,20,temporal,Which city was John in before traveling to Chicago?,False
+conv-43,21,multi-hop,Which US cities does John mention visiting to Tim?,False
+conv-43,22,temporal,When did John meet with his teammates after returning from Chicago?,True
+conv-43,23,temporal,When is Tim attending a book conference?,True
+conv-43,24,temporal,Where was John between August 11 and August 15 2023?,True
+conv-43,25,multi-hop,What similar sports collectible do Tim and John own?,False
+conv-43,26,multi-hop,Which TV series does Tim mention watching?,False
+conv-43,27,open-domain,Which popular time management technique does Tim use to prepare for exams?,False
+conv-43,28,open-domain,Which popular music composer's tunes does Tim enjoy playing on the piano?,False
+conv-43,29,multi-hop,What schools did John play basketball in and how many years was he with his team during high school?,False
+conv-43,30,multi-hop,Which cities has John been to?,False
+conv-43,31,temporal,What month did Tim plan on going to Universal Studios?,True
+conv-43,32,open-domain,Which US states might Tim be in during September 2023 based on his plans of visiting Universal Studios?,True
+conv-43,33,temporal,When does John plan on traveling with his team on a team trip?,True
+conv-43,34,open-domain,What could John do after his basketball career?,True
+conv-43,35,multi-hop,What outdoor activities does John enjoy?,False
+conv-43,36,multi-hop,Who is Tim and John's favorite basketball player?,False
+conv-43,37,temporal,Which week did Tim visit the UK for the Harry Potter Conference?,False
+conv-43,38,multi-hop,which country has Tim visited most frequently in his travels?,False
+conv-43,39,temporal,What year did Tim go to the Smoky Mountains?,False
+conv-43,40,temporal,Has Tim been to North Carolina and/or Tennesee states in the US?,True
+conv-43,41,multi-hop,What kind of fiction stories does Tim write?,False
+conv-43,42,multi-hop,What has John cooked?,False
+conv-43,43,multi-hop,What does John like about Lebron James?,False
+conv-43,44,temporal,When did John and his wife go on a European vacation?,True
+conv-43,45,temporal,Which country was Tim visiting in the second week of November?,False
+conv-43,46,temporal,Where was Tim in the week before 16 November 2023?,True
+conv-43,47,temporal,When did John get married at a greenhouse?,True
+conv-43,48,multi-hop,When did John get an ankle injury in 2023?,True
+conv-43,49,multi-hop,How many times has John injured his ankle?,False
+conv-43,50,multi-hop,Which book was John reading during his recovery from an ankle injury?,False
+conv-43,51,open-domain,What kind of yoga for building core strength might John benefit from?,False
+conv-43,52,multi-hop,What does John do to supplement his basketball training?,False
+conv-43,53,open-domain,What other exercises can help John with his basketball performance?,False
+conv-43,54,temporal,When did John take a trip to the Rocky Mountains?,True
+conv-43,55,temporal,When did John start playing professionally?,True
+conv-43,56,temporal,When did Tim start playing the violin?,True
+conv-43,57,multi-hop,What instruments does Tim play?,False
+conv-43,58,temporal,When did John attend the Harry Potter trivia?,True
+conv-43,59,multi-hop,Which career-high performances did John achieve in 2023?,True
+conv-43,60,temporal,When did John achieve a career-high assist performance?,True
+conv-43,61,multi-hop,What books has John read?,False
+conv-43,62,multi-hop,What does John do to share his knowledge?,False
+conv-43,63,temporal,When did John organize a basketball camp for kids?,True
+conv-43,64,temporal,Which month was John in Italy?,False
+conv-43,65,multi-hop,What fantasy movies does Tim like?,False
+conv-43,66,open-domain,What is a Star Wars book that Tim might enjoy?,False
+conv-43,67,open-domain,What would be a good hobby related to his travel dreams for Tim to pick up?,False
+conv-43,68,temporal,What day did Tim get into his study abroad program?,False
+conv-43,69,temporal,When will Tim leave for Ireland?,True
+conv-43,70,open-domain,Which Star Wars-related locations would Tim enjoy during his visit to Ireland?,False
+conv-43,71,single-hop,"Which team did John sign with on 21 May, 2023?",True
+conv-43,72,single-hop,What is John's position on the team he signed with?,False
+conv-43,73,single-hop,What challenge did John encounter during pre-season training?,False
+conv-43,74,single-hop,What aspects of the Harry Potter universe will be discussed in John's fan project collaborations?,False
+conv-43,75,single-hop,What forum did Tim join recently?,False
+conv-43,76,single-hop,What kind of picture did Tim share as part of their Harry Potter book collection?,False
+conv-43,77,single-hop,What was the highest number of points John scored in a game recently?,False
+conv-43,78,single-hop,What did John celebrate at a restaurant with teammates?,False
+conv-43,79,single-hop,What kind of deals did John sign with Nike and Gatorade?,False
+conv-43,80,single-hop,Which city is John excited to have a game at?,False
+conv-43,81,single-hop,How long has John been surfing?,True
+conv-43,82,single-hop,How does John feel while surfing?,False
+conv-43,83,single-hop,What kind of articles has Tim been writing about for the online magazine?,False
+conv-43,84,single-hop,Which two fantasy novels does Tim particularly enjoy writing about?,False
+conv-43,85,single-hop,What did Anthony and John end up playing during the charity event?,True
+conv-43,86,single-hop,What did John share with the person he skyped about?,False
+conv-43,87,single-hop,How did John describe the team bond?,False
+conv-43,88,single-hop,How did John get introduced to basketball?,False
+conv-43,89,single-hop,What is John's number one goal in his basketball career?,False
+conv-43,90,single-hop,What organization is John teaming up with for his charity work?,False
+conv-43,91,single-hop,When did John meet back up with his teammates after his trip in August 2023?,True
+conv-43,92,single-hop,What did John's teammates give him when they met on Aug 15th?,False
+conv-43,93,single-hop,Why did John's teammates sign the basketball they gave him?,False
+conv-43,94,single-hop,What is the main intention behind Tim wanting to attend the book conference?,False
+conv-43,95,single-hop,What new activity has Tim started learning in August 2023?,True
+conv-43,96,single-hop,Which movie's theme is Tim's favorite to play on the piano?,False
+conv-43,97,single-hop,"What special memory does ""Harry Potter and the Philosopher's Stone"" bring to Tim?",False
+conv-43,98,single-hop,Which movie does Tim mention they enjoy watching during Thanksgiving?,False
+conv-43,99,single-hop,What tradition does Tim mention they love during Thanksgiving?,False
+conv-43,100,single-hop,How long did John and his high school basketball teammates play together?,True
+conv-43,101,single-hop,How was John's experience in New York City?,False
+conv-43,102,single-hop,"What did John say about NYC, enticing Tim to visit?",False
+conv-43,103,single-hop,What kind of soup did John make recently?,False
+conv-43,104,single-hop,What spice did John add to the soup for flavor?,False
+conv-43,105,single-hop,What is Tim excited to see at Universal Studios?,False
+conv-43,106,single-hop,Where are John and his teammates planning to explore on a team trip?,True
+conv-43,107,single-hop,What city did Tim suggest to John for the team trip next month?,False
+conv-43,108,single-hop,What does John want to do after his basketball career?,True
+conv-43,109,single-hop,What advice did Tim give John about picking endorsements?,False
+conv-43,110,single-hop,What book recommendation did Tim give to John for the trip?,False
+conv-43,111,single-hop,What type of venue did John and his girlfriend choose for their wedding ceremony?,False
+conv-43,112,single-hop,What was the setting for John and his wife's first dance?,False
+conv-43,113,single-hop,Which basketball team does Tim support?,False
+conv-43,114,single-hop,What passion does Tim mention connects him with people from all over the world?,False
+conv-43,115,single-hop,How does John describe the game season for his team?,False
+conv-43,116,single-hop,How does John say his team handles tough opponents?,False
+conv-43,117,single-hop,"What motivates John's team to get better, according to John?",False
+conv-43,118,single-hop,What did John's team win at the end of the season?,False
+conv-43,119,single-hop,Where did Tim capture the photography of the sunset over the mountain range?,False
+conv-43,120,single-hop,How does John feel about being seen as a mentor by some of the younger players?,False
+conv-43,121,single-hop,What does John find rewarding about mentoring the younger players?,False
+conv-43,122,single-hop,What has John been able to help the younger players achieve?,False
+conv-43,123,single-hop,What genre is the novel that Tim is writing?,False
+conv-43,124,single-hop,Who is one of Tim's sources of inspiration for writing?,False
+conv-43,125,single-hop,What J.K. Rowling quote does Tim resonate with?,False
+conv-43,126,single-hop,What does John write on the whiteboard to help him stay motivated?,False
+conv-43,127,single-hop,What hobby is a therapy for John when away from the court?,False
+conv-43,128,single-hop,What type of meal does John often cook using a slow cooker?,False
+conv-43,129,single-hop,How will John share the honey garlic chicken recipe with the other person?,False
+conv-43,130,single-hop,"What was Tim's huge writing issue last week,as mentioned on November 6, 2023?",False
+conv-43,131,single-hop,What does Tim have that serves as a reminder of hard work and is his prized possession?,False
+conv-43,132,single-hop,Why do Tim and John find LeBron inspiring?,False
+conv-43,133,single-hop,How did John describe the views during their road trip out on the European coastline?,False
+conv-43,134,single-hop,"What is one of Tim's favorite fantasy TV shows, as mentioned on November 11, 2023?",False
+conv-43,135,single-hop,How does Tim stay motivated during difficult study sessions?,False
+conv-43,136,single-hop,"What did Tim say about his injury on 16 November, 2023?",False
+conv-43,137,single-hop,"What was the setback Tim faced in his writing project on 21 November, 2023?",True
+conv-43,138,single-hop,How did John overcome his ankle injury from last season?,False
+conv-43,139,single-hop,What motivated Tim to keep pushing himself to get better in writing and reading?,False
+conv-43,140,single-hop,How did John overcome a mistake he made during a big game in basketball?,False
+conv-43,141,single-hop,What book did John recently finish rereading that left him feeling inspired and hopeful about following dreams?,False
+conv-43,142,single-hop,"How did ""The Alchemist"" impact John's perspective on following dreams?",False
+conv-43,143,single-hop,What is John trying out to improve his strength and flexibility after recovery from ankle injury?,False
+conv-43,144,single-hop,How long does John usually hold the yoga pose he shared with Tim?,False
+conv-43,145,single-hop,"Where was the forest picture shared by John on December 1,2023 taken?",False
+conv-43,146,single-hop,What did Tim recently start learning in addition to being part of a travel club and working on studies?,False
+conv-43,147,single-hop,What instrument is Tim learning to play in December 2023?,True
+conv-43,148,single-hop,"How long has Tim been playing the piano for, as of December 2023?",True
+conv-43,149,single-hop,"What book did Tim just finish reading on 8th December, 2023?",True
+conv-43,150,single-hop,"Which book did Tim recommend to John as a good story on 8th December, 2023?",True
+conv-43,151,single-hop,"What is the topic of discussion between John and Tim on 11 December, 2023?",True
+conv-43,152,single-hop,What kind of game did John have a career-high in assists in?,False
+conv-43,153,single-hop,What was John's way of dealing with doubts and stress when he was younger?,False
+conv-43,154,single-hop,How did John feel about the atmosphere during the big game against the rival team?,False
+conv-43,155,single-hop,How did John feel after being able to jog without pain?,False
+conv-43,156,single-hop,What kind of deal did John get in December?,True
+conv-43,157,single-hop,Where was the photoshoot done for John's gear deal?,False
+conv-43,158,single-hop,In which area has John's team seen the most growth during training?,False
+conv-43,159,single-hop,What type of seminars is John conducting?,False
+conv-43,160,single-hop,What activity did Tim do after reading the stories about the Himalayan trek?,False
+conv-43,161,single-hop,What is one cause that John supports with his influence and resources?,False
+conv-43,162,single-hop,What new fantasy TV series is Tim excited about?,False
+conv-43,163,single-hop,Which language is Tim learning?,False
+conv-43,164,single-hop,What language does Tim know besides German?,False
+conv-43,165,single-hop,What book did Tim get in Italy that inspired him to cook?,False
+conv-43,166,single-hop,What is John's favorite book series?,False
+conv-43,167,single-hop,"According to John, who is his favorite character from Lord of the Rings?",False
+conv-43,168,single-hop,Why does John like Aragorn from Lord of the Rings?,False
+conv-43,169,single-hop,What kind of painting does John have in his room as a reminder?,False
+conv-43,170,single-hop,What is the painting of Aragorn a reminder for John to be in everything he does?,False
+conv-43,171,single-hop,What map does Tim show to his friend John?,False
+conv-43,172,single-hop,Where will Tim be going for a semester abroad?,False
+conv-43,173,single-hop,Which city in Ireland will Tim be staying in during his semester abroad?,False
+conv-43,174,single-hop,What charity event did John organize recently in 2024?,True
+conv-43,175,single-hop,What achievement did John share with Tim in January 2024?,True
+conv-43,176,single-hop,What was Johns's reaction to sealing the deal with the beverage company?,False
+conv-43,177,single-hop,Which city did John recommend to Tim in January 2024?,True
+conv-43,178,adversarial,"Which team did Tim sign with on 21 May, 2023?",True
+conv-43,179,adversarial,What is Tim's position on the team he signed with?,False
+conv-43,180,adversarial,What challenge did Tim encounter during pre-season training?,False
+conv-43,181,adversarial,What cult did Tim join recently?,False
+conv-43,182,adversarial,What was the highest number of points Tim scored in a game recently?,False
+conv-43,183,adversarial,What did Tim celebrate at a restaurant with teammates?,False
+conv-43,184,adversarial,What kind of deals did Tim sign with Nike and Gatorade?,False
+conv-43,185,adversarial,How does Tim feel while surfing?,False
+conv-43,186,adversarial,What kind of articles has John been writing about for the online magazine?,False
+conv-43,187,adversarial,Which two mystery novels does Tim particularly enjoy writing about?,False
+conv-43,188,adversarial,What did Anthony and Tim end up playing during the charity event?,True
+conv-43,189,adversarial,How did Tim get introduced to basketball?,False
+conv-43,190,adversarial,What is Tim's number one goal in his basketball career?,False
+conv-43,191,adversarial,What organization is Tim teaming up with for his charity work?,False
+conv-43,192,adversarial,What did Tim's teammates give him when they met on Aug 15th?,False
+conv-43,193,adversarial,Why did John's teammates sign the football they gave him?,False
+conv-43,194,adversarial,What is the main intention behind John wanting to attend the book conference?,False
+conv-43,195,adversarial,What new activity has John started learning in August 2023?,True
+conv-43,196,adversarial,"What special memory does ""Fifty Shades of Grey"" bring to Tim?",False
+conv-43,197,adversarial,Which movie does John mention they enjoy watching during Thanksgiving?,False
+conv-43,198,adversarial,What tradition does Tim mention they love during Halloween?,False
+conv-43,199,adversarial,How long did Tim and his high school basketball teammates play together?,True
+conv-43,200,adversarial,How was Tim's experience in New York City?,False
+conv-43,201,adversarial,What spice did Tim add to the soup for flavor?,False
+conv-43,202,adversarial,What is Tim excited to see at Disneyland?,False
+conv-43,203,adversarial,Where are John and his teammates planning to avoid on a team trip?,True
+conv-43,204,adversarial,What does Tim want to do after his basketball career?,True
+conv-43,205,adversarial,What type of venue did John and his girlfriend choose for their breakup?,False
+conv-43,206,adversarial,What passion does John mention connects him with people from all over the world?,False
+conv-43,207,adversarial,How does Tim say his team handles tough opponents?,False
+conv-43,208,adversarial,Where did Tim capture the painting of the sunset over the mountain range?,False
+conv-43,209,adversarial,What does Tim find rewarding about mentoring the younger players?,False
+conv-43,210,adversarial,What has Tim been able to help the younger players achieve?,False
+conv-43,211,adversarial,What genre is the novel that John is writing?,False
+conv-43,212,adversarial,Who is one of Tim's sources of inspiration for painting?,False
+conv-43,213,adversarial,What does Tim write on the whiteboard to help him stay motivated?,False
+conv-43,214,adversarial,What hobby is a therapy for Tim when away from the court?,False
+conv-43,215,adversarial,What type of meal does Tim often cook using a slow cooker?,False
+conv-43,216,adversarial,How will Tim share the honey garlic chicken recipe with the other person?,False
+conv-43,217,adversarial,"What is one of Tim's favorite crime TV shows, as mentioned on November 11, 2023?",False
+conv-43,218,adversarial,"What was the setback Tim faced in his coding project on 21 November, 2023?",True
+conv-43,219,adversarial,How did Tim overcome his ankle injury from last season?,False
+conv-43,220,adversarial,What motivated John to keep pushing himself to get better in writing and reading?,False
+conv-43,221,adversarial,How did Tim overcome a mistake he made during a big game in basketball?,False
+conv-43,222,adversarial,What is Tim trying out to improve his strength and flexibility after recovery from ankle injury?,False
+conv-43,223,adversarial,What did John recently start learning in addition to being part of a travel club and working on studies?,False
+conv-43,224,adversarial,What instrument is John learning to play in December 2023?,True
+conv-43,225,adversarial,"How long has John been playing the piano for, as of December 2023?",True
+conv-43,226,adversarial,"What movie did Tim just finish watching on 8th December, 2023?",True
+conv-43,227,adversarial,What kind of game did Tim have a career-high in assists in?,False
+conv-43,228,adversarial,What was Tim's way of dealing with doubts and stress when he was younger?,False
+conv-43,229,adversarial,Where was the photoshoot done for John's fragrance deal?,False
+conv-43,230,adversarial,In which area has Tim's team seen the most growth during training?,False
+conv-43,231,adversarial,What type of seminars is Tim conducting?,False
+conv-43,232,adversarial,What is one cause that John opposes with his influence and resources?,False
+conv-43,233,adversarial,What new fantasy TV series is John excited about?,False
+conv-43,234,adversarial,Which language is John learning?,False
+conv-43,235,adversarial,"According to John, who is his least favorite character from Lord of the Rings?",False
+conv-43,236,adversarial,Why does Tim like Aragorn from Lord of the Rings?,False
+conv-43,237,adversarial,What kind of painting does Tim have in his room as a reminder?,False
+conv-43,238,adversarial,What is the sculpture of Aragorn a reminder for John to be in everything he does?,False
+conv-43,239,adversarial,Which city in Ireland will John be staying in during his semester abroad?,False
+conv-43,240,adversarial,What charity event did Tim organize recently in 2024?,True
+conv-43,241,adversarial,What was Tims's reaction to sealing the deal with the beverage company?,False
+conv-44,0,temporal,Which year did Audrey adopt the first three of her dogs?,False
+conv-44,1,temporal,When did Andrew start his new job as a financial analyst?,True
+conv-44,2,multi-hop,What kind of indoor activities has Andrew pursued with his girlfriend?,False
+conv-44,3,multi-hop,What kind of places have Andrew and his girlfriend checked out around the city?,False
+conv-44,4,temporal,When did Audrey make muffins for herself?,True
+conv-44,5,temporal,When did Audrey see a hummingbird?,True
+conv-44,6,temporal,When did Audrey adopt Pixie?,True
+conv-44,7,temporal,How many years passed between Audrey adopting Pixie and her other three dogs?,False
+conv-44,8,temporal,Did Andrew have a pet dog during March 2023?,True
+conv-44,9,multi-hop,What kind of classes or groups has Audrey joined to take better care of her dogs?,False
+conv-44,10,temporal,When did Audrey's positive reinforcement training course for dogs take place?,True
+conv-44,11,temporal,When did Andrew go rock climbing?,True
+conv-44,12,multi-hop,What outdoor activities has Andrew done other than hiking in nature?,False
+conv-44,13,temporal,When did Audrey move to a new place?,True
+conv-44,14,multi-hop,What is something that Andrew really misses while working in the city?,False
+conv-44,15,multi-hop,What is a shared frustration regarding dog ownership for Audrey and Andrew?,False
+conv-44,16,temporal,When is Andrew going to go hiking with Audrey?,True
+conv-44,17,multi-hop,How many times did Audrey and Andew plan to hike together?,True
+conv-44,18,multi-hop,Where did Audrey get Pixie from?,False
+conv-44,19,open-domain,What is an indoor activity that Andrew would enjoy doing while make his dog happy?,False
+conv-44,20,open-domain,Which meat does Audrey prefer eating more than others?,False
+conv-44,21,multi-hop,What are the classes that Audrey took for her dogs to?,False
+conv-44,22,temporal,Where did Andrew go during the first weekend of August 2023?,True
+conv-44,23,multi-hop,What are some problems that Andrew faces before he adopted Toby?,True
+conv-44,24,multi-hop,Did Audrey and Andrew grow up with a pet dog?,True
+conv-44,25,temporal,When did Andrew and his girlfriend go fishing?,True
+conv-44,26,multi-hop,What is the biggest stressor in Andrew's life besides not being able to hike frequently?,False
+conv-44,27,multi-hop,How does Andrew feel about his current work?,True
+conv-44,28,multi-hop,What is something that Audrey often dresses up her dogs with?,False
+conv-44,29,multi-hop,What are the names of Audrey's dogs?,False
+conv-44,30,temporal,When is Andrew planning to go to the beach with his girlfriend?,True
+conv-44,31,multi-hop,What has Andrew done with his dogs?,False
+conv-44,32,multi-hop,What kind of tattoo does Audrey have on her arm?,False
+conv-44,33,open-domain,What can Andrew potentially do to improve his stress and accomodate his living situation with his dogs?,False
+conv-44,34,temporal,How many months passed between Andrew adopting Toby and Buddy?,False
+conv-44,35,multi-hop,What are the names of Andrew's dogs?,False
+conv-44,36,multi-hop,What are some foods that Audrey likes eating?,False
+conv-44,37,temporal,When did Audrey get into an accident in the park?,True
+conv-44,38,temporal,When did Andrew and his girlfriend go on a wine tasting trip?,True
+conv-44,39,multi-hop,What did Audrey get wtih having so many dogs?,False
+conv-44,40,multi-hop,What is a good place for dogs to run around freely and meet new friends?,False
+conv-44,41,multi-hop,What are the breeds of Audrey's dogs?,False
+conv-44,42,multi-hop,What technique is Audrey using to discipline her dogs?,False
+conv-44,43,open-domain,Which US state do Audrey and Andrew potentially live in?,False
+conv-44,44,open-domain,Which national park could Audrey and Andrew be referring to in their conversations?,False
+conv-44,45,temporal,"How many pets will Andrew have, as of December 2023?",True
+conv-44,46,temporal,"How many pets did Andrew have, as of September 2023?",True
+conv-44,47,temporal,How many months passed between Andrew adopting Buddy and Scout,False
+conv-44,48,multi-hop,What does Andrew view his pets as?,False
+conv-44,49,multi-hop,What does Audrey view her pets as?,False
+conv-44,50,multi-hop,What is a skill that Audrey learned to take care of her dogs?,False
+conv-44,51,multi-hop,What items has Audrey bought or made for her dogs?,False
+conv-44,52,open-domain,What is something that Andrew could do to make birdwatching hobby to fit in his city schedule?,False
+conv-44,53,open-domain,What is a career that Andrew could potentially pursue with his love for animals and nature?,False
+conv-44,54,multi-hop,What activity do Audrey's dogs like to do in the dog park?,False
+conv-44,55,temporal,When did Andrew make his dogs a fun indoor area?,True
+conv-44,56,multi-hop,Has Andrew moved into a new apartment for his dogs?,True
+conv-44,57,temporal,When did Andrew adopt Scout?,True
+conv-44,58,temporal,"What did Audrey eat for dinner on October 24, 2023?",False
+conv-44,59,temporal,"How long has it been since Andrew adopted his first pet, as of November 2023?",True
+conv-44,60,multi-hop,How many dogs does Andrew have?,False
+conv-44,61,single-hop,Which specific type of bird mesmerizes Andrew?,False
+conv-44,62,single-hop,What did Andrew express missing about exploring nature trails with his family's dog?,False
+conv-44,63,single-hop,What kind of pastries did Andrew and his girlfriend have at the cafe?,False
+conv-44,64,single-hop,What kind of flowers does Audrey have a tattoo of?,False
+conv-44,65,single-hop,What does Audrey do during dog playdates in the park?,False
+conv-44,66,single-hop,What type of dog was Andrew looking to adopt based on his living space?,False
+conv-44,67,single-hop,"Where does Andrew want to live to give their dog a large, open space to run around?",False
+conv-44,68,single-hop,Why did Audrey sign up for a workshop about bonding with pets?,False
+conv-44,69,single-hop,How did Audrey hear about the workshop on bonding with pets?,False
+conv-44,70,single-hop,What type of training was the workshop Audrey signed up for in May 2023?,True
+conv-44,71,single-hop,How did Audrey describe she dog he met at the pet store?,False
+conv-44,72,single-hop,Why did Audrey think positive reinforcement training is important for pets?,False
+conv-44,73,single-hop,What challenge is Andrew facing in their search for a pet?,False
+conv-44,74,single-hop,How does Andrew feel about their search for a pet-friendly place?,False
+conv-44,75,single-hop,What outdoor activities does Andrew plan on trying after the rock climbing class?,True
+conv-44,76,single-hop,How long does Audrey typically walk her dogs for?,False
+conv-44,77,single-hop,"What did Audrey set up in the backyard for their dogs on June 26, 2023?",False
+conv-44,78,single-hop,"What did Audrey and her friends stumble across during a hike a few years back, as mentioned on June 26, 2023?",False
+conv-44,79,single-hop,"What is Audrey's favorite recipe that she shares with Andrew on 3 July, 2023?",True
+conv-44,80,single-hop,"What dish is one of Audrey's favorite dishes that includes garlic and is shared with Andrew on 3 July, 2023?",True
+conv-44,81,single-hop,"What did Andrew and his GF do on the Monday before July 24, 2023?",False
+conv-44,82,single-hop,What is the name of Audrey's childhood dog?,False
+conv-44,83,single-hop,"What special memories does Audrey have with her childhood dog, Max?",False
+conv-44,84,single-hop,What are some of the personalities of Audrey's four fur babies?,False
+conv-44,85,single-hop,"What type of classes did Audrey start with her pups recently on 4 August, 2023?",True
+conv-44,86,single-hop,How often does Audrey take her pups to the park for practice?,False
+conv-44,87,single-hop,How long did the trail hike that Audrey went on with her pups take?,True
+conv-44,88,single-hop,What advice did Audrey give to Andrew regarding grooming Toby?,False
+conv-44,89,single-hop,What is essential to keep the dogs looking good according to Audrey?,False
+conv-44,90,single-hop,What did Audrey organize with the neighbors' dogs?,False
+conv-44,91,single-hop,What did Audrey do to give her dogs extra comfort as the weather cooled down?,False
+conv-44,92,single-hop,How does Audrey describe the new beds for her dogs?,False
+conv-44,93,single-hop,How did Audrey calm down her dog after the leash incident?,True
+conv-44,94,single-hop,How often does Audrey take her dogs for walks?,False
+conv-44,95,single-hop,What kind of flowers does Audrey take care of?,False
+conv-44,96,single-hop,What did Andrew learn from reading books about ecological systems?,False
+conv-44,97,single-hop,What did Andrew suggest as a way to reduce carbon footprint?,False
+conv-44,98,single-hop,How does Andrew suggest helping the planet while also training the body?,False
+conv-44,99,single-hop,"What did Audrey do with her pups over the weekend before 4th October, 2023?",True
+conv-44,100,single-hop,What was the reason Audrey couldn't walk her dogs for a period of time?,False
+conv-44,101,single-hop,What type of jewelry does Audrey make?,False
+conv-44,102,single-hop,Why does Audrey make jewelry out of recycled objects?,False
+conv-44,103,single-hop,What organization does Audrey donate a portion of his profits to?,False
+conv-44,104,single-hop,How does Audrey help out the animal shelter?,False
+conv-44,105,single-hop,What type of games do Audrey's dogs like to play at the park?,False
+conv-44,106,single-hop,What did Audrey make to thank her neighbors?,False
+conv-44,107,single-hop,How do Audrey's dogs react to snow?,False
+conv-44,108,single-hop,How does Audrey describe her dogs' response to snow?,False
+conv-44,109,single-hop,What kind of experiences are Audrey's dogs the best companions for?,False
+conv-44,110,single-hop,What activity do Andrew and Buddy enjoy doing together?,False
+conv-44,111,single-hop,What do Andrew and Buddy like doing on walks?,False
+conv-44,112,single-hop,What cuisine did Andrew recently try at a new spot in town?,False
+conv-44,113,single-hop,Which type of sushi did Audrey suggest trying first to someone new to sushi?,False
+conv-44,114,single-hop,What type of date is Andrew going on Sunday?,False
+conv-44,115,single-hop,"What did Andrew and Audrey plan to do on the Saturday after October 28, 2023?",False
+conv-44,116,single-hop,What aspect of autumn does Andrew find beautiful?,False
+conv-44,117,single-hop,What did Audrey do in November 2023 to better take care of her dogs?,True
+conv-44,118,single-hop,How often does Audrey meet up with other dog owners for tips and playdates?,False
+conv-44,119,single-hop,What did Audrey share to show ways to keep dogs active in the city?,False
+conv-44,120,single-hop,What type of activities does Audrey suggest for mental stimulation of the dogs?,False
+conv-44,121,single-hop,"What is Andrew planning to do with Scout, Toby, and Buddy?",True
+conv-44,122,single-hop,What did Andrew get for Scout to create a safe and fun space for them?,False
+conv-44,123,adversarial,Which specific type of bird mesmerizes Audrey?,False
+conv-44,124,adversarial,What kind of flowers does Andrew have a tattoo of?,False
+conv-44,125,adversarial,What type of dog was Audrey looking to adopt based on her living space?,False
+conv-44,126,adversarial,Why did Audrey sign up for a workshop about car maintenance?,False
+conv-44,127,adversarial,How did Andrew hear about the workshop on bonding with pets?,False
+conv-44,128,adversarial,What type of training was the workshop Andrew signed up for in May 2023?,True
+conv-44,129,adversarial,How did Andrew describe the dog he met at the pet store?,False
+conv-44,130,adversarial,What challenge is Audrey facing in their search for a pet?,False
+conv-44,131,adversarial,What indoor activities does Andrew plan on trying after the rock climbing class?,True
+conv-44,132,adversarial,"What did Andrew set up in the backyard for their dogs on June 26, 2023?",False
+conv-44,133,adversarial,"What did Audrey and her GF do on the Monday before July 24, 2023?",False
+conv-44,134,adversarial,What is the name of Andrew's childhood dog?,False
+conv-44,135,adversarial,"What special memories does Andrew have with his childhood dog, Max?",False
+conv-44,136,adversarial,What are some of the personalities of Andrew's four fur babies?,False
+conv-44,137,adversarial,"What type of classes did Andrew start with his pups recently on 4 August, 2023?",True
+conv-44,138,adversarial,What is essential to keep the dogs looking good according to Andrew?,False
+conv-44,139,adversarial,What did Audrey organize with the neighbors' cats?,False
+conv-44,140,adversarial,What did Andrew do to give his dogs extra comfort as the weather cooled down?,False
+conv-44,141,adversarial,How does Andrew describe the new beds for his dogs?,False
+conv-44,142,adversarial,How did Andrew calm down his dog after the leash incident?,True
+conv-44,143,adversarial,How often does Andrew take his dogs for walks?,False
+conv-44,144,adversarial,What kind of vegetables does Audrey take care of?,False
+conv-44,145,adversarial,What did Andrew learn from reading books about economic systems?,False
+conv-44,146,adversarial,What was the reason Andrew couldn't walk his dogs for a period of time?,False
+conv-44,147,adversarial,What type of jewelry does Andrew make?,False
+conv-44,148,adversarial,Why does Andrew make jewelry out of recycled objects?,False
+conv-44,149,adversarial,What type of games do Andrew's dogs like to play at the park?,False
+conv-44,150,adversarial,What did Andrew make to thank his neighbors?,False
+conv-44,151,adversarial,How do Andrew's dogs react to snow?,False
+conv-44,152,adversarial,How does Andrew describe his dogs' response to snow?,False
+conv-44,153,adversarial,What kind of experiences are Audrey's cats the best companions for?,False
+conv-44,154,adversarial,What activity do Audrey and Buddy enjoy doing together?,False
+conv-44,155,adversarial,What type of drink did Andrew recently try at a new spot in town?,False
+conv-44,156,adversarial,Which type of pizza did Audrey suggest trying first to someone new to Italian cuisine?,False
+conv-44,157,adversarial,How often does Andrew meet up with other dog owners for tips and playdates?,False
+conv-47,0,open-domain,What are John's suspected health problems?,False
+conv-47,1,temporal,"Which recreational activity was James pursuing on March 16, 2022?",False
+conv-47,2,multi-hop,Which places or events have John and James planned to meet at?,True
+conv-47,3,multi-hop,Do both James and John have pets?,False
+conv-47,4,temporal,When did John resume playing drums in his adulthood?,True
+conv-47,5,multi-hop,What are John and James' favorite games?,False
+conv-47,6,open-domain,Does James live in Connecticut?,False
+conv-47,7,open-domain,In which state is the shelter from which James adopted the puppy?,False
+conv-47,8,multi-hop,How many pets does James have?,False
+conv-47,9,multi-hop,What are the names of James's dogs?,False
+conv-47,10,temporal,When did James adopt Ned?,True
+conv-47,11,temporal,"How was John feeling on April 10, 2022?",False
+conv-47,12,open-domain,Did James have a girlfriend during April 2022?,True
+conv-47,13,temporal,When did James visit Italy?,True
+conv-47,14,temporal,When did James buy himself a new adventure book?,True
+conv-47,15,temporal,When did James start playing Civilization VI?,True
+conv-47,16,open-domain,What is the game with different colored cards that was John talking about with James?,False
+conv-47,17,open-domain,What is the board game where you have to find the imposter that John mentions to James?,False
+conv-47,18,multi-hop,Which books has John recommended to James?,False
+conv-47,19,open-domain,Was James feeling lonely before meeting Samantha?,True
+conv-47,20,multi-hop,How many charity tournaments has John organized till date?,False
+conv-47,21,temporal,When did John first organize a charity tournament with his friends?,True
+conv-47,22,multi-hop,Who or which organizations have been the beneficiaries of John's charity tournaments?,False
+conv-47,23,temporal,When will John start his new job?,True
+conv-47,24,multi-hop,What kind of games has James tried to develop?,False
+conv-47,25,open-domain,Are John and James fans of the same football team?,False
+conv-47,26,multi-hop,Which countries has James visited?,False
+conv-47,27,multi-hop,What kind of classes has James joined?,False
+conv-47,28,temporal,When did James volunteer at an organization?,True
+conv-47,29,temporal,When did James depart for his trip to Canada?,True
+conv-47,30,open-domain,Which country did James book tickets for in July 2022?,True
+conv-47,31,temporal,How many days did James plan to spend on his trip in Canada?,True
+conv-47,32,temporal,"Where was James at on July 12, 2022?",False
+conv-47,33,open-domain,Did John and James study together?,True
+conv-47,34,multi-hop,Which countries did James visit in July 2022?,True
+conv-47,35,open-domain,What additional country did James visit during his trip to Canada?,False
+conv-47,36,open-domain,Who is Jill?,False
+conv-47,37,temporal,When did John spend time with his sister and dogs?,True
+conv-47,38,multi-hop,What happened to John's job situation in 2022?,True
+conv-47,39,temporal,When did John start his job in IT?,True
+conv-47,40,multi-hop,What kind of tricks do James's pets know?,False
+conv-47,41,temporal,When did James meet Samantha?,True
+conv-47,42,temporal,When did James take his 3 dogs to the beach?,True
+conv-47,43,temporal,When did John plan his next meeting with his siblings?,True
+conv-47,44,open-domain,Why didn't John want to go to Starbucks?,False
+conv-47,45,multi-hop,What kind of beer does McGee's bar serve?,False
+conv-47,46,temporal,When did John and James meet at McGee's bar?,True
+conv-47,47,temporal,When did James ask Samantha to be his girlfriend?,True
+conv-47,48,temporal,"When did James, Samantha and John go to the baseball game together?",True
+conv-47,49,multi-hop,What gaming equipments did John buy or refurbish?,False
+conv-47,50,temporal,When did James start taking cooking classes?,True
+conv-47,51,multi-hop,Which new games did John start play during the course of the conversation with James?,False
+conv-47,52,temporal,When did John start working on his 2D Adventure mobile game?,True
+conv-47,53,temporal,How long did it take for James to complete his Witcher-inspired game?,True
+conv-47,54,multi-hop,What kind of programming-related events has John hosted?,False
+conv-47,55,temporal,When did John and his programming friends host an online programming competition?,True
+conv-47,56,multi-hop,Which of James's family members have visited him in the last year?,False
+conv-47,57,temporal,When did James' mother and her friend visit him?,True
+conv-47,58,temporal,When did James try Cyberpunk 2077 game?,True
+conv-47,59,temporal,When did John and his gaming friends organize the charity tournament?,True
+conv-47,60,multi-hop,What games has John played with his friends at charity tournaments?,False
+conv-47,61,temporal,What was James' big moment with Samantha in October 2023?,True
+conv-47,62,temporal,How long did James and Samantha date for before deciding to move in together?,True
+conv-47,63,temporal,"When did James, his family and his dogs start on a road trip together?",True
+conv-47,64,temporal,How long did John practice chess for before winning the chess tournament?,True
+conv-47,65,temporal,When did James and his family visit Mark and Josh?,True
+conv-47,66,temporal,When did John work with a game developer on a project?,True
+conv-47,67,single-hop,What programming languages has James worked with?,False
+conv-47,68,single-hop,What type of mobile application does James plan to build with John?,True
+conv-47,69,single-hop,How does James plan to make his dog-sitting app unique?,True
+conv-47,70,single-hop,What has John mostly found with the metal detector so far?,False
+conv-47,71,single-hop,What did James offer to do for John regarding pets?,False
+conv-47,72,single-hop,"What instrument is John learning to play as of 27 March, 2022?",True
+conv-47,73,single-hop,"How long has John been playing the drums as of 27 March, 2022?",True
+conv-47,74,single-hop,What game did John play in an intense tournament at the gaming convention in March 2022?,True
+conv-47,75,single-hop,What game was James playing in the online gaming tournament in April 2022?,True
+conv-47,76,single-hop,How does James communicate with his gaming team?,False
+conv-47,77,single-hop,What advice did James receive from the famous players he met at the tournament?,False
+conv-47,78,single-hop,What did James adopt in April 2022?,True
+conv-47,79,single-hop,What is the name of the pup that was adopted by James?,False
+conv-47,80,single-hop,Why did James embody the appearance of the game character from the woman he saw during a walk?,False
+conv-47,81,single-hop,What inspired James to create the game character in the virtual world?,False
+conv-47,82,single-hop,Which country did James visit in 2021?,True
+conv-47,83,single-hop,What impresses John about Japan?,False
+conv-47,84,single-hop,What kind of assignment was giving John a hard time at work?,False
+conv-47,85,single-hop,"What breed is Daisy, one of James' dogs?",False
+conv-47,86,single-hop,What type of pizza is James' favorite?,False
+conv-47,87,single-hop,What type of pizza is John's favorite?,False
+conv-47,88,single-hop,"What did John organize with his friends on May 8, 2022?",False
+conv-47,89,single-hop,What did John and his friends do with the remaining money after helping the dog shelter?,False
+conv-47,90,single-hop,What was the main goal of the money raised from the charity tournament organized by John and his friends in May 2022?,True
+conv-47,91,single-hop,What did the system John created help the charitable foundation with?,False
+conv-47,92,single-hop,What did John create for the charitable foundation that helped generate reports for analysis?,False
+conv-47,93,single-hop,What did John receive for achieving second place in the tournament?,False
+conv-47,94,single-hop,What project is James working on in his game design course?,False
+conv-47,95,single-hop,Who does James support in football matches?,False
+conv-47,96,single-hop,Which football club does John support?,False
+conv-47,97,single-hop,What disagreement do James and John have about their football teams?,False
+conv-47,98,single-hop,What is Max good at doing according to James?,False
+conv-47,99,single-hop,What is the main focus of the organization that James volunteered with?,False
+conv-47,100,single-hop,Will there be an interview required to volunteer with the organization James volunteered for?,False
+conv-47,101,single-hop,"How did John relax in his free time on 9 July, 2022?",True
+conv-47,102,single-hop,What did James enjoy doing on cold winter days?,False
+conv-47,103,single-hop,"What new hobby did James become interested in on 9 July, 2022?",True
+conv-47,104,single-hop,Where did James plan to visit after Toronto?,True
+conv-47,105,single-hop,When did James plan to return from his trip to Toronto and Vancouver?,True
+conv-47,106,single-hop,What online game did John start playing recently for improving strategy?,False
+conv-47,107,single-hop,What made John leave his IT job?,False
+conv-47,108,single-hop,Which game tournaments does John plan to organize besides CS:GO?,True
+conv-47,109,single-hop,What happened to James's puppy during the recent visit to the clinic?,False
+conv-47,110,single-hop,What game genre did John start exploring instead of shooters?,False
+conv-47,111,single-hop,"Which RPG game is John playing and enjoying on 10 August, 2022?",True
+conv-47,112,single-hop,"What aspect of ""The Witcher 3"" does John find immersive?",False
+conv-47,113,single-hop,Whose phone number did James receive during the beach outing?,False
+conv-47,114,single-hop,What is James planning to do after receiving Samantha's phone number?,True
+conv-47,115,single-hop,What is John organizing with his siblings?,False
+conv-47,116,single-hop,What type of beer does John not like?,False
+conv-47,117,single-hop,What were some difficulties James faced during the development of his game?,False
+conv-47,118,single-hop,What has John been teaching his siblings?,False
+conv-47,119,single-hop,What kind of programs are John's siblings making?,False
+conv-47,120,single-hop,Which company's headphones did John choose for gaming?,False
+conv-47,121,single-hop,What did James and Samantha discover they both enjoy at McGee's bar?,False
+conv-47,122,single-hop,How much does James pay per cooking class?,False
+conv-47,123,single-hop,What did James learn to make in the cooking class besides omelette and meringue?,False
+conv-47,124,single-hop,Why did James sign up for a cooking class?,False
+conv-47,125,single-hop,What did James prepare for the first time in the cooking class?,False
+conv-47,126,single-hop,What is the name of the board game John tried in September 2022?,True
+conv-47,127,single-hop,Where does James get his ideas from?,False
+conv-47,128,single-hop,What kind of dream did James have recently?,False
+conv-47,129,single-hop,What kind of music does John like?,False
+conv-47,130,single-hop,What instrument did James used to play when he was younger?,False
+conv-47,131,single-hop,What did John use to play when he was younger to let off steam?,False
+conv-47,132,single-hop,What career milestone did John achieve recently in September 2022?,True
+conv-47,133,single-hop,What type of game is John's upcoming mobile game?,False
+conv-47,134,single-hop,What does John do to stay informed and constantly learn about game design?,False
+conv-47,135,single-hop,What kind of gig was John offered at the game dev non-profit organization?,False
+conv-47,136,single-hop,What does John feel about starting the journey as a programming mentor for game developers?,False
+conv-47,137,single-hop,What kind of games is James excited to play with his new video card?,False
+conv-47,138,single-hop,What inspired James to create his game?,False
+conv-47,139,single-hop,What sparked James' passion for gaming when he was a kid?,False
+conv-47,140,single-hop,What did James lose progress on due to a power outage?,False
+conv-47,141,single-hop,"What games were played at the gaming tournament organized by John on 31 October, 2022?",True
+conv-47,142,single-hop,"What was the purpose of the gaming tournament organized by John on 31 October, 2022?",True
+conv-47,143,single-hop,"What decision did James and Samantha make on 31 October, 2022?",True
+conv-47,144,single-hop,"Where did James and Samantha decide to live together on 31 October, 2022?",True
+conv-47,145,single-hop,Why did James and Samantha choose an apartment near McGee's bar?,False
+conv-47,146,single-hop,"What game is John hooked on playing on 5 November, 2022?",True
+conv-47,147,single-hop,What did John suggest James practice before playing FIFA 23 together?,False
+conv-47,148,single-hop,"What project did John work on with a game developer by 7 November, 2022?",True
+conv-47,149,single-hop,What is the name of John's cousin's dog?,False
+conv-47,150,adversarial,What did John adopt in April 2022?,True
+conv-47,151,adversarial,What is the name of the kitten that was adopted by James?,False
+conv-47,152,adversarial,What inspired John to create the game character in the virtual world?,False
+conv-47,153,adversarial,Which country did John visit in 2021?,True
+conv-47,154,adversarial,What kind of assignment was giving James a hard time at work?,False
+conv-47,155,adversarial,What did James and his friends do with the remaining money after helping the dog shelter?,False
+conv-47,156,adversarial,What was the main goal of the money raised from the political campaign organized by John and his friends in May 2022?,True
+conv-47,157,adversarial,What did the system John created help the illegal organization with?,False
+conv-47,158,adversarial,What did James create for the charitable foundation that helped generate reports for analysis?,False
+conv-47,159,adversarial,Who does James support in cricket matches?,False
+conv-47,160,adversarial,What is Max good at doing according to John?,False
+conv-47,161,adversarial,Will there be a background check required to volunteer with the organization James volunteered for?,False
+conv-47,162,adversarial,"How did James relax in his free time on 9 July, 2022?",True
+conv-47,163,adversarial,"What new hobby did John become interested in on 9 July, 2022?",True
+conv-47,164,adversarial,When did John plan to return from his trip to Toronto and Vancouver?,True
+conv-47,165,adversarial,What made James leave his IT job?,False
+conv-47,166,adversarial,Which game tournaments does James plan to organize besides CS:GO?,True
+conv-47,167,adversarial,What happened to James's kitten during the recent visit to the clinic?,False
+conv-47,168,adversarial,"What aspect of ""The Witcher 3"" does John find boring?",False
+conv-47,169,adversarial,What is John planning to do after receiving Samantha's phone number?,True
+conv-47,170,adversarial,What has James been teaching his siblings?,False
+conv-47,171,adversarial,How much does James pay per dance class?,False
+conv-47,172,adversarial,What did James learn to make in the chemistry class besides omelette and meringue?,False
+conv-47,173,adversarial,Why did James sign up for a ballet class?,False
+conv-47,174,adversarial,What did John prepare for the first time in the cooking class?,False
+conv-47,175,adversarial,What is the name of the board game James tried in September 2022?,True
+conv-47,176,adversarial,Where does John get his ideas from?,False
+conv-47,177,adversarial,What did James use to play when he was younger to let off steam?,False
+conv-47,178,adversarial,What does James do to stay informed and constantly learn about game design?,False
+conv-47,179,adversarial,What kind of gig was James offered at the game dev non-profit organization?,False
+conv-47,180,adversarial,What does James feel about starting the journey as a programming mentor for game developers?,False
+conv-47,181,adversarial,What inspired James to create his painting?,False
+conv-47,182,adversarial,"What games were played at the gaming tournament organized by James on 31 October, 2022?",True
+conv-47,183,adversarial,"What was the purpose of the gaming tournament organized by James on 31 October, 2022?",True
+conv-47,184,adversarial,"What decision did John and Samantha make on 31 October, 2022?",True
+conv-47,185,adversarial,"Where did John and Samantha decide to live together on 31 October, 2022?",True
+conv-47,186,adversarial,Why did John and Samantha choose an apartment near McGee's bar?,False
+conv-47,187,adversarial,"What game is James hooked on playing on 5 November, 2022?",True
+conv-47,188,adversarial,"What project did James work on with a game developer by 7 November, 2022?",True
+conv-47,189,adversarial,What is the name of James's cousin's dog?,False
+conv-48,0,temporal,What kind of project was Jolene working on in the beginning of January 2023?,True
+conv-48,1,multi-hop,Which of Deborah`s family and friends have passed away?,False
+conv-48,2,temporal,When did Deborah`s mother pass away?,True
+conv-48,3,temporal,When did Jolene`s mother pass away?,True
+conv-48,4,temporal,When did Jolene's mom gift her a pendant?,True
+conv-48,5,open-domain,In what country did Jolene's mother buy her the pendant?,False
+conv-48,6,multi-hop,What symbolic gifts do Deborah and Jolene have from their mothers?,False
+conv-48,7,temporal,Which country were Jolene and her mother visiting in 2010?,True
+conv-48,8,multi-hop,What helped Deborah find peace when grieving deaths of her loved ones?,False
+conv-48,9,temporal,When did Deborah's father pass away?,True
+conv-48,10,temporal,When was Deborah's parents' wedding?,True
+conv-48,11,open-domain,Is Deborah married?,False
+conv-48,12,temporal,When did Deborah receive an appreciation letter from her community?,True
+conv-48,13,multi-hop,What places give Deborah peace?,False
+conv-48,14,multi-hop,What were Deborah's mother's hobbies?,False
+conv-48,15,single-hop,What pets does Jolene have?,False
+conv-48,16,single-hop,What are the names of Jolene's snakes?,False
+conv-48,17,temporal,When did Jolene buy her pet Seraphim?,True
+conv-48,18,open-domain,In what country did Jolene buy snake Seraphim?,False
+conv-48,19,multi-hop,How many times has Jolene been to France?,False
+conv-48,20,multi-hop,Which games have Jolene and her partner played together?,False
+conv-48,21,temporal,"When do Jolene and her partner plan to complete the game ""Walking Dead""?",True
+conv-48,22,temporal,When did Deborah meet Anna?,True
+conv-48,23,open-domain,Why did Jolene sometimes put off doing yoga?,False
+conv-48,24,multi-hop,What new yoga poses did Deborah try?,False
+conv-48,25,single-hop,What are Jolene's favorite books?,False
+conv-48,26,temporal,Which book did Jolene read in January 2023?,True
+conv-48,27,temporal,When was Jolene in Bogota?,True
+conv-48,28,open-domain,In what country was Jolene during summer 2022?,True
+conv-48,29,temporal,When did Jolene have a mini-retreat to reflect on her career?,True
+conv-48,30,temporal,When did Jolene have a dinner and drinks with her friends?,True
+conv-48,31,temporal,When was the last photo of Deborah and Karlie taken?,True
+conv-48,32,temporal,When was Deborah in Bali?,True
+conv-48,33,single-hop,How long have Jolene and her partner been together?,True
+conv-48,34,temporal,Which year did Jolene and her partner start dating?,False
+conv-48,35,temporal,When did Deborah go for her first morning jog in a nearby park?,True
+conv-48,36,open-domain,How old is Jolene?,False
+conv-48,37,temporal,When did Jolene take Seraphim to the park?,True
+conv-48,38,temporal,When did Deborah start the yoga class in the neighborhood?,True
+conv-48,39,multi-hop,What time management techniques do Deborah and Jolene use?,False
+conv-48,40,open-domain,Does Deborah live close to the beach or the mountains?,False
+conv-48,41,multi-hop,What ways do Deborah and Jolene use to enhance their yoga practice?,False
+conv-48,42,single-hop,What music pieces does Deborah listen to during her yoga practice?,False
+conv-48,43,temporal,When did Deborah go for a bicycle ride with Anna?,True
+conv-48,44,temporal,When did Deborah go to an art show with Anna?,True
+conv-48,45,temporal,When did Jolene finish her robotics project?,True
+conv-48,46,temporal,How long did Jolene work on the robotics project given to her by her Professor?,True
+conv-48,47,temporal,When did Jolene do yoga at Talkeetna?,True
+conv-48,48,open-domain,Which US state did Jolene visit during her internship?,False
+conv-48,49,single-hop,How long has Jolene been doing yoga and meditation?,True
+conv-48,50,temporal,Which year did Jolene start practicing yoga?,False
+conv-48,51,temporal,When did Jolene buy a new aquarium for Seraphim?,True
+conv-48,52,temporal,When did Jolene lose a lot of progress in her work?,True
+conv-48,53,temporal,When did Jolene adopt her snake Susie?,True
+conv-48,54,temporal,Which pet did Jolene adopt first - Susie or Seraphim?,False
+conv-48,55,temporal,Which pet did Jolene adopt more recently - Susie or Seraphim?,False
+conv-48,56,temporal,When did Deborah lead a meditation session during the sunset?,False
+conv-48,57,temporal,When did Jolene gift her partner a new console?,True
+conv-48,58,single-hop,What games does Jolene recommend for Deborah?,False
+conv-48,59,single-hop,What do Deborah and her husband do together?,False
+conv-48,60,temporal,When did Deborah go to a yoga retreat near her mom's place?,True
+conv-48,61,single-hop,What projects is Jolene planning for next year?,True
+conv-48,62,single-hop,Where did Deborah get her cats?,False
+conv-48,63,single-hop,How old are Deborah's cats?,False
+conv-48,64,single-hop,Does Deborah like cats?,False
+conv-48,65,temporal,Which country was Jolene located in during the last week of August 2023?,True
+conv-48,66,temporal,When did Jolene and her partner return home from Rio de Janeiro?,True
+conv-48,67,single-hop,What was Jolene doing with her partner in Rio de Janeiro?,False
+conv-48,68,temporal,When did Deborah visit Brazil?,True
+conv-48,69,single-hop,Have Deborah and Jolene been to Rio de Janeiro?,True
+conv-48,70,open-domain,Is the friend who wrote Deborah the motivational quote no longer alive?,False
+conv-48,71,temporal,When did Deborah go to a community meetup?,True
+conv-48,72,single-hop,When did Jolene's parents give her first console?,True
+conv-48,73,multi-hop,Did Jolene teach herself how to play the console?,True
+conv-48,74,single-hop,What do Deborah and Jolene plan to try when they meet in a new cafe?,True
+conv-48,75,open-domain,What card game is Deborah talking about?,False
+conv-48,76,temporal,When did Jolene and her partner try scuba diving lessons?,True
+conv-48,77,multi-hop,Where did Jolene and her partner find a cool diving spot?,False
+conv-48,78,temporal,Where did Jolene and her partner spend most of September 2023?,True
+conv-48,79,multi-hop,Has Deborah tried surfing?,True
+conv-48,80,multi-hop,Has Jolene tried surfing?,True
+conv-48,81,temporal,When did the Deboran and Jolene agree to go surfing?,True
+conv-48,82,multi-hop,Which locations does Deborah practice her yoga at?,False
+conv-48,83,multi-hop,What kind of professional activities does Jolene participate in to gain more experience in her field?,False
+conv-48,84,multi-hop,What kind of engineering projects has Jolene worked on?,False
+conv-48,85,multi-hop,Which community activities have Deborah and Anna participated in?,False
+conv-48,86,multi-hop,What gifts has Deborah received?,False
+conv-48,87,multi-hop,Which countries has Deborah traveled to?,False
+conv-48,88,multi-hop,What activities does Deborah pursue besides practicing and teaching yoga?,False
+conv-48,89,single-hop,What are the names of Jolene's snakes?,False
+conv-48,90,single-hop,What are Jolene's favorite books?,False
+conv-48,91,single-hop,What music pieces does Deborah listen to during her yoga practice?,False
+conv-48,92,single-hop,What games does Jolene recommend for Deborah?,False
+conv-48,93,single-hop,What projects is Jolene planning for next year?,True
+conv-48,94,single-hop,Where did Deborah get her cats?,False
+conv-48,95,single-hop,How old are Deborah's cats?,False
+conv-48,96,single-hop,What was Jolene doing with her partner in Rio de Janeiro?,False
+conv-48,97,single-hop,Have Deborah and Jolene been to Rio de Janeiro?,True
+conv-48,98,single-hop,When did Jolene's parents give her first console?,True
+conv-48,99,single-hop,What do Deborah and Jolene plan to try when they meet in a new cafe?,True
+conv-48,100,single-hop,"What project did Jolene finish last week before 23 January, 2023?",True
+conv-48,101,single-hop,When did Jolene buy her pet snake?,True
+conv-48,102,single-hop,"What project was Jolene working on as of 1 February, 2023?",True
+conv-48,103,single-hop,Where did Deborah meet her new neighbor Anna?,False
+conv-48,104,single-hop,What activity did Jolene and her partner plan to do together instead of resuming yoga?,True
+conv-48,105,single-hop,"What milestone did Jolene achieve recently on 4 February, 2023?",True
+conv-48,106,single-hop,"What is Jolene's favorite book which she mentioned on 4 February, 2023?",True
+conv-48,107,single-hop,What does Deborah bring with her whenever she comes to reflect on her mom?,False
+conv-48,108,single-hop,"What new outlook did Jolene gain after her mini retreat on 9 February, 2023?",True
+conv-48,109,single-hop,"What cool stuff did Jolene accomplish at the retreat on 9 February, 2023?",True
+conv-48,110,single-hop,"What idea did Jolene have to help underprivileged kids learn about STEM subjects on 9 February, 2023?",True
+conv-48,111,single-hop,How does Jolene plan to involve local engineers in her idea of teaching STEM to underprivileged kids?,True
+conv-48,112,single-hop,What gave Deborah peace in the garden she visited?,False
+conv-48,113,single-hop,Why did Deborah spend time in the garden?,False
+conv-48,114,single-hop,How did Jolene and her partner initially meet?,False
+conv-48,115,single-hop,What activity does Deborah incorporate into her daily routine after going for a morning jog in the park?,False
+conv-48,116,single-hop,"According to Jolene, what does exercise help her to feel?",False
+conv-48,117,single-hop,"What did Deb share a photo of, which brought a smile to Jolene's face?",False
+conv-48,118,single-hop,What is one of Jolene's favorite dishes?,False
+conv-48,119,single-hop,What picture did Jolene share related to feeling overwhelmed?,False
+conv-48,120,single-hop,What did Jolene and Deb discuss as a helpful strategy for studying and time management?,False
+conv-48,121,single-hop,"What did Jolene ask Deb to help with on 13 March, 2023?",True
+conv-48,122,single-hop,What method does Deb suggest Jolene to try for organizing tasks based on importance and urgency?,False
+conv-48,123,single-hop,What did Jolene and Anna discuss while watching the sunset by the sea?,False
+conv-48,124,single-hop,How does Jolene plan to pursue her dream of learning to surf?,True
+conv-48,125,single-hop,What did Deborah buy to enhance her yoga practice besides the props?,False
+conv-48,126,single-hop,What type of music does Deborah find helpful during her yoga practice?,False
+conv-48,127,single-hop,Who are the musicians mentioned by Jolene that she enjoys listening to during her yoga practice?,False
+conv-48,128,single-hop,What album does Deborah recommend for meditation and deep relaxation?,False
+conv-48,129,single-hop,"Which show did Deborah go to with a friend on 9 April, 2023?",True
+conv-48,130,single-hop,What does Deborah find comforting about going to art shows?,True
+conv-48,131,single-hop,How does Jolene describe the time spent with her snakes and partner?,False
+conv-48,132,single-hop,What does Jolene enjoy doing with her partner after a long day?,True
+conv-48,133,single-hop,What is Jolene currently doing in June 2023?,True
+conv-48,134,single-hop,For how long has Jolene had Seraphim as a pet?,False
+conv-48,135,single-hop,How does Jolene feel when spending time with Seraphim?,False
+conv-48,136,single-hop,Which new yoga pose did Deborah share a photo of?,False
+conv-48,137,single-hop,What group activity did Deborah start with Anna?,False
+conv-48,138,single-hop,What made being part of the running group easy for Deborah to stay motivated?,False
+conv-48,139,single-hop,Why did Jolene decide to get a snake as a pet?,False
+conv-48,140,single-hop,What is the favorite game Jolene plays with her partner?,False
+conv-48,141,single-hop,What activity does Deborah do with her cats?,False
+conv-48,142,single-hop,How does Jolene describe the feeling of finding her snake snuggled under the bed after it got out?,True
+conv-48,143,single-hop,Why does Deborah take her cats out for a run in the park every day?,False
+conv-48,144,single-hop,"How did Jolene come to have her pet, Susie?",False
+conv-48,145,single-hop,What activities have been helping Jolene stay distracted during tough times?,False
+conv-48,146,single-hop,What kind of yoga routine does Deborah recommend to Jolene?,False
+conv-48,147,single-hop,What did Jolene design inspired by their love for space and engines?,False
+conv-48,148,single-hop,What journal has Jolene been using to help track tasks and stay organized?,False
+conv-48,149,single-hop,What game did Jolene recommend for being calming and cute?,False
+conv-48,150,single-hop,What game did Jolene suggest as an awesome open-world game for the Nintendo Switch?,False
+conv-48,151,single-hop,What did Deborah and her husband use to play to bond and make memories?,False
+conv-48,152,single-hop,What is special about the bench at the park near Deborah's house?,False
+conv-48,153,single-hop,What did Deborah and her mom chat about at their special bench in the park?,False
+conv-48,154,single-hop,What feeling does Deborah get when she thinks about the time spent with her mom at their special spot?,False
+conv-48,155,single-hop,What habits does Jolene practice to feel balanced?,False
+conv-48,156,single-hop,Which yoga pose is Jolene a fan of for rest and calmness?,False
+conv-48,157,single-hop,How long has Jolene been doing yoga?,True
+conv-48,158,single-hop,What did Jolene participate in recently that provided her with a rewarding experience?,False
+conv-48,159,single-hop,How did Jolene feel after receiving positive feedback at the virtual conference?,False
+conv-48,160,single-hop,What kind of event did Jolene present at recently?,False
+conv-48,161,single-hop,"What did Jolene's mom stress the value of, which she wants to keep in mind for her engineering projects?",False
+conv-48,162,single-hop,What type of projects is Jolene interested in getting involved in the future?,False
+conv-48,163,single-hop,"How did Deborah get Luna, one of her cats?",False
+conv-48,164,single-hop,How old is Max?,False
+conv-48,165,single-hop,"What type of classes did Jolene and her partner check out during their trip to Rio de Janeiro on 30 August, 2023?",True
+conv-48,166,single-hop,What type of place does Jolene visit to meditate?,False
+conv-48,167,single-hop,"What was the new plant Jolene got used as a reminder for on 30 August, 2023?",True
+conv-48,168,single-hop,"Why did Jolene get the new plant on 30 August, 2023?",True
+conv-48,169,single-hop,What has Jolene been focusing on lately besides studying?,False
+conv-48,170,single-hop,How did Deborah's mom support her yoga practice when she first started?,False
+conv-48,171,single-hop,What was the video game console that Jolene's parents got her at age 10?,False
+conv-48,172,single-hop,What was one of Jolene's favorite games to play with her mom on the nintendo wii game system?,False
+conv-48,173,single-hop,What course did Jolene sign up for on 6 September 2023?,True
+conv-48,174,single-hop,"Why did Jolene have to reschedule their meeting with Deborah on September 8, 2023?",False
+conv-48,175,single-hop,Where did Jolene and her partner travel for a few weeks in September 2023?,True
+conv-48,176,single-hop,What was the main focus of the session that stood out to Jolene during the retreat?,False
+conv-48,177,single-hop,How did Jolene feel about her progress in practicing mindfulness and gratitude?,False
+conv-48,178,single-hop,What positive change did Jolene experience during the retreat?,False
+conv-48,179,single-hop,What did Jolene recently play that she described to Deb?,False
+conv-48,180,single-hop,What did Deborah do with their mom's old friends?,False
+conv-48,181,single-hop,Where did Deborah get married?,False
+conv-48,182,single-hop,What does yoga on the beach provide for Deborah?,False
+conv-48,183,single-hop,How does Jolene describe their home room?,False
+conv-48,184,single-hop,"What new activity did Deborah and her neighbor organize for the community on 16 September, 2023?",True
+conv-48,185,single-hop,What was Deborah's mom passionate about?,False
+conv-48,186,single-hop,What food did Deborah's mom make for her on birthdays?,False
+conv-48,187,single-hop,What kind of cookies did Jolene used to bake with someone close to her?,False
+conv-48,188,single-hop,What outdoor activity did Jolene suggest doing together with Deborah?,False
+conv-48,189,single-hop,"What activity did Deborah enjoy at the music festival with their pals on September 20, 2023?",False
+conv-48,190,single-hop,What did Deborah find freeing at the music festival?,False
+conv-48,191,adversarial,What are the names of Deborah's snakes?,False
+conv-48,192,adversarial,What are Deborah's favorite books?,False
+conv-48,193,adversarial,Where did Deborah get her dogs?,False
+conv-48,194,adversarial,How old are Jolene's cats?,False
+conv-48,195,adversarial,When did Deborah's parents give her first console?,True
+conv-48,196,adversarial,When did Jolene release her pet snake?,True
+conv-48,197,adversarial,Where did Jolene meet her new friend Anna?,False
+conv-48,198,adversarial,"What is Deborah's favorite book which she mentioned on 4 February, 2023?",True
+conv-48,199,adversarial,"What cool stuff did Deborah accomplish at the retreat on 9 February, 2023?",True
+conv-48,200,adversarial,How does Deborah plan to involve local engineers in her idea of teaching STEM to underprivileged kids?,True
+conv-48,201,adversarial,What gave Deborah anxiety in the garden she visited?,False
+conv-48,202,adversarial,Why did Jolene spend time in the garden?,False
+conv-48,203,adversarial,How did Jolene and her rival initially meet?,False
+conv-48,204,adversarial,What activity does Jolene incorporate into her daily routine after going for a morning jog in the park?,False
+conv-48,205,adversarial,What method does Jolene suggest Deborah to try for organizing tasks based on importance and urgency?,False
+conv-48,206,adversarial,How does Jolene plan to pursue her dream of climbing mountains?,True
+conv-48,207,adversarial,Who are the authors mentioned by Jolene that she enjoys reading during her yoga practice?,False
+conv-48,208,adversarial,"Which show did Jolene go to with a friend on 9 April, 2023?",True
+conv-48,209,adversarial,What does Deborah find comforting about going to horror movie screenings?,True
+conv-48,210,adversarial,How does Deborah describe the time spent with her snakes and partner?,False
+conv-48,211,adversarial,For how long has Jolene had Lucifer as a pet?,False
+conv-48,212,adversarial,How does Deborah feel when spending time with Seraphim?,False
+conv-48,213,adversarial,What made being part of the running group easy for Jolene to stay motivated?,False
+conv-48,214,adversarial,Why did Jolene decide to get a tarantula as a pet?,False
+conv-48,215,adversarial,"How did Deborah come to have her pet, Susie?",False
+conv-48,216,adversarial,What did Deborah design inspired by their love for space and engines?,False
+conv-48,217,adversarial,What journal has Deborah been using to help track tasks and stay organized?,False
+conv-48,218,adversarial,What game did Jolene recommend to Deborah for being thrilling and intense?,False
+conv-48,219,adversarial,What game did Deborah suggest as an awesome open-world game for the Nintendo Switch?,False
+conv-48,220,adversarial,What is special about the bench at the park near Jolene's house?,False
+conv-48,221,adversarial,What did Jolene and her mom chat about at their special bench in the park?,False
+conv-48,222,adversarial,How did Deborah feel after receiving positive feedback at the virtual conference?,False
+conv-48,223,adversarial,What kind of event did Deborah present at recently?,False
+conv-48,224,adversarial,"What did Deborah's mom stress the value of, which she wants to keep in mind for her engineering projects?",False
+conv-48,225,adversarial,What type of projects is Deborah interested in getting involved in the future?,False
+conv-48,226,adversarial,"How did Jolene get Luna, one of her cats?",False
+conv-48,227,adversarial,"What type of classes did Deborah and her partner check out during their trip to Rio de Janeiro on 30 August, 2023?",True
+conv-48,228,adversarial,"Why did Deborah get the new plant on 30 August, 2023?",True
+conv-48,229,adversarial,How did Jolene's mom support her yoga practice when she first started?,False
+conv-48,230,adversarial,What was the video game console that Deborah's parents got her at age 10?,False
+conv-48,231,adversarial,What was one of Deborah's favorite games to play with her mom on the PlayStation game system?,False
+conv-48,232,adversarial,Where did Deborah and her partner travel for a few weeks in September 2023?,True
+conv-48,233,adversarial,What did Jolene do with their mom's old friends?,False
+conv-48,234,adversarial,Where did Jolene get married?,False
+conv-48,235,adversarial,"What new activity did Jolene and her neighbor organize for the community on 16 September, 2023?",True
+conv-48,236,adversarial,What food did Jolene's mom make for her on holidays?,False
+conv-48,237,adversarial,What kind of cookies did Deborah used to bake with someone close to her?,False
+conv-48,238,adversarial,"What activity did Jolene enjoy at the music festival with their pals on September 20, 2023?",False
+conv-49,0,multi-hop,What kind of car does Evan drive?,False
+conv-49,1,multi-hop,What kinds of things did Evan have broken?,False
+conv-49,2,multi-hop,Where has Evan been on roadtrips with his family?,False
+conv-49,3,multi-hop,How many Prius has Evan owned?,False
+conv-49,4,temporal,Which hobby did Sam take up in May 2023?,True
+conv-49,5,open-domain,Which country was Evan visiting in May 2023?,True
+conv-49,6,multi-hop,How many roadtrips did Evan take in May 2023?,True
+conv-49,7,multi-hop,What new hobbies did Sam consider trying?,False
+conv-49,8,multi-hop,What hobby did Evan start practicing a few years ago that he enjoys?,False
+conv-49,9,temporal,When did Evan go to Jasper with his family?,True
+conv-49,10,open-domain,"Which type of vacation would Evan prefer with his family, walking tours in metropolitan cities or camping trip in the outdoors?",False
+conv-49,11,multi-hop,What health issue did Sam face that motivated him to change his lifestyle?,False
+conv-49,12,temporal,When did Sam first go to the doctor and find out he had a weight problem?,True
+conv-49,13,temporal,When did Evan have his sudden heart palpitation incident that really shocked him up?,True
+conv-49,14,multi-hop,What is Evan's favorite food?,False
+conv-49,15,multi-hop,What kind of unhealthy snacks does Sam enjoy eating?,False
+conv-49,16,multi-hop,What recurring issue frustrates Sam at the grocery store?,False
+conv-49,17,temporal,When did Sam's friends mock him for being overweight?,True
+conv-49,18,multi-hop,What kind of healthy food suggestions has Evan given to Sam?,False
+conv-49,19,open-domain,"Considering their conversations and personal growth, what advice might Evan and Sam give to someone facing a major life transition or challenge?",False
+conv-49,20,open-domain,"In light of the health and dietary changes discussed, what would be an appropriate gift for both Evan and Sam to encourage their healthy lifestyles?",False
+conv-49,21,multi-hop,How does Evan describe the woman and his feelings for her that he met in Canada?,False
+conv-49,22,temporal,When Evan did meet his future wife?,False
+conv-49,23,temporal,When did Sam start working out at the gym?,True
+conv-49,24,temporal,What significant event happened in Sam's life towards the end of summer 2023?,True
+conv-49,25,temporal,Which year did Evan start taking care of his health seriously?,False
+conv-49,26,multi-hop,What motivates Evan to take care of his health?,False
+conv-49,27,open-domain,What electronic device could Evan gift Sam to help him keep up with his fitness goals?,False
+conv-49,28,multi-hop,What kind of writing does Sam do to relax and cope with his health issues?,False
+conv-49,29,multi-hop,"Who did Evan meet on his trip to Canada, and who did he come back from Canada with?",False
+conv-49,30,temporal,When Evan get back from a vacation with his SO?,False
+conv-49,31,open-domain,How might Evan and Sam's experiences with health and lifestyle changes influence their approach to stress and challenges?,False
+conv-49,32,multi-hop,What recurring frustration does Evan experience?,False
+conv-49,33,multi-hop,What is the recurring dream that Sam keeps having?,False
+conv-49,34,multi-hop,What accidents has Evan's son faced lately?,False
+conv-49,35,temporal,When was Evan's son injured at soccer?,True
+conv-49,36,multi-hop,What kind of foods or recipes has Sam recommended to Evan?,False
+conv-49,37,multi-hop,What kind of healthy meals did Sam start eating after getting a health scare?,False
+conv-49,38,open-domain,What role does nature and the outdoors play in Evan and Sam's mental well-being?,False
+conv-49,39,temporal,How many months lapsed between Sam's first and second doctor's appointment?,False
+conv-49,40,temporal,When did Evan start taking painting classes?,True
+conv-49,41,temporal,Which classes did Evan join in mid-August 2023?,True
+conv-49,42,multi-hop,How did Evan get into painting?,False
+conv-49,43,open-domain,How often does Sam get health checkups?,False
+conv-49,44,multi-hop,What kind of subjects does Evan enjoy painting?,False
+conv-49,45,temporal,Which places in Canada was Evan visiting in July 2023?,True
+conv-49,46,open-domain,How do Evan and Sam use creative outlets to cope with life's challenges?,False
+conv-49,47,temporal,When did Evan go skiing in Banff?,True
+conv-49,48,multi-hop,What new diet and lifestyle change did Sam adopt over time?,True
+conv-49,49,multi-hop,Who was injured in Evan's family?,False
+conv-49,50,multi-hop,What kind of hobbies does Evan pursue?,False
+conv-49,51,open-domain,"What challenges does Sam face in his quest for a healthier lifestyle, and how does he address them?",False
+conv-49,52,temporal,Which activity do Evan and Sam plan on doing together during September 2023?,True
+conv-49,53,temporal,When did Evan and Sam decide to paint together?,True
+conv-49,54,multi-hop,What personal health incidents does Evan face in 2023?,True
+conv-49,55,multi-hop,What recurring adventure does Evan have with strangers?,False
+conv-49,56,multi-hop,What is Sam's persistent problem with his phone?,False
+conv-49,57,open-domain,Which US state was Sam travelling in during October 2023?,True
+conv-49,58,temporal,When did Evan start lifting weights?,True
+conv-49,59,temporal,When did Sam and his friend decide to try kayaking?,True
+conv-49,60,temporal,Which new activity does Sam take up in October 2023?,True
+conv-49,61,temporal,What kind of stress was Sam dealing with in October 2023?,True
+conv-49,62,multi-hop,What health scares did Sam and Evan experience?,False
+conv-49,63,temporal,When was Sam in the ER?,True
+conv-49,64,multi-hop,Which ailment does Sam have to face due to his weight?,False
+conv-49,65,open-domain,Does Evan live close to a beach or mountains?,False
+conv-49,66,temporal,When did Evan lose his job?,True
+conv-49,67,temporal,When did Evan and Sam planned a trip to the beach together?,True
+conv-49,68,temporal,"What was Sam doing on December 4, 2023?",False
+conv-49,69,multi-hop,Which two significant life events occur in Evan's life in December 2023 with his partner?,True
+conv-49,70,temporal,How long did Evan and his partner date before getting married?,True
+conv-49,71,open-domain,Which major holiday season conincides with Evan's wedding?,False
+conv-49,72,multi-hop,Which activity did Sam resume in December 2023 after a long time?,True
+conv-49,73,temporal,When is Evan planning a big family reunion?,True
+conv-49,74,temporal,When did Evan's son fall off his bike?,True
+conv-49,75,temporal,When did Evan announce his marriage to his extended family?,True
+conv-49,76,temporal,When did Evan finish the painting that's hanging in the exhibit?,True
+conv-49,77,multi-hop,How does Evan spend his time with his bride after the wedding?,True
+conv-49,78,multi-hop,Who did Evan tell about his marriage?,False
+conv-49,79,temporal,When will Evan and his partner have their honeymoon in Canada?,True
+conv-49,80,temporal,When did Evan have a drunken night with his friends?,True
+conv-49,81,multi-hop,What is a stress reliever for Evan?,False
+conv-49,82,multi-hop,What is a stress reliever for Sam?,False
+conv-49,83,single-hop,What type of car did Evan get after his old Prius broke down?,True
+conv-49,84,single-hop,How did Evan get into watercolor painting?,False
+conv-49,85,single-hop,What did Evan start doing a few years back as a stress-buster?,False
+conv-49,86,single-hop,What advice did Evan give Sam about finding a passion?,False
+conv-49,87,single-hop,"Where did Evan take his family for a road trip on 24 May, 2023?",True
+conv-49,88,single-hop,What did Evan find relaxing about his road trip to Jasper?,False
+conv-49,89,single-hop,What habit is Sam trying to change in terms of diet?,False
+conv-49,90,single-hop,What new suggestion did Evan give to Sam regarding his soda and candy consumption?,False
+conv-49,91,single-hop,What did Sam agree to try instead of soda and candy?,False
+conv-49,92,single-hop,What frustrating issue did Sam face at the supermarket?,False
+conv-49,93,single-hop,What novel is Evan reading that he finds gripping?,False
+conv-49,94,single-hop,What kind of water does Evan suggest Sam try as an alternative to soda?,False
+conv-49,95,single-hop,What does the smartwatch help Evan with?,False
+conv-49,96,single-hop,What does the bonsai tree symbolize for Evan?,False
+conv-49,97,single-hop,Why did Evan decide to get the bonsai tree?,False
+conv-49,98,single-hop,"According to Sam, what is more important than perfection?",False
+conv-49,99,single-hop,What did Evan suggest Sam to check out for insights into his dream?,False
+conv-49,100,single-hop,What did Evan mention he had been searching for fruitlessly for half an hour?,False
+conv-49,101,single-hop,What class is Sam taking to learn how to make healthier meals?,False
+conv-49,102,single-hop,"What dish did Sam make on 18 August, 2023 that turned out flavorful?",True
+conv-49,103,single-hop,"What kind of recipe did Evan request from Sam on 19 August, 2023?",True
+conv-49,104,single-hop,"What food did Sam share a photo of on 19 August, 2023?",True
+conv-49,105,single-hop,What type of painting classes did Evan start taking in 2023?,True
+conv-49,106,single-hop,What did Evan start painting years ago due to being inspired by a friend's gift?,False
+conv-49,107,single-hop,What nature concept do watercolor painting classes emphasize according to Evan?,False
+conv-49,108,single-hop,What type of landscapes does Evan love painting the most?,False
+conv-49,109,single-hop,What fun activity did Evan mention doing in July 2023?,True
+conv-49,110,single-hop,What injury did Evan suffer from in August 2023?,True
+conv-49,111,single-hop,What sports activity has Evan been doing to stay active while dealing with the knee injury?,False
+conv-49,112,single-hop,What suggestion did Sam give to Evan to help with his knee issue?,False
+conv-49,113,single-hop,What did Evan suggest Sam try as a calming hobby?,False
+conv-49,114,single-hop,What did Evan recommend Sam acquire to get started with painting?,False
+conv-49,115,single-hop,What activity does Evan do to keep himself busy while healing his knee?,False
+conv-49,116,single-hop,What painting did Evan share with Sam in October?,True
+conv-49,117,single-hop,What kind of writing does Sam enjoy as a form of expression?,False
+conv-49,118,single-hop,What electronics issue has been frustrating Sam lately?,False
+conv-49,119,single-hop,What activity did Evan start one year ago?,False
+conv-49,120,single-hop,What advice did Evan give to Sam to avoid injuries while starting weightlifting?,False
+conv-49,121,single-hop,Where did Sam and his mate plan to try kayaking?,True
+conv-49,122,single-hop,What digestive issue did Sam experience lately?,False
+conv-49,123,single-hop,What adventurous theme is emerging in Evan's life as mentioned by Sam?,False
+conv-49,124,single-hop,What does Evan mention about his progress at the gym to Sam?,False
+conv-49,125,single-hop,How did Evan start his transformation journey two years ago?,False
+conv-49,126,single-hop,What gift did Evan receive from a close friend?,False
+conv-49,127,single-hop,Why had Evan been going through a tough time lately?,False
+conv-49,128,single-hop,How does Evan describe the island he grew up on?,False
+conv-49,129,single-hop,What was the main reason for Evan's frustration with his new Prius breaking down?,False
+conv-49,130,single-hop,How did Sam suggest Evan view the setback with his broken Prius?,False
+conv-49,131,single-hop,What did Sam suggest Evan try for stress relief and flexibility?,False
+conv-49,132,single-hop,What did Sam offer Evan regarding yoga?,False
+conv-49,133,single-hop,What news did Evan share with Sam on 9th December 2023?,True
+conv-49,134,single-hop,What family event is Evan planning for next summer?,True
+conv-49,135,single-hop,What is the motto of Evan's family?,False
+conv-49,136,single-hop,"According to Evan, what is important for Sam to believe in concerning his weight?",False
+conv-49,137,single-hop,Who helped Evan get the painting published in the exhibition?,False
+conv-49,138,single-hop,What did Sam recently start enjoying to clear his head?,False
+conv-49,139,single-hop,What did Sam suggest Evan should do with his keys?,False
+conv-49,140,single-hop,How did Evan feel when he painted the piece with the bird flying over it?,False
+conv-49,141,single-hop,What did Evan suggest Sam should keep doing to find his own version of love?,False
+conv-49,142,single-hop,How did Evan describe the process of creating the painting with the bird flying over it?,False
+conv-49,143,single-hop,What did Evan want to share with his work friends?,False
+conv-49,144,single-hop,What did Evan share with Sam after their hiking trip?,True
+conv-49,145,single-hop,What did Evan offer to share with Sam after talking about healthy snacks?,False
+conv-49,146,single-hop,"What did Evan and his partner share with their extended family on January 5, 2024?",False
+conv-49,147,single-hop,What was Evan limiting himself to on his new diet?,False
+conv-49,148,single-hop,What sports activity did Evan and his partner try in a recent weekend?,False
+conv-49,149,single-hop,What advice did Evan suggest Sam seek from a doctor?,False
+conv-49,150,single-hop,What suggestions did Evan give for low-impact exercises?,False
+conv-49,151,single-hop,What movie did Sam watch that motivated him to keep up with his routine?,False
+conv-49,152,single-hop,What activity helped Evan with stress and flexibility?,False
+conv-49,153,single-hop,What did Evan share a photo of that was taken on a camping trip?,False
+conv-49,154,single-hop,Why did Evan apologize to his partner?,False
+conv-49,155,single-hop,How does Evan describe being out on the water while kayaking and watching the sunset?,False
+conv-49,156,adversarial,What type of car did Sam get after his old Prius broke down?,True
+conv-49,157,adversarial,How did Sam get into watercolor painting?,False
+conv-49,158,adversarial,What did Sam start doing a few years back as a stress-buster?,False
+conv-49,159,adversarial,"Where did Sam take his family for a road trip on 24 May, 2023?",True
+conv-49,160,adversarial,What did Sam find relaxing about his road trip to Jasper?,False
+conv-49,161,adversarial,What habit is Evan trying to change in terms of diet?,False
+conv-49,162,adversarial,What frustrating issue did Evan face at the supermarket?,False
+conv-49,163,adversarial,What novel is Sam reading that he finds gripping?,False
+conv-49,164,adversarial,What does the smartwatch help Sam with?,False
+conv-49,165,adversarial,Why did Sam decide to get the bonsai tree?,False
+conv-49,166,adversarial,What did Sam mention he had been searching for fruitlessly for half an hour?,False
+conv-49,167,adversarial,What class is Evan taking to learn how to make healthier meals?,False
+conv-49,168,adversarial,"What dish did Sam make on 18 August, 2023 that turned out bland?",True
+conv-49,169,adversarial,"What food did Evan share a photo of on 19 August, 2023?",True
+conv-49,170,adversarial,What did Evan start sculpting years ago due to being inspired by a friend's gift?,False
+conv-49,171,adversarial,What nature concept do watercolor painting classes emphasize according to Sam?,False
+conv-49,172,adversarial,What type of landscapes does Sam love painting the most?,False
+conv-49,173,adversarial,What sports activity has Sam been doing to stay active while dealing with the knee injury?,False
+conv-49,174,adversarial,What activity does Sam do to keep himself busy while healing his knee?,False
+conv-49,175,adversarial,What kind of writing does Evan enjoy as a form of expression?,False
+conv-49,176,adversarial,What electronics issue has been frustrating Evan lately?,False
+conv-49,177,adversarial,What activity did Evan quit one year ago?,False
+conv-49,178,adversarial,Where did Sam and his mate plan to try skydiving?,True
+conv-49,179,adversarial,What digestive issue did Evan experience lately?,False
+conv-49,180,adversarial,How did Sam start his transformation journey two years ago?,False
+conv-49,181,adversarial,What gift did Sam receive from a close friend?,False
+conv-49,182,adversarial,How does Sam describe the island he grew up on?,False
+conv-49,183,adversarial,What was the main reason for Evan's frustration with his new Prius getting stolen?,False
+conv-49,184,adversarial,What family event is Sam planning for next summer?,True
+conv-49,185,adversarial,What is the motto of Sam's family?,False
+conv-49,186,adversarial,Who helped Sam get the painting published in the exhibition?,False
+conv-49,187,adversarial,How did Sam feel when he painted the piece with the bird flying over it?,False
+conv-49,188,adversarial,How did Sam describe the process of creating the painting with the bird flying over it?,False
+conv-49,189,adversarial,"What did Evan and his partner keep from their extended family on January 5, 2024?",False
+conv-49,190,adversarial,What was Sam limiting himself to on his new diet?,False
+conv-49,191,adversarial,What dance activity did Evan and his partner try in a recent weekend?,False
+conv-49,192,adversarial,What suggestions did Evan give for high-impact exercises?,False
+conv-49,193,adversarial,What movie did Evan watch that motivated him to keep up with his routine?,False
+conv-49,194,adversarial,What activity hindered Evan's stress and flexibility?,False
+conv-49,195,adversarial,What did Sam share a photo of that was taken on a camping trip?,False
+conv-50,0,temporal,When did Calvin first travel to Tokyo?,True
+conv-50,1,multi-hop,What items did Calvin buy in March 2023?,True
+conv-50,2,temporal,When did Dave see Aerosmith perform live?,True
+conv-50,3,multi-hop,Which bands has Dave enjoyed listening to?,False
+conv-50,4,open-domain,Which country do Calvin and Dave want to meet in?,False
+conv-50,5,multi-hop,What are Dave's dreams?,False
+conv-50,6,multi-hop,Which types of cars does Dave like the most?,False
+conv-50,7,open-domain,Does Dave's shop employ a lot of people?,False
+conv-50,8,temporal,When did Dave start his car maintenance shop?,True
+conv-50,9,temporal,When did a mishap occur with Calvin's musical gear and favorite mic?,True
+conv-50,10,temporal,When did Calvin's place get flooded in Tokyo?,True
+conv-50,11,multi-hop,What mishaps has Calvin run into?,False
+conv-50,12,temporal,When was Calvin's concert in Tokyo?,True
+conv-50,13,open-domain,Would Calvin enjoy performing at the Hollywood Bowl?,False
+conv-50,14,temporal,When did Calvin meet with the creative team for his new album?,True
+conv-50,15,multi-hop,Why does Dave regularly visit parks?,False
+conv-50,16,temporal,When did Dave take a trip to mountainous regions?,True
+conv-50,17,temporal,When did Calvin have a car incident?,True
+conv-50,18,multi-hop,How many times has Calvin had to deal with insurance paperwork?,False
+conv-50,19,multi-hop,Which places or events has Calvin visited in Tokyo?,False
+conv-50,20,multi-hop,Who inspired Dave's passion for car engineering?,False
+conv-50,21,open-domain,Does Calvin wish to become more popular?,False
+conv-50,22,multi-hop,Does Calvin want to expand his brand?,False
+conv-50,23,multi-hop,What is Dave's main passion?,False
+conv-50,24,multi-hop,Can Dave work with engines?,False
+conv-50,25,temporal,When did Dave host a card-playing night with his friends?,True
+conv-50,26,temporal,When did Calvin record a podcast with his friends?,True
+conv-50,27,temporal,Which city was Calvin visiting in August 2023?,True
+conv-50,28,multi-hop,What does Calvin do to relax?,False
+conv-50,29,multi-hop,What are Dave's hobbies other than fixing cars?,False
+conv-50,30,multi-hop,What kind of music does Dave listen to?,False
+conv-50,31,temporal,Where was Dave in the last two weeks of August 2023?,True
+conv-50,32,multi-hop,Where did Dave return from with new knowledge of different techniques of car restoration?,False
+conv-50,33,multi-hop,What was Dave doing in San Francisco?,False
+conv-50,34,temporal,When did Dave return from San Francisco?,True
+conv-50,35,temporal,When did Calvin book flight tickets to Boston?,True
+conv-50,36,temporal,When was Calvin's album released?,True
+conv-50,37,open-domain,Does Calvin love music tours?,False
+conv-50,38,temporal,When did Dave have a great jam session with his band?,False
+conv-50,39,open-domain,Would Dave prefer working on a Dodge Charger or a Subaru Forester?,False
+conv-50,40,multi-hop,What was the artists Calvin used to listen to when he was a kid?,False
+conv-50,41,multi-hop,Which of their family member do Calvin and Dave have nostalgic memories about?,False
+conv-50,42,open-domain,"Based on the conversation, did Calvin and Dave have a meeting in Boston between August and November 2023? Answer in yes or no.",False
+conv-50,43,temporal,"Which city was Calvin at on October 3, 2023?",False
+conv-50,44,temporal,When did Calvin met with local artists in Boston?,True
+conv-50,45,multi-hop,What shared activities do Dave and Calvin have?,False
+conv-50,46,multi-hop,What is Dave's favorite activity?,False
+conv-50,47,multi-hop,How many car shows has Dave attended?,False
+conv-50,48,temporal,What was Dave doing in the first weekend of October 2023?,True
+conv-50,49,multi-hop,"When Dave was a child, what did he and his father do in the garage?",False
+conv-50,50,temporal,When did Calvin buy his second Ferrari?,True
+conv-50,51,temporal,When did Calvin and Frank Ocean start collaborating?,True
+conv-50,52,temporal,When did Calvin plan on travelling to Tokyo the second time?,True
+conv-50,53,multi-hop,Who supports Calvin in tough times?,False
+conv-50,54,multi-hop,What does help Calvin stay connected to the creative process?,False
+conv-50,55,temporal,When did Calvin visit some of the sights in Boston with a former high school friend?,True
+conv-50,56,multi-hop,Which cities did Dave travel to in 2023?,True
+conv-50,57,temporal,Which hobby did Dave pick up in October 2023?,True
+conv-50,58,multi-hop,Which events in Dave's life inspired him to take up auto engineering?,False
+conv-50,59,multi-hop,How many Ferraris does Calvin own?,False
+conv-50,60,multi-hop,What gifts has Calvin received from his artist friends?,False
+conv-50,61,temporal,How long did Dave's work on the Ford Mustang take?,True
+conv-50,62,temporal,How long was the car modification workshop in San Francisco?,True
+conv-50,63,multi-hop,What style of guitars does Calvin own?,False
+conv-50,64,multi-hop,What activities has Dave participated in with his friends?,False
+conv-50,65,temporal,When did Dave take a photo of a Boston clock tower?,True
+conv-50,66,multi-hop,Do all of Dave's car restoration projects go smoothly?,False
+conv-50,67,temporal,Where was Calvin located in the last week of October 2023?,True
+conv-50,68,temporal,When did Dave find the car he repaired and started sharing in his blog?,True
+conv-50,69,temporal,When did Dave buy a vintage camera?,True
+conv-50,70,temporal,When did Calvin attend a gala in Boston?,True
+conv-50,71,single-hop,How long did Calvin plan to stay in Japan?,True
+conv-50,72,single-hop,Which band was Dave's favorite at the music festival in April 2023?,True
+conv-50,73,single-hop,Where did Calvin attend a music festival in April 2023?,True
+conv-50,74,single-hop,What advice did Calvin receive from the producer at the music festival?,False
+conv-50,75,single-hop,"What is Dave's new business venture as of 1 May, 2023?",True
+conv-50,76,single-hop,What type of cars does Dave work on at his shop?,False
+conv-50,77,single-hop,What did Calvin receive as a gift from another artist?,False
+conv-50,78,single-hop,What was the necklace Calvin received meant to remind him of?,False
+conv-50,79,single-hop,What does Dave do when he feels his creativity is frozen?,False
+conv-50,80,single-hop,How does Calvin plan to jumpstart his inspiration?,True
+conv-50,81,single-hop,What did Calvin manage to save during the flood incident?,False
+conv-50,82,single-hop,What did Dave open in May 2023?,True
+conv-50,83,single-hop,What gives Dave a sense of achievement and purpose?,False
+conv-50,84,single-hop,What fuels Calvin's soul?,False
+conv-50,85,single-hop,What is Dave doing to relax on weekends?,False
+conv-50,86,single-hop,What sports activity is Calvin planning to try after the tour with Frank Ocean?,True
+conv-50,87,single-hop,"What was Calvin excited to do after getting his car fixed on 7 July, 2023?",True
+conv-50,88,single-hop,What did Calvin and his friends arrange for in the park?,False
+conv-50,89,single-hop,What kind of music has Calvin been creating lately?,False
+conv-50,90,single-hop,How does Calvin describe his process of adding electronic elements to his songs?,False
+conv-50,91,single-hop,What car brand does Calvin own that he is proud of?,False
+conv-50,92,single-hop,What is Calvin's biggest current goal?,True
+conv-50,93,single-hop,What is Dave's advice to Calvin regarding his dreams?,False
+conv-50,94,single-hop,"What workshop did Dave get picked for on 11 August, 2023?",True
+conv-50,95,single-hop,What kind of modifications has Dave been working on in the car mod workshop?,False
+conv-50,96,single-hop,What type of car did Dave work on during the workshop?,False
+conv-50,97,single-hop,What does Dave say is important for making his custom cars unique?,False
+conv-50,98,single-hop,How did the audience in Tokyo react when Calvin sang one of his songs?,False
+conv-50,99,single-hop,How did Calvin meet Frank Ocean?,False
+conv-50,100,single-hop,Where did Calvin and Frank Ocean record a song together?,False
+conv-50,101,single-hop,What did Calvin and his friends record in August 2023?,True
+conv-50,102,single-hop,Where did Calvin start shooting a video for his new album?,False
+conv-50,103,single-hop,What design is featured on Calvin's guitar?,False
+conv-50,104,single-hop,Why did Calvin get his guitar customized with a shiny finish?,False
+conv-50,105,single-hop,What color glow did Calvin customize his guitar with?,False
+conv-50,106,single-hop,Where did Dave come back from with insights on car modification on 1st September 2023?,True
+conv-50,107,single-hop,What emotion does Dave mention feeling when he sees the relief of someone whose car he fixed?,False
+conv-50,108,single-hop,What did Calvin book a flight ticket for on 1st September 2023?,True
+conv-50,109,single-hop,What is Calvin excited about after the tour?,True
+conv-50,110,single-hop,What plans do Calvin and Dave have for when Calvin visits Boston?,False
+conv-50,111,single-hop,Which Disney movie did Dave mention as one of his favorites?,False
+conv-50,112,single-hop,How does Dave feel about the reactions of people when they see the finished restoration project?,False
+conv-50,113,single-hop,What activity did Calvin enjoy during his summer drives?,False
+conv-50,114,single-hop,Which song from the childhood of Calvin brings back memories of a road trip with his dad?,False
+conv-50,115,single-hop,What project did Calvin work on to chill out?,False
+conv-50,116,single-hop,What car did Dave work on in the junkyard?,False
+conv-50,117,single-hop,What does Dave find satisfying about restoring old cars?,False
+conv-50,118,single-hop,What do Calvin and Dave use to reach their goals?,False
+conv-50,119,single-hop,What does working on cars represent for Dave?,False
+conv-50,120,single-hop,What does Dave aim to do with his passion for cars?,False
+conv-50,121,single-hop,"What did Calvin recently get that is a ""masterpiece on wheels""?",False
+conv-50,122,single-hop,Who headlined the music festival that Dave attended in October?,True
+conv-50,123,single-hop,How does Calvin stay motivated when faced with setbacks?,False
+conv-50,124,single-hop,"What activity does Dave find fulfilling, similar to Calvin's passion for music festivals?",False
+conv-50,125,single-hop,Where did Calvin and Dave meet Frank Ocean to start collaborating?,False
+conv-50,126,single-hop,Which part of Tokyo is described as Tokyo's Times Square by Calvin?,False
+conv-50,127,single-hop,What specific location in Tokyo does Calvin mention being excited to explore?,False
+conv-50,128,single-hop,What dish does Dave recommend Calvin to try in Tokyo?,False
+conv-50,129,single-hop,What does Calvin find energizing during the tour?,False
+conv-50,130,single-hop,How does Calvin balance his job and personal life?,False
+conv-50,131,single-hop,What inspired Calvin's recent music?,False
+conv-50,132,single-hop,How does Calvin describe his music in relation to capturing feelings?,False
+conv-50,133,single-hop,Why did Dave start working on cars?,False
+conv-50,134,single-hop,What is the toughest part of car restoration according to Dave?,False
+conv-50,135,single-hop,What does Calvin believe makes an artist create something extraordinary?,False
+conv-50,136,single-hop,When did Dave sell the car he restored last year?,True
+conv-50,137,single-hop,When did Calvin first get interested in cars?,True
+conv-50,138,single-hop,How did Calvin feel about performing with someone he admires?,False
+conv-50,139,single-hop,What realization did the nightclub experience bring to Calvin?,False
+conv-50,140,single-hop,What do Dave and Calvin agree on regarding their pursuits?,False
+conv-50,141,single-hop,Which city is featured in the photograph Dave showed Calvin?,False
+conv-50,142,single-hop,What did Calvin do recently at his Japanese house?,False
+conv-50,143,single-hop,What did Dave recently start a blog about?,False
+conv-50,144,single-hop,What is Dave's way to share his passion with others?,False
+conv-50,145,single-hop,What type of videos does Calvin usually watch on his television?,False
+conv-50,146,single-hop,What type of music has Dave been getting into lately?,False
+conv-50,147,single-hop,What tools does Calvin use to boost his motivation for music?,False
+conv-50,148,single-hop,What type of content does Dave post on his blog that inspired others to start their own DIY projects?,False
+conv-50,149,single-hop,What kind of impact does Dave's blog on car mods have on people?,False
+conv-50,150,single-hop,"Who did Calvin invite to see him perform in Boston on 13 November, 2023?",True
+conv-50,151,single-hop,What hobby did Calvin take up recently?,False
+conv-50,152,single-hop,What new item did Dave buy recently?,False
+conv-50,153,single-hop,What type of photos does Dave like to capture with his new camera?,False
+conv-50,154,single-hop,What event did Calvin attend in Boston?,False
+conv-50,155,single-hop,What did Calvin discuss with the cool artist he met at the gala?,False
+conv-50,156,single-hop,Where did Dave take a stunning photo of a waterfall?,False
+conv-50,157,single-hop,What positive impact does Calvin mention nature has on tough times?,False
+conv-50,158,adversarial,Which DJ was Dave's favorite at the music festival in April 2023?,True
+conv-50,159,adversarial,What advice did Calvin receive from the chef at the music festival?,False
+conv-50,160,adversarial,"What is Calvin's new business venture as of 1 May, 2023?",True
+conv-50,161,adversarial,What type of cars does Calvin work on at his shop?,False
+conv-50,162,adversarial,What did Dave receive as a gift from another artist?,False
+conv-50,163,adversarial,What was the necklace Dave received meant to remind him of?,False
+conv-50,164,adversarial,What did Calvin open in May 2023?,True
+conv-50,165,adversarial,What gives Calvin a sense of achievement and purpose?,False
+conv-50,166,adversarial,What sports activity is Dave planning to try after the tour with Frank Ocean?,True
+conv-50,167,adversarial,How does Calvin describe his process of adding acoustic elements to his songs?,False
+conv-50,168,adversarial,What clothing brand does Calvin own that he is proud of?,False
+conv-50,169,adversarial,"What workshop did Calvin get picked for on 11 August, 2023?",True
+conv-50,170,adversarial,What kind of modifications has Calvin been working on in the car mod workshop?,False
+conv-50,171,adversarial,What type of car did Calvin work on during the workshop?,False
+conv-50,172,adversarial,What did Dave and his friends record in August 2023?,True
+conv-50,173,adversarial,Where did Dave start shooting a video for his new album?,False
+conv-50,174,adversarial,What design is featured on Dave's guitar?,False
+conv-50,175,adversarial,Why did Dave get his guitar customized with a shiny finish?,False
+conv-50,176,adversarial,What color glow did Dave customize his guitar with?,False
+conv-50,177,adversarial,Where did Calvin come back from with insights on car modification on 1st September 2023?,True
+conv-50,178,adversarial,What emotion does Calvin mention feeling when he sees the relief of someone whose car he fixed?,False
+conv-50,179,adversarial,What did Dave book a flight ticket for on 1st September 2023?,True
+conv-50,180,adversarial,Which horror movie did Dave mention as one of his favorites?,False
+conv-50,181,adversarial,Which song from the childhood of Dave brings back memories of a road trip with his dad?,False
+conv-50,182,adversarial,What car did Calvin work on in the junkyard?,False
+conv-50,183,adversarial,What does Dave find satisfying about destroying old cars?,False
+conv-50,184,adversarial,What does working on boats represent for Dave?,False
+conv-50,185,adversarial,What does Dave aim to do with his passion for cooking?,False
+conv-50,186,adversarial,"What did Calvin recently get that is a ""masterpiece on canvas""?",False
+conv-50,187,adversarial,Who headlined the music festival that Calvin attended in October?,True
+conv-50,188,adversarial,Which part of Tokyo is described as Tokyo's Times Square by Dave?,False
+conv-50,189,adversarial,What specific location in Tokyo does Calvin mention being excited to avoid?,False
+conv-50,190,adversarial,When did Calvin sell the car he restored last year?,True
+conv-50,191,adversarial,When did Calvin first get interested in motorcycles?,True
+conv-50,192,adversarial,What realization did the nightclub experience bring to Dave?,False
+conv-50,193,adversarial,What did Dave do recently at his Japanese house?,False
+conv-50,194,adversarial,What did Calvin recently start a blog about?,False
+conv-50,195,adversarial,What type of videos does Dave usually watch on his television?,False
+conv-50,196,adversarial,What type of art has Dave been getting into lately?,False
+conv-50,197,adversarial,What type of content does Dave post on his blog that inspired others to start their own cooking projects?,False
+conv-50,198,adversarial,What kind of impact does Dave's blog on vegan recipes have on people?,False
+conv-50,199,adversarial,"Who did Dave invite to see him perform in Boston on 13 November, 2023?",True
+conv-50,200,adversarial,What new item did Calvin buy recently?,False
+conv-50,201,adversarial,What type of photos does Calvin like to capture with his new camera?,False
+conv-50,202,adversarial,What did Dave discuss with the cool artist he met at the gala?,False
+conv-50,203,adversarial,Where did Calvin take a stunning photo of a waterfall?,False

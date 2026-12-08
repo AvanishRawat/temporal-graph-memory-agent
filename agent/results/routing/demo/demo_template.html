@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Walkthrough</title>
+<meta name="claude:search" content="A colourful slide-by-slide guided tour of a capstone temporal graph memory agent. It explains the problem, the layered memory architecture and the systems compared, then follows one question through a zooming, animated architecture diagram: event extraction, date rules, the rule-based router, graph or flat retrieval, the prompt and the scored answer. Ends with held-out results and where routing goes wrong. An architecture explainer and live demo companion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a capstone demo for a professor, confident and colourful but exact
+   IDEA a transit-style systems map: each component kind has its own colour, a token rides the line station to station
+   PICTURE the live architecture diagram (build lane above, answer lane below), zooming and filling with real data
+   COLOUR deep indigo header field; component colours: violet LLM, teal rules, indigo memory, maroon graph route, cerulean flat route, amber dates
+   TYPE Sora for titles and node names, Plus Jakarta Sans for text, IBM Plex Mono for turns, events and prompts
+   LAYOUT laptop: header band, diagram left, step card right; phone: header, diagram band, card, sticky nav */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#100f17);--ink:light-dark(#15142a,#eeedf6);--mute:light-dark(#5d5b72,#a9a7bd);
+--line:light-dark(#dcdbe8,#302e44);--panel:light-dark(#f4f4fa,#1a1926);--fig:light-dark(#f6f6fb,#0c0b13);
+--laneB:light-dark(#fff7ea,#1b1610);--laneA:light-dark(#eef4ff,#10151f);
+--hdr:light-dark(#1e1b4b,#17153a);--hdrInk:#ffffff;
+--llm:light-dark(#7c3aed,#b99cff);--llmS:light-dark(#f2ebff,#271d42);
+--rule:light-dark(#0f766e,#5fd4c4);--ruleS:light-dark(#e1f4f1,#122e2a);
+--mem:light-dark(#4338ca,#a5b4fc);--memS:light-dark(#e9eaff,#1d2045);
+--g:light-dark(#a3213a,#f27b90);--gs:light-dark(#fbe8ec,#3a1a22);
+--f:light-dark(#1f6f9a,#7cc4ea);--fs:light-dark(#e2f1f9,#13303f);
+--a:light-dark(#b45309,#fbbf24);--as:light-dark(#fff1d9,#3a2a10);
+--ok:light-dark(#15803d,#6fd39a);--okS:light-dark(#e3f6ea,#123022);--bad:light-dark(#c2261d,#f48a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:15.5px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;display:grid;grid-template-rows:auto minmax(0,1fr)}
+h1,h2,h3{font-family:Sora,"Plus Jakarta Sans",sans-serif;letter-spacing:-.025em;line-height:1.1;margin:0}
+code,pre,.mono{font-family:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+code{font-size:.88em;background:var(--panel);padding:1px 5px;border-radius:4px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.top{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 22px;align-items:center;padding:12px max(2vw,16px);background:var(--hdr);color:var(--hdrInk)}
+.top h1{font-size:24px;font-weight:700}
+.top h1 small{display:block;font:500 13px "Plus Jakarta Sans",sans-serif;color:#c7c4f0;letter-spacing:0;margin-top:4px}
+.picker{display:flex;flex-wrap:wrap;gap:6px}
+.picker button{border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06);color:#fff;border-radius:999px;padding:6px 13px 6px 9px;font-size:13.5px;display:flex;align-items:center;gap:7px;min-height:36px;transition:background .2s}
+.picker button:hover{background:rgba(255,255,255,.16)}
+.picker button[aria-pressed=true]{background:#fff;color:#1e1b4b;border-color:#fff;font-weight:600}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.7)}
+.run{border:0;background:#fbbf24;color:#1e1b4b;border-radius:9px;padding:8px 14px;font-weight:700;font-size:13.5px;min-height:38px;white-space:nowrap}
+.run:hover{background:#fcd34d}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(370px,450px);min-height:0}
+.fig{position:relative;min-height:0;background:var(--fig)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.side{display:grid;grid-template-rows:auto minmax(0,1fr) auto;border-left:1px solid var(--line);min-height:0;background:var(--bg)}
+.prog{padding:14px 22px 0}
+.chap{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mute);margin-bottom:4px}
+.chap b{font:600 13.5px Sora,sans-serif;color:var(--cc,var(--ink))}
+.segs{display:flex;gap:3px}
+.segs button{flex:1;height:20px;border:0;background:none;padding:0;position:relative}
+.segs button::after{content:"";position:absolute;left:0;right:0;top:7px;height:6px;border-radius:3px;background:var(--line);transition:background .3s}
+.segs button.done::after{background:color-mix(in srgb,var(--sc) 45%,var(--line))}
+.segs button.on::after{background:var(--sc)}
+.segs button.gap{margin-left:8px}
+.card{overflow-y:auto;padding:12px 22px 22px}
+.card.enter>*{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes pop{0%{transform:scale(.96)}50%{transform:scale(1.03)}100%{transform:none}}
+.kicker{font-size:13px;font-weight:600;color:var(--mute);margin-bottom:8px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.badge{display:inline-grid;place-items:center;min-width:26px;height:26px;border-radius:8px;background:var(--cc);color:#fff;font:700 13px Sora,sans-serif;padding:0 7px}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;white-space:nowrap}
+.pill.g{background:var(--gs);color:var(--g)}.pill.f{background:var(--fs);color:var(--f)}.pill.a{background:var(--as);color:var(--a)}
+.pill.llm{background:var(--llmS);color:var(--llm)}.pill.rule{background:var(--ruleS);color:var(--rule)}.pill.mem{background:var(--memS);color:var(--mem)}
+.pill.n{background:var(--panel);color:var(--mute)}
+.card h2{font-size:27px;font-weight:700;margin:2px 0 12px}
+.card p{margin:0 0 12px}
+.q{font:600 24px/1.25 Sora,sans-serif;letter-spacing:-.02em;margin:4px 0 14px}
+.why{background:color-mix(in srgb,var(--cc) 9%,var(--bg));border:1px solid color-mix(in srgb,var(--cc) 30%,transparent);border-radius:12px;padding:11px 14px;margin:4px 0 12px;font-size:14.5px}
+.why b:first-child{display:block;font:600 13px Sora,sans-serif;color:var(--cc);margin-bottom:2px}
+.turn{border-left:4px solid var(--mem);padding:10px 14px;background:var(--memS);border-radius:0 10px 10px 0;margin:0 0 12px}
+.turn .who{font-size:13px;color:var(--mute);margin-bottom:4px}
+mark{background:var(--a);color:#fff;font-weight:600;border-radius:4px;padding:0 4px}
+.json{background:var(--panel);border-radius:10px;padding:12px 14px;font-size:12.8px;line-height:1.65;overflow-x:auto;margin:0 0 12px;white-space:pre;border:1px solid var(--line)}
+.json .k{color:var(--mute)}.json .s{color:var(--llm)}.json .d{color:var(--a);font-weight:600}
+.eq{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:6px;margin:4px 0 14px}
+.eq>div{border:1px solid var(--line);border-radius:10px;padding:9px 10px;text-align:center;background:var(--bg)}
+.eq>span{align-self:center;color:var(--mute);font-weight:700}
+.eq>span:nth-of-type(2){display:none}
+.eq small{display:block;font-size:12px;color:var(--mute)}
+.eq b{font:600 16px Sora,sans-serif}
+.eq .res{grid-column:1/-1;border:2px solid var(--a);background:var(--as);animation:pop .6s .5s both}.eq .res b{color:var(--a);font-size:19px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr));gap:8px;margin:0 0 12px}
+.facts div{border-radius:12px;padding:10px 12px;background:var(--fc,var(--panel));color:var(--ft,var(--ink))}
+.facts b{display:block;font:700 23px Sora,sans-serif;font-variant-numeric:tabular-nums}
+.facts span{font-size:13px;opacity:.85}
+.layers{display:grid;gap:6px;margin:0 0 12px}
+.layers div{border-radius:12px;padding:10px 14px;display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.layers b{font:700 14px Sora,sans-serif}
+.layers .l3{border:2px dashed var(--line);color:var(--mute)}
+.layers .l2{background:var(--mem);color:#fff}
+.layers .l1{background:var(--memS);color:var(--ink)}
+.sys{display:grid;gap:6px;margin:0 0 12px}
+.sys div{display:grid;grid-template-columns:12px minmax(0,1fr);gap:4px 10px;align-items:start;padding:9px 12px;border-radius:10px;background:var(--panel);font-size:14px}
+.sys i{width:12px;height:12px;border-radius:50%;margin-top:5px}
+.sys b{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:500}
+.stack{display:flex;height:16px;border-radius:8px;overflow:hidden;margin:4px 0 6px}
+.stack i{display:block;height:100%;animation:grow .9s cubic-bezier(.2,.7,.2,1) both;transform-origin:left}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute);margin-bottom:12px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+.line{font-size:12.8px;background:var(--panel);border-radius:10px;padding:10px 12px;overflow-wrap:anywhere;margin:0 0 8px;line-height:1.6;border:1px solid var(--line)}
+.line.top1{border:2px solid var(--g);background:var(--gs)}
+.line .d{color:var(--a);font-weight:600}
+.cascade{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:5px}
+.cascade li{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 10px;border-radius:10px;border:1px solid var(--line);font-size:14px;animation:rise .4s both;animation-delay:calc(var(--i) * 140ms + 250ms)}
+.cascade li.skip{opacity:.45}
+.cascade li.hit{border-width:2px;animation:rise .4s both,pop .5s both;animation-delay:calc(var(--i) * 140ms + 250ms),calc(var(--i) * 140ms + 550ms)}
+.cascade li.hit.g{border-color:var(--g);background:var(--gs)}.cascade li.hit.f{border-color:var(--f);background:var(--fs)}
+.cascade small{color:var(--mute);display:block;font-size:12.5px}
+.cascade .m{font-family:"IBM Plex Mono",monospace;font-size:12.5px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 12px}
+.chips span{font:500 12.5px "IBM Plex Mono",monospace;border-radius:7px;padding:2px 8px;background:var(--panel);border:1px solid var(--line);animation:rise .35s both;animation-delay:calc(var(--i) * 50ms + 300ms)}
+.chips span.ev{border-color:var(--g);background:var(--gs);color:var(--g)}
+.chips.fc span{border-color:var(--f);background:var(--fs);color:var(--f)}
+.ctx{background:var(--panel);border-radius:10px;padding:10px 12px;font-size:12.5px;line-height:1.55;max-height:300px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 12px;border:1px solid var(--line)}
+.ctx .h{color:var(--mute);font-weight:500}.ctx .ev{color:var(--g)}.ctx .d{color:var(--a);font-weight:600}.ctx .sd{color:var(--f);font-weight:500}
+.settings{display:grid;grid-template-columns:repeat(auto-fit,minmax(6.5em,1fr));gap:6px;margin:0 0 12px}
+.settings div{background:var(--llmS);border-radius:10px;padding:8px 10px}
+.settings span{display:block;font-size:12px;color:var(--mute)}
+.settings b{font:600 14.5px Sora,sans-serif;color:var(--llm)}
+.gold{border:2px dashed var(--a);background:var(--as);border-radius:12px;padding:10px 14px;margin:0 0 6px;animation:pop .6s .3s both}
+.gold small{font-size:13px;color:var(--mute)}
+.gold b{display:block;font:700 25px Sora,sans-serif;color:var(--a)}
+.ans{display:grid;grid-template-columns:minmax(0,1fr) 3.2em;gap:4px 10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.ans .who{grid-column:1/-1;font-size:13px;color:var(--mute);display:flex;gap:8px;align-items:center}
+.ans .txt{font-weight:600}
+.ans .bar{grid-column:1;height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.ans .bar i{display:block;height:100%;border-radius:5px;animation:grow 1s .5s cubic-bezier(.2,.7,.2,1) both;transform-origin:left}
+.ans .val{grid-row:2/4;grid-column:2;font:700 21px Sora,sans-serif;text-align:right;font-variant-numeric:tabular-nums}
+.note{background:var(--panel);border-radius:12px;padding:10px 14px;margin:14px 0}
+.rows{display:grid;gap:8px;margin:0 0 12px}
+.rows .r{display:grid;grid-template-columns:5.4em minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:14px;font-weight:600}
+.rows .r span:nth-child(2){display:block}
+.rows .r i{display:block;height:22px;border-radius:6px;animation:grow 1s cubic-bezier(.2,.7,.2,1) both;transform-origin:left}
+.rows .r b{text-align:right;font:700 15px Sora,sans-serif;font-variant-numeric:tabular-nums}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 12px;display:grid;gap:6px}
+.steps li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;font-size:14.5px}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--cc);color:#fff;font:700 12.5px Sora,sans-serif}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin:0 0 12px}
+th,td{padding:6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:var(--mute)}
+.scroll{overflow-x:auto}
+.small{font-size:13.5px;color:var(--mute)}
+.trace{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px;margin-top:4px}
+.nav{display:flex;gap:8px;align-items:center;padding:12px 22px;border-top:1px solid var(--line);background:var(--bg)}
+.nav button{border:1px solid var(--line);background:var(--bg);border-radius:10px;min-height:44px;padding:0 16px;font-weight:600}
+.nav button:hover:not(:disabled){border-color:var(--mute)}
+.nav .next{margin-left:auto;white-space:nowrap;background:var(--cc,var(--ink));color:#fff;border-color:transparent;padding:0 24px;transition:background .3s}
+.nav button:disabled{opacity:.35;cursor:default}
+.nav .hint{font-size:12.5px;color:var(--mute)}
+.pop{position:fixed;inset:0;background:color-mix(in srgb,#1e1b4b 45%,transparent);display:none;place-items:center;padding:16px;z-index:5}
+.pop.open{display:grid}
+.pop>div{background:var(--bg);border-radius:14px;max-width:640px;width:100%;padding:20px 22px;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+.pop h3{font-size:22px;margin-bottom:8px}
+.pop pre{background:#1e1b4b;color:#e9e7ff;border-radius:10px;padding:12px 14px;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0 12px}
+.pop .row{display:flex;gap:8px;justify-content:flex-end}
+.pop button{border:1px solid var(--line);background:var(--bg);border-radius:10px;min-height:40px;padding:0 14px;font-weight:600}
+.pop button.pri{background:#1e1b4b;color:#fff;border-color:#1e1b4b}
+svg text{paint-order:stroke;stroke-width:4px;stroke-linejoin:round}
+svg .node rect.box{stroke-width:2;transition:stroke-width .3s}
+svg .node,svg .edge,svg .lanelab,svg #mini,svg #rstages,svg .elab,svg .ktag{transition:opacity .45s}
+svg .dim{opacity:.22}
+svg .node.on rect.box{stroke-width:3.5}
+svg .halo{fill:none;opacity:0}
+svg .node.on .halo{animation:halo 1.8s ease-out infinite}
+@keyframes halo{0%{opacity:.7;stroke-width:2}100%{opacity:0;stroke-width:22}}
+svg .nt{font:600 19px Sora,sans-serif;fill:var(--ink);stroke:var(--bg)}
+svg .ns{font:500 14px "Plus Jakarta Sans",sans-serif;fill:var(--mute);stroke:var(--bg)}
+svg .nv{font:500 14.5px "IBM Plex Mono",monospace;stroke:var(--bg)}
+svg .ktag text{font:700 12px Sora,sans-serif;fill:#fff;stroke:none;letter-spacing:.02em}
+svg .edge{fill:none;stroke:var(--mute);stroke-width:3;transition:opacity .45s}
+svg .edge.g{stroke:var(--g)}svg .edge.f{stroke:var(--f)}svg .edge.feed{stroke-dasharray:7 7}
+svg .edge.flow{stroke-dasharray:9 9;animation:flow .9s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-18}}
+svg .lanelab{font:600 16px Sora,sans-serif;stroke:none}
+svg .elab{font:500 13.5px "Plus Jakarta Sans",sans-serif;fill:var(--mute);stroke:var(--fig)}
+svg .leg text{font:500 13px "Plus Jakarta Sans",sans-serif;fill:var(--mute);stroke:none}
+@media(max-width:980px){
+.top{grid-template-columns:minmax(0,1fr) auto}
+.picker{grid-column:1/-1;grid-row:2;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.picker button{flex:none}
+.stage{grid-template-columns:minmax(0,1fr);grid-template-rows:36svh minmax(0,1fr)}
+.side{border-left:0;border-top:1px solid var(--line)}
+}
+@media(max-width:520px){.top h1{font-size:21px}.top h1 small{display:none}.card h2{font-size:23px}.q{font-size:20px}.nav .hint{display:none}.card{padding:12px 16px 20px}.prog{padding:12px 16px 0}.nav{padding:10px 16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+ <h1>Agent walkthrough<small>Temporal Graph Memory Agent, DS492 capstone, Team 2</small></h1>
+ <div class="picker" id="picker" role="group" aria-label="Demo question"></div>
+ <button class="run" id="runBtn" type="button">Run it live</button>
+</header>
+<main class="stage">
+ <div class="fig" id="fig"><svg id="map" role="img" aria-label="Architecture diagram: build memory pipeline above, question answering pipeline below"></svg></div>
+ <section class="side" id="side">
+  <div class="prog"><div class="chap"><b id="chapName">The project</b><span id="stepNo">Step 1</span></div><div class="segs" id="segs"></div></div>
+  <article class="card" id="card" aria-live="polite"></article>
+  <nav class="nav"><button id="prev" type="button">Back</button><span class="hint">Arrow keys step, 1 to 5 switch question</span><button id="next" class="next" type="button">Next</button></nav>
+ </section>
+</main>
+<div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="popTitle"><div>
+ <h3 id="popTitle">Run this question live</h3>
+ <p style="margin:0">From the repository root, with Ollama serving <code>qwen2.5-7b-16k</code>. Retrieval is the team's code; the answer is generated fresh, so its wording can differ slightly from the saved run.</p>
+ <pre id="cmd"></pre>
+ <p class="small" style="margin:0 0 12px">The trace prints <code>[1] QUESTION</code> to <code>[5] ANSWER</code>, in the same order as the answer steps here. Add <code>--no-llm</code> to show only the route and context.</p>
+ <div class="row"><button id="copy" type="button">Copy command</button><button class="pri" id="close" type="button">Close</button></div>
+</div></div>
+<script>
+{
+const D = __DEMO_DATA__;
+const G = D.systems.graph, F = D.systems.flat;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const fmtDate = s => { if (!s) return null; const [y, m, d] = String(s).split("-"); return [d && +d, m && MONTHS[+m - 1], y].filter(Boolean).join(" "); };
+const sessDay = s => String(s || "").split(" on ").pop();
+const clip = (s, n) => (s = String(s ?? "")).length > n ? s.slice(0, n - 1) + "…" : s;
+const markPhrase = (text, ph) => {
+  const t = esc(text); if (!ph) return t;
+  const p = esc(ph), i = t.toLowerCase().indexOf(p.toLowerCase());
+  return i < 0 ? t : t.slice(0, i) + "<mark>" + t.slice(i, i + p.length) + "</mark>" + t.slice(i + p.length);
+};
+const tint = line => esc(line).replace(/(date: [^|]+)/, '<span class="d">$1</span>');
+const key = q => q.conversation_id + ":" + q.qa_index;
+const why = (title, text) => `<div class="why"><b>${title}</b>${text}</div>`;
+const SHORT = {"conv-42:86": "Nate's turtles", "conv-48:22": "Deborah meets Anna", "conv-48:80": "Jolene surfing", "conv-41:78": "John's child", "conv-30:11": "Gina's tattoo"};
+const NOTES = {
+  "conv-42:86": "The event line carries the date the rule resolved from “yesterday”, so the graph route names the right day. Flat only sees session dates and picks the wrong one.",
+  "conv-48:22": "Flat copies the session date, 1 February. The extractor's own guess was also 1 February; the date rule moved “yesterday” back a day, so the graph route answers 31 January.",
+  "conv-48:80": "A yes/no “Has …” question goes to the event layer. Surfing is stored as an open plan, so the model answers no. Flat finds surfing talk and says yes.",
+  "conv-41:78": "No time pattern, so the router keeps the flat baseline. That is right here: graph retrieval is crowded by dog and puppy events and misses the turn that names Kyle.",
+  "conv-30:11": "A routing loss, shown on purpose. “When” sends it to the graph, where the rule turned “a few years ago” into 2019. The gold answer keeps the original phrase, which flat returns."
+};
+const STAGE_SHORT = {raw_dialogue: "raw dialogue", plan_outcome: "plan outcome", change_detection: "change", current_state: "current state", historical: "historical", general_fact: "general fact"};
+const KIND = {mem: ["var(--mem)", "var(--memS)", "MEMORY"], llm: ["var(--llm)", "var(--llmS)", "LLM"], rule: ["var(--rule)", "var(--ruleS)", "RULES"],
+  g: ["var(--g)", "var(--gs)", "GRAPH"], f: ["var(--f)", "var(--fs)", "FLAT"], io: ["var(--ink)", "var(--bg)", ""]};
+
+/* ---------- diagram (viewBox units) ---------- */
+const NODES = [
+  {id: "dialog", k: "mem", x: 40, y: 110, w: 220, h: 150, t: "Layer 1 dialogue", s: ["raw turns, each", "with its session date"]},
+  {id: "extract", k: "llm", x: 300, y: 110, w: 220, h: 150, t: "Event extraction", s: ["Qwen 2.5 7B, one", "call per session"]},
+  {id: "dates", k: "rule", x: 560, y: 110, w: 220, h: 150, t: "Date rules", s: ["time phrase +", "session date"]},
+  {id: "status", k: "rule", x: 820, y: 110, w: 220, h: 150, t: "Status and links", s: ["status check,", "plan-outcome filter"]},
+  {id: "store", k: "mem", x: 1090, y: 70, w: 280, h: 230, t: "Layer 2 event graph", s: ["1,239 dated events"]},
+  {id: "q", k: "io", x: 40, y: 530, w: 170, h: 130, t: "Question", s: ["text only"]},
+  {id: "router", k: "rule", x: 245, y: 480, w: 215, h: 230, t: "Router", s: []},
+  {id: "graph", k: "g", x: 520, y: 430, w: 270, h: 140, t: "Graph retrieval", s: ["events, then turns"]},
+  {id: "flat", k: "f", x: 520, y: 615, w: 270, h: 120, t: "Flat retrieval", s: ["TF-IDF over turns"]},
+  {id: "ctx", k: "io", x: 840, y: 520, w: 165, h: 140, t: "Context", s: ["10 turns", "+ event lines"]},
+  {id: "llm", k: "llm", x: 1040, y: 520, w: 150, h: 140, t: "Qwen 2.5 7B", s: ["temp 0,", "60 tokens"]},
+  {id: "ans", k: "io", x: 1225, y: 520, w: 150, h: 140, t: "Answer", s: ["token F1", "vs gold"]}
+];
+const N = Object.fromEntries(NODES.map(n => [n.id, n]));
+const EDGES = [
+  ["b1", "M260 185 H300", "", ["dialog", "extract"]], ["b2", "M520 185 H560", "", ["extract", "dates"]],
+  ["b3", "M780 185 H820", "", ["dates", "status"]], ["b4", "M1040 185 H1090", "", ["status", "store"]],
+  ["feed2", "M1230 300 C1230 390 655 350 655 430", "g feed", ["store", "graph"]],
+  ["feed1", "M150 260 V345 H22 V785 H655 V735", "f feed", ["dialog", "flat"]],
+  ["a1", "M210 595 H245", "", ["q", "router"]],
+  ["toG", "M460 595 C492 595 490 500 520 500", "g", ["router", "graph"], "g"], ["toF", "M460 595 C492 595 490 675 520 675", "f", ["router", "flat"], "f"],
+  ["gC", "M790 500 C818 500 815 575 840 575", "g", ["graph", "ctx"], "g"], ["fC", "M790 675 C818 675 815 610 840 610", "f", ["flat", "ctx"], "f"],
+  ["a2", "M1005 590 H1040", "", ["ctx", "llm"]], ["a3", "M1190 590 H1225", "", ["llm", "ans"]]
+];
+const PATHS = { // tokens ride along the top edges of the nodes, so they never cover node text
+  b: "M150 110 H1040 C1065 110 1070 70 1100 70 H1230",
+  g: "M125 530 C200 530 290 480 352 480 C450 430 560 430 655 430 C760 430 860 520 922 520 H1300",
+  f: "M125 530 C200 530 290 480 352 480 C450 480 560 615 655 615 C760 615 860 520 922 520 H1300"
+};
+
+const svg = $("map");
+svg.setAttribute("viewBox", "0 0 1400 820");
+svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
+let seed = 11;
+const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const mini = (() => { // a sketch of the event graph: occurred (indigo), planned (amber), cancelled (red)
+  const pts = Array.from({length: 22}, (_, i) => [1115 + rnd() * 235, 145 + rnd() * 105, i % 4 === 1 ? "var(--a)" : i === 13 ? "var(--bad)" : "var(--mem)"]);
+  let o = "";
+  for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++)
+    if (Math.hypot(pts[i][0] - pts[j][0], pts[i][1] - pts[j][1]) < 55) o += `<line x1="${pts[i][0]}" y1="${pts[i][1]}" x2="${pts[j][0]}" y2="${pts[j][1]}" stroke="var(--mem)" stroke-opacity=".25" stroke-width="1.5"/>`;
+  return o + pts.map((p, i) => `<circle class="mn" style="--i:${i}" cx="${p[0]}" cy="${p[1]}" r="6" fill="${p[2]}"/>`).join("")
+    + `<circle id="hot" cx="1232" cy="196" r="11" fill="var(--g)" stroke="var(--bg)" stroke-width="3" opacity="0"/>`;
+})();
+const legend = [["llm", "LLM step"], ["rule", "rules, no LLM"], ["mem", "memory"], ["g", "graph route"], ["f", "flat route"]]
+  .map(([k, l], i) => `<g transform="translate(${560 + i * 104} 44)"><circle r="6" cy="-5" fill="${KIND[k][0]}"/><text x="11">${l}</text></g>`).join("");
+svg.innerHTML = `
+ <rect x="10" y="20" width="1380" height="320" rx="18" fill="var(--laneB)" stroke="var(--line)"/>
+ <rect x="10" y="380" width="1380" height="425" rx="18" fill="var(--laneA)" stroke="var(--line)"/>
+ <text class="lanelab" id="labB" x="34" y="56" fill="var(--a)">1. Build memory, offline, once per conversation</text>
+ <text class="lanelab" id="labA" x="34" y="416" fill="var(--f)">2. Answer a question, online, per question</text>
+ <g class="leg" id="leg">${legend}</g>
+ ${EDGES.map(([id, d, c]) => `<path id="e-${id}" class="edge ${c}" d="${d}"/>`).join("")}
+ <text class="elab" id="l-feed2" x="1000" y="372" text-anchor="middle">events and their evidence turns</text>
+ <text class="elab" id="l-feed1" x="300" y="777">Layer 1 turns, TF-IDF index</text>
+ ${NODES.map(n => { const [c, bg, tag] = KIND[n.k];
+   return `<g class="node" id="n-${n.id}">
+   <rect class="halo" x="${n.x}" y="${n.y}" width="${n.w}" height="${n.h}" rx="14" stroke="${c}"/>
+   <rect class="box" x="${n.x}" y="${n.y}" width="${n.w}" height="${n.h}" rx="14" fill="${bg}" stroke="${c}"/>
+   ${tag ? `<g class="ktag"><rect x="${n.x + 14}" y="${n.y - 11}" width="${tag.length * 9 + 16}" height="22" rx="11" fill="${c}"/><text x="${n.x + 22}" y="${n.y + 4}">${tag}</text></g>` : ""}
+   <text class="nt" x="${n.x + 16}" y="${n.y + 38}">${n.t}</text>
+   ${n.s.map((l, i) => `<text class="ns" x="${n.x + 16}" y="${n.y + 62 + i * 19}">${l}</text>`).join("")}
+   <text class="nv" id="v-${n.id}" x="${n.x + 16}" y="${n.y + n.h - 16}"></text></g>`; }).join("")}
+ <g id="mini">${mini}</g>
+ <g id="rstages">${Object.keys(STAGE_SHORT).map((k, i) => `<g id="rs-${k}"><rect x="259" y="${N.router.y + 52 + i * 27}" width="187" height="23" rx="6" fill="var(--bg)"/><text class="ns" style="stroke:none" x="269" y="${N.router.y + 68 + i * 27}">${i + 1}. ${STAGE_SHORT[k]}</text></g>`).join("")}</g>
+ ${Object.entries(PATHS).map(([k, d]) => `<path id="p-${k}" d="${d}" fill="none" stroke="none"/>`).join("")}
+ <g id="bTok" opacity="0"><circle r="12" fill="var(--a)" stroke="var(--bg)" stroke-width="3"/><circle r="4" fill="var(--bg)"/></g>
+ <g id="aTok" opacity="0"><circle r="12" id="aTokC" fill="var(--g)" stroke="var(--bg)" stroke-width="3"/><circle r="4" fill="var(--bg)"/></g>`;
+$("v-router").remove();
+$("v-store").setAttribute("y", N.store.y + N.store.h - 12);
+
+/* ---------- camera and tokens ---------- */
+let vb = [0, 0, 1400, 820], anim = 0;
+function camera(ids) {
+  const box = $("fig").getBoundingClientRect(), ar = box.width / Math.max(box.height, 1);
+  let x0 = 0, y0 = 0, x1 = 1400, y1 = 820;
+  if (ids) {
+    const ns = ids.map(i => N[i]);
+    x0 = Math.min(...ns.map(n => n.x)) - 50; y0 = Math.min(...ns.map(n => n.y)) - 60;
+    x1 = Math.max(...ns.map(n => n.x + n.w)) + 50; y1 = Math.max(...ns.map(n => n.y + n.h)) + 50;
+  }
+  let w = Math.max(x1 - x0, ids ? 520 : 0), h = Math.max(y1 - y0, ids ? 300 : 0);
+  if (w / h < ar) w = h * ar; else h = w / ar;
+  const fit = (c, size, max) => size >= max ? (max - size) / 2 : Math.min(Math.max(c - size / 2, 0), max - size);
+  const target = [fit((x0 + x1) / 2, w, 1400), fit((y0 + y1) / 2, h, 820), w, h];
+  const from = vb.slice(), t0 = performance.now(), dur = reduce ? 0 : 800;
+  cancelAnimationFrame(anim);
+  const tick = now => {
+    const k = dur ? Math.min(1, (now - t0) / dur) : 1, e = k < .5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2;
+    vb = from.map((v, i) => v + (target[i] - v) * e);
+    svg.setAttribute("viewBox", vb.join(" "));
+    if (k < 1) anim = requestAnimationFrame(tick);
+  };
+  anim = requestAnimationFrame(tick);
+}
+const tok = {bTok: {f: 0, raf: 0}, aTok: {f: 0, raf: 0}};
+function moveTok(id, pathId, frac, show, jump) {
+  const el = $(id), p = $(pathId), L = p.getTotalLength(), st = tok[id], a = jump ? frac : st.f, t0 = performance.now(), dur = reduce || jump ? 0 : 950;
+  el.setAttribute("opacity", show ? 1 : 0);
+  cancelAnimationFrame(st.raf);
+  const tick = now => {
+    const k = dur ? Math.min(1, (now - t0) / dur) : 1, f = a + (frac - a) * (1 - (1 - k) ** 3), pt = p.getPointAtLength(L * f);
+    el.setAttribute("transform", `translate(${pt.x} ${pt.y})`);
+    st.f = f;
+    if (k < 1) st.raf = requestAnimationFrame(tick);
+  };
+  st.raf = requestAnimationFrame(tick);
+}
+const fracAt = (pathId, x) => {
+  const p = $(pathId), L = p.getTotalLength(); let lo = 0, hi = L;
+  for (let i = 0; i < 30; i++) { const m = (lo + hi) / 2; if (p.getPointAtLength(m).x < x) lo = m; else hi = m; }
+  return lo / L;
+};
+
+/* ---------- steps ---------- */
+const CHAP = {"The project": "var(--mem)", "Build memory": "var(--a)", "Answer a question": "var(--g)", "Results": "var(--rule)"};
+const STEPS = [
+  {id: "problem", chap: "The project", focus: null, flow: "none"},
+  {id: "arch", chap: "The project", focus: null, flow: "all"},
+  {id: "intro", chap: "The project", focus: null, lead: "q", trace: "[1] QUESTION"},
+  {id: "dialog", chap: "Build memory", focus: ["dialog"], bx: 150},
+  {id: "extract", chap: "Build memory", focus: ["dialog", "extract"], bx: 410},
+  {id: "dates", chap: "Build memory", focus: ["extract", "dates"], bx: 670},
+  {id: "status", chap: "Build memory", focus: ["dates", "status"], bx: 930},
+  {id: "store", chap: "Build memory", focus: ["status", "store"], bx: 1230},
+  {id: "router", chap: "Answer a question", focus: ["q", "router"], ax: 352, trace: "[2] ROUTER"},
+  {id: "retrieve", chap: "Answer a question", focus: ["router", "graph", "flat"], ax: 655, trace: "[3] RETRIEVE and [4] EVENTS"},
+  {id: "context", chap: "Answer a question", focus: ["graph", "flat", "ctx"], ax: 922, trace: "[4] EVENTS"},
+  {id: "llm", chap: "Answer a question", focus: ["ctx", "llm"], ax: 1115},
+  {id: "answer", chap: "Answer a question", focus: ["llm", "ans"], ax: 1300, trace: "[5] ANSWER"},
+  {id: "results", chap: "Results", focus: null},
+  {id: "limits", chap: "Results", focus: ["q", "router"]}
+];
+const IX = Object.fromEntries(STEPS.map((s, i) => [s.id, i]));
+const REACHED = {dialog: "dialog", extract: "extract", dates: "dates", status: "status", store: "store", q: "intro", graph: "retrieve", flat: "retrieve", ctx: "context", llm: "llm", ans: "answer"};
+const isBuild = i => i >= IX.dialog && i <= IX.store, isAns = i => i >= IX.router && i <= IX.answer;
+let qi = 0, si = 0, shownQ = -1, timers = [];
+
+const segs = $("segs");
+const gapAt = i => i > 0 && STEPS[i - 1].chap !== STEPS[i].chap;
+segs.innerHTML = STEPS.map((st, i) => `<button type="button" aria-label="Step ${i + 1}: ${st.id}" style="--sc:${CHAP[st.chap]}"></button>`).join("");
+[...segs.children].forEach((b, i) => b.onclick = () => go(i));
+$("picker").innerHTML = D.questions.map((q, i) => `<button type="button" data-i="${i}" aria-pressed="false" title="${esc(q.question)}"><span class="dot" style="background:${q.chosen === G ? "#e0607a" : "#5fb4e6"}"></span>${esc(SHORT[key(q)] || clip(q.question, 24))}</button>`).join("");
+[...$("picker").children].forEach(b => b.onclick = () => { qi = +b.dataset.i; go(si); });
+
+const ctxHTML = c => c.split("\n").map(l => {
+  const e = esc(l);
+  if (/^(CONVERSATION|EVENTS)/.test(l)) return `<span class="h">${e}</span>`;
+  if (/^DATE/.test(l)) return `<span class="sd">${e}</span>`;
+  if (l.startsWith("- [")) return `<span class="ev">${e.replace(/(date: [^|]+)/, '</span><span class="d">$1</span><span class="ev">')}</span>`;
+  return e;
+}).join("\n");
+
+function card(q, st) {
+  const isG = q.chosen === G, rc = isG ? "g" : "f", gS = q.systems[G], fS = q.systems[F], ch = q.systems[q.chosen], other = isG ? fS : gS;
+  const b = q.build, ev = b.event, ph = ev.date_wording, resolved = fmtDate(ev.date_resolved), guess = fmtDate(ev.date_model);
+  const rname = isG ? "graph route" : "flat route";
+  const hitAt = q.route.stages.findIndex(x => x.id === q.route.query_type);
+  switch (st.id) {
+  case "problem": return `<h2>Remembering long conversations, in time</h2>
+    <p>Chat assistants forget. The obvious fix is retrieval: store every past message and fetch the most similar ones when a question comes in. That works for <i>what</i> questions, and struggles with <i>when</i> and <i>did it happen</i>.</p>
+    <div class="facts"><div style="--fc:var(--memS);--ft:var(--mem)"><b>10</b><span>LoCoMo conversations</span></div><div style="--fc:var(--as);--ft:var(--a)"><b>19 to 32</b><span>sessions each, over months</span></div><div style="--fc:var(--gs);--ft:var(--g)"><b>1,986</b><span>questions with gold answers</span></div></div>
+    <p>Two things break plain retrieval:</p>
+    <ul class="steps"><li><span><b>Relative time.</b> People say “yesterday” or “next month”. The true date only exists by combining the phrase with the session date.</span></li>
+    <li><span><b>Plans versus outcomes.</b> “We're thinking of surfing next month” looks like “we went surfing” to a similarity search.</span></li></ul>
+    ${why("Our idea", "Turn the dialogue into a memory of dated events with a status (occurred, planned, cancelled), and route each question to the memory that suits it.")}`;
+  case "arch": return `<h2>The architecture in one picture</h2>
+    <p>The diagram has two lanes. The amber lane <b>builds memory</b> once per conversation, offline. The blue lane <b>answers</b> each question online, in seconds.</p>
+    <div class="layers"><div class="l3"><b>Layer 3</b><span>Topic summaries over time. Designed, not built; change questions compare Layer 2 events in time order instead.</span></div>
+    <div class="l2"><b>Layer 2</b><span>Time-aware event graph: name, status, resolved date, people, evidence turns, plan-to-outcome links.</span></div>
+    <div class="l1"><b>Layer 1</b><span>Raw dialogue turns, each with its session date.</span></div></div>
+    <p style="margin-bottom:6px"><b>Three systems are compared:</b></p>
+    <div class="sys"><div><i style="background:var(--f)"></i><span><b>${esc(F)}</b><br>Fair baseline. TF-IDF over Layer 1 turns, session dates written like gold answers.</span></div>
+    <div><i style="background:var(--g)"></i><span><b>${esc(G)}</b><br>Final graph system. Finds Layer 2 events (keywords + MiniLM embeddings), then their evidence turns.</span></div>
+    <div><i style="background:var(--rule)"></i><span><b>router</b><br>Picks one of the two per question, from the question text alone. This is the part this walkthrough follows closely.</span></div></div>
+    ${why("Why the comparison is fair", "Both routes share the same answer model (Qwen 2.5 7B), the same prompt and the same scorer. Only the memory and retrieval differ.")}`;
+  case "intro": return `<div class="kicker"><span class="pill n">${esc(q.conversation_id)}, question ${q.qa_index}</span><span class="pill a">${esc(q.category)}</span></div>
+    <p class="q">${esc(q.question)}</p>
+    <p>We now follow this one question. First we build the memory it will need (steps 4 to 8), then we answer it (steps 9 to 13).</p>
+    <p>Pick another question at the top at any time; every card and node shows that question's real data.</p>
+    ${why("Where this data comes from", "Answers are the team's saved final predictions. Retrieval was re-run with the team's code for this page and matches the saved run exactly. The gold answer stays hidden until step 13.")}`;
+  case "dialog": return `<div class="kicker"><span class="pill mem">Layer 1</span>${ph ? `<span class="pill a">time phrase</span>` : ""}</div><h2>It starts as a line of dialogue</h2>
+    <div class="turn"><div class="who">${esc(b.speaker)}, turn ${esc(b.turn_id)}, session of ${esc(sessDay(b.session_date))}</div>${markPhrase(b.text, ph)}</div>
+    <p>${ph ? `The time is relative: <mark>${esc(ph)}</mark> only means something next to the session date.` : "This turn has no time phrase, so its session date is the only time it carries."}</p>
+    ${why("Layer 1", "Every turn is kept exactly as said, tagged with its session date. Nothing is lost, but nothing is interpreted either. The flat baseline retrieves straight from here.")}`;
+  case "extract": {
+    const J = (k, v, c) => `  <span class="k">"${k}"</span>: <span class="${c || "s"}">${esc(JSON.stringify(v))}</span>`;
+    return `<div class="kicker"><span class="pill llm">LLM step</span><span class="pill n">ingestion/event_probe.py</span></div><h2>An LLM writes it down as an event</h2>
+    <p>Qwen 2.5 7B (<code>qwen2.5-7b-16k</code>, temperature 0) reads each whole session in one call and returns its events as JSON held to a schema. This is the stored record:</p>
+    <pre class="json">{\n${[J("event_id", ev.event_id), J("name", ev.name), J("status", ev.status_original || ev.status), J("date_wording", ph ?? null, "d"), J("date_model", ev.date_model ?? null, "d"), J("people", ev.people), J("evidence", ev.evidence)].join(",\n")}\n}</pre>
+    ${why("Why a whole session per call", "Events often span several turns (a plan in one, the details in the next). Reading the session at once lets the model link them, and keeps the cost at one call per session.")}`; }
+  case "dates": return `<div class="kicker"><span class="pill rule">rules, no LLM</span><span class="pill n">ingestion/date_resolver.py</span></div><h2>Rules turn the phrase into a date</h2>
+    ${ph ? `<div class="eq"><div><small>phrase</small><b>“${esc(ph)}”</b></div><span>+</span><div><small>session date</small><b>${esc(sessDay(b.session_date))}</b></div><span>=</span><div class="res"><small>stored date</small><b>${esc(resolved || "unresolved")}</b></div></div>
+    <p>The model's own guess was <b>${esc(guess || "none")}</b>. ${guess === resolved ? "The rule agrees with it here." : "The rule wins, and here it fixes the model's guess."}</p>
+    ${why("Why rules, not the LLM", "Relative dates are arithmetic on the session date. A 7B model gets them wrong often enough; rules are exact and repeatable. Dates are written the way gold answers write them, and the phrase is kept so the model can quote either.")}`
+    : `<p>No time phrase, so there is nothing to resolve. The event keeps its session date and reads <i>“mentioned in the session of …”</i> in the context.</p>
+    ${why("Why keep the session date", "Even undated events are placed in time by when they were mentioned, so later steps can still order them.")}`}`;
+  case "status": {
+    const changed = ev.status_original && ev.status_original !== ev.status;
+    return `<div class="kicker"><span class="pill rule">rules + small models</span></div><h2>Check status, link plans to outcomes</h2>
+    <ul class="steps"><li><span><b>Status check.</b> Plans that clearly already happened become <i>occurred</i>. This event ${changed ? `changed from <b>${esc(ev.status_original)}</b> to <b>${esc(ev.status)}</b>` : `stays <b>${esc(ev.status)}</b>`}.</span></li>
+    <li><span><b>Candidate links.</b> Each plan is compared with later events by name: MiniLM cosine ≥ 0.4.</span></li>
+    <li><span><b>Confirmation.</b> An NLI model must agree the later event fulfils the plan: entailment ≥ 0.306.</span></li></ul>
+    ${ev.status === "planned" ? `<div class="note">“${esc(ev.name)}” has no fulfilling event, so it is stored as an <b>open plan</b>.</div>` : ""}
+    ${why("Why two stages", "Embeddings are fast but loose; NLI is strict but slow. The cheap filter keeps NLI to a short list, and NLI removes the false matches.")}`; }
+  case "store": {
+    const line = gS.events.find(l => l.includes(ev.event_id)) || "";
+    return `<div class="kicker"><span class="pill mem">Layer 2</span></div><h2>One line in the event graph</h2>
+    <p>This is exactly how the event is shown to the answering model:</p><div class="line top1 mono">${tint(line)}</div>
+    <div class="facts" style="margin-top:12px"><div style="--fc:var(--memS);--ft:var(--mem)"><b>1,239</b><span>events, 10 conversations</span></div><div style="--fc:var(--as);--ft:var(--a)"><b>34 of 295</b><span>plans fulfilled</span></div></div>
+    <div class="stack"><i style="width:${937 / 12.39}%;background:var(--mem)"></i><i style="width:${295 / 12.39}%;background:var(--a);animation-delay:.3s"></i><i style="width:${7 / 12.39}%;background:var(--bad);animation-delay:.6s"></i></div>
+    <div class="legend"><span><i style="background:var(--mem)"></i>937 occurred</span><span><i style="background:var(--a)"></i>295 planned</span><span><i style="background:var(--bad)"></i>7 cancelled</span></div>
+    ${why("Memory is built", "This happens once per conversation, before any question. Now the question arrives in the lower lane.")}`; }
+  case "router": return `<div class="kicker"><span class="pill rule">rules, no LLM</span><span class="pill n">agent/question_router.py</span></div><h2>The router reads only the question</h2>
+    <p class="q" style="font-size:19px;margin-bottom:12px">${esc(q.question)}</p>
+    <ol class="cascade">${q.route.stages.map((x, i) => {
+      const on = i === hitAt, past = i > hitAt;
+      return `<li style="--i:${i}" class="${on ? "hit " + rc : past ? "skip" : ""}"><span>${on ? "→" : past ? "" : "–"}</span><span>${esc(STAGE_SHORT[x.id])}<small>${esc(x.label)}</small></span><span class="m">${on ? (x.match ? `“${esc(x.match)}”` : "default") : past ? "" : "no match"}</span></li>`; }).join("")}</ol>
+    <p><b>${esc(STAGE_SHORT[q.route.query_type])}</b> goes to the ${rname}, <span class="pill ${rc}">${esc(q.chosen)}</span></p>
+    ${why("How it decides", "Regex rules, checked top to bottom; the first match wins. Time, change, current-state and plan questions go to the graph; exact-wording and everything else stay with flat. No LLM call and no gold labels, so it costs nothing and cannot leak the answer.")}`;
+  case "retrieve": {
+    const evTurns = new Set(isG ? gS.events.flatMap(l => ((l.match(/turns: (.*)$/) || [])[1] || "").split(", ")) : []);
+    return `<div class="kicker"><span class="pill ${rc}">${rname}</span></div><h2>${isG ? "Find events first, then their turns" : "TF-IDF over the raw turns"}</h2>
+    ${isG ? `<ul class="steps" style="--cc:var(--g)"><li><span>Score each event: name keyword overlap + 1.0 × MiniLM cosine (people count 0.5).</span></li><li><span>Events on a date the question names rank first.</span></li><li><span>Their evidence turns go in first; TF-IDF fills the rest up to ${D.k}.</span></li></ul>
+      ${gS.events.slice(0, 3).map((l, i) => `<div class="line mono${i ? "" : " top1"}">${tint(l)}</div>`).join("")}`
+    : `<p>The fair baseline: the ${D.k} turns closest to the question by TF-IDF, each labelled with its session date written like a gold answer. No events.</p>`}
+    <p class="small" style="margin:12px 0 6px">Retrieved turns${isG ? ", highlighted if they are evidence of a matched event" : ""}</p>
+    <div class="chips${isG ? "" : " fc"}">${ch.turns.map((t, i) => `<span style="--i:${i}" class="${evTurns.has(t.id) ? "ev" : ""}">${esc(t.id)}</span>`).join("")}</div>
+    ${why(isG ? "Why events first" : "Why keep a flat route", isG ? "An event names what happened and when in one line, and points back to the exact turns as proof. The turns then give the model the original wording." : "For plain facts (names, places, objects) the words of the question match the words of the answer turn well, and TF-IDF is hard to beat.")}`; }
+  case "context": return `<div class="kicker"><span class="pill ${rc}">${rname}</span><span class="pill n">${ch.context.split("\n").length} lines</span></div><h2>The context the model sees</h2>
+    <div class="ctx mono">${ctxHTML(ch.context)}</div>
+    ${why("What differs", isG ? "On the graph route, turns carry no date lines. Dates live on the event lines, one per event, so the model cannot copy the wrong session date." : "Every block of turns carries its session date. That is all the time information the flat route has, which is why it often answers with a session date.")}`;
+  case "llm": {
+    const k = q.prompt.indexOf("Based on the above context"), tail = k >= 0 ? q.prompt.slice(k) : q.prompt.slice(-400);
+    return `<div class="kicker"><span class="pill llm">LLM step</span><span class="pill n">generate_answers.build_prompt</span></div><h2>Same prompt and model for both routes</h2>
+    <pre class="json" style="white-space:pre-wrap">${esc("… context above …\n\n" + tail)}</pre>
+    <div class="settings"><div><span>model</span><b>Qwen 2.5 7B</b></div><div><span>temperature</span><b>0</b></div><div><span>max tokens</span><b>60</b></div><div><span>served by</span><b>Ollama</b></div></div>
+    ${why("Why hold this fixed", `Only the context differs between routes, so any change in the answer comes from memory and routing, not from the prompt.${q.category === "temporal" ? " Temporal questions add the LoCoMo line asking for an approximate date." : ""}`)}`; }
+  case "answer": {
+    const row = (sys, label, c, chosen) => `<div class="ans"><div class="who"><span class="pill ${c}">${label}</span>${chosen ? "chosen by the router" : "not used"}</div>
+      <div class="txt">${esc(sys.answer)}</div><div class="val" style="color:${sys.f1 >= .5 ? "var(--ok)" : "var(--bad)"}">${sys.f1.toFixed(2)}</div><div class="bar"><i style="width:${sys.f1 * 100}%;background:var(--${c})"></i></div></div>`;
+    const won = ch.f1 >= other.f1;
+    return `<div class="kicker"><span class="pill ${won ? "rule" : "a"}">${won ? "router picked the better answer" : "router picked the worse answer"}</span></div><h2>Answer, scored against gold</h2>
+    <div class="gold"><small>gold answer</small><b>${esc(q.gold)}</b></div>
+    ${isG ? row(gS, "graph", "g", true) + row(fS, "flat", "f", false) : row(fS, "flat", "f", true) + row(gS, "graph", "g", false)}
+    <div class="note">${esc(NOTES[key(q)] || "")}</div>
+    <p class="small">Token F1 with stemming (the team scorer): the overlap of answer words with gold words, from 0 to 1.</p>`; }
+  case "results": {
+    const bar = (l, v, c, i) => `<div class="r"><span>${l}</span><span><i style="width:${v / 55 * 100}%;background:${c};animation-delay:${i * .15}s"></i></span><b>${v.toFixed(2)}</b></div>`;
+    return `<div class="kicker"><span class="pill n">9 held-out conversations</span></div><h2>Routing beats either system alone</h2>
+    <div class="rows">${bar("flat", 38.63, "var(--f)", 0)}${bar("graph", 38.22, "var(--g)", 1)}${bar("router", 40.42, "var(--rule)", 2)}${bar("oracle", 51.21, "var(--line)", 3)}</div>
+    <p>Overall F1, 0 to 100, on 1,388 non-adversarial questions. Router vs flat <b>+1.80</b> (95% CI +0.62 to +2.97); vs graph <b>+2.20</b> (+0.41 to +3.96).</p>
+    <div class="scroll"><table><thead><tr><th>system</th><th>temporal</th><th>single-hop</th></tr></thead><tbody>
+    <tr><td>flat</td><td>37.80</td><td>47.01</td></tr><tr><td>graph</td><td>47.34</td><td>41.19</td></tr><tr><td><b>router</b></td><td><b>46.27</b></td><td><b>46.94</b></td></tr></tbody></table></div>
+    ${why("How this was measured", "Routed replay: for each question the router picks a system and we take that system's saved, already-scored answer. conv-26 was used for development; the nine others are held out. Paired bootstrap over questions, 10,000 resamples. The oracle picks the better answer using gold, so it is a ceiling, not a router.")}`; }
+  case "limits": return `<div class="kicker"><span class="pill n">honest limits</span></div><h2>Where the router goes wrong</h2>
+    <div class="facts"><div style="--fc:var(--gs);--ft:var(--g)"><b>10.8</b><span>F1 points below the oracle</span></div><div style="--fc:var(--as);--ft:var(--a)"><b>18.7%</b><span>questions both systems miss</span></div></div>
+    <ul class="steps"><li><span><b>Fact questions sent to flat</b> lose the most. 314 flat-routed questions had a better graph answer; only 131 graph-routed ones had a better flat answer.</span></li>
+    <li><span><b>Gold keeps vague phrases.</b> Like Gina's tattoo, “a few years ago” is the gold answer, and a resolved year scores 0.</span></li>
+    <li><span><b>No router can fix a miss on both sides</b>, so retrieval and extraction quality set the real ceiling.</span></li></ul>
+    ${why("What we tried", "A fallback to the other system and learned rules for question openers did not give gains that held up under confidence intervals, so they were left out. One rule was adopted: yes/no “Did/Has …” questions go to the event layer.")}`;
+  }
+  return "";
+}
+
+function nodeVals(q) {
+  const ev = q.build.event, isG = q.chosen === G, ch = q.systems[q.chosen];
+  const V = {
+    dialog: [q.build.turn_id + (ev.date_wording ? ` “${clip(ev.date_wording, 11)}”` : ""), "var(--a)"],
+    extract: [clip(ev.name, 19), "var(--llm)"],
+    dates: [ev.date_wording ? clip(fmtDate(ev.date_resolved) || "unresolved", 19) : "session date", "var(--a)"],
+    status: [ev.status === "planned" ? "planned (open)" : ev.status, "var(--rule)"],
+    store: [ev.event_id, "var(--mem)"],
+    q: [q.conversation_id + " #" + q.qa_index, "var(--ink)"],
+    graph: [isG ? clip(ev.name, 25) : "not used", isG ? "var(--g)" : "var(--mute)"],
+    flat: [isG ? "not used" : ch.turns.length + " turns", isG ? "var(--mute)" : "var(--f)"],
+    ctx: [ch.context.split("\n").length + " lines", "var(--ink)"],
+    llm: [si > IX.llm ? "done" : "generating", "var(--llm)"],
+    ans: [clip(ch.answer, 12) + " " + ch.f1.toFixed(1), ch.f1 >= .5 ? "var(--ok)" : "var(--bad)"]
+  };
+  for (const [id, [txt, col]] of Object.entries(V)) {
+    const el = $("v-" + id), on = si >= IX[REACHED[id]] && si <= IX.answer;
+    el.textContent = on ? txt : ""; el.style.fill = col;
+  }
+}
+
+function routerScan(q, rc) {
+  timers.forEach(clearTimeout); timers = [];
+  const hitAt = q.route.stages.findIndex(x => x.id === q.route.query_type), scan = si === IX.router && !reduce;
+  q.route.stages.forEach((x, i) => {
+    const r = $("rs-" + x.id).firstElementChild, t = r.nextElementSibling;
+    const paint = state => { r.setAttribute("fill", state === "hit" ? `var(--${rc})` : state === "scan" ? "var(--as)" : "var(--bg)"); t.style.fill = state === "hit" ? "#fff" : ""; t.style.fontWeight = state === "hit" ? 700 : ""; };
+    const show = isAns(si) || si === IX.limits;
+    paint("idle");
+    if (!show) return;
+    if (!scan) { if (i === hitAt) paint("hit"); return; }
+    if (i <= hitAt) {
+      timers.push(setTimeout(() => paint("scan"), 300 + i * 220));
+      timers.push(setTimeout(() => paint(i === hitAt ? "hit" : "idle"), 300 + i * 220 + 200));
+    }
+  });
+}
+
+function render() {
+  const q = D.questions[qi], st = STEPS[si], isG = q.chosen === G, rc = isG ? "g" : "f", newQ = shownQ !== qi, cc = CHAP[st.chap];
+  shownQ = qi;
+  $("side").style.setProperty("--cc", cc);
+  [...$("picker").children].forEach((b, i) => b.setAttribute("aria-pressed", i === qi));
+  [...segs.children].forEach((b, i) => b.className = (gapAt(i) ? "gap " : "") + (i < si ? "done" : i === si ? "on" : ""));
+  $("chapName").textContent = st.chap; $("stepNo").textContent = `Step ${si + 1} of ${STEPS.length}`;
+  $("prev").disabled = si === 0; $("next").textContent = si === STEPS.length - 1 ? "Next question" : "Next";
+  const c = $("card");
+  const body = card(q, st), badge = `<span class="badge">${si + 1}</span>`;
+  c.innerHTML = (body.startsWith('<div class="kicker">') ? body.replace('<div class="kicker">', '<div class="kicker">' + badge) : `<div class="kicker">${badge}${esc(st.chap)}</div>` + body) + (st.trace ? `<p class="trace">In the live run this is <code>${st.trace}</code> of the terminal trace.</p>` : "");
+  [...c.children].forEach((el, i) => el.style.animationDelay = `${i * 70}ms`);
+  c.scrollTop = 0; c.classList.remove("enter"); void c.offsetWidth; c.classList.add("enter");
+
+  const focus = st.focus, unused = isG ? "flat" : "graph";
+  const lead = st.lead || (focus && (st.id === "retrieve" ? (isG ? "graph" : "flat") : st.id === "limits" ? "router" : focus[focus.length - 1]));
+  NODES.forEach(n => { const g = $("n-" + n.id); g.classList.toggle("dim", (!!focus && !focus.includes(n.id)) || (si >= IX.retrieve && si <= IX.answer && n.id === unused)); g.classList.toggle("on", n.id === lead); });
+  $("mini").classList.toggle("dim", !!focus && !focus.includes("store"));
+  $("rstages").classList.toggle("dim", !!focus && !focus.includes("router"));
+  $("labB").classList.toggle("dim", isAns(si)); $("labA").classList.toggle("dim", isBuild(si));
+  $("leg").classList.toggle("dim", !!focus);
+  EDGES.forEach(([id, , , ends, br]) => {
+    const off = (focus && !ends.every(e => focus.includes(e))) || (si >= IX.router && si <= IX.answer && br && br !== rc);
+    const flow = st.flow === "all" || (!off && focus && (isBuild(si) || isAns(si)));
+    $("e-" + id).classList.toggle("dim", !!off);
+    $("e-" + id).classList.toggle("flow", !!flow && !reduce);
+    if ($("l-" + id)) $("l-" + id).classList.toggle("dim", !!off);
+  });
+  routerScan(q, rc);
+  $("hot").setAttribute("opacity", si >= IX.store && si <= IX.answer ? 1 : 0);
+  $("aTokC").setAttribute("fill", `var(--${rc})`);
+  nodeVals(q);
+  camera(focus);
+  moveTok("bTok", "p-b", st.bx ? fracAt("p-b", st.bx) : 0, !!st.bx, newQ);
+  const pid = "p-" + rc;
+  moveTok("aTok", pid, st.ax ? fracAt(pid, st.ax) : 0, !!st.ax, newQ);
+  $("cmd").textContent = `python agent/memory_agent.py "${q.question}" --conv ${q.conversation_id} --trace`;
+}
+
+function go(i) { si = Math.max(0, Math.min(STEPS.length - 1, i)); render(); }
+$("prev").onclick = () => go(si - 1);
+$("next").onclick = () => { if (si === STEPS.length - 1) { qi = (qi + 1) % D.questions.length; go(IX.intro); } else go(si + 1); };
+addEventListener("keydown", e => {
+  if ($("pop").classList.contains("open")) { if (e.key === "Escape") $("pop").classList.remove("open"); return; }
+  if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); $("next").click(); }
+  else if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); go(si - 1); }
+  else if (/^[1-9]$/.test(e.key) && D.questions[+e.key - 1]) { qi = +e.key - 1; go(si); }
+});
+$("runBtn").onclick = () => $("pop").classList.add("open");
+$("close").onclick = () => $("pop").classList.remove("open");
+$("pop").onclick = e => { if (e.target === $("pop")) $("pop").classList.remove("open"); };
+$("copy").onclick = () => navigator.clipboard?.writeText($("cmd").textContent).then(() => { $("copy").textContent = "Copied"; setTimeout(() => $("copy").textContent = "Copy command", 1500); });
+const fitObs = new ResizeObserver(() => camera(STEPS[si].focus));
+fitObs.observe($("fig"));
+go(0);
+}
+</script>
+</body>
+</html>

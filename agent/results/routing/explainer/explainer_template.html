@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time-Aware Event Memory</title>
+<meta name="claude:search" content="An interactive, diagram-centred walkthrough of a capstone project on time-aware event memory for conversational agents, evaluated on LoCoMo. One live architecture diagram with three pipelines (build the memory, answer a question, evaluate) and 14 stages; pressing Next moves the camera to each stage and opens a card with its input, what it does, its output and owner, following one real question end to end. The tour ends at the Results node with charts: results by category, correct dates, development, plan questions, router results, limits and team.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE a capstone talk for a professor: clear first, colourful where it helps
+   IDEA one live architecture diagram; each Next press flies the camera to the next stage and opens its card
+   PICTURE three coloured pipelines (build violet, answer coral, evaluate green) with memory stores between them
+   COLOUR navy canvas; violet = build/events, coral = our graph system, cyan = flat baseline, amber = dates, green = evaluate/correct
+   TYPE Manrope headings, Inter text, JetBrains Mono for data
+   LAYOUT laptop: diagram fills the stage, card docked right; phone: diagram on top, card as a bottom sheet */
+:root{color-scheme:dark;
+--night:#0b0e2b;--night2:#161b47;--ink:#eef0ff;--mute:#aab0dc;--line:#2a3068;--card:#1b2154;--bg:#11163d;
+--nInk:#eef0ff;--nMute:#aab0dc;--nLine:#2a3068;
+--hot:#ff4f7b;--cool:#22aee3;--sun:#ffb020;--sunInk:#ffb020;--vio:#7b61ff;--ok:#1fbf86;--copy:#ff8a3d;--gray:#3a3f6a;
+--A:#9d8cff;--B:#ff6f93;--C:#2fd39a}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--night);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+h3{font-size:17px;font-weight:700;margin:0 0 6px;color:#fff}
+p{margin:0 0 10px}
+code,.mono{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace;font-size:.86em}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+/* chrome */
+.topbar{display:flex;align-items:center;gap:16px;padding:10px max(2.4vw,14px);border-bottom:1px solid var(--line)}
+.topbar b{font:800 16px Manrope,sans-serif}
+.topbar #chap{color:var(--mute);font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:10px max(2.4vw,14px);border-top:1px solid var(--line)}
+.ctl button{border:1px solid var(--line);background:var(--night2);border-radius:10px;min-height:44px;padding:0 18px;font-weight:600;color:#fff}
+.ctl button:disabled{opacity:.35;cursor:default}
+.ctl #next{background:var(--hot);border-color:var(--hot);min-width:8.5em}
+.mid{display:grid;gap:6px}
+.segs{display:flex;gap:3px}
+.segs button{flex:1;height:16px;border:0;background:none;padding:0;min-height:0;position:relative}
+.segs button::after{content:"";position:absolute;inset:6px 0;border-radius:3px;background:#262d60}
+.segs button.done::after{background:#4a5192}.segs button.on::after{background:#fff}
+.status{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;color:var(--mute)}
+/* stage: diagram + card */
+.stage{position:relative;min-height:0;overflow:hidden;background:radial-gradient(120% 90% at 0% 0%,#141a48 0%,transparent 60%),#0c1030}
+#dia{position:absolute;inset:0;width:100%;height:100%;display:block}
+#dia text{font-family:Inter,sans-serif;pointer-events:none}
+.nd{cursor:pointer;transition:opacity .5s}
+.nd rect.box{fill:#121845;stroke-width:2;transition:fill .5s,stroke-width .3s}
+.nd .t{font:700 15px Manrope,sans-serif;fill:#fff}
+.nd .k{font:600 12px Inter,sans-serif}
+.nd .num{font:800 13px Manrope,sans-serif;fill:#fff}
+.mode-step .nd{opacity:.38}
+.mode-step .nd.done,.mode-step .nd.now{opacity:1}
+.nd.done rect.box{fill:color-mix(in srgb,var(--c) 20%,#121845)}
+.nd.now rect.box{fill:color-mix(in srgb,var(--c) 34%,#121845);stroke-width:3.5}
+.nd .ring{display:none}
+.nd.now{filter:drop-shadow(0 0 12px color-mix(in srgb,var(--c) 50%,transparent))}
+.nd:hover rect.box{stroke-width:3.5}
+.nd .mini circle{fill:#121845;stroke:var(--c);stroke-width:2.5}
+.nd.done .mini circle,.nd.now .mini circle{fill:var(--c)}
+.nd .mini text{font:800 11px Manrope,sans-serif;fill:#fff}
+.lane{cursor:pointer}
+.lane .band{fill:var(--lc);fill-opacity:.035;stroke:var(--lc);stroke-opacity:.22;stroke-width:1;transition:fill-opacity .4s,stroke-opacity .3s}
+.lane.col .band{fill-opacity:.09}
+.lane:hover .band,.lane:focus-visible .band{stroke-opacity:.6}
+.lane:focus{outline:none}
+.lt{font:800 13px Manrope,Inter,sans-serif;fill:var(--lc);letter-spacing:1px}
+.lt .sub{font:500 13.5px Inter,sans-serif;fill:#aab0dc;letter-spacing:0}
+.lt .hint{font:600 12.5px Inter,sans-serif;fill:#fff;letter-spacing:0}
+#slabel{font:800 12.5px Inter,sans-serif;fill:#aab0dc;letter-spacing:1.5px}
+#callout{opacity:0;transition:opacity .5s;pointer-events:none}
+#callout.on{opacity:1}
+#callout rect{fill:#0a0e2e;stroke:var(--c);stroke-width:1.5}
+#callout text{font:700 14px Inter,sans-serif;fill:#fff}
+.edge{fill:none;stroke:#2b3266;stroke-width:2;transition:stroke .5s}
+.edge.done{stroke:var(--c);stroke-opacity:.5}
+.edge.flow{stroke:var(--c);stroke-dasharray:7 9;animation:dash 1.4s linear infinite;stroke-width:2.6}
+@keyframes dash{to{stroke-dashoffset:-18}}
+.pill{transition:opacity .4s}
+/* card */
+.card{position:absolute;top:16px;right:16px;bottom:16px;width:min(640px,46%);background:#11163a;border:1px solid #232a5c;border-radius:20px;display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.card .hd{padding:18px 22px 12px;border-bottom:1px solid #232a5c;border-top:3px solid var(--c)}
+.card .kick{font:700 12.5px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
+.card h2{font-size:clamp(22px,2.2vw,28px);font-weight:800;color:#fff;margin:4px 0 6px;display:flex;gap:12px;align-items:center}
+.card h2 .sn{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:var(--c);font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--mute)}
+.chips code{background:var(--card);border-radius:6px;padding:2px 7px;font-size:12px;color:#d6daff}
+.k{font-weight:700;border-radius:999px;padding:2px 10px;font-size:12px;color:#fff}
+.k-llm{background:var(--vio)}.k-rule{background:#0f9d6c}.k-enc{background:#1a8fbf}.k-data{background:#5b6194}
+.who::before{content:"owner: ";opacity:.75}
+.card .bd{overflow-y:auto;padding:14px 22px 20px}
+.card .bd>*{animation:up .5s cubic-bezier(.2,.7,.2,1) both}
+.card .bd>*:nth-child(2){animation-delay:.12s}.card .bd>*:nth-child(3){animation-delay:.24s}.card .bd>*:nth-child(4){animation-delay:.36s}.card .bd>*:nth-child(5){animation-delay:.48s}.card .bd>*:nth-child(n+6){animation-delay:.6s}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.lede{color:var(--mute);font-size:15.5px}
+/* in / does / out: summary strip, then sections that fold */
+.flow3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:2px 0 12px}
+.flow3 button{position:relative;text-align:left;background:#151b44;border:1px solid #262d60;border-radius:12px;padding:8px 11px;font-size:13.5px;line-height:1.35;color:#fff}
+.flow3 button:nth-child(2){border-color:color-mix(in srgb,var(--c) 55%,#262d60)}
+.flow3 button:hover{background:#1c2354}
+.flow3 small{display:block;font:700 10.5px Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+.flow3 button:not(:last-child)::after{content:"›";position:absolute;right:-12px;top:50%;transform:translateY(-52%);font:800 18px Manrope,sans-serif;color:var(--c)}
+.st>em{cursor:pointer;display:flex!important;justify-content:space-between;align-items:center;gap:8px;user-select:none}
+.st>em::after{content:"";flex:none;width:7px;height:7px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg);transition:transform .3s;margin:0 4px 3px 0}
+.st.closed>em::after{transform:rotate(-45deg);margin-bottom:0}
+.st>em:hover{color:#fff}
+.stb{display:grid;grid-template-rows:1fr;transition:grid-template-rows .35s ease}
+.stb>div{overflow:hidden}
+.st.closed>.stb{grid-template-rows:0fr}
+.st.closed{padding-bottom:6px}
+.st.flash{animation:flash 1s ease}
+@keyframes flash{30%{background:color-mix(in srgb,var(--c) 14%,transparent)}}
+@media(min-width:901px){
+.card.wide{top:auto;left:16px;right:16px;width:auto;height:min(50%,420px)}
+.card.wide .hd{padding:12px 22px 10px}.card.wide h2{font-size:22px;margin:2px 0 0}
+.card.wide .bd{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto minmax(0,1fr);gap:0 26px;overflow:hidden;padding:12px 22px 14px}
+.card.wide .lede{grid-area:1/1;font-size:14.5px;margin-bottom:8px}
+.card.wide .qpick{grid-area:2/1;overflow-y:auto;align-content:start;margin:0}
+.card.wide .qpick{gap:5px}.card.wide .qpick button{padding:6px 11px;font-size:14px}
+.card.wide #qview{grid-area:1/2/3/3;overflow-y:auto;padding-right:6px}}
+.ido{display:grid;gap:0;position:relative;padding-left:22px}
+.ido::before{content:"";position:absolute;left:5px;top:14px;bottom:14px;width:2px;border-radius:2px;background:#2b3266}
+.st{position:relative;padding:10px 0 12px;border-bottom:1px solid #20275a;font-size:15px;line-height:1.55}
+.st:last-child{border-bottom:0}
+.ido[style*="padding-left:0"] .st::before,.ido[style*="padding-left:0"]::before{display:none}
+.st::before{content:"";position:absolute;left:-22px;top:15px;width:12px;height:12px;border-radius:50%;background:var(--d,#6c73a8);box-shadow:0 0 0 3px #11163a}
+.st>em{display:block;font:700 11.5px Inter,sans-serif;letter-spacing:.07em;text-transform:uppercase;font-style:normal;color:var(--mute);margin-bottom:4px}
+.st.do{--d:var(--c)}.st.out{--d:var(--c2,var(--c))}
+.st p{margin:0 0 6px}.st ul,.st ol{margin:0;padding-left:20px}.st li{margin-bottom:3px}
+.codeblk{font:500 12.5px/1.55 "JetBrains Mono",ui-monospace,monospace;background:#070a22;border:1px solid var(--line);color:#dfe3ff;border-radius:10px;padding:9px 11px;white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0 0}
+.hs{color:#ffcf66}.hc{color:#ff9d5c;font-weight:700}.hg{color:#4fe0a8;font-weight:700}.hm{color:#8b91c2}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;font-size:14px}
+.kv span:nth-child(odd){color:var(--mute);font-size:12.5px;padding-top:1px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.facts div{border-left:3px solid var(--c);padding:2px 10px;font-size:13.5px;color:var(--mute)}
+.facts b{display:block;font:800 18px/1.15 Manrope,sans-serif;color:#fff}
+.rtable{width:100%;border-collapse:collapse;font-size:14px}
+.rtable td{padding:4px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.rtable td:first-child{font-weight:600;white-space:nowrap}
+.rtable td.m{font-family:"JetBrains Mono",monospace;font-size:12.5px;white-space:nowrap}
+.bubble{background:#0d1238;border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:9px 12px;font-size:14.5px}
+.bubble small{display:block;color:var(--mute);font-size:12.5px;margin-bottom:2px}
+mark{background:var(--sun);color:#1b1400;border-radius:4px;padding:0 4px;font-weight:700}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:6px}
+.vs div{border-radius:12px;padding:8px 11px;font-size:13.5px}
+.vs b{display:block;font:700 17px Manrope,sans-serif;margin-top:1px;color:#fff}
+.vs small{font-size:12.5px;color:var(--mute)}
+.vs .bad{background:color-mix(in srgb,var(--cool) 16%,#0d1238);border:1px solid color-mix(in srgb,var(--cool) 45%,transparent)}
+.vs .good{background:color-mix(in srgb,var(--hot) 15%,#0d1238);border:1px solid color-mix(in srgb,var(--hot) 50%,transparent)}
+.story{border-radius:16px;padding:12px 14px;background:var(--card);display:grid;gap:8px;margin-bottom:10px}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.kpi{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:rgba(255,255,255,.04)}
+.kpi b{display:block;font:800 27px/1 Manrope,sans-serif;margin-bottom:6px}
+.kpi span{font-size:13.5px;color:var(--mute)}
+.hint{border-radius:12px;padding:10px 12px;background:color-mix(in srgb,var(--sun) 13%,transparent);border:1px solid color-mix(in srgb,var(--sun) 40%,transparent);font-size:14.5px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute);margin-top:6px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.units{display:flex;flex-wrap:wrap;gap:2px;margin:6px 0 8px}
+.units i{width:7px;height:7px;border-radius:2px;display:block}
+.catrow{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}
+.sessbars{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;align-items:end;height:110px;margin:24px 0 4px}
+.sessbars div{background:linear-gradient(var(--sun),color-mix(in srgb,var(--sun) 40%,var(--hot)));border-radius:6px 6px 2px 2px;position:relative;animation:gy 1s cubic-bezier(.2,.7,.2,1) both;transform-origin:bottom}
+.sessbars span{position:absolute;top:-20px;left:0;right:0;text-align:center;font:700 12.5px Inter,sans-serif}
+.gx{animation:gx 1s cubic-bezier(.2,.7,.2,1) both;transform-origin:left}
+.pop{animation:popin .5s both}
+@keyframes gx{from{transform:scaleX(0)}}@keyframes gy{from{transform:scaleY(0)}}@keyframes popin{from{opacity:0;transform:scale(.4)}}
+@keyframes drop{from{opacity:0;transform:translateY(-14px)}}@keyframes draw{from{stroke-dashoffset:700}to{stroke-dashoffset:0}}
+.tl-dot{animation:drop .6s cubic-bezier(.2,.8,.2,1) both}
+.tl-arc{stroke-dasharray:700;animation:draw 1.3s ease-out both}
+.anat{font:500 12.5px/1.95 "JetBrains Mono",monospace;background:#070a22;border:1px solid var(--line);border-radius:12px;padding:10px 12px;overflow-wrap:anywhere}
+.anat span{border-bottom:3px solid var(--c);background:color-mix(in srgb,var(--c) 16%,transparent);border-radius:2px}
+.hbar{display:flex;height:20px;border-radius:10px;overflow:hidden;margin:6px 0}
+.hbar i{display:block;height:100%}
+.matrix{display:grid;grid-template-columns:repeat(10,11px);gap:4px;margin:6px 0}
+.matrix i{width:11px;height:11px;border-radius:50%;background:var(--gray);display:block}
+.matrix i.y{background:var(--ok)}
+.big{font:800 32px/1 Manrope,sans-serif}
+.ladder{display:grid;gap:4px;margin-top:4px}
+.rung{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:8px;align-items:center;border-radius:10px;padding:4px 8px;background:#0d1238;border:1.5px solid var(--line);font-size:13.5px;line-height:1.3}
+.rung>i{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font:800 11.5px Manrope,sans-serif;font-style:normal;background:var(--line);color:#fff}
+.rung small{display:block;color:var(--mute);font-size:12px}
+.rung .to{font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px;color:#fff;white-space:nowrap}
+.rung.miss{opacity:.55}.rung.miss .to::before{content:"\2717  "}
+.rung.hit{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,#0d1238)}
+.rung.hit>i{background:var(--ok)}
+.rank{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0}
+.rank span{font:600 12.5px "JetBrains Mono",monospace;border-radius:7px;padding:3px 7px;color:#fff}
+.rank .g{background:var(--hot)}.rank .f{background:#1a8fbf}.rank .x{outline:2.5px solid var(--sun);outline-offset:1px}
+.tok{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:4px 0}
+.tok span{font:600 13px "JetBrains Mono",monospace;border-radius:7px;padding:2px 8px;background:var(--gray)}
+.tok span.y{background:var(--ok);color:#04261a}
+.tok span.l{background:none;min-width:3.6em;padding-left:0}
+.tok b{font:800 15px Manrope,sans-serif;margin-left:auto}
+.convs{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.convs span{border-radius:7px;padding:3px 7px;font:600 12px "JetBrains Mono",monospace;background:color-mix(in srgb,var(--ok) 24%,transparent)}
+.convs span.dev{background:color-mix(in srgb,var(--sun) 32%,transparent)}
+.schema{width:100%;height:auto;display:block;margin-top:4px}
+/* results */
+.recipe{width:100%;border-collapse:collapse;font-size:13.5px}
+.recipe th,.recipe td{padding:8px 5px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
+.recipe th{font-weight:600;color:var(--mute);font-size:12px}
+.recipe td:first-child,.recipe th:first-child{text-align:left}
+.recipe td:first-child{font:500 12.5px "JetBrains Mono",monospace}
+.recipe tr.main td{background:color-mix(in srgb,var(--hot) 13%,transparent)}
+.recipe tbody tr{animation:up .45s both}
+.yes{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--c,var(--ok))}
+.no{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid var(--gray)}
+.scroll{overflow-x:auto}
+.gbars{display:grid;gap:10px}
+.gbars .r{display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px;align-items:center}
+.gbars .set{display:grid;gap:3px}
+.gbars .set div{display:grid;grid-template-columns:minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:13px}
+.gbars .set i{display:block;height:9px;border-radius:5px}
+.gbars .set span{text-align:right;color:var(--mute)}
+.dhead,.daxis{display:grid;grid-template-columns:7.2em minmax(0,1fr) 6.4em;gap:12px;font-size:12.5px;color:var(--mute)}
+.dhead span:last-child{text-align:right}
+.daxis div{position:relative;height:18px}
+.daxis div span{position:absolute;transform:translateX(-50%)}
+.dumb .r{display:grid;grid-template-columns:7.2em minmax(0,1fr) 6.4em;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);animation:up .5s both}
+.dumb .r.all{border-top:2px solid var(--ink)}
+.dumb .name{font-weight:700;font-size:14.5px}
+.dumb .name small{display:block;font-weight:400;color:var(--mute);font-size:12px}
+.dumb .track{position:relative;height:30px}
+.dumb .seg{position:absolute;top:13px;height:5px;border-radius:3px}
+.dumb .pt{position:absolute;top:6px;width:18px;height:18px;border-radius:50%;margin-left:-9px;border:3px solid #111640}
+.dumb .lab{position:absolute;top:-11px;font-size:11.5px;color:var(--mute);white-space:nowrap}
+.dumb .diff{text-align:right;font:800 20px Manrope,sans-serif}
+.dumb .diff small{display:block;font:500 11.5px Inter,sans-serif;color:var(--mute)}
+.waffle{display:grid;grid-template-columns:repeat(29,minmax(0,1fr));gap:2px;margin:6px 0}
+.waffle i{aspect-ratio:1;border-radius:2px;background:var(--gray);display:block}
+.waffle i.r{background:var(--ok)}.waffle i.c{background:var(--copy)}
+.wnum{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px}
+.wnum b{font:800 26px/1 Manrope,sans-serif;display:block}
+.lolli{display:grid;gap:6px}
+.lolli .r{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:13.5px}
+.lolli .r small{display:block;color:var(--mute);font-size:11.5px;font-family:"JetBrains Mono",monospace}
+.lolli .bar{height:12px;border-radius:6px;display:block}
+.lolli .v{font:700 15px Manrope,sans-serif;text-align:right}
+.callout{border-radius:12px;padding:10px 12px;background:color-mix(in srgb,var(--sun) 14%,transparent);border:1px solid color-mix(in srgb,var(--sun) 45%,transparent);font-size:14px;margin-top:10px}
+.pq{display:grid;gap:10px}
+.pq .r{display:grid;grid-template-columns:10em minmax(0,1fr) 3.6em;gap:10px;align-items:center}
+.pq .r>span:first-child{font:500 12.5px "JetBrains Mono",monospace}
+.pq .strip{display:flex;flex-wrap:wrap;gap:3px}
+.pq .strip i{width:10px;height:10px;border-radius:50%;background:var(--gray);display:block}
+.pq .strip i.h{background:var(--vio)}.pq .strip i.p{background:var(--sun)}.pq .strip i.s{background:var(--cool)}
+.pq .strip b{width:7px}
+.pq .acc{font:800 18px Manrope,sans-serif;text-align:right}
+.rbars{display:grid;gap:10px}
+.rbars .r{display:grid;grid-template-columns:4.6em minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-weight:600;font-size:14.5px}
+.rbars i{display:block;height:24px;border-radius:7px}
+.rbars b{text-align:right;font:800 17px Manrope,sans-serif}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cards div{border-radius:14px;padding:11px 13px;background:var(--card);border-top:4px solid var(--c)}
+.cards b{display:block;font:700 15.5px Manrope,sans-serif;margin-bottom:3px;color:#fff}
+.cards p{font-size:13.5px;margin:0;color:var(--mute)}
+.team{display:grid;gap:10px}
+.team div{border-radius:14px;padding:11px;background:var(--card);display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center}
+.team i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:800 15px Manrope,sans-serif;font-style:normal;color:#0b0e2b;background:var(--c)}
+.team b{font:700 15.5px Manrope,sans-serif;color:#fff;display:block}
+.team span{font-size:13.5px;color:var(--mute)}
+.foot{font-size:12.5px;color:var(--mute);margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+.tlwrap{position:relative;height:300px}
+.tlwrap svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+/* example-question explorer */
+.qpick{display:grid;gap:6px;margin:4px 0 14px}
+.qpick button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;text-align:left;border:1px solid #262d60;background:#151b44;border-radius:12px;padding:9px 12px;font-size:14.5px;color:#fff}
+.qpick button small{font-size:12px;color:var(--mute);white-space:nowrap}
+.qpick button[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 16%,#151b44)}
+.qpick button:hover{border-color:#4a5192}
+.rchips{display:flex;flex-wrap:wrap;gap:5px;margin:2px 0 6px}
+.rchips span{font-size:12.5px;border-radius:999px;padding:2px 9px;border:1px solid #2b3266;color:var(--mute)}
+.rchips span.hit{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,transparent);color:#fff;font-weight:700}
+.tline{font-size:13.5px;color:var(--mute);margin:3px 0;overflow-wrap:anywhere}
+.tline b{color:#fff;font-family:"JetBrains Mono",monospace;font-size:12px;margin-right:4px}
+.ans2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:4px}
+.ans2 div{border-radius:12px;padding:8px 11px;border:1px solid #2b3266;font-size:13px;color:var(--mute)}
+.ans2 div.used{border-color:var(--c2)}
+.ans2 b{display:block;color:#fff;font:700 15px/1.35 Manrope,sans-serif;margin:2px 0}
+.ans2 i{font-style:normal;font-weight:700}
+.verdict{margin-top:10px;font-size:14px;border-radius:10px;padding:8px 11px;background:#151b44}
+.tools{margin-left:auto;display:flex;gap:8px;align-items:center}
+.topbar .tools button{margin:0;font-size:13.5px;font-weight:600;color:#fff;border-radius:9px;padding:6px 11px;white-space:nowrap;background:#1b2154;border:1px solid #2b3266}
+.topbar #tryq{background:var(--hot);border-color:var(--hot)}
+.mode{display:flex;border:1px solid #2b3266;border-radius:10px;overflow:hidden}
+.topbar .mode button{border:0;border-radius:0;background:none;color:var(--mute)}
+.topbar .mode button[aria-pressed=true]{background:#fff;color:#0b0e2b}
+.topbar #det[aria-pressed=true]{border-color:var(--sun);color:var(--sun)}
+body:not(.det) .chips code,body:not(.det) .chips .who{display:none}
+/* chapter bar */
+.chapbar{display:flex;gap:10px}
+.grp{display:grid;grid-template-columns:minmax(0,1fr);gap:1px;min-width:0}
+.ctl .grp>button{border:0;background:none;padding:0;min-height:0;border-radius:0;text-align:left;font:700 11px Inter,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctl .grp>button:hover{color:#fff}
+.ctl .segs button{padding:0;min-width:0}
+.ctl .grp.on>button{color:var(--c)}
+.ctl .pbtns{display:flex;gap:6px}
+.ctl .pbtns button{min-height:0;padding:1px 9px;font-size:12.5px;border-radius:7px;font-weight:600;color:var(--mute)}
+.ctl .pbtns button[aria-pressed=true]{color:var(--sun);border-color:var(--sun)}
+/* intro */
+.big1{font:800 clamp(20px,2vw,24px)/1.3 Manrope,sans-serif;color:#fff;margin:2px 0 14px}
+.choose{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:0 0 14px}
+.choose button{text-align:left;border-radius:14px;padding:11px 14px;border:1px solid #2b3266;background:#151b44;color:#fff;font:700 16px Manrope,sans-serif}
+.choose button small{display:block;font:500 13px Inter,sans-serif;color:var(--mute);margin-top:3px}
+.choose button:first-child{background:var(--hot);border-color:var(--hot)}.choose button:first-child small{color:#ffe3ea}
+/* why it matters */
+.why{border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 10%,transparent);border-radius:0 10px 10px 0;padding:8px 12px;font-size:14.5px;line-height:1.45;margin:0 0 12px;color:#fff}
+.why b{display:block;font:700 10.5px Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--c);margin-bottom:1px}
+/* glossary */
+.gl{border-bottom:1.5px dotted currentColor;cursor:help}
+.gl:focus{outline:none;background:rgba(255,255,255,.1)}
+#tip{position:fixed;z-index:20;max-width:290px;background:#fff;color:#0b0e2b;font-size:13.5px;line-height:1.4;border-radius:10px;padding:8px 11px;box-shadow:0 8px 24px rgba(0,0,0,.45);pointer-events:none;opacity:0;transition:opacity .15s;left:0;top:0}
+#tip.on{opacity:1}
+#tip b{display:block;font:700 12.5px Manrope,sans-serif}
+.ans2 small{display:block;font-size:12px;margin-top:1px}
+/* overlays on the diagram: legend, the question we follow, speaker notes */
+#ovl{position:absolute;top:12px;left:16px;z-index:2;display:grid;gap:8px;justify-items:start;width:min(540px,calc(54% - 32px));pointer-events:none}
+#legend{display:flex;flex-wrap:wrap;gap:3px 12px;font-size:12.5px;color:var(--mute);background:rgba(11,14,43,.85);border-radius:10px;padding:4px 10px}
+#legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+#follow{background:rgba(11,14,43,.9);border:1px solid #2b3266;border-radius:12px;padding:6px 12px;font-size:13.5px;line-height:1.4;animation:up .5s both}
+#follow.off{display:none}
+#follow small{display:block;font:700 10.5px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+#follow b{color:var(--sun)}
+#notes{display:none;background:#fff8e6;color:#1b1400;border-radius:12px;padding:9px 13px;font-size:14.5px;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.4);pointer-events:auto}
+#notes.on{display:block}
+#notes b{display:block;font:700 10.5px Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#8a6200}
+.card.slim{width:min(470px,36%)}
+/* zoomed out: drop sub-labels so the titles stay readable */
+.nd .full .k,.lt .sub{transition:opacity .4s}
+.far .nd .full .k,.far .lt .sub{opacity:0}
+.far .nd .full .t{transform:translateY(6px)}
+@media(max-width:900px){
+.card.slim{width:auto}
+#ovl{left:8px;right:8px;width:auto}
+.ctl .pbtns{display:none}
+.card{top:auto;left:8px;right:8px;bottom:8px;width:auto;height:58%;border-radius:18px}
+.ctl .hint2{display:none}
+.topbar #chap{display:none}
+}
+@media(max-width:700px){.topbar>b,#det{display:none}.topbar .lg{display:none}}
+@media(max-width:560px){
+.choose{grid-template-columns:minmax(0,1fr)}
+#legend{font-size:11px;gap:2px 8px;padding:3px 8px}
+.chapbar{gap:5px}.segs{gap:2px}
+#follow small{display:none}#follow{font-size:12.5px;padding:5px 10px}
+.big1{font-size:19px}
+.ctl{gap:10px}.ctl button{padding:0 12px}.ctl #next{min-width:0}
+.vs,.cards,.kpis,.ans2{grid-template-columns:minmax(0,1fr)}
+.lolli .r{grid-template-columns:minmax(0,1fr) 3em}.lolli .r .bar{grid-column:1/-1;grid-row:2}
+.pq .r{grid-template-columns:minmax(0,1fr) 3.6em}.pq .strip{grid-column:1/-1;grid-row:2}
+.dhead,.daxis,.dumb .r{grid-template-columns:5.6em minmax(0,1fr) 4.4em;gap:8px}.dumb .diff{font-size:16px}
+.gbars .r{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="tip" role="tooltip"></div>
+<header class="topbar"><b>Time-Aware Event Memory</b><span id="chap"></span><div class="tools">
+ <div class="mode" role="group" aria-label="Tour length"><button type="button" data-m="quick" aria-pressed="false">Quick tour</button><button type="button" data-m="full" aria-pressed="true">Full tour</button></div>
+ <button type="button" id="det" aria-pressed="false" title="Show file paths and owners on each stage">Details</button>
+ <button type="button" id="tryq">Try <span class="lg">example </span>questions</button></div></header>
+<main class="stage" id="stage">
+ <svg id="dia" role="img" aria-label="Architecture diagram: build the memory, answer a question, evaluate"></svg>
+ <div id="ovl"><div id="legend"><span><i style="background:var(--hot)"></i>our graph system</span><span><i style="background:var(--cool)"></i>flat baseline</span><span><i style="background:var(--sun)"></i>dates</span><span><i style="background:var(--ok)"></i>correct</span><span><i style="background:var(--vio)"></i>LLM / events</span></div>
+  <div id="follow" class="off" aria-live="polite"></div><div id="notes" aria-live="polite"></div></div>
+ <section class="card" id="card" aria-live="polite"><div class="hd" id="hd"></div><div class="bd" id="bd"></div></section>
+</main>
+<nav class="ctl" aria-label="Walkthrough controls">
+ <button id="prev" type="button">Back</button>
+ <div class="mid"><div class="chapbar" id="segs"></div><div class="status"><span id="count"></span><span class="hint2">&larr; &rarr; &middot; click any box &middot; dotted words explain themselves</span><span class="pbtns"><button type="button" id="notesB" aria-pressed="false" title="Speaker notes (N)">Notes</button><button type="button" id="play" aria-pressed="false">&#9654; Auto-play</button></span></div></div>
+ <button id="next" type="button">Next</button>
+</nav>
+
+<!-- ======================= card bodies ======================= -->
+<template id="t-intro">
+ <p class="big1">We give chat memory a calendar: dated events that know whether they happened or were only planned. It gets dates right about three times as often.</p>
+ <div class="choose"><button type="button" data-m="quick">Quick tour<small>8 steps, about 5 minutes</small></button><button type="button" data-m="full">Full tour<small>all 14 stages and every result, 27 steps</small></button></div>
+ <div class="ido" style="padding-left:0"><div class="st closed" style="border:0"><em>Key numbers</em>
+ <div class="kpis" style="margin-top:4px">
+  <div class="kpi"><b style="color:var(--hot)">+9.2 F1</b><span>on temporal questions vs the fair baseline (p &lt; 0.0001)</span></div>
+  <div class="kpi"><b style="color:var(--ok)">162 vs 50</b><span>correct dates out of 261, about three times as many</span></div>
+  <div class="kpi"><b style="color:var(--copy)">124 &rarr; 20</b><span>answers that wrongly copy the session date</span></div>
+  <div class="kpi"><b style="color:var(--sun)">33% &rarr; 89%</b><span>plan-to-outcome link precision after filtering</span></div>
+ </div></div></div>
+ <p style="color:var(--mute);font-size:14.5px">The diagram is the whole system: <b style="color:var(--A)">build the memory</b> once per conversation, <b style="color:var(--B)">answer a question</b> in seconds, <b style="color:var(--C)">evaluate</b> every answer. Click any box to jump to it. Words with a dotted underline show a short definition.</p>
+</template>
+
+<template id="t-problem">
+ <p class="lede">Retrieval finds turns that sound like the question. Two kinds of question break it. Both are real LoCoMo questions.</p>
+ <div class="story"><h3>1. Relative time</h3>
+  <div class="bubble"><small>Deborah, session of 1 February 2023</small>Oh, by the way, I met my new neighbor Anna <mark>yesterday</mark>!</div>
+  <div style="font-size:14px">Question: <b>When did Deborah meet Anna?</b> &nbsp;Gold: 31 January 2023</div>
+  <div class="vs"><div class="bad"><small>flat retrieval</small><b>1 February 2023</b><small>copies the session date</small></div><div class="good"><small>event memory</small><b>31 January 2023</b><small>&ldquo;yesterday&rdquo; resolved by rule</small></div></div></div>
+ <div class="story"><h3>2. Plans versus outcomes</h3>
+  <div class="bubble"><small>Jolene, late in the conversation</small>Let's plan for <mark>next month</mark> - I'll check my schedule and let you know.</div>
+  <div style="font-size:14px">Question: <b>Has Jolene tried surfing?</b> &nbsp;Gold: no</div>
+  <div class="vs"><div class="bad"><small>flat retrieval</small><b>Yes, she has</b><small>surfing talk looks like surfing</small></div><div class="good"><small>event memory</small><b>No, only planned</b><small>stored as an open plan</small></div></div></div>
+ <div class="hint">We follow the Deborah question through every stage it passes.</div>
+</template>
+
+<template id="t-data">
+ <p>10 conversations between two people, each <b>19 to 32 sessions</b> over months, with <b>1,986 questions</b> that have gold answers. Every answer in this project comes from one local model, Qwen 2.5 7B, at temperature 0.</p>
+ <h3>1,986 questions, one square each</h3><div class="units" id="units"></div><div class="catrow" id="cats"></div>
+ <p style="font-size:13.5px;color:var(--mute);margin-top:8px">Adversarial questions ask about things never said: a good system declines. They are scored apart and left out of overall F1.</p>
+ <h3 style="margin-top:6px">Sessions in each conversation</h3><div class="sessbars" id="sessbars"></div>
+</template>
+
+<template id="t-s1">
+ <p class="lede">Layer 1: every turn kept word for word, so any answer can be traced back to what was said.</p>
+ <div class="ido">
+  <div class="st"><em>In</em>LoCoMo JSON, session by session:
+<div class="codeblk"><span class="hm">"session_3_date_time":</span> <span class="hs">"7:03 pm on 1 February, 2023"</span>
+{<span class="hm">"speaker":</span> "Deborah", <span class="hm">"dia_id":</span> "D3:4", <span class="hm">"text":</span> "… I met my new neighbor Anna yesterday!"}</div></div>
+  <div class="st do"><em>What it does</em><ul><li>Flattens the JSON to <b>one row per turn</b>, with conversation, session, dialogue ID, speaker, text, session date and photo caption.</li><li>Builds a <b>TF-IDF index</b> over all turns: lowercased, stop words removed, single words and word pairs. Search is <b>cosine similarity</b> within one conversation.</li></ul></div>
+  <div class="st out"><em>Out: one row of Layer 1</em><div class="kv"><span>conversation</span><span>conv-48, session 3</span><span>dialogue ID</span><span><b>D3:4</b> &middot; Deborah</span><span>text</span><span>&ldquo;… I met my new neighbor Anna yesterday!&rdquo;</span><span>session date</span><span>7:03 pm on 1 February, 2023</span></div></div>
+ </div>
+ <div class="facts"><div><b>5,882 turns</b>in Layer 1</div><div style="--c:var(--cool)"><b>Flat baseline</b>uses only this layer</div></div>
+</template>
+
+<template id="t-s2">
+ <p class="lede">The only build step that uses the large model. It reads one session at a time and writes down what happened or was planned.</p>
+ <div class="ido">
+  <div class="st"><em>In: one session</em>
+<div class="codeblk">Conversation date: <span class="hs">7:03 pm on 1 February, 2023</span>
+[D3:4] Deborah: … I met my new neighbor Anna <span class="hs">yesterday</span>!
+[D3:5] Jolene: How did you two meet?
+List every event in this conversation.</div></div>
+  <div class="st do"><em>What it does</em><ul><li><b>Qwen 2.5 7B</b>, run locally with Ollama, one call per session.</li><li>An <b>event</b> is something that happened or is planned for a time, not an opinion or feeling. <b>Status</b>: occurred, planned or cancelled. The <b>time phrase</b> is copied exactly as spoken, plus 1 to 3 <b>evidence</b> turns.</li><li>Output must fit a fixed <b>JSON schema</b> (pydantic).</li></ul></div>
+  <div class="st out"><em>Out: one event</em>
+<div class="codeblk">{"name": "meeting new neighbor Anna", "status": "occurred",
+ "date_wording": <span class="hs">"yesterday"</span>, "date_resolved": <span class="hc">"2023-02-01"</span>,
+ "people": ["Deborah", "Anna"], "evidence": ["D3:6", "D3:8"]}</div>
+   <p style="font-size:13.5px;margin:6px 0 0"><span class="hc">2023-02-01 is wrong.</span> The model wrote the session day, not the day before. Stage 3 fixes it.</p></div>
+ </div>
+ <div class="facts"><div><b>1,239 events</b>across 10 conversations</div><div><b>6 to 27 min</b>per conversation, laptop GPU</div></div>
+</template>
+
+<template id="t-s3">
+ <p class="lede">Code, not the model, turns the spoken phrase and the session date into a real date, never more precise than the words.</p>
+ <div class="ido" style="--c2:var(--ok)">
+  <div class="st"><em>In</em><div class="kv"><span>phrase</span><span><b>&ldquo;yesterday&rdquo;</b></span><span>session date</span><span>Wednesday 1 February 2023</span><span>model's date</span><span class="hc">2023-02-01</span></div></div>
+  <div class="st do"><em>What it does: phrase + session day &rarr; date</em><table class="rtable">
+   <tr><td>yesterday</td><td>one day</td><td class="m">2023-01-31</td></tr><tr><td>last Friday</td><td>last one before the session day</td><td class="m">2023-01-27</td></tr><tr><td>last week</td><td>Monday to Sunday</td><td class="m">2023-01-23/29</td></tr><tr><td>next month</td><td>a month</td><td class="m">2023-03</td></tr><tr><td>five years ago</td><td>a year</td><td class="m">2018</td></tr><tr><td>recently</td><td>too vague: keep the model's value</td><td class="m">&mdash;</td></tr></table></div>
+  <div class="st out"><em>Out</em><div class="kv"><span>date_resolved</span><span class="hg">2023-01-31</span><span>date_source</span><span>rule (the model's value is kept for audit)</span><span>shown to the model as</span><span><b>31 January 2023</b>, the way gold answers write dates</span></div></div>
+ </div>
+ <div class="facts"><div style="--c:var(--sun)"><b>27-case self-test</b>for the rules</div><div style="--c:var(--ok)"><b>Exact</b>calendar arithmetic in code; the 7B model slips, as here</div></div>
+</template>
+
+<template id="t-s4">
+ <p class="lede">The extractor often marks finished things as planned, because it tags what a session is about, not its tense.</p>
+ <div class="ido" style="--c2:var(--ok)">
+  <div class="st"><em>In: a planned event and its sentence</em><div class="bubble"><small>Melanie, 20 July 2023 (conv-26, D10:8)</small>Oh yeah, we <mark>went</mark> to the beach recently. It was awesome! The kids had such a blast.</div><p style="font-size:13.5px;margin:6px 0 0">Extracted as <b>beach trip</b>, status <b>planned</b>.</p></div>
+  <div class="st do"><em>What it does: first rule that fits</em><ol><li>Future words (&ldquo;plan&rdquo;, &ldquo;next week&rdquo;) &rarr; stays planned</li><li>Past or ongoing words (&ldquo;we went&rdquo;, &ldquo;I've been&rdquo;) &rarr; <b>occurred</b></li><li>A photo shared in that turn &rarr; <b>occurred</b></li><li>Otherwise &rarr; stays planned</li></ol><p style="font-size:13.5px;margin:4px 0 0">Only ever planned &rarr; occurred; the original label is kept.</p></div>
+  <div class="st out"><em>Out</em><div class="kv"><span>beach trip</span><span><span class="hg">occurred</span> (was planned)</span></div></div>
+ </div>
+ <div class="facts"><div style="--c:var(--ok)"><b>9 of 9</b>hand fixes caught on conv-26, 0 false flags</div><div style="--c:var(--ok)"><b>168 of 429</b>planned events changed in the other nine</div></div>
+</template>
+
+<template id="t-s5">
+ <p class="lede">Join each plan to the later event where it came true, so &ldquo;did it happen?&rdquo; has an answer in memory.</p>
+ <div class="ido" style="--c2:var(--hot)">
+  <div class="st"><em>In: a plan</em><div class="bubble"><small>Melanie, 25 May 2023 (conv-26, D2:7)</small>We're thinking about going <mark>camping</mark> <mark>next month</mark>.</div><p style="font-size:13.5px;margin:6px 0 0"><b>camping trip</b>, planned, June 2023</p></div>
+  <div class="st do"><em>What it does</em><ul><li>A candidate outcome is an <b>occurred</b> event in a <b>later session</b> sharing a <b>person</b> and a <b>content word</b>. Names, stop words and generic words like &ldquo;trip&rdquo; don't count alone.</li><li>Dated plan: the outcome's date must fall <b>inside</b> the plan's date. Undated plan: link every later match.</li></ul></div>
+  <div class="st out"><em>Out: a proposed link</em><div class="bubble"><small>Melanie, 27 June 2023 (D4:6)</small>I just took my fam <mark>camping</mark> in the mountains <mark>last week</mark>.</div><p style="font-size:13.5px;margin:6px 0 0"><b>camping trip with family</b>, 19&ndash;25 June 2023: inside June, shares Melanie and &ldquo;camping&rdquo;.</p></div>
+ </div>
+ <div class="facts"><div style="--c:var(--copy)"><b>Only 33% right</b>on 75 hand-labelled links, so stage 6 filters</div></div>
+</template>
+
+<template id="t-s6">
+ <div class="ido" style="--c2:var(--ok)">
+  <div class="st"><em>In</em>Every proposed link: plan name, outcome name and the outcome's evidence turn.</div>
+  <div class="st do"><em>What it does: a two-step cascade</em><ol><li><b>Name similarity</b> (cheap): cosine of the two names with <code>all-MiniLM-L6-v2</code>; keep if &ge; 0.4.</li><li><b>Entailment</b> (strict): an NLI cross-encoder (<code>nli-MiniLM2-L6-H768</code>) checks the outcome's evidence supports the plan; keep if &ge; 0.306.</li></ol><p style="font-size:13.5px;margin:4px 0 0">Cutoffs tuned on 75 labelled links, then measured once on 75 others.</p></div>
+  <div class="st out"><em>Out: precision on the 75 held-out links</em>
+   <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px">
+    <div><div class="matrix" id="mBefore"></div><div class="big" style="color:var(--sun)">33%</div><span style="font-size:13px;color:var(--mute)">before: 25 of 75 correct</span></div>
+    <div><div class="matrix" id="mAfter" style="grid-template-columns:repeat(6,11px)"></div><div class="big" style="color:var(--ok)">89%</div><span style="font-size:13px;color:var(--mute)">after: 16 of 18 kept</span></div></div></div>
+ </div>
+ <div class="facts"><div style="--c:var(--copy)"><b>The cost</b>9 of the 25 correct links are dropped</div></div>
+</template>
+
+<template id="t-s7">
+ <div class="ido" style="--c2:var(--ok)">
+  <div class="st"><em>In</em>Each planned event, its filtered links, and later turns by the same person.</div>
+  <div class="st do"><em>What it does</em><ol><li><b>fulfilled</b>: it has a trusted link to an outcome</li><li><b>cancelled</b>: a later turn says &ldquo;called off&rdquo;, &ldquo;fell through&rdquo;&hellip; and names 2+ of the plan's words</li><li><b>open</b>: otherwise</li></ol><p style="font-size:13.5px;margin:4px 0 0">Hand decisions in an overrides file win.</p></div>
+  <div class="st out"><em>Out</em><div class="kv"><span>camping trip</span><span><span class="hg">fulfilled</span> by &ldquo;camping trip with family&rdquo;</span><span>Jolene: surfing</span><span><b>open</b>, so &ldquo;Has Jolene tried surfing?&rdquo; &rarr; no</span></div></div>
+ </div>
+ <h3 style="margin-top:12px">295 plans in all</h3>
+ <div class="hbar"><i class="gx" style="width:11.5%;background:var(--ok)"></i><i class="gx" style="width:88.5%;background:var(--gray);animation-delay:.2s"></i></div>
+ <div class="legend"><span><i style="background:var(--ok)"></i>34 fulfilled</span><span><i style="background:var(--gray)"></i>261 open</span><span>0 cancelled: plans that fall through are rarely mentioned again</span></div>
+</template>
+
+<template id="t-s8">
+ <p class="lede">One graph per conversation. Events sit on top of the turns they came from.</p>
+ <svg class="schema" viewBox="0 0 540 250" role="img" aria-label="Graph schema: Person INVOLVED_IN Event, plan Event OutcomeOf outcome Event, Event EVIDENCED_BY Turn, Event IN_SESSION Session, Session HAS_TURN Turn">
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#aab0dc"/></marker></defs>
+  <rect x="0" y="0" width="540" height="118" rx="14" fill="#7b61ff" opacity=".12"/><rect x="0" y="132" width="540" height="118" rx="14" fill="#22aee3" opacity=".1"/>
+  <text x="12" y="110" font-size="11.5" font-weight="700" fill="#b6a8ff">LAYER 2</text><text x="12" y="242" font-size="11.5" font-weight="700" fill="#7fd3f3">LAYER 1</text>
+  <g stroke="#aab0dc" stroke-width="2" fill="none"><line x1="118" y1="52" x2="192" y2="52" marker-end="url(#ah)"/><line x1="330" y1="52" x2="398" y2="52" marker-end="url(#ah)" stroke="#ff4f7b" stroke-width="3"/><line x1="236" y1="72" x2="160" y2="176" marker-end="url(#ah)"/><line x1="290" y1="72" x2="378" y2="176" marker-end="url(#ah)"/><line x1="350" y1="196" x2="214" y2="196" marker-end="url(#ah)"/></g>
+  <g font-size="11" font-weight="700" fill="#aab0dc"><text x="155" y="24" text-anchor="middle">INVOLVED_IN</text><text x="364" y="24" text-anchor="middle" fill="#ff7d9c">OutcomeOf</text><text x="132" y="124">EVIDENCED_BY</text><text x="346" y="124">IN_SESSION</text><text x="282" y="214" text-anchor="middle">HAS_TURN</text></g>
+  <g font-size="13.5" font-weight="700" text-anchor="middle" fill="#fff"><rect x="20" y="32" width="98" height="40" rx="20" fill="#1fbf86"/><text x="69" y="57">Person</text><rect x="194" y="32" width="136" height="40" rx="10" fill="#7b61ff"/><text x="262" y="57">Event (plan)</text><rect x="400" y="32" width="128" height="40" rx="10" fill="#7b61ff"/><text x="464" y="57">Event (outcome)</text><rect x="96" y="178" width="118" height="40" rx="8" fill="#1a8fbf"/><text x="155" y="203">Turn</text><rect x="352" y="178" width="118" height="40" rx="8" fill="#4a5590"/><text x="411" y="203">Session</text></g>
+ </svg>
+ <h3 style="margin-top:10px">Out: the event line the answer model will see</h3>
+ <div class="anat">- [conv-48_s3_e2] <span style="--c:var(--vio)">meeting new neighbor Anna</span> | <span style="--c:var(--ok)">status: occurred</span> | <span style="--c:var(--sun)">date: 31 January 2023 ("yesterday")</span> | <span style="--c:var(--cool)">people: Deborah, Anna</span> | <span style="--c:var(--hot)">turns: D3:6, D3:8</span></div>
+ <div class="legend"><span><i style="background:var(--vio)"></i>name, stage 2</span><span><i style="background:var(--ok)"></i>status, 4</span><span><i style="background:var(--sun)"></i>date, 3</span><span><i style="background:var(--hot)"></i>evidence, back to Layer 1</span></div>
+ <h3 style="margin-top:12px">1,239 events</h3>
+ <div class="hbar"><i class="gx" style="width:75.6%;background:var(--vio)"></i><i class="gx" style="width:23.8%;background:var(--sun);animation-delay:.2s"></i><i class="gx" style="width:.6%;background:var(--hot);animation-delay:.4s"></i></div>
+ <div class="legend"><span><i style="background:var(--vio)"></i>937 occurred</span><span><i style="background:var(--sun)"></i>295 planned</span><span><i style="background:var(--hot)"></i>7 cancelled</span></div>
+ <p style="font-size:13.5px;color:var(--mute);margin-top:8px">At question time <code>Layer2Memory</code> reads these files from disk: no database, no model calls. The same graph is loaded into Neo4j for browsing. A third layer, topic summaries, is future work.</p>
+</template>
+
+<template id="t-tl">
+ <p class="lede">conv-26, May to October 2023: the output of stages 1 to 8. Each dot is one stored event at its resolved date.</p>
+ <div class="tlwrap" id="timeline" role="img" aria-label="Timeline of the conv-26 memory: events above the line, plans below, curves joining plans to outcomes"></div>
+ <div class="legend"><span><i style="background:var(--vio)"></i>happened, above the line</span><span><i style="border:2px solid var(--sun)"></i>plans, below</span><span><i style="background:var(--hot);border-radius:2px;height:4px;width:16px"></i>filtered plan &rarr; outcome links</span><span id="tlNote"></span></div>
+</template>
+
+<template id="t-s9">
+ <p class="lede">The graph helps on time and plans but costs on simple facts, so each question goes to the memory that suits it. The router reads only the question text: no labels, no LLM.</p>
+ <div class="ido" style="--c2:var(--hot)">
+  <div class="st"><em>In</em><b style="font:700 18px Manrope,sans-serif;color:#fff">&ldquo;When did Deborah meet Anna?&rdquo;</b></div>
+  <div class="st do"><em>What it does: rules in order, first match wins</em><div class="ladder">
+   <div class="rung miss pop" style="animation-delay:.3s"><i>1</i><span>raw dialogue<small>&ldquo;what did &hellip; say&rdquo;, &ldquo;exact words&rdquo;</small></span><span class="to" style="background:#1a8fbf">flat</span></div>
+   <div class="rung miss pop" style="animation-delay:.5s"><i>2</i><span>plan outcome<small>&ldquo;plan&rdquo;, &ldquo;going to&rdquo;, &ldquo;Did/Has &hellip;?&rdquo;</small></span><span class="to" style="background:var(--hot)">graph</span></div>
+   <div class="rung miss pop" style="animation-delay:.7s"><i>3</i><span>change over time<small>&ldquo;over time&rdquo;, &ldquo;before and after&rdquo;</small></span><span class="to" style="background:var(--hot)">graph</span></div>
+   <div class="rung miss pop" style="animation-delay:.9s"><i>4</i><span>current state<small>&ldquo;now&rdquo;, &ldquo;still&rdquo;, &ldquo;latest&rdquo;</small></span><span class="to" style="background:var(--hot)">graph</span></div>
+   <div class="rung hit pop" style="animation-delay:1.1s"><i>5</i><span>historical<small>starts &ldquo;When did&rdquo;, a date or year, &ldquo;before/after &hellip;&rdquo;</small></span><span class="to" style="background:var(--hot)">&#10003; &ldquo;When did&rdquo; &rarr; graph</span></div>
+   <div class="rung pop" style="animation-delay:1.3s;opacity:.5"><i>6</i><span>general fact<small>anything else</small></span><span class="to" style="background:#1a8fbf">flat</span></div></div></div>
+  <div class="st out"><em>Out</em>historical &rarr; <b style="color:#ffb3c6">graph_hybrid_ev3_nd_emb</b>. A plain fact like &ldquo;What is the name of John's one-year-old child?&rdquo; matches nothing and stays flat.</div>
+ </div>
+</template>
+
+<template id="t-s10">
+ <p class="lede">The one stage where the systems differ. Both return 10 dialogue turns.</p>
+ <div class="ido" style="--c2:var(--hot)">
+  <div class="st" style="--d:var(--cool)"><em>Flat route: TF-IDF top 10 from Layer 1</em><div class="rank"><span class="f">D3:5</span><span class="f">D4:16</span><span class="f">D4:40</span><span class="f">D7:8</span><span class="f">D15:1</span><span class="f">D1:1</span><span class="f">D24:7</span><span class="f">D25:14</span><span class="f x">D3:4</span><span class="f">D19:1</span></div><p style="font-size:13.5px;margin:0">The &ldquo;yesterday&rdquo; turn (outlined) is only 9th, and nothing says which day &ldquo;yesterday&rdquo; is.</p></div>
+  <div class="st do"><em>Graph route: Layer 2 first</em><ol><li><b>Find events</b>: name shares a word with the question, <i>or</i> among the 3 most similar by embedding (<code>all-MiniLM-L6-v2</code>, speaker names removed). Score = keyword share + cosine.</li><li>Events overlapping a <b>date named</b> in the question rank first. For plan questions, follow <b>OutcomeOf</b>.</li><li>Take each event's <b>evidence turns</b> in rank order, then <b>fill to 10</b> with TF-IDF turns.</li></ol></div>
+  <div class="st out"><em>Out: graph result for the example</em><div class="rank"><span class="g">D3:6</span><span class="g">D3:8</span><span class="g">D15:1</span><span class="g">D15:3</span><span class="g">D7:9</span><span class="g">D4:40</span><span class="g">D16:15</span><span class="g">D12:15</span><span class="f">D3:5</span><span class="f">D4:16</span></div><p style="font-size:13.5px;margin:0">Top event <b>meeting new neighbor Anna</b> brings D3:6 and D3:8; the events travel on to stage 11.</p></div>
+ </div>
+ <div class="facts"><div style="--c:var(--hot)"><b>60.2% vs 59.6%</b>evidence hit@10, graph + embeddings vs flat</div><div style="--c:var(--hot)"><b>+15.6 points</b>on multi-hop</div></div>
+</template>
+
+<template id="t-s11">
+ <p class="lede">Turns go in time order. What differs is which dates the model gets to see.</p>
+ <div class="ido" style="--c2:var(--hot)">
+  <div class="st" style="--d:var(--cool)"><em>Flat: session date above each block</em>
+<div class="codeblk"><span class="hc">DATE: 1 February 2023</span>
+CONVERSATION:
+Deborah said, "… I met my new neighbor Anna <span class="hs">yesterday</span>!"
+Jolene said, "How did you two meet?"
+<span class="hm">… 10 turns in all</span></div><p style="font-size:13.5px;margin:4px 0 0">The only date near &ldquo;yesterday&rdquo; is the session date, and the model copies it.</p></div>
+  <div class="st out"><em>Graph: no DATE lines, plus event lines</em>
+<div class="codeblk">CONVERSATION:
+Jolene said, "How did you two meet?"
+Deborah said, "It happened at yoga in the park."
+<span class="hm">… 10 turns in all</span>
+EVENTS (from memory; …):
+- [conv-48_s3_e2] meeting new neighbor Anna | status: occurred
+  | <span class="hg">date: 31 January 2023 ("yesterday")</span> | people: Deborah, Anna
+- [conv-48_s15_e1] running group with Anna | status: occurred
+  | mentioned in the session of 9 July 2023 …</div></div>
+ </div>
+ <div class="facts"><div style="--c:var(--hot)"><b>No DATE headers</b>the event's own date is the only one to copy</div><div style="--c:var(--sun)"><b>Dates like gold</b>ISO dates (2023-01-31) scored near 0 F1</div></div>
+</template>
+
+<template id="t-s12">
+ <div class="ido" style="--c2:var(--hot)">
+  <div class="st"><em>In: the exact prompt</em>
+<div class="codeblk">Below are parts of a conversation between two people. The date of each part is written above it.
+<span class="hm">[context from stage 11]</span>
+Based on the above context, write an answer in the form of a short phrase for the following question. Answer with exact words from the context whenever possible.
+Question: When did Deborah meet Anna? <span class="hs">Use DATE of CONVERSATION to answer with an approximate date.</span> Short answer:</div></div>
+  <div class="st do"><em>What it does</em><ul><li><b>LoCoMo's official QA prompt</b>, so scores compare with published work. Temporal questions get the date hint.</li><li><b>Adversarial</b> questions become a choice between the distractor and &ldquo;Not mentioned in the conversation&rdquo;.</li><li>Same model for every system: <b>Qwen 2.5 7B</b>, 16k context, <b>temperature 0</b>.</li></ul></div>
+  <div class="st out"><em>Out: the answers (gold: 31 January, 2023)</em><div class="vs"><div class="bad"><small>flat_tfidf_gd</small><b>1 February 2023</b><small>copied the session date</small></div><div class="good"><small>graph_hybrid_ev3_nd_emb</small><b>31 January 2023</b><small>the event's resolved date</small></div></div></div>
+ </div>
+</template>
+
+<template id="t-ex">
+ <p class="lede">Pick a question and watch its path light up: the rule the router matched, the memory it searched, and what each system answered (saved run).</p>
+ <div class="qpick" id="qpick"></div>
+ <div id="qview"></div>
+</template>
+
+<template id="t-s13">
+ <p class="lede">Follows LoCoMo's official evaluation code, so our numbers compare with published systems.</p>
+ <div class="ido">
+  <div class="st"><em>In</em>Each answer and its gold answer, for all 1,986 questions and every system.</div>
+  <div class="st do"><em>What it does: token F1, worked through</em><p style="font-size:13.5px;margin:0 0 4px">Lowercase, drop punctuation and a/an/the/and, Porter-stem, count shared tokens.</p>
+   <div class="tok"><span class="l">gold</span><span>31</span><span>januari</span><span>2023</span></div>
+   <div class="tok"><span class="l" style="color:var(--hot)">graph</span><span class="y">31</span><span class="y">januari</span><span class="y">2023</span><b style="color:var(--ok)">P 3/3, R 3/3 &rarr; F1 1.00</b></div>
+   <div class="tok"><span class="l" style="color:var(--cool)">flat</span><span>1</span><span>februari</span><span class="y">2023</span><b style="color:var(--copy)">P 1/3, R 1/3 &rarr; F1 0.33</b></div>
+   <table class="rtable" style="margin-top:6px"><tr><td>multi-hop</td><td>split on commas, average the best match per part</td></tr><tr><td>adversarial</td><td>1 if it declines, else 0; kept out of overall F1</td></tr><tr><td>also</td><td>BLEU-1, and for temporal: right date? copied the session date?</td></tr></table></div>
+  <div class="st out"><em>Out</em>A score per question and per category. Note the flat answer still gets 0.33 for the year: F1 rewards a wrong date, so dates are also checked on their own.</div>
+ </div>
+</template>
+
+<template id="t-s14">
+ <div class="ido">
+  <div class="st"><em>In</em>Per-question F1 for every system on all 1,986 questions, from one full run with the same model and prompt.</div>
+  <div class="st do"><em>What it does</em><ul><li><b>Paired bootstrap</b> of the mean F1 difference per question (10,000 resamples, seed 492) plus a <b>Wilcoxon</b> test, per category and overall.</li><li><b>Held out</b>: everything was tuned on conv-26, so every comparison is repeated on the other 9, with Holm correction.</li><li><b>Router</b>: replays the saved answers of whichever system it picks, with no new LLM calls. An <b>oracle</b> that picks the better answer using gold gives the ceiling.</li></ul></div>
+  <div class="st out"><em>Out</em>A difference, a 95% interval and a p-value, on all 10 conversations and held out.<div class="convs"><span class="dev">conv-26 tuning</span><span>conv-30</span><span>conv-41</span><span>conv-42</span><span>conv-43</span><span>conv-44</span><span>conv-47</span><span>conv-48</span><span>conv-49</span><span>conv-50</span></div></div>
+ </div>
+</template>
+
+<template id="t-sys">
+ <p class="lede">Each retrieves 10 turns and uses the same prompt and model. Only what goes into the context changes.</p>
+ <div class="scroll"><table class="recipe">
+  <thead><tr><th>system</th><th>TF-IDF turns</th><th>gold-style dates</th><th>DATE headers</th><th>event lines</th><th>embedding match</th></tr></thead>
+  <tbody>
+   <tr><td>flat_tfidf</td><td><i class="yes" style="--c:var(--cool)"></i></td><td><i class="no"></i></td><td><i class="yes" style="--c:var(--cool)"></i></td><td><i class="no"></i></td><td><i class="no"></i></td></tr>
+   <tr style="animation-delay:.1s"><td>flat_tfidf_gd<br><span style="color:var(--mute);font-family:Inter,sans-serif;font-size:11.5px">fair baseline</span></td><td><i class="yes" style="--c:var(--cool)"></i></td><td><i class="yes" style="--c:var(--cool)"></i></td><td><i class="yes" style="--c:var(--cool)"></i></td><td><i class="no"></i></td><td><i class="no"></i></td></tr>
+   <tr style="animation-delay:.2s"><td>graph_hybrid_ev2_emb</td><td><i class="yes" style="--c:var(--hot)"></i></td><td><i class="yes" style="--c:var(--hot)"></i></td><td><i class="yes" style="--c:var(--hot)"></i></td><td><i class="yes" style="--c:var(--hot)"></i></td><td><i class="yes" style="--c:var(--hot)"></i></td></tr>
+   <tr class="main" style="animation-delay:.3s"><td><b>graph_hybrid_ev3_nd_emb</b><br><span style="color:var(--mute);font-family:Inter,sans-serif;font-size:11.5px">main system</span></td><td><i class="yes" style="--c:var(--hot)"></i></td><td><i class="yes" style="--c:var(--hot)"></i></td><td><i class="no"></i></td><td><i class="yes" style="--c:var(--hot)"></i></td><td><i class="yes" style="--c:var(--hot)"></i></td></tr>
+  </tbody></table></div>
+ <p style="font-size:14px;color:var(--mute);margin-top:10px">The main system was picked before the full run by a fixed rule: most temporal dates right on conv-26 (25 of 37).</p>
+ <h3 style="margin-top:12px">Evidence hit@10: is a gold turn among the 10 retrieved?</h3>
+ <div class="gbars" id="hits"></div>
+ <div class="legend"><span><i style="background:var(--cool)"></i>flat_tfidf</span><span><i style="background:var(--vio)"></i>graph_hybrid, keywords</span><span><i style="background:var(--hot)"></i>graph_hybrid_emb</span></div>
+</template>
+
+<template id="t-res">
+ <p class="lede">F1 by category, all 10 conversations. * = significant (paired bootstrap, p &lt; 0.05). Held out = without conv-26.</p>
+ <div class="dhead"><span>category</span><span>F1</span><span>ours &minus; baseline</span></div>
+ <div class="dumb" id="dumb"></div>
+ <div class="daxis"><span></span><div id="dAxis"></div><span></span></div>
+ <div class="legend"><span><i style="background:var(--cool)"></i>flat_tfidf_gd, fair baseline</span><span><i style="background:var(--hot)"></i>graph_hybrid_ev3_nd_emb, ours</span></div>
+ <p style="font-size:14px;color:var(--mute);margin-top:8px">Big gains on temporal and multi-hop, a cost on single-hop. Overall F1 shows no significant difference.</p>
+</template>
+
+<template id="t-dates">
+ <p class="lede">261 temporal questions with a readable gold date. One square = one question.</p>
+ <div class="legend" style="margin:0 0 6px"><span><i style="background:var(--ok);border-radius:3px"></i>right date</span><span><i style="background:var(--copy);border-radius:3px"></i>copied the session date</span><span><i style="background:var(--gray);border-radius:3px"></i>other</span></div>
+ <div class="wnum"><span><b style="color:var(--ok)">50</b>right</span><span><b style="color:var(--copy)">124</b>copies</span><b style="color:var(--cool);font:700 15px Manrope,sans-serif;align-self:end">flat_tfidf_gd</b></div><div class="waffle" id="wFlat"></div>
+ <div class="wnum" style="margin-top:10px"><span><b style="color:var(--ok)">162</b>right</span><span><b style="color:var(--copy)">20</b>copies</span><b style="color:var(--hot);font:700 15px Manrope,sans-serif;align-self:end">ours</b></div><div class="waffle" id="wGraph"></div>
+ <p style="font-size:14px;color:var(--mute);margin-top:8px">Held out: 136 right and 18 copies for ours, against 47 and 101.</p>
+</template>
+
+<template id="t-dev">
+ <p class="lede">Each change was tried on conv-26's 37 temporal questions first. Temporal F1, in the order we tried things:</p>
+ <div class="lolli" id="lolli"></div>
+ <div class="callout">Correct dates in ISO format (2023-05-07) scored almost zero, because gold answers say &ldquo;7 May 2023&rdquo;. Writing dates like gold took F1 from 10.07 to 50.95.</div>
+ <p style="font-size:13.5px;color:var(--mute);margin-top:8px">Run-to-run noise is about 1.3 F1. The final main system then ran once on all 10 conversations: 48.67 temporal F1, against 39.45 for the fair baseline.</p>
+</template>
+
+<template id="t-pq">
+ <p class="lede">LoCoMo has few plan questions, so the team wrote 40: 15 where the plan happened, 15 where it was only planned, 10 about its current stage. Scored by an LLM judge with hand corrections.</p>
+ <div class="legend" style="margin:0 0 10px"><span>One dot per question, filled if correct:</span><span><i style="background:var(--vio)"></i>happened</span><span><i style="background:var(--sun)"></i>only planned</span><span><i style="background:var(--cool)"></i>current stage</span></div>
+ <div class="pq" id="pq"></div>
+ <p style="margin-top:10px">Status and filtered outcome links lift accuracy from <b>72%</b> to <b>82%</b>, mostly on plans that never happened.</p>
+</template>
+
+<template id="t-router">
+ <p class="lede">Stage 9 sends each question to one system. Replaying saved answers on 1,388 held-out questions:</p>
+ <div class="rbars">
+  <div class="r"><span>flat</span><span><i class="gx" style="width:70.2%;background:var(--cool)"></i></span><b>38.63</b></div>
+  <div class="r"><span>graph</span><span><i class="gx" style="width:69.5%;background:var(--hot);animation-delay:.15s"></i></span><b>38.22</b></div>
+  <div class="r"><span>router</span><span><i class="gx" style="width:73.5%;background:linear-gradient(90deg,var(--cool),var(--hot));animation-delay:.3s"></i></span><b>40.42</b></div>
+  <div class="r"><span>oracle</span><span><i class="gx" style="width:93.1%;background:var(--gray);animation-delay:.45s"></i></span><b>51.21</b></div>
+ </div>
+ <p style="margin-top:12px">Router vs flat <b>+1.80</b> (95% CI +0.62 to +2.97), vs graph <b>+2.20</b> (+0.41 to +3.96). It keeps most of the graph's temporal score and most of flat's single-hop score.</p>
+ <p style="font-size:13.5px;color:var(--mute)">The oracle uses gold to pick, so it is a ceiling, not a router.</p>
+</template>
+
+<template id="t-limits">
+ <div class="cards">
+  <div style="--c:var(--hot)"><b>Single-hop cost</b><p>About 5 F1 lost on single-hop, significant and also held out. Event lines seem to crowd out simple facts.</p></div>
+  <div style="--c:var(--sun)"><b>F1 and dates</b><p>F1 rewards a copied session date and gives 0 to a right date in another format, so dates are reported separately.</p></div>
+  <div style="--c:var(--vio)"><b>One small model</b><p>Every extraction and answer uses one 7B model on a laptop GPU. Larger models may change the picture.</p></div>
+  <div style="--c:var(--cool)"><b>One benchmark, a weak baseline</b><p>LoCoMo only, and TF-IDF rather than dense embeddings for the flat store.</p></div>
+  <div style="--c:var(--ok)"><b>Extraction and links</b><p>Undated events stay undated, some events are missed, and the filter drops 9 of 25 correct links.</p></div>
+  <div style="--c:var(--mute)"><b>Not built yet</b><p>Layer 3 topic summaries and a second extraction pass. The router is regex-based.</p></div>
+ </div>
+</template>
+
+<template id="t-team">
+ <div class="team">
+  <div style="--c:var(--sun)"><i>AR</i><span><b>Avanish Rawat</b>Team manager. Event extraction, date resolution, outcome linker, graph retrieval, event systems</span></div>
+  <div style="--c:var(--ok)"><i>AS</i><span><b>Abraam Shehata</b>Status checker, link filtering, plan states, plan-question evaluation</span></div>
+  <div style="--c:var(--cool)"><i>SG</i><span><b>Sebastian Giraldo</b>Flat baseline, evaluation harness, answer scoring</span></div>
+  <div style="--c:var(--hot)"><i>KS</i><span><b>Khushi Sharma</b>Question router, memory agent, demo</span></div>
+ </div>
+ <p class="foot">Advisor: Prof. Mengjia Xu. Numbers from the project README and results/final, run with qwen2.5-7b-16k at temperature 0, k = 10. LoCoMo &copy; Maharana et al., 2024, used unmodified under CC BY-NC 4.0. Claude and Claude Code helped write and review code and documentation; the team checked all designs, runs and results.</p>
+</template>
+
+<script>
+{
+const M = __MEMORY__;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const LC = {A: "var(--A)", B: "var(--B)", C: "var(--C)", S: "#7fd3f3"};
+const KC = {LLM: "#b6a8ff", rules: "#4fe0a8", encoders: "#7fd3f3", data: "#9aa3d6", code: "#9aa3d6", stats: "#9aa3d6"};
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+/* ---------- the diagram: lanes stack top to bottom; a collapsed lane shrinks to a bar of numbered dots ---------- */
+const WW = 1720, TOP = 40, BAR = 64, GAP = 22;
+const LANE = {
+  A: {x: 20, w: 1680, h: 212, ly: 105, t: "1 · BUILD THE MEMORY", sub: "offline, once per conversation"},
+  S: {h: 120, ly: 62},
+  B: {x: 220, w: 1290, h: 226, ly: 112, t: "2 · ANSWER A QUESTION", sub: "online, per question, in seconds"},
+  C: {x: 660, w: 850, h: 170, ly: 92, t: "3 · EVALUATE", sub: "every question, every system"}
+};
+const N = {
+  chat: {x: 100, lane: "A", w: 140, t: "LoCoMo chat", k: "sessions + turns", data: 1},
+  n1: {x: 290, lane: "A", n: 1, t: "Turn table", k: "data"},
+  n2: {x: 480, lane: "A", n: 2, t: "Extract events", k: "LLM"},
+  n3: {x: 670, lane: "A", n: 3, t: "Resolve dates", k: "rules"},
+  n4: {x: 860, lane: "A", n: 4, t: "Check status", k: "rules"},
+  n5: {x: 1050, lane: "A", n: 5, t: "Propose links", k: "rules"},
+  n6: {x: 1240, lane: "A", n: 6, t: "Filter links", k: "encoders"},
+  n7: {x: 1430, lane: "A", n: 7, t: "Plan states", k: "rules"},
+  n8: {x: 1620, lane: "A", n: 8, t: "Layer 2 store", k: "data"},
+  L1: {x: 775, lane: "S", w: 130, h: 62, t: "Layer 1", k: "turns + TF-IDF", store: 1, col: "#7fd3f3"},
+  L2: {x: 915, lane: "S", w: 130, h: 62, t: "Layer 2", k: "event graph", store: 1, col: "#b6a8ff"},
+  q: {x: 330, lane: "B", w: 130, t: "Question", k: "text only", data: 1},
+  route: {x: 530, lane: "B", n: 9, t: "Route", k: "rules"},
+  ret: {x: 840, lane: "B", n: 10, w: 270, h: 128, t: "Retrieve 10 turns", k: "encoders"},
+  ctx: {x: 1130, lane: "B", n: 11, t: "Build context", k: "code"},
+  ans: {x: 1380, lane: "B", n: 12, t: "Prompt + answer", k: "LLM"},
+  score: {x: 1380, lane: "C", n: 13, t: "Score", k: "F1, BLEU-1, dates"},
+  sig: {x: 1090, lane: "C", n: 14, t: "Significance", k: "stats"},
+  res: {x: 800, lane: "C", w: 150, t: "Results", k: "by category", data: 1}
+};
+for (const [id, n] of Object.entries(N)) { n.id = id; n.w ||= 160; n.h ||= 72; n.col ||= LC[n.lane]; }
+const E = [["chat", "n1"], ["n1", "n2"], ["n2", "n3"], ["n3", "n4"], ["n4", "n5"], ["n5", "n6"], ["n6", "n7"], ["n7", "n8"],
+  ["n1", "L1"], ["n8", "L2"], ["L1", "ret"], ["L2", "ret"], ["q", "route"], ["route", "ret"], ["ret", "ctx"], ["ctx", "ans"], ["ans", "score"], ["score", "sig"], ["sig", "res"]];
+
+function layout(cs) {   // cs: collapse factor per lane, 0 open .. 1 collapsed
+  const L = {}; let y = TOP;
+  for (const l of ["A", "S", "B", "C"]) { const c = cs[l] || 0, h = LANE[l].h + (BAR - LANE[l].h) * c; L[l] = {top: y, h, c}; y += h + GAP; }
+  const P = {};
+  for (const n of Object.values(N)) {
+    const ln = L[n.lane], c = ln.c, ly = LANE[n.lane].ly;
+    P[n.id] = {x: n.x, y: ln.top + ly + (44 - ly) * c, hw: n.w / 2 + (10 - n.w / 2) * c, hh: n.h / 2 + (10 - n.h / 2) * c, c};
+  }
+  return {L, P, H: y - GAP + 24};
+}
+const RAD = 14;
+function ortho(pts) {   // polyline with rounded corners
+  let d = `M${pts[0][0]} ${pts[0][1]}`;
+  for (let i = 1; i < pts.length - 1; i++) {
+    const [px, py] = pts[i - 1], [x, y] = pts[i], [nx, ny] = pts[i + 1];
+    const a = Math.min(RAD, Math.hypot(x - px, y - py) / 2), b = Math.min(RAD, Math.hypot(nx - x, ny - y) / 2);
+    const ux = Math.sign(x - px), uy = Math.sign(y - py), vx = Math.sign(nx - x), vy = Math.sign(ny - y);
+    d += ` L${x - ux * a} ${y - uy * a} Q${x} ${y} ${x + vx * b} ${y + vy * b}`;
+  }
+  const l = pts[pts.length - 1]; return d + ` L${l[0]} ${l[1]}`;
+}
+function edgePath(a, b, Lo) {
+  const A = Lo.P[a], B = Lo.P[b];
+  if (b === "L1" || b === "L2") { const ym = Lo.L.A.top + Lo.L.A.h + GAP / 2; return ortho([[A.x, A.y + A.hh], [A.x, ym], [B.x, ym], [B.x, B.y - B.hh - 2]]); }
+  if (N[a].lane === N[b].lane) { const s = Math.sign(B.x - A.x); return ortho([[A.x + s * A.hw, A.y], [B.x - s * (B.hw + 2), B.y]]); }
+  return ortho([[A.x, A.y + A.hh], [A.x + (B.x - A.x) * B.c, B.y - B.hh - 2]]);
+}
+function buildDiagram() {
+  let s = `<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c9cdf0"/></marker>
+    <radialGradient id="tokg"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#ffcf66"/><stop offset="1" stop-color="#ffb020" stop-opacity="0"/></radialGradient></defs>`;
+  s += ["A", "B", "C"].map(l => `<g class="lane" data-l="${l}" style="--lc:${LC[l]}" tabindex="0" role="button" aria-label="Expand or collapse: ${esc(LANE[l].t)}"><rect class="band" x="${LANE[l].x}" width="${LANE[l].w}" rx="22"/>
+    <text class="lt" x="${LANE[l].x + 18}">${LANE[l].t}<tspan class="sub" dx="12">${LANE[l].sub}</tspan><tspan class="hint" dx="12">&#9662; click to expand</tspan></text></g>`).join("");
+  s += `<text id="slabel" x="${(N.L1.x + N.L2.x) / 2}" text-anchor="middle">MEMORY STORES</text>`;
+  s += E.map(([a, b]) => `<path class="edge" data-a="${a}" data-b="${b}" style="--c:${N[b].col}" marker-end="url(#arr)"/>`).join("");
+  for (const n of Object.values(N)) {
+    const c = n.col, x0 = -n.w / 2, y0 = -n.h / 2;
+    let g = `<g class="nd" data-id="${n.id}" style="--c:${c}" tabindex="0" role="button" aria-label="${esc(n.t)}"><title>${esc(n.t)}</title><g class="full">`;
+    if (n.store) {
+      g += `<path d="M${x0} ${y0 + 10} a${n.w / 2} 10 0 0 0 ${n.w} 0 v${n.h - 20} a${n.w / 2} 10 0 0 1 -${n.w} 0 z" fill="#121845" stroke="${c}" stroke-width="2"/><ellipse cx="0" cy="${y0 + 10}" rx="${n.w / 2}" ry="10" fill="#26306e" stroke="${c}" stroke-width="2"/>`;
+      g += `<text class="t" x="0" y="10" text-anchor="middle">${n.t}</text><text class="k" x="0" y="26" text-anchor="middle" fill="${c}">${n.k}</text>`;
+    } else {
+      g += `<rect class="box" x="${x0}" y="${y0}" width="${n.w}" height="${n.h}" rx="16" stroke="${c}" ${n.data ? 'stroke-dasharray="6 5"' : ""}/>`;
+      const tx = n.n ? x0 + 46 : 0, anchor = n.n ? "start" : "middle", cy = n.id === "ret" ? y0 + 26 : 0;
+      if (n.n) g += `<circle cx="${x0 + 24}" cy="${cy}" r="14" fill="${c}"/><text class="num" x="${x0 + 24}" y="${cy + 4.5}" text-anchor="middle">${n.n}</text>`;
+      if (n.id === "ret") {
+        g += `<text class="t" x="${tx}" y="${y0 + 31}">${n.t}</text>
+          <g class="pill" id="pF"><rect x="${x0 + 14}" y="${y0 + 48}" width="${n.w - 28}" height="30" rx="9" fill="#1a8fbf" fill-opacity=".35" stroke="#22aee3"/><text x="${x0 + 26}" y="${y0 + 68}" font-size="13" font-weight="700" fill="#fff">flat: TF-IDF top 10 turns</text></g>
+          <g class="pill" id="pG"><rect x="${x0 + 14}" y="${y0 + 86}" width="${n.w - 28}" height="30" rx="9" fill="#ff4f7b" fill-opacity=".35" stroke="#ff4f7b"/><text x="${x0 + 26}" y="${y0 + 106}" font-size="13" font-weight="700" fill="#fff">graph: events &#8594; evidence turns</text></g>`;
+      } else {
+        g += `<text class="t" x="${tx}" y="-2" text-anchor="${anchor}">${n.t}</text><text class="k" x="${tx}" y="17" text-anchor="${anchor}" fill="${KC[n.k] || "#aab0dc"}">${n.k}</text>`;
+      }
+    }
+    g += `</g><g class="mini"><circle r="10"/>${n.n ? `<text y="3.8" text-anchor="middle">${n.n}</text>` : ""}</g>`;
+    s += g + "</g>";
+  }
+  s += `<g id="callout"><rect height="30" rx="10"/><text y="20" text-anchor="middle"></text></g><circle id="tok" r="10" fill="url(#tokg)" opacity="0"/>`;
+  $("dia").innerHTML = s;
+}
+buildDiagram();
+const svgEl = $("dia");
+const laneEl = Object.fromEntries([...svgEl.querySelectorAll(".lane")].map(g => [g.dataset.l, g]));
+const ndEl = Object.fromEntries([...svgEl.querySelectorAll(".nd")].map(g => [g.dataset.id, g]));
+const edgeEl = [...svgEl.querySelectorAll(".edge")];
+let CS = {A: 0, B: 0, C: 0}, CT = {...CS}, LAY = layout(CS), callId = null, laneAnim = null;
+function applyLayout(Lo) {
+  LAY = Lo;
+  for (const [l, g] of Object.entries(laneEl)) {
+    const ln = Lo.L[l];
+    g.children[0].setAttribute("y", ln.top); g.children[0].setAttribute("height", ln.h);
+    g.children[1].setAttribute("y", ln.top + 27 - 4 * ln.c);
+    g.classList.toggle("col", ln.c > .5);
+    g.querySelector(".hint").setAttribute("opacity", ln.c);
+  }
+  $("slabel").setAttribute("y", Lo.L.S.top + 12);
+  for (const [id, g] of Object.entries(ndEl)) {
+    const p = Lo.P[id];
+    g.setAttribute("transform", `translate(${p.x} ${p.y.toFixed(1)})`);
+    g.children[1].setAttribute("transform", `scale(${(1 - .8 * p.c).toFixed(3)})`); g.children[1].setAttribute("opacity", (1 - p.c).toFixed(3));
+    g.children[2].setAttribute("opacity", p.c.toFixed(3));
+  }
+  edgeEl.forEach(e => e.setAttribute("d", edgePath(e.dataset.a, e.dataset.b, Lo)));
+  if (callId) { const p = Lo.P[callId]; $("callout").setAttribute("transform", `translate(${p.x} ${(p.y + p.hh + 12).toFixed(1)})`); }
+}
+function setLanes(to, instant) {
+  CT = {...to}; cancelAnimationFrame(laneAnim);
+  if (instant || reduce) { CS = {...CT}; return applyLayout(layout(CS)); }
+  const from = {...CS}, t0 = performance.now(), ms = 800;
+  const tick = now => {
+    const t = Math.min(1, (now - t0) / ms), e = ease(t);
+    for (const l in CT) CS[l] = from[l] + (CT[l] - from[l]) * e;
+    applyLayout(layout(CS)); if (t < 1) laneAnim = requestAnimationFrame(tick);
+  };
+  laneAnim = requestAnimationFrame(tick);
+}
+applyLayout(LAY);
+
+/* ---------- steps ---------- */
+const CH = {o: ["Overview", "#c9cdf0"], A: ["Build the memory", "var(--A)"], B: ["Answer a question", "var(--B)"], C: ["Evaluate", "var(--C)"], R: ["Results", "var(--sun)"]};
+const K = {llm: '<span class="k k-llm">LLM</span>', rule: '<span class="k k-rule">rules, no model</span>', enc: '<span class="k k-enc">small local models</span>', data: '<span class="k k-data">code, no model</span>'};
+const S = [
+  {t: "intro", ch: "o", title: "Time-aware event memory for conversational agents", kick: "NJIT DS492 Capstone · Fall 2026 · Team 2", focus: "all"},
+  {t: "problem", ch: "o", title: "Similarity search does not know when", kick: "The problem", focus: ["q", "route", "ret", "ctx", "ans"], flowB: 1},
+  {t: "data", ch: "A", title: "LoCoMo: very long conversations", kick: "The data", focus: ["chat", "n1", "n2"], now: "chat"},
+  {t: "s1", ch: "A", n: 1, title: "Turn table and flat index", now: "n1", focus: ["chat", "n1", "n2", "L1"], chips: [K.data, "flat_rag_baseline/build_turn_table.py", "flat_store.py", "Sebastian"]},
+  {t: "s2", ch: "A", n: 2, title: "Extract events with the LLM", now: "n2", focus: ["n1", "n2", "n3"], chips: [K.llm, "ingestion/event_probe.py", "Avanish"]},
+  {t: "s3", ch: "A", n: 3, title: "Resolve dates by rule", now: "n3", focus: ["n2", "n3", "n4"], chips: [K.rule, "ingestion/date_resolver.py", "Avanish"]},
+  {t: "s4", ch: "A", n: 4, title: "Check every “planned” label", now: "n4", focus: ["n3", "n4", "n5"], chips: [K.rule, "ingestion/status_check.py", "Abraam"]},
+  {t: "s5", ch: "A", n: 5, title: "Propose plan → outcome links", now: "n5", focus: ["n4", "n5", "n6"], chips: [K.rule, "ingestion/outcome_linker.py", "Avanish"]},
+  {t: "s6", ch: "A", n: 6, title: "Filter links with two small models", now: "n6", focus: ["n5", "n6", "n7"], chips: [K.enc, "ingestion/write_filtered_links.py", "Abraam"]},
+  {t: "s7", ch: "A", n: 7, title: "Give every plan a state", now: "n7", focus: ["n6", "n7", "n8"], chips: [K.rule, "ingestion/plan_states.py", "Abraam"]},
+  {t: "s8", ch: "A", n: 8, title: "Store Layer 2 as a graph", now: "n8", focus: ["n7", "n8", "L2"], chips: [K.data, "graph_query/layer2_query.py", "ingestion/load_layer2.py", "Avanish"]},
+  {t: "tl", ch: "A", title: "One conversation's memory, in time", kick: "The finished memory", now: "L2", focus: ["L1", "L2", "n1", "n8"]},
+  {t: "s9", ch: "B", n: 9, title: "Route the question", now: "route", focus: ["q", "route", "ret"], chips: [K.rule, "agent/question_router.py", "Khushi"]},
+  {t: "s10", ch: "B", n: 10, title: "Retrieve 10 turns", now: "ret", focus: ["route", "ret", "L1", "L2", "ctx"], chips: ['<span class="k k-enc">TF-IDF / embeddings</span>', "flat_store.py", "graph_query/graph_retriever.py", "embed_match.py", "Sebastian, Avanish"]},
+  {t: "s11", ch: "B", n: 11, title: "Build the context", now: "ctx", focus: ["ret", "ctx", "ans"], chips: [K.data, "generate_answers.build_context", "graph_systems.py", "Sebastian, Avanish"]},
+  {t: "s12", ch: "B", n: 12, title: "Prompt the LLM for an answer", now: "ans", focus: ["ctx", "ans", "score"], chips: [K.llm, "generate_answers.build_prompt", "Sebastian"]},
+  {t: "ex", ch: "B", title: "Follow example questions", kick: "Try it · five real questions", now: "ans", focus: ["q", "route", "ret", "L1", "L2", "ctx", "ans"], ex: 1},
+  {t: "s13", ch: "C", n: 13, title: "Score every answer", now: "score", focus: ["ans", "score", "sig"], chips: [K.data, "flat_rag_baseline/answer_scoring.py", "Sebastian"]},
+  {t: "s14", ch: "C", n: 14, title: "Test whether differences are real", now: "sig", focus: ["score", "sig", "res"], chips: ['<span class="k k-data">statistics</span>', "run_full_eval.py", "heldout_eval.py", "agent/routed_replay.py", "Sebastian, Khushi"]},
+  {t: "sys", ch: "R", title: "Four systems, one answer model", kick: "Results · systems and retrieval", now: "res", focus: ["sig", "res"]},
+  {t: "res", ch: "R", title: "Big gains on time, a cost on simple facts", kick: "Results · by category", now: "res", focus: ["sig", "res"]},
+  {t: "dates", ch: "R", title: "Three times as many correct dates", kick: "Results · dates", now: "res", focus: ["sig", "res"]},
+  {t: "dev", ch: "R", title: "How we got there", kick: "Results · development", now: "res", focus: ["sig", "res"]},
+  {t: "pq", ch: "R", title: "Did the plan happen?", kick: "Results · plan questions", now: "res", focus: ["sig", "res"]},
+  {t: "router", ch: "R", title: "Routing beats either system alone", kick: "Results · router", now: "res", focus: ["q", "route", "ret", "res"]},
+  {t: "limits", ch: "R", title: "What this does not show yet", kick: "Limits and next steps", focus: "all", all: 1},
+  {t: "team", ch: "o", title: "Who built what", kick: "Team 2, Persistent Pathways", focus: "all", all: 1}
+];
+/* one-line In → Does → Out per stage (card strip; the Out also labels the diagram) */
+const SUM = {
+  s1: ["LoCoMo JSON: 10 conversations", "one row per turn, plus a TF-IDF index", "Layer 1: 5,882 turns"],
+  s2: ["one session: date + turns", "Qwen 2.5 7B lists events as JSON", "event: name, status, time phrase, people"],
+  s3: ["“yesterday” + 1 Feb 2023", "calendar rules in code", "2023-01-31"],
+  s4: ["events labelled planned", "four tense rules, first match wins", "finished plans → occurred"],
+  s5: ["plans + later events", "shared person + word, date inside", "proposed plan → outcome links"],
+  s6: ["proposed links, 33% right", "name similarity, then NLI check", "89% precision"],
+  s7: ["plans + filtered links", "fulfilled / cancelled / open rules", "34 fulfilled, 261 open"],
+  s8: ["events, links, plan states", "one graph per conversation", "1,239 events, read from disk"],
+  s9: ["the question text only", "six regex rules, first match wins", "“When did” → graph"],
+  s10: ["question + chosen route", "TF-IDF, or events → evidence turns", "10 turns (+ event lines)"],
+  s11: ["10 turns + events", "time order; pick which dates show", "the context text"],
+  s12: ["context + question", "LoCoMo prompt, Qwen 2.5 7B, temp 0", "“31 January 2023”"],
+  s13: ["answer + gold answer", "normalise, stem, token F1", "F1 1.00 vs 0.33"],
+  s14: ["per-question F1, every system", "paired bootstrap + Wilcoxon, held out", "difference, 95% CI, p"]
+};
+const CALL = {data: "1,986 questions", tl: "conv-26: 94 events, 13 links", sys: "hit@10 60.2% vs 59.6%", res: "temporal +9.22 F1", dates: "162 vs 50 right dates",
+  dev: "F1 10.07 → 50.95", pq: "72% → 82%", router: "router 40.42 F1"};
+S.forEach(s => { s.sum = SUM[s.t]; s.call = CALL[s.t] || (s.sum && s.sum[2]); });
+const ORDER = ["chat", "n1", "n2", "n3", "n4", "n5", "n6", "n7", "n8", "L2", "q", "route", "ret", "ctx", "ans", "score", "sig", "res"];
+const nodeStep = {L1: 3, q: 1};
+S.forEach((s, i) => { if (s.now && !(s.now in nodeStep)) nodeStep[s.now] = i; });
+function lanesFor(s) {   // which lanes are open for a step: the one it is about (overview steps: all)
+  if (s.focus === "all") return {A: 0, B: 0, C: 0};
+  if (s.ch === "A") return {A: 0, B: 1, C: 1};
+  if (s.ch === "B" || s.ch === "o") return {A: 1, B: 0, C: 1};
+  return {A: 1, B: s.t === "router" ? 0 : 1, C: 0};
+}
+
+/* ---------- copy that makes each step easier to read ---------- */
+const WHY = {
+  s1: "Without it there is nothing to search, and no way to check an answer against the words actually said.",
+  s2: "Turns are only text. Events give each thing that happened a name, a status and a time phrase that later stages can work on.",
+  s3: "Without this, the answer is 1 February when Deborah met Anna on 31 January.",
+  s4: "Without it, “we went to the beach” stays a plan, and “did it happen?” gets the wrong answer.",
+  s5: "Without links, memory knows a plan was made but not whether it ever happened.",
+  s6: "Unfiltered, two in three links are wrong, and they would answer “did it happen?” with false confidence.",
+  s7: "This turns the links into a direct answer for every plan: fulfilled, cancelled or still open.",
+  s8: "Everything above becomes one fast lookup at question time, with no model calls.",
+  s9: "The graph helps on time and plans but hurts simple facts; routing each question gets the best of both.",
+  s10: "If the right turn is not retrieved, no prompt can rescue the answer.",
+  s11: "Which dates the model sees decides which date it copies: this is where 1 February becomes 31 January.",
+  s12: "Every system gets the same prompt and model, so any difference comes from the memory alone.",
+  s13: "Using LoCoMo's own scoring keeps our numbers comparable with published work.",
+  s14: "It separates real gains from luck, and checks they hold on conversations we never tuned on."
+};
+const FOLLOW = {
+  problem: "flat retrieval answers 1 February 2023: it copies the session date",
+  data: "one of 1,986 questions, from conversation conv-48",
+  s1: "turn D3:4: “… I met my new neighbor Anna yesterday!”",
+  s2: "event “meeting new neighbor Anna”, date 2023-02-01 (wrong: the session day)",
+  s3: "date fixed by rule: 2023-01-31",
+  s4: "already “occurred”, so no change",
+  s5: "not a plan, so stages 5 to 7 pass it by",
+  s6: "not a plan, so stages 5 to 7 pass it by",
+  s7: "not a plan, so stages 5 to 7 pass it by",
+  s8: "stored as event line conv-48_s3_e2, dated 31 January 2023",
+  s9: "matched “When did”, so it goes to the graph system",
+  s10: "graph: the event brings turns D3:6 and D3:8; flat finds the “yesterday” turn only 9th",
+  s11: "graph context shows 31 January 2023; flat shows only 1 February 2023",
+  s12: "graph answers 31 January 2023; flat answers 1 February 2023",
+  s13: "F1 1.00 for graph, 0.33 for flat",
+  s14: "one of 1,986 per-question differences that get tested"
+};
+const NOTES = {
+  intro: "Open with the one-line claim. Point out the three coloured lanes: build, answer, evaluate. Offer the quick tour if time is short.",
+  problem: "Two real questions break similarity search: relative time and plans. Keep the Deborah question in mind; we follow it through every stage.",
+  data: "LoCoMo: 10 long chats, 19 to 32 sessions each, 1,986 questions. One local model, Qwen 2.5 7B at temperature 0, does all extraction and answering.",
+  tl: "This is the finished memory for one conversation: dots are events at their dates, plans below the line, arcs are filtered plan-to-outcome links.",
+  ex: "Pick one graph win, then the tattoo question, where the router chose the weaker system. Answers are replayed from the saved run.",
+  sys: "Four systems, same model and prompt; only the context changes. Hit@10 is nearly equal, so the gains come from what goes into the context.",
+  res: "Temporal +9.2 and multi-hop +5.4 are significant; single-hop loses about 5. Overall there is no significant change.",
+  dates: "The clearest result: 162 vs 50 right dates, and session-date copies fall from 124 to 20. It holds on the held-out conversations.",
+  dev: "ISO dates scored near zero; writing dates the way gold answers do fixed it. Run-to-run noise is about 1.3 F1.",
+  pq: "On 40 team-written plan questions, status and filtered links raise accuracy from 72% to 82%.",
+  router: "Routing beats both single systems on held-out questions: +1.8 F1 over flat. The oracle at 51.2 shows how much room is left.",
+  limits: "Be upfront: the single-hop cost, F1's blind spot for dates, one small model, one benchmark, and the parts not built yet.",
+  team: "Credit each teammate's stages, and thank the advisor."
+};
+const GLOSS = [
+  ["held[ -]out", "i", "The 9 conversations we did not tune on. Everything was tuned on conv-26, so results are re-checked without it."],
+  ["hit@10", "", "How often at least one gold evidence turn is among the 10 retrieved turns."],
+  ["TF-IDF", "", "Classic keyword search: ranks turns by shared words, giving rare words more weight."],
+  ["NLI", "", "Natural language inference: a small model that judges whether one text supports another."],
+  ["cross-encoder", "", "A small model that reads two texts together and scores how they relate."],
+  ["embeddings?", "", "A list of numbers standing for a text's meaning; similar meanings get nearby numbers."],
+  ["Layer 1", "", "The raw conversation: every turn kept word for word."],
+  ["Layer 2", "", "Our event memory: dated events with a status, the people involved, links between plans and outcomes, and links back to turns."],
+  ["F1", "", "Word-overlap score between an answer and the gold answer, from 0 (no shared words) to 1 or 100 (same words)."],
+  ["BLEU-1", "", "The share of answer words that also appear in the gold answer."],
+  ["bootstrap", "i", "Resample the questions 10,000 times to see how much a difference could move by chance."],
+  ["Wilcoxon", "", "A rank test on the per-question differences; a second check that a gain is real."],
+  ["Holm", "", "A correction for running many tests at once, so one lucky result is not counted as real."],
+  ["oracle", "i", "Picks the better system for each question using the gold answer. A ceiling, not a real router."],
+  ["LoCoMo", "", "A public benchmark of very long two-person chats, with questions and reference answers."],
+  ["gold", "i", "The benchmark's reference answer."],
+  ["adversarial", "i", "Questions about things never said. The right move is to decline."],
+  ["multi-hop", "i", "Needs facts from more than one place in the conversation."],
+  ["single-hop", "i", "Answered by a single turn."],
+  ["temporal", "i", "Asks when something happened, or relies on its timing."],
+  ["open-domain", "i", "Needs some knowledge from outside the conversation."],
+  ["temperature 0", "", "No randomness: the model gives its most likely answer every time."],
+  ["precision", "i", "Of the links kept, the share that are correct."]
+].map(([src, fl, tip]) => [new RegExp(`(?<![\\w@-])(?:${src})(?![\\w@-])`, fl), tip]);
+function gloss(root) {   // underline the first use of each term in a card; hover or focus shows its meaning
+  const skip = "code,.codeblk,.anat,button,svg,.gl,.chips,.tok,.rank,mark,h2,.kick,.st>em";
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {acceptNode: n => n.parentElement.closest(skip) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT});
+  const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+  for (const [re, tip] of GLOSS) {
+    for (const n of nodes) {
+      const m = re.exec(n.data); if (!m) continue;
+      const mid = n.splitText(m.index), rest = mid.splitText(m[0].length), sp = document.createElement("span");
+      sp.className = "gl"; sp.tabIndex = 0; sp.dataset.tip = tip; sp.textContent = mid.data; mid.replaceWith(sp); nodes.push(rest);
+      break;
+    }
+  }
+}
+const tipEl = $("tip");
+function showTip(g) {
+  tipEl.innerHTML = `<b>${esc(g.textContent)}</b>${esc(g.dataset.tip)}`; tipEl.classList.add("on");
+  const r = g.getBoundingClientRect(), w = tipEl.offsetWidth, h = tipEl.offsetHeight;
+  tipEl.style.left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), innerWidth - w - 8) + "px";
+  tipEl.style.top = (r.top - h - 8 < 8 ? r.bottom + 8 : r.top - h - 8) + "px";
+}
+const tipFor = e => { const g = e.target.closest && e.target.closest(".gl"); g ? showTip(g) : tipEl.classList.remove("on"); };
+document.addEventListener("pointerover", tipFor); document.addEventListener("focusin", tipFor);
+$("bd").addEventListener("scroll", () => tipEl.classList.remove("on"));
+const f1word = f => f >= .99 ? "same words as gold" : f <= 0 ? "no words in common with gold" : f >= .5 ? "most words match gold" : "only some words match gold";
+
+/* ---------- tours: quick (8 steps) or full (all), with a chapter bar ---------- */
+const QUICK = ["intro", "problem", "tl", "s9", "ex", "res", "dates", "limits"].map(t => S.findIndex(s => s.t === t));
+let mode = "full";
+const LIST = () => mode === "quick" ? QUICK : S.map((_, i) => i);
+const GRP = s => s.t === "team" ? "R" : s.ch;
+const GN = {o: "Overview", A: "Build", B: "Answer", C: "Evaluate", R: "Results"};
+function drawBar() {
+  const L = LIST(), groups = [];
+  L.forEach(i => { const g = GRP(S[i]); if (!groups.length || groups[groups.length - 1].g !== g) groups.push({g, idx: []}); groups[groups.length - 1].idx.push(i); });
+  $("segs").innerHTML = groups.map(({g, idx}) => `<div class="grp${idx.includes(cur) ? " on" : ""}" style="flex:${idx.length};--c:${CH[g][1]}"><button type="button" data-i="${idx[0]}">${GN[g]}</button><div class="segs">${idx.map(i => `<button type="button" data-i="${i}" class="${i === cur ? "on" : i < cur ? "done" : ""}" aria-label="${esc(S[i].title)}" title="${esc(S[i].title)}"></button>`).join("")}</div></div>`).join("");
+}
+$("segs").onclick = e => { const b = e.target.closest("button[data-i]"); if (b) { stopPlay(); go(+b.dataset.i); } };
+function step(d) {
+  const L = LIST(), nxt = d > 0 ? L.find(i => i > cur) : [...L].reverse().find(i => i < cur);
+  if (nxt !== undefined) go(nxt); else if (d > 0) go(L[0]);
+}
+function updateNav() {
+  const L = LIST(), p = L.indexOf(cur), ch = CH[S[cur].ch];
+  $("count").textContent = `${p >= 0 ? `Step ${p + 1} of ${L.length}` : "Extra step"} · ${mode === "quick" ? "Quick tour" : "Full tour"} · ${ch[0]}`;
+  drawBar();
+  $("prev").disabled = !L.some(j => j < cur);
+  $("next").textContent = !L.some(j => j > cur) ? "Start over" : cur === 0 ? "Start the tour" : "Next";
+  document.querySelectorAll("[data-m]").forEach(b => b.closest(".mode") && b.setAttribute("aria-pressed", b.dataset.m === mode));
+  history.replaceState(null, "", "#" + (mode === "quick" ? "q" : "") + (cur + 1));
+}
+function setMode(m) { mode = m; updateNav(); }
+document.querySelectorAll(".mode [data-m]").forEach(b => b.onclick = () => setMode(b.dataset.m));
+$("det").onclick = () => $("det").setAttribute("aria-pressed", document.body.classList.toggle("det"));
+
+/* ---------- presenter: speaker notes and auto-play ---------- */
+let playT = null;
+function stopPlay() { clearInterval(playT); playT = null; $("play").innerHTML = "&#9654; Auto-play"; $("play").setAttribute("aria-pressed", "false"); }
+$("play").onclick = () => {
+  if (playT) return stopPlay();
+  playT = setInterval(() => LIST().some(j => j > cur) ? step(1) : stopPlay(), 15000);
+  $("play").innerHTML = "&#10074;&#10074; Pause"; $("play").setAttribute("aria-pressed", "true");
+};
+const toggleNotes = () => $("notesB").setAttribute("aria-pressed", $("notes").classList.toggle("on"));
+$("notesB").onclick = toggleNotes;
+function noteFor(s) {
+  if (NOTES[s.t]) return NOTES[s.t];
+  return s.sum ? `${s.title}. In: ${s.sum[0]}. It does: ${s.sum[1]}. Out: ${s.sum[2]}. ${WHY[s.t] || ""}` : s.title;
+}
+
+/* ---------- camera ---------- */
+let vb = [0, 0, WW, 900], anim = null;
+function visible() {   // the part of the stage not covered by the card or the overlays at the top
+  const st = $("stage").getBoundingClientRect(), cd = $("card").getBoundingClientRect(), top = $("ovl").getBoundingClientRect().bottom - st.top - ($("notes").classList.contains("on") ? $("notes").offsetHeight + 8 : 0);
+  if (cd.top - st.top > st.height * .25) return {x: 0, y: top, w: st.width, h: cd.top - st.top - 8 - top, W: st.width, H: st.height};
+  return {x: 0, y: top, w: cd.left - st.left - 8, h: st.height - top, W: st.width, H: st.height};
+}
+function target(focus) {   // fit the focus nodes, using the lane layout the step is heading to
+  const Lo = layout(CT);
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  if (focus === "all") { x0 = 10; y0 = 30; x1 = WW - 10; y1 = Lo.H - 10; }
+  else focus.forEach(id => { const p = Lo.P[id]; x0 = Math.min(x0, p.x - p.hw); y0 = Math.min(y0, p.y - p.hh); x1 = Math.max(x1, p.x + p.hw); y1 = Math.max(y1, p.y + p.hh + (id === callId ? 44 : 0)); });
+  const v = visible(), pad = focus === "all" ? 16 : 56;
+  const s = Math.min(v.w / (x1 - x0 + pad * 2), v.h / (y1 - y0 + pad * 2), 1.45);
+  const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  return [cx - (v.x + v.w / 2) / s, cy - (v.y + v.h / 2) / s, v.W / s, v.H / s];
+}
+let isFar = null;
+function setVB(b) {
+  vb = b; svgEl.setAttribute("viewBox", b.map(v => v.toFixed(1)).join(" "));
+  const far = svgEl.clientWidth / b[2] < .62; if (far !== isFar) svgEl.classList.toggle("far", isFar = far);
+}
+function fly(to, ms = 1000) {
+  cancelAnimationFrame(anim);
+  if (reduce) return setVB(to);
+  const from = vb.slice(), t0 = performance.now();
+  const tick = now => { const t = Math.min(1, (now - t0) / ms), e = ease(t); setVB(from.map((v, i) => v + (to[i] - v) * e)); if (t < 1) anim = requestAnimationFrame(tick); };
+  anim = requestAnimationFrame(tick);
+}
+
+/* ---------- a label under the current stage with what comes out of it ---------- */
+let callT = null;
+function callout(id, text, col) {
+  clearTimeout(callT);
+  const g = $("callout"); g.classList.remove("on"); callId = text ? id : null;
+  if (!text) return;
+  callT = setTimeout(() => {
+    const tx = g.children[1]; tx.textContent = text; g.style.setProperty("--c", col);
+    const w = tx.getComputedTextLength() + 26; g.children[0].setAttribute("x", -w / 2); g.children[0].setAttribute("width", w);
+    applyLayout(LAY); g.classList.add("on");
+  }, reduce ? 0 : 850);
+}
+
+/* ---------- a glowing token runs along the edges into the current stage ---------- */
+let tokAnim = null;
+function runToken(paths) {
+  cancelAnimationFrame(tokAnim);
+  const tok = $("tok"); tok.setAttribute("opacity", 0);
+  if (!paths.length || reduce) return;
+  const t0 = performance.now() + 500, dur = 1200;
+  const tick = now => {
+    const t = (now - t0) / dur;
+    if (t < 0) { tokAnim = requestAnimationFrame(tick); return; }
+    if (t > paths.length) { tok.setAttribute("opacity", 0); return; }
+    const p = paths[Math.floor(t)], L = p.getTotalLength(), pt = p.getPointAtLength(L * (t % 1));
+    tok.setAttribute("cx", pt.x); tok.setAttribute("cy", pt.y); tok.setAttribute("opacity", 1);
+    tokAnim = requestAnimationFrame(tick);
+  };
+  tokAnim = requestAnimationFrame(tick);
+}
+
+/* ---------- card sections fold open and shut ---------- */
+function makeCollapsible(root) {
+  root.querySelectorAll(".st").forEach(st => {
+    const em = st.querySelector(":scope>em");
+    if (!em || st.querySelector(":scope>.stb")) return;
+    const wrap = document.createElement("div"), inner = document.createElement("div");
+    wrap.className = "stb"; wrap.append(inner);
+    while (em.nextSibling) inner.append(em.nextSibling);
+    st.append(wrap);
+    em.tabIndex = 0; em.setAttribute("role", "button"); em.setAttribute("aria-expanded", !st.classList.contains("closed"));
+    const flip = () => em.setAttribute("aria-expanded", !st.classList.toggle("closed"));
+    em.onclick = flip;
+    em.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.stopPropagation(); flip(); } };
+  });
+}
+function flowStrip(bd, sum) {   // In → Does → Out summary; each part opens and jumps to its section
+  const ido = bd.querySelector(".ido"); if (!ido) return;
+  const secs = [ido.querySelector(".st:not(.do):not(.out)"), ido.querySelector(".st.do"), ido.querySelector(".st.out")];
+  const strip = document.createElement("div"); strip.className = "flow3";
+  strip.innerHTML = ["In", "Does", "Out"].map((l, j) => `<button type="button"><small>${l}</small>${esc(sum[j])}</button>`).join("");
+  const lede = bd.querySelector(".lede"); lede ? lede.after(strip) : bd.prepend(strip);
+  const t = Object.keys(SUM).find(k => SUM[k] === sum);
+  if (WHY[t]) strip.insertAdjacentHTML("afterend", `<div class="why"><b>Why it matters</b>${esc(WHY[t])}</div>`);
+  [...strip.children].forEach((b, j) => b.onclick = () => {
+    const st = secs[j]; if (!st) return;
+    st.classList.remove("closed"); st.querySelector(":scope>em")?.setAttribute("aria-expanded", "true");
+    st.classList.remove("flash"); void st.offsetWidth; st.classList.add("flash");
+    st.scrollIntoView({behavior: reduce ? "auto" : "smooth", block: "nearest"});
+  });
+}
+
+/* ---------- example questions: one path through the answer pipeline ---------- */
+const EX = __EXAMPLES__;
+let exI = 1;
+function paintPath(q) {
+  const on = ["q", "route", "ret", "ctx", "ans"], store = q.graph ? "L2" : "L1";
+  svgEl.classList.add("mode-step");
+  svgEl.querySelectorAll(".nd").forEach(g => { const id = g.dataset.id; g.classList.toggle("done", on.includes(id) && id !== "ans" || id === store); g.classList.toggle("now", id === "ans"); });
+  const path = [["q", "route"], ["route", "ret"], [store, "ret"], ["ret", "ctx"], ["ctx", "ans"]];
+  const flowing = [];
+  edgeEl.forEach(e => {
+    const hit = path.some(([a, b]) => a === e.dataset.a && b === e.dataset.b);
+    e.classList.toggle("flow", hit); e.classList.remove("done");
+    if (hit && e.dataset.a !== store) flowing.push(e);
+  });
+  $("pG").style.opacity = q.graph ? 1 : .3; $("pF").style.opacity = q.graph ? .3 : 1;
+  runToken(flowing);
+  const U = q.sys[q.graph ? "graph" : "flat"], a = U.answer.length > 34 ? U.answer.slice(0, 33) + "…" : U.answer;
+  callout("ans", `${q.graph ? "graph" : "flat"}: “${a}” · F1 ${U.f1.toFixed(2)}`, U.f1 >= .99 ? "var(--ok)" : U.f1 > 0 ? "var(--sun)" : "var(--copy)");
+}
+const TYPES = [["raw_dialogue", "raw dialogue"], ["plan_outcome", "plan outcome"], ["change_detection", "change"], ["current_state", "current state"], ["historical", "historical"], ["general_fact", "general fact"]];
+function showEx(i) {
+  exI = i; const q = EX[i], used = q.graph ? "graph" : "flat", other = q.graph ? "flat" : "graph";
+  const card = $("card"); card.style.setProperty("--c2", q.graph ? "var(--hot)" : "var(--cool)");
+  [...$("qpick").children].forEach((b, j) => b.setAttribute("aria-pressed", j === i));
+  const g = q.sys.graph, f = q.sys.flat, U = q.sys[used], O = q.sys[other];
+  const turns = U.turns.map(t => `<div class="tline"><b>${esc(t.id)}</b>${esc(t.speaker)}: ${esc(t.text)}${t.text.length >= 170 ? "…" : ""}</div>`).join("");
+  const ev = q.graph && U.events.length ? `<div class="codeblk" style="margin-top:6px">${U.events.map(esc).join("\n")}</div>` : "";
+  const win = U.f1 >= O.f1;
+  $("qview").innerHTML = `<div class="ido" style="--c2:${q.graph ? "var(--hot)" : "var(--cool)"}">
+   <div class="st"><em>Question &middot; ${esc(q.conv)} &middot; ${esc(q.category)}</em><b style="font:700 17px Manrope,sans-serif;color:#fff">&ldquo;${esc(q.question)}&rdquo;</b><div class="tline">Gold answer: <span style="color:#fff">${esc(q.gold)}</span></div></div>
+   <div class="st do" style="--d:var(--ok)"><em>Stage 9 &middot; Route</em><div class="rchips">${TYPES.map(([id, l]) => `<span class="${id === q.type ? "hit" : ""}">${l}</span>`).join("")}</div>
+    ${q.match ? `Matched <b style="color:#fff">&ldquo;${esc(q.match)}&rdquo;</b>, so` : "No rule matched, so"} it goes to the <b style="color:${q.graph ? "#ff9db5" : "#7fd3f3"}">${q.graph ? "graph system" : "flat baseline"}</b>.</div>
+   <div class="st do"><em>Stage 10&ndash;11 &middot; Retrieve and build context (${q.graph ? "graph" : "flat"})</em>Top turns:${turns}${ev ? `<div class="tline" style="margin-top:6px">Top event lines:</div>${ev}` : ""}</div>
+   <div class="st out"><em>Stage 12 &middot; Answer, then score (F1 vs gold)</em><div class="ans2">
+    ${[["flat", f, "flat baseline"], ["graph", g, "graph system"]].map(([k, a, l]) => `<div class="${k === used ? "used" : ""}">${l}${k === used ? " &middot; <i style=\"color:#fff\">router's pick</i>" : ""}<b>${esc(a.answer)}</b>F1 <i style="color:${a.f1 >= .99 ? "var(--ok)" : a.f1 > 0 ? "var(--sun)" : "var(--copy)"}">${a.f1.toFixed(2)}</i><small>${f1word(a.f1)}</small></div>`).join("")}</div>
+    <div class="verdict">${win ? (U.f1 > O.f1 ? `<b style="color:var(--ok)">Good route.</b> The ${used === "graph" ? "graph system" : "flat baseline"} beat the other system here.` : `<b>Tie.</b> Both systems scored the same.`) : `<b style="color:var(--copy)">Wrong route.</b> The other system would have scored higher here. Rules read only the wording, so some questions land on the weaker memory.`}</div></div>
+  </div>`;
+  makeCollapsible($("qview")); gloss($("qview"));
+  if (S[cur].ex) paintPath(q);
+}
+
+/* ---------- render a step ---------- */
+let cur = 0;
+function paint(s) {
+  const overview = s.focus === "all" && !s.all;
+  svgEl.classList.toggle("mode-step", !overview && !s.all);
+  const idx = s.now ? ORDER.indexOf(s.now) : (s.all ? ORDER.length : -1);
+  const done = new Set(s.all ? ORDER.concat("L1") : ORDER.slice(0, Math.max(0, idx)));
+  if (done.has("n1") || s.now === "n1") done.add("L1");
+  if (s.flowB) ["q", "route", "ret", "ctx", "ans"].forEach(id => done.add(id));
+  svgEl.querySelectorAll(".nd").forEach(g => { const id = g.dataset.id; g.classList.toggle("done", done.has(id) && id !== s.now); g.classList.toggle("now", id === s.now); });
+  const flowing = [];
+  edgeEl.forEach(e => {
+    const a = e.dataset.a, b = e.dataset.b, isIn = b === s.now && (done.has(a) || a === "q" || a === "route");
+    const fl = isIn || (s.flowB && done.has(a) && done.has(b));
+    e.classList.toggle("flow", fl);
+    e.classList.toggle("done", !fl && (overview || s.all || (done.has(a) && (done.has(b) || b === s.now))));
+    if (isIn) flowing.push(e);
+  });
+  if (s.flowB) edgeEl.forEach(e => { if (["q", "route", "ret", "ctx"].includes(e.dataset.a) && e.dataset.b !== "score") flowing.push(e); });
+  if (s.ex) return paintPath(EX[exI]);
+  const after = idx >= ORDER.indexOf("ret");
+  $("pF").style.opacity = after && !s.all && s.t !== "s10" ? .45 : 1;
+  $("pG").style.opacity = 1;
+  runToken(flowing);
+  callout(s.now, s.now && s.call, CH[s.ch][1]);
+}
+function render(i) {
+  const s = S[i], ch = CH[s.ch], c = ch[1];
+  const card = $("card"); card.style.setProperty("--c", c); card.classList.toggle("wide", !!s.ex); card.classList.toggle("slim", s.focus === "all");
+  const kick = s.n ? `${ch[0]} · stage ${s.n} of 14` : s.kick;
+  const chips = s.chips ? `<div class="chips">${s.chips.map((x, j) => x.startsWith("<") ? x : j === s.chips.length - 1 ? `<span class="who">${esc(x)}</span>` : `<code>${esc(x)}</code>`).join("")}</div>` : "";
+  $("hd").innerHTML = `<div class="kick">${esc(kick)}</div><h2>${s.n ? `<span class="sn">${s.n}</span>` : ""}${esc(s.title)}</h2>${chips}`;
+  const bd = $("bd"); bd.innerHTML = ""; bd.scrollTop = 0;
+  bd.append($("t-" + s.t).content.cloneNode(true));
+  if (s.sum) flowStrip(bd, s.sum);
+  makeCollapsible(bd);
+  if (s.sum) bd.querySelectorAll(".ido>.st:not(.do)").forEach(st => { st.classList.add("closed"); st.querySelector(":scope>em").setAttribute("aria-expanded", "false"); });
+  if (INIT[s.t]) INIT[s.t]();
+  gloss(bd); tipEl.classList.remove("on");
+  $("chap").textContent = kick;
+  const f = FOLLOW[s.t], fo = $("follow");
+  fo.classList.toggle("off", !f);
+  fo.innerHTML = f ? `<small>Following one question &middot; gold: 31 January 2023</small>&ldquo;When did Deborah meet Anna?&rdquo; &rarr; <b>${esc(f)}</b>` : "";
+  $("notes").innerHTML = `<b>Speaker notes</b>${esc(noteFor(s))}`;
+  updateNav();
+}
+function go(i, instant) {
+  cur = (i + S.length) % S.length;
+  render(cur); setLanes(lanesFor(S[cur]), instant); paint(S[cur]);
+  const t = target(S[cur].focus); instant ? setVB(t) : fly(t);
+}
+function toggleLane(l) {   // open or shut a lane by hand; the camera makes room for it
+  setLanes({...CT, [l]: CT[l] > .5 ? 0 : 1});
+  const f = S[cur].focus;
+  fly(target(f === "all" || CT[l] ? f : f.concat(Object.keys(N).filter(id => N[id].lane === l))), 800);
+}
+$("next").onclick = () => { stopPlay(); step(1); };
+$("tryq").onclick = () => { stopPlay(); go(S.findIndex(s => s.ex)); };
+$("prev").onclick = () => { stopPlay(); step(-1); };
+addEventListener("keydown", e => {
+  const nd = e.target.closest && e.target.closest(".nd,.lane");
+  if (nd && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); if (nd.dataset.l) toggleLane(nd.dataset.l); else if (nd.dataset.id in nodeStep) go(nodeStep[nd.dataset.id]); return; }
+  if (e.key === "ArrowRight" || e.key === "PageDown" || (e.key === " " && !e.target.closest("button,a,.gl"))) { e.preventDefault(); stopPlay(); step(1); }
+  else if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); stopPlay(); step(-1); }
+  else if (e.key === "Home") { stopPlay(); go(0); }
+  else if (e.key === "n" || e.key === "N") toggleNotes();
+});
+svgEl.addEventListener("click", e => {
+  const g = e.target.closest(".nd"); if (g) { stopPlay(); if (g.dataset.id in nodeStep) go(nodeStep[g.dataset.id]); return; }
+  const ln = e.target.closest(".lane"); if (ln) toggleLane(ln.dataset.l);
+});
+let sx = null;
+svgEl.addEventListener("pointerdown", e => { if (e.pointerType !== "mouse") sx = [e.clientX, e.clientY]; });
+svgEl.addEventListener("pointerup", e => { if (!sx) return; const dx = e.clientX - sx[0], dy = e.clientY - sx[1]; sx = null; if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) { stopPlay(); step(dx < 0 ? 1 : -1); } });
+new ResizeObserver(() => { cancelAnimationFrame(anim); setVB(target(S[cur].focus)); if ($("timeline")) drawTimeline(); }).observe($("stage"));
+
+/* ---------- card charts ---------- */
+const DAY = 864e5, tt = s => Date.parse(s + "T00:00:00Z"), MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+function drawTimeline() {
+  const tl = $("timeline"); if (!tl) return;
+  const W = tl.clientWidth, H = tl.clientHeight; if (!W) return;
+  const L = 6, Rr = 6, axis = Math.round(H * .56);
+  const s0 = tt(M.sessions[0].date) - 12 * DAY, s1 = tt(M.sessions[M.sessions.length - 1].date) + 12 * DAY;
+  const x = d => L + (Math.min(Math.max(tt(d), s0), s1) - s0) / (s1 - s0) * (W - L - Rr);
+  $("tlNote").textContent = `${M.sessions.length} sessions, ${M.events.length} events`;
+  const up = {}, dn = {}, pos = {}, bin = 9, r = 3.6;
+  let dots = "";
+  M.events.slice().sort((a, b) => tt(a.date) - tt(b.date)).forEach(e => {
+    const px = x(e.date), b = Math.round(px / bin), planned = e.status === "planned", st = planned ? dn : up, n = st[b] = (st[b] || 0) + 1;
+    const py = planned ? axis + 13 + (n - 1) * (r * 2 + 2.5) : axis - 13 - (n - 1) * (r * 2 + 2.5);
+    pos[e.id] = [b * bin, py];
+    dots += `<circle class="tl-dot" style="animation-delay:${((planned ? 1.1 : 0) + px / W).toFixed(2)}s" cx="${b * bin}" cy="${py}" r="${r}" fill="${planned ? "none" : e.status === "cancelled" ? "var(--hot)" : "var(--vio)"}" stroke="${planned ? "var(--sun)" : "none"}" stroke-width="1.8"><title>${esc(e.name)}, ${esc(e.status)}, ${esc(e.date)}${e.phrase ? ` ("${esc(e.phrase)}")` : ""}</title></circle>`;
+  });
+  const byId = Object.fromEntries(M.events.map(e => [e.id, e]));
+  const arcs = M.links.filter(l => pos[l.plan] && pos[l.out]).map((l, i) => {
+    const [ax, ay] = pos[l.plan], [bx, by] = pos[l.out], lift = Math.min(H * .4, 30 + Math.abs(bx - ax) * .35);
+    return `<path class="tl-arc" style="animation-delay:${2.2 + i * .08}s" d="M${ax} ${ay} Q${(ax + bx) / 2} ${Math.min(ay, by) - lift} ${bx} ${by}" fill="none" stroke="var(--hot)" stroke-width="2" stroke-opacity=".9"/>`;
+  }).join("");
+  const ex = M.links.find(l => pos[l.plan] && pos[l.out] && /camp/i.test(byId[l.plan].name));
+  let note = "";
+  if (ex && W > 420) { const [ax] = pos[ex.plan], [bx] = pos[ex.out]; note = `<text class="tl-dot" style="animation-delay:3s" x="${Math.min(Math.max((ax + bx) / 2, 130), W - 130)}" y="14" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="600">“${esc(byId[ex.plan].name)}” → “${esc(byId[ex.out].name)}”</text>`; }
+  const ticks = M.sessions.map(s => `<line x1="${x(s.date)}" x2="${x(s.date)}" y1="${axis - 6}" y2="${axis + 6}" stroke="#fff" stroke-width="2"/>`).join("");
+  let months = "";
+  for (let y = new Date(s0).getUTCFullYear(), m = new Date(s0).getUTCMonth() + 1; ; m++) {
+    const d = Date.UTC(y, m, 1); if (d > s1) break;
+    const mx = L + (d - s0) / (s1 - s0) * (W - L - Rr), dt = new Date(d);
+    months += `<text x="${mx}" y="${H - 2}" fill="#aab0dc" font-size="11.5" text-anchor="middle">${MON[dt.getUTCMonth()]}</text>`;
+  }
+  tl.innerHTML = `<svg viewBox="0 0 ${W} ${H}"><line x1="${L}" x2="${W - Rr}" y1="${axis}" y2="${axis}" stroke="#2a3068" stroke-width="2"/>${ticks}${dots}${arcs}${note}${months}</svg>`;
+}
+const CATS = [["single-hop", 841, "var(--cool)"], ["multi-hop", 282, "var(--vio)"], ["temporal", 321, "var(--sun)"], ["open-domain", 96, "var(--ok)"], ["adversarial", 446, "var(--hot)"]];
+const HITS = [["single-hop", 63.3, 49.6, 55.4], ["multi-hop", 48.2, 48.6, 63.8], ["temporal", 65.7, 70.4, 73.8], ["open-domain", 40.2, 32.6, 45.7], ["all", 59.6, 52.7, 60.2]];
+const RES = [["temporal", 321, 39.45, 48.67, "+9.22", true, "+9.53*"], ["multi-hop", 282, 21.52, 26.94, "+5.42", true, "+4.78*"], ["single-hop", 841, 46.90, 41.94, "−4.96", true, "−5.82*"], ["open-domain", 96, 13.32, 14.64, "+1.32", false, "+0.27"], ["overall", 1540, 38.61, 38.89, "+0.29", false, "−0.41"]];
+const STORY = [["flat baseline", "flat_tfidf", 44.30, "var(--cool)"], ["graph turns only", "graph_hybrid", 42.87, "var(--vio)"], ["+ event lines, ISO dates", "graph_hybrid_ev", 10.07, "var(--copy)"],
+  ["+ dates written like gold", "graph_hybrid_ev2", 50.95, "var(--hot)"], ["ev2 without plan status", "graph_hybrid_ev2_noplan", 46.19, "var(--gray)"], ["event's own date only", "graph_hybrid_ev3", 47.44, "var(--hot)"], ["ev3 without plan status", "graph_hybrid_ev3_noplan", 48.21, "var(--gray)"]];
+const PQ = [["flat_tfidf", 15, 10, 4, "72%"], ["ev2_emb_noplan", 13, 10, 6, "72%"], ["ev2_emb, original links", 14, 12, 6, "80%"], ["ev2_emb + cascade", 14, 13, 6, "82%"]];
+const dx = v => v / 60 * 100;
+const INIT = {
+  intro() { document.querySelectorAll(".choose [data-m]").forEach(b => b.onclick = () => { setMode(b.dataset.m); step(1); }); },
+  data() {
+    $("units").innerHTML = CATS.map(([, n, c]) => `<i style="background:${c}"></i>`.repeat(n)).join("");
+    $("cats").innerHTML = CATS.map(([l, n, c]) => `<span><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${c};margin-right:5px"></i><b>${n}</b> ${l}</span>`).join("");
+    $("sessbars").innerHTML = [19, 19, 32, 29, 29, 28, 31, 30, 25, 30].map((n, i) => `<div style="height:${n / 32 * 100}%;animation-delay:${.3 + i * .06}s"><span>${n}</span></div>`).join("");
+  },
+  s6() {
+    $("mBefore").innerHTML = Array.from({length: 75}, (_, i) => `<i class="pop${i < 25 ? " y" : ""}" style="animation-delay:${.4 + i * .012}s"></i>`).join("");
+    $("mAfter").innerHTML = Array.from({length: 18}, (_, i) => `<i class="pop${i < 16 ? " y" : ""}" style="animation-delay:${1.4 + i * .04}s"></i>`).join("");
+  },
+  tl() { requestAnimationFrame(drawTimeline); },
+  ex() {
+    $("qpick").innerHTML = EX.map((q, i) => `<button type="button" aria-pressed="false"><span>${esc(q.question)}</span><small>${q.graph ? "→ graph" : "→ flat"}</small></button>`).join("");
+    [...$("qpick").children].forEach((b, i) => b.onclick = () => showEx(i));
+    showEx(exI);
+  },
+  sys() { $("hits").innerHTML = HITS.map(([l, a, b, c], k) => `<div class="r"><b style="font-size:14px">${l}</b><div class="set">${[[a, "var(--cool)"], [b, "var(--vio)"], [c, "var(--hot)"]].map(([v, col], i) => `<div><i class="gx" style="width:${v}%;background:${col};animation-delay:${.4 + k * .1 + i * .08}s"></i><span>${v}%</span></div>`).join("")}</div></div>`).join(""); },
+  res() {
+    $("dumb").innerHTML = RES.map(([l, n, f, g, d, sig, ho], i) => {
+      const lo = Math.min(f, g), hi = Math.max(f, g), up = g > f;
+      return `<div class="r${l === "overall" ? " all" : ""}" style="animation-delay:${.2 + i * .25}s"><div class="name">${l}<small>${n.toLocaleString()} questions</small></div>
+      <div class="track"><div class="seg gx" style="left:${dx(lo)}%;width:${dx(hi - lo)}%;animation-delay:${.4 + i * .25}s;background:linear-gradient(90deg,${up ? "var(--cool),var(--hot)" : "var(--hot),var(--cool)"})"></div>
+      <i class="pt" style="left:${dx(f)}%;background:var(--cool)"></i><i class="pt" style="left:${dx(g)}%;background:var(--hot)"></i>
+      ${[f, g].map(v => `<span class="lab" style="left:${dx(v)}%;transform:translateX(${v === lo ? "calc(-100% - 2px)" : "2px"})">${v.toFixed(1)}</span>`).join("")}</div>
+      <div class="diff" style="color:${sig ? (up ? "var(--hot)" : "var(--cool)") : "var(--mute)"}">${d}${sig ? "*" : ""}<small>held out ${ho}</small></div></div>`;
+    }).join("");
+    $("dAxis").innerHTML = [0, 10, 20, 30, 40, 50, 60].map(v => `<span style="left:${dx(v)}%">${v}</span>`).join("");
+  },
+  dates() {
+    const w = (id, right, copy, d0) => $(id).innerHTML = Array.from({length: 261}, (_, i) => `<i class="pop ${i < right ? "r" : i < right + copy ? "c" : ""}" style="animation-delay:${d0 + i * .004}s"></i>`).join("");
+    w("wFlat", 50, 124, .3); w("wGraph", 162, 20, 1.4);
+  },
+  dev() { $("lolli").innerHTML = STORY.map(([l, s, v, c], i) => `<div class="r" style="animation:up .45s both;animation-delay:${.2 + i * .18}s"><span>${l}<small>${s}</small></span><i class="bar gx" style="width:${v / 55 * 100}%;background:${c};animation-delay:${.3 + i * .18}s"></i><span class="v">${v.toFixed(1)}</span></div>`).join(""); },
+  pq() {
+    const strip = (cl, n, of, d) => Array.from({length: of}, (_, i) => `<i class="pop ${i < n ? cl : ""}" style="animation-delay:${d + i * .015}s"></i>`).join("");
+    $("pq").innerHTML = PQ.map(([s, h, p, c, a], i) => `<div class="r" style="animation:up .45s both;animation-delay:${.2 + i * .3}s"><span>${s}</span><div class="strip">${strip("h", h, 15, .3 + i * .3)}<b></b>${strip("p", p, 15, .5 + i * .3)}<b></b>${strip("s", c, 10, .7 + i * .3)}</div><span class="acc">${a}</span></div>`).join("");
+  }
+};
+
+const hm = /^#(q?)(\d+)/.exec(location.hash) || [];
+if (hm[1]) mode = "quick";
+const start = Math.min(Math.max(parseInt(hm[2]) || 1, 1), S.length) - 1;
+setVB(target("all"));
+requestAnimationFrame(() => go(start, start === 0));
+}
+</script>
+</body>
+</html>
