@@ -46,14 +46,15 @@ from agent.question_router import route_question
 # configuration
 # ------------------------------------------------------------
 
-CONVERSATION = "conv-26"
+DEFAULT_CONVERSATIONS = ["conv-26"]
 K = 10
 
-# Your router sends temporal/lifecycle questions here.
-GRAPH_SYSTEM = "graph_hybrid_ev3"
+# The team's final systems (flat_rag_baseline/results/final/run_info.json).
+# Your router sends temporal/lifecycle questions to the final graph system.
+GRAPH_SYSTEM = "graph_hybrid_ev3_nd_emb"
 
-# Ordinary questions use Sebastian's flat baseline retrieval.
-FLAT_SYSTEM = "flat_tfidf"
+# Ordinary questions use the fair, date-formatted flat baseline.
+FLAT_SYSTEM = "flat_tfidf_gd"
 
 GRAPH_ROUTES = {
     "historical",
@@ -167,6 +168,18 @@ def load_existing_predictions(path):
 
             raise
 
+    stale = {
+        row.get("retrieval_system")
+        for row in rows
+    } - {GRAPH_SYSTEM, FLAT_SYSTEM}
+
+    if stale:
+        # Never mix answers from different systems in one file.
+        raise RuntimeError(
+            f"{path.name} has rows from {sorted(map(str, stale))}; "
+            "rerun with --restart to replace it."
+        )
+
     done = {
         (
             row["conversation_id"],
@@ -182,7 +195,10 @@ def load_existing_predictions(path):
 # main evaluation
 # ------------------------------------------------------------
 
-def main(limit=None, restart=False):
+def main(limit=None, restart=False, conversations=None):
+
+    conversations = conversations or DEFAULT_CONVERSATIONS
+    tag = "-".join(conversations)
 
     RESULTS.mkdir(
         parents=True,
@@ -205,7 +221,7 @@ def main(limit=None, restart=False):
             / "data"
             / "locomo10.json"
         ),
-        conversations=[CONVERSATION],
+        conversations=conversations,
     )
 
     if limit is not None:
@@ -213,7 +229,7 @@ def main(limit=None, restart=False):
 
         output = (
             RESULTS
-            / f"predictions_full_{CONVERSATION}_smoke{limit}.jsonl"
+            / f"predictions_full_{tag}_smoke{limit}.jsonl"
         )
 
         # Smoke tests should always start fresh.
@@ -222,7 +238,7 @@ def main(limit=None, restart=False):
     else:
         output = (
             RESULTS
-            / f"predictions_full_{CONVERSATION}.jsonl"
+            / f"predictions_full_{tag}.jsonl"
         )
 
     # --------------------------------------------------------
@@ -327,17 +343,14 @@ def main(limit=None, restart=False):
             # ----------------------------------------------
             # 4. TEAM CONTEXT BUILDER
             #
-            # flat_tfidf:
-            #   normal dialogue turns
+            # flat_tfidf_gd:
+            #   dialogue turns, session dates written like
+            #   LoCoMo gold answers
             #
-            # graph_hybrid_ev3:
-            #   dialogue turns
-            #   + resolved event dates
-            #   + status
-            #   + OutcomeOf
-            #
-            # ev3 also removes the conflicting session date
-            # from event lines when a resolved event date exists.
+            # graph_hybrid_ev3_nd_emb:
+            #   dialogue turns without DATE lines
+            #   + event lines with resolved dates, status
+            #     and OutcomeOf
             # ----------------------------------------------
 
             context = context_for(
@@ -457,9 +470,16 @@ if __name__ == "__main__":
         help="Delete an existing full prediction file and start over.",
     )
 
+    parser.add_argument(
+        "--conversations",
+        default=",".join(DEFAULT_CONVERSATIONS),
+        help="Comma-separated conversation IDs (default: conv-26).",
+    )
+
     args = parser.parse_args()
 
     main(
         limit=args.limit,
         restart=args.restart,
+        conversations=args.conversations.split(","),
     )
