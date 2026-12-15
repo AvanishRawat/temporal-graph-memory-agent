@@ -84,6 +84,7 @@ ingestion/                    Layer 2 construction (run from the repo root)
   test_conv26.py, smoke_test.py   Graphiti pilot (negative result) and Neo4j connection test
   out/                        all Layer 2 outputs, hand labels and plan-question results
 agent/                        question_router.py, memory_agent.py (CLI demo), generate_predictions.py (routed runner)
+analysis/paper_extras.py      extra paper analyses from saved predictions (cluster bootstrap, answer length, router replay)
 graph_schema/entities.py      Graphiti entity/edge types from the pilot (not used by the current pipeline)
 docs/layer2_queries.md        guide to the read-only Layer 2 query functions (graph_query) for the agent
 eval/                         empty placeholder from the initial layout; evaluation lives in flat_rag_baseline/ and graph_query/
@@ -222,6 +223,19 @@ Scoring writes `results/answers_scored_*.csv`, `answer_summary_*.csv` and `date_
 **Demo / routed runner:** `.venv\Scripts\python.exe agent/memory_agent.py "When did Melanie go camping?" --conv conv-26`
 answers one question through the router; `agent/generate_predictions.py [limit]` runs the routed system on conv-26
 (router -> `graph_hybrid_ev3` or `flat_tfidf`) and writes `agent/results/predictions_full_conv-26.jsonl`.
+
+### Reproducing the paper
+
+Every number in the final paper comes from saved files; none of these commands calls the model.
+
+| Paper result | Command | Output |
+|---|---|---|
+| Main results table (F1 / BLEU-1 by category) | step 9, command 3 (`run_full_eval.py ... --score-only`, from `flat_rag_baseline/`) | `results/final/scores.md` |
+| Significance table (EV3-ND vs Flat-GD) | step 9, command 2 (all 10) and command 4 (`heldout_eval.py`, held-out) | `results/final/significance_vs_gd.md`, `significance_heldout.md` |
+| Retrieval hit@10 table | step 8 (`graph_query/run_eval.py ...`) | `graph_query/results/summary_<system>_conv-26_..._conv-50.csv` |
+| Conversation-level bootstrap, answer length, October router replay | `.venv\Scripts\python.exe analysis/paper_extras.py` (repo root) | printed |
+
+Bootstrap CIs and p-values can differ from the paper in the last digit because of resampling.
 
 ## 5. Systems
 
@@ -376,9 +390,10 @@ Team "Persistent Pathways" (Team 2):
 
 ## 8. Limitations and future work
 
-- **Single-hop trade-off.** The main system loses about 5 F1 on single-hop questions (significant, also
-  held-out). The event lines appear to crowd out simple fact lookups that the flat turns answer directly; error
-  analysis is in progress.
+- **Single-hop trade-off.** The main system loses single-hop F1 (-5.82 held-out, significant). The finished
+  analysis, in the final paper's error analysis section, finds the main cause is event evidence turns crowding the
+  gold turn out of the top 10: single-hop evidence hit@10 drops from 63.3% (`flat_tfidf`) to 55.4%
+  (`graph_hybrid_emb`) on all 10 conversations (retrieval table in section 6).
 - **F1 and dates.** Token F1 gives partial credit to an answer that copies the session date (it shares the month and
   year with the gold date) and 0 to a correct date written in another format. That is why we also report dates
   right and session-date copies.
