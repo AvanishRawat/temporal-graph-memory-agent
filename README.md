@@ -83,7 +83,8 @@ ingestion/                    Layer 2 construction (run from the repo root)
   second_pass.py              second extraction pass (in progress, not part of the results)
   test_conv26.py, smoke_test.py   Graphiti pilot (negative result) and Neo4j connection test
   out/                        all Layer 2 outputs, hand labels and plan-question results
-agent/                        question_router.py, memory_agent.py (CLI demo), generate_predictions.py (routed runner)
+agent/                        question_router.py, memory_agent.py (CLI demo), generate_predictions.py (routed runner),
+                              routed_replay.py, results/routing/ (routing results, demo, explainer)
 analysis/paper_extras.py      extra paper analyses from saved predictions (cluster bootstrap, answer length, router replay)
 graph_schema/entities.py      Graphiti entity/edge types from the pilot (not used by the current pipeline)
 docs/layer2_queries.md        guide to the read-only Layer 2 query functions (graph_query) for the agent
@@ -221,8 +222,11 @@ Scoring writes `results/answers_scored_*.csv`, `answer_summary_*.csv` and `date_
 ```
 
 **Demo / routed runner:** `.venv\Scripts\python.exe agent/memory_agent.py "When did Melanie go camping?" --conv conv-26`
-answers one question through the router; `agent/generate_predictions.py [limit]` runs the routed system on conv-26
-(router -> `graph_hybrid_ev3` or `flat_tfidf`) and writes `agent/results/predictions_full_conv-26.jsonl`.
+answers one question through the router; `agent/generate_predictions.py [limit] [--conversations conv-26,...]` runs
+the routed system (router -> `graph_hybrid_ev3_nd_emb` or `flat_tfidf_gd`; default conv-26) and writes
+`agent/results/predictions_full_<conversations>.jsonl` (`..._smoke<limit>.jsonl` with a limit). Routing results, a
+walkthrough of five demo questions and an interactive explainer are in `agent/results/routing/` (`ROUTING.md`,
+`demo/demo.html`, `explainer/explainer.html`).
 
 ### Reproducing the paper
 
@@ -233,6 +237,8 @@ Every number in the final paper comes from saved files; none of these commands c
 | Main results table (F1 / BLEU-1 by category) | step 9, command 3 (`run_full_eval.py ... --score-only`, from `flat_rag_baseline/`) | `results/final/scores.md` |
 | Significance table (EV3-ND vs Flat-GD) | step 9, command 2 (all 10) and command 4 (`heldout_eval.py`, held-out) | `results/final/significance_vs_gd.md`, `significance_heldout.md` |
 | Retrieval hit@10 table | step 8 (`graph_query/run_eval.py ...`) | `graph_query/results/summary_<system>_conv-26_..._conv-50.csv` |
+| Single-hop error analysis | `ingestion/single_hop_sample.py` (losses + random 20), then `ingestion/single_hop_review.py` (review file; loads the embedding model), then `ingestion/fill_single_hop_labels.py` (hand labels), from the repo root | `ingestion/out/single_hop_losses.csv`, `single_hop_sample.csv` (labels added by the last script), `single_hop_review.txt` |
+| Revised router replay (40.42) | `.venv\Scripts\python.exe agent/routed_replay.py --split heldout` (repo root) | `agent/results/routing/replay_heldout.md`, `decisions_heldout.csv`; summarized in `agent/results/routing/ROUTING.md` |
 | Conversation-level bootstrap, answer length, October router replay | `.venv\Scripts\python.exe analysis/paper_extras.py` (repo root) | printed |
 
 Bootstrap CIs and p-values can differ from the paper in the last digit because of resampling.
@@ -378,15 +384,21 @@ Source: `graph_query/results/summary_<system>_conv-26_conv-30_..._conv-50.csv`.
 Layer 2 size across the 10 conversations (`ingestion/out/conv-*_events_corrected.json`, `conv-*_plan_states.csv`):
 1,239 events (937 occurred, 295 planned, 7 cancelled); 295 plans, 34 fulfilled and 261 open.
 
+**Routing (secondary result, held-out).** Sending each question to `graph_hybrid_ev3_nd_emb` or `flat_tfidf_gd` by
+the October 22 router (commit 322ed34) and scoring the saved answers gives 40.15 overall F1, +1.52 over
+`flat_tfidf_gd` (`analysis/paper_extras.py`). A router revised after the final results reaches 40.42
+(`agent/results/routing/ROUTING.md`); because it was tuned with those results in view, the paper reports the October
+router as the main routing result.
+
 ## 7. Team and contributions
 
 Team "Persistent Pathways" (Team 2):
 
 - **Avanish Rawat** (team manager): event extraction, date resolution, outcome linker, graph retrieval,
   answer-level event systems.
-- **Abraam Shehata**: status checker, link filtering, plan states, plan-question evaluation.
+- **Abraam Shehata**: status checker, link filtering, plan states, plan-question evaluation, single-hop error analysis.
 - **Sebastian Giraldo**: flat baseline, evaluation harness, answer scoring.
-- **Khushi Sharma**: question router, memory agent, demo.
+- **Khushi Sharma**: question router, memory agent, routing analysis, demo and explainer.
 
 ## 8. Limitations and future work
 
